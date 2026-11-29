@@ -3,3 +3,6 @@ buffer_post_id,queue_id,kind,topic,slot,sent_at_melbourne,impressions,reach,reac
 6b072e8bf5be12bac95f8b4b,story-mark-1-41,story,mark-1-41,at-once (Graham's request),2026-11-26T07:33:23+11:00,0,0,0,0,,,2026-11-28T11:19+11:00
 6b072e8ba8c1747ec750b3d7,week-1-when-you-wonder-if-he-is-willing,carousel,when-you-wonder-if-he-is-willing,at-once (Graham's request),2026-11-26T07:33:39+11:00,5,2,0,0,0,0,2026-11-28T11:19+11:00
 6b073058f5be12bac96079b4,psalm-103-3,verse,When you need to remember what He does,at-once (moved in Buffer),2026-11-26T07:38:31+11:00,8,2,0,0,0,0,2026-11-28T11:19+11:00
+6b073053f5be12bac9607238,story-psalm-103-3,story,psalm-103-3,one-off 17:10 Melbourne (Graham's request),2026-11-26T17:10:08+11:00,0,0,0,0,,,2026-11-29T11:19+11:00
+6b07305cf0d53020a1ecffba,story-exodus-15-26,story,exodus-15-26,08:00 Eastern,2026-11-27T00:03:22+11:00,0,0,0,0,,,2026-11-29T11:19+11:00
+6b073062f0d53020a1ed065f,exodus-15-26,verse,When you need to know who He is,08:00 Eastern,2026-11-27T00:03:39+11:00,10,2,0,0,0,0,2026-11-29T11:19+11:00

@@ -77,7 +77,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-11-28T08:00:00-05:00",
-  "status": "scheduled"
+  "status": "sent",
+  "note": "08:00 Eastern; Buffer shows it sent at 13:04:03 UTC on 28 Nov (08:04 Eastern, 00:04 Melbourne 29 Nov)"
  },
  {
   "queue_id": "jeremiah-17-14",
@@ -85,8 +86,8 @@
   "kind": "verse",
   "slot": "evening",
   "due_at": "2026-11-28T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 26 Nov 11:20 Melbourne; feed only (Story link check failed)"
+  "status": "sent",
+  "note": "daily task 26 Nov 11:20 Melbourne; Buffer shows it sent at 13:03:46 UTC on 28 Nov (08:03 Eastern, 00:03 Melbourne 29 Nov)"
  },
  {
   "queue_id": "week-2-when-you-need-something-to-stand-on",
@@ -150,5 +151,23 @@
   "due_at": "2026-12-02T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 28 Nov 11:19 Melbourne; From Mark 16:18 checked word for word against the Berean Standard Bible line on biblehub.com/mark/16-18.htm (matches; first word capitalised, closing quotation mark of the speech left off); its feed post (mark-16-18) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story"
+ },
+ {
+  "queue_id": "mark-16-18",
+  "buffer_post_id": "6b0b6fb71a50ad40507c1d19",
+  "kind": "verse",
+  "slot": "evening",
+  "due_at": "2026-12-02T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 29 Nov 11:19 Melbourne; From Mark 16:18 checked word for word against the Berean Standard Bible line on biblehub.com/mark/16-18.htm (matches; first word capitalised, closing quotation mark of the speech left off); goes with story-mark-16-18"
+ },
+ {
+  "queue_id": "story-acts-10-38",
+  "buffer_post_id": "6b0b6fb86deb644351eedca8",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-03T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 29 Nov 11:19 Melbourne; Acts 10:38 checked word for word against the Berean Standard Bible line on biblehub.com/acts/10-38.htm (matches; first word capitalised); its feed post (acts-10-38) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story"
  }
 ]
