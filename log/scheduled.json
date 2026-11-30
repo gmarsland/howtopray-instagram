@@ -95,8 +95,8 @@
   "kind": "carousel",
   "slot": "evening",
   "due_at": "2026-11-29T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 26 Nov 11:20 Melbourne; feed only (Story link check failed)"
+  "status": "sent",
+  "note": "daily task 26 Nov 11:20 Melbourne; feed only (Story link check failed); Buffer shows it sent at 13:04:18 UTC on 29 Nov (08:04 Eastern, 00:04 Melbourne 30 Nov)"
  },
  {
   "queue_id": "story-1-peter-2-24",
@@ -104,8 +104,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-11-29T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 26 Nov 17:19 Melbourne; held Story booked with its carousel now the /pray link is fixed; link /pray?utm_source=instagram&utm_medium=story"
+  "status": "sent",
+  "note": "daily task 26 Nov 17:19 Melbourne; held Story booked with its carousel now the /pray link is fixed; link /pray?utm_source=instagram&utm_medium=story; Buffer shows it sent at 13:02:32 UTC on 29 Nov (08:02 Eastern, 00:02 Melbourne 30 Nov)"
  },
  {
   "queue_id": "hebrews-13-8",
@@ -169,5 +169,23 @@
   "due_at": "2026-12-03T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 29 Nov 11:19 Melbourne; Acts 10:38 checked word for word against the Berean Standard Bible line on biblehub.com/acts/10-38.htm (matches; first word capitalised); its feed post (acts-10-38) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story"
+ },
+ {
+  "queue_id": "acts-10-38",
+  "buffer_post_id": "6b0cc139f3fb6202567e7953",
+  "kind": "verse",
+  "slot": "evening",
+  "due_at": "2026-12-03T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 30 Nov 11:19 Melbourne; Acts 10:38 checked word for word against the Berean Standard Bible line on biblehub.com/acts/10-38.htm (matches; first word capitalised); goes with story-acts-10-38"
+ },
+ {
+  "queue_id": "story-mark-10-51",
+  "buffer_post_id": "6b0cc13f29c771e720ef4445",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-04T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 30 Nov 11:19 Melbourne; Mark 10:51 checked word for word against the Berean Standard Bible line on biblehub.com/mark/10-51.htm (exact match); its carousel (week-3-when-you-do-not-know-what-to-pray) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story"
  }
 ]
