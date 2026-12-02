@@ -1,0 +1,205 @@
+[
+ {
+  "kind": "R",
+  "feed": "mark-16-18",
+  "feed_layout": "dawn",
+  "story": "mark-16-18",
+  "story_layout": "paper"
+ },
+ {
+  "kind": "R",
+  "feed": "acts-10-38",
+  "feed_layout": "classic",
+  "story": "acts-10-38",
+  "story_layout": "highlight"
+ },
+ {
+  "kind": "S",
+  "feed": "week-3-when-you-do-not-know-what-to-pray",
+  "feed_layout": "classic",
+  "story": "mark-10-51",
+  "story_layout": "arch"
+ },
+ {
+  "kind": "R",
+  "feed": "jeremiah-33-3",
+  "feed_layout": "modern",
+  "story": "jeremiah-33-3",
+  "story_layout": "split"
+ },
+ {
+  "kind": "R",
+  "feed": "james-5-14-15",
+  "feed_layout": "arch",
+  "story": "james-5-14-15",
+  "story_layout": "headline"
+ },
+ {
+  "kind": "R",
+  "feed": "proverbs-4-20-22",
+  "feed_layout": "split",
+  "story": "proverbs-4-20-22",
+  "story_layout": "modern"
+ },
+ {
+  "kind": "R",
+  "feed": "isaiah-53-5",
+  "feed_layout": "paper",
+  "story": "isaiah-53-5",
+  "story_layout": "dawn"
+ },
+ {
+  "kind": "R",
+  "feed": "matthew-10-8",
+  "feed_layout": "headline",
+  "story": "matthew-10-8",
+  "story_layout": "classic"
+ },
+ {
+  "kind": "R",
+  "feed": "john-14-12",
+  "feed_layout": "highlight",
+  "story": "john-14-12",
+  "story_layout": "paper"
+ },
+ {
+  "kind": "S",
+  "feed": "week-4-if-you-are-still-sick",
+  "feed_layout": "classic",
+  "story": "hebrews-4-16",
+  "story_layout": "highlight"
+ },
+ {
+  "kind": "R",
+  "feed": "matthew-8-17",
+  "feed_layout": "dawn",
+  "story": "matthew-8-17",
+  "story_layout": "arch"
+ },
+ {
+  "kind": "R",
+  "feed": "numbers-23-19",
+  "feed_layout": "classic",
+  "story": "numbers-23-19",
+  "story_layout": "split"
+ },
+ {
+  "kind": "R",
+  "feed": "isaiah-55-11",
+  "feed_layout": "modern",
+  "story": "isaiah-55-11",
+  "story_layout": "headline"
+ },
+ {
+  "kind": "R",
+  "feed": "3-john-1-2",
+  "feed_layout": "arch",
+  "story": "3-john-1-2",
+  "story_layout": "modern"
+ },
+ {
+  "kind": "R",
+  "feed": "jeremiah-30-17",
+  "feed_layout": "split",
+  "story": "jeremiah-30-17",
+  "story_layout": "dawn"
+ },
+ {
+  "kind": "S",
+  "feed": "galatians-6-9",
+  "feed_layout": "paper",
+  "story": "galatians-6-9",
+  "story_layout": "classic"
+ },
+ {
+  "kind": "R",
+  "feed": "mark-11-24",
+  "feed_layout": "paper",
+  "story": "mark-11-24",
+  "story_layout": "highlight"
+ },
+ {
+  "kind": "R",
+  "feed": "exodus-15-26",
+  "feed_layout": "headline",
+  "story": "exodus-15-26",
+  "story_layout": "arch"
+ },
+ {
+  "kind": "R",
+  "feed": "psalm-103-3",
+  "feed_layout": "highlight",
+  "story": "psalm-103-3",
+  "story_layout": "split"
+ },
+ {
+  "kind": "R",
+  "feed": "matthew-14-14",
+  "feed_layout": "dawn",
+  "story": "matthew-14-14",
+  "story_layout": "headline"
+ },
+ {
+  "kind": "R",
+  "feed": "hebrews-10-23",
+  "feed_layout": "classic",
+  "story": "hebrews-10-23",
+  "story_layout": "modern"
+ },
+ {
+  "kind": "S",
+  "feed": "psalm-147-3",
+  "feed_layout": "headline",
+  "story": "psalm-147-3",
+  "story_layout": "dawn"
+ },
+ {
+  "kind": "R",
+  "feed": "jeremiah-17-14",
+  "feed_layout": "modern",
+  "story": "jeremiah-17-14",
+  "story_layout": "classic"
+ },
+ {
+  "kind": "R",
+  "feed": "psalm-107-20",
+  "feed_layout": "arch",
+  "story": "psalm-107-20",
+  "story_layout": "paper"
+ },
+ {
+  "kind": "R",
+  "feed": "hebrews-13-8",
+  "feed_layout": "split",
+  "story": "hebrews-13-8",
+  "story_layout": "highlight"
+ },
+ {
+  "kind": "S",
+  "feed": "malachi-4-2",
+  "feed_layout": "dawn",
+  "story": "malachi-4-2",
+  "story_layout": "arch"
+ },
+ {
+  "kind": "S",
+  "feed": "luke-6-19",
+  "feed_layout": "split",
+  "story": "luke-6-19",
+  "story_layout": "headline"
+ },
+ {
+  "kind": "S",
+  "feed": "mark-5-34",
+  "feed_layout": "arch",
+  "story": "mark-5-34",
+  "story_layout": "modern"
+ },
+ {
+  "kind": "S",
+  "feed": "psalm-30-2",
+  "feed_layout": "modern",
+  "story": "psalm-30-2",
+  "story_layout": "dawn"
+ }
+]

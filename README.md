@@ -20,6 +20,10 @@ Posts for the Instagram account **howtoprayforthesick** (Graham Marsland, *How t
 2. **Nothing posts until the website is live.**
 3. **Scripture posts and wording Graham has approved go out by themselves.** The five prayer cards are approved as written. **Any new prayer in Graham's voice is saved only as a Buffer draft, for his OK.** Never schedule one.
 4. Remember what works and lean towards it.
+5. **Video first** (Graham, 2 December 2026, 3.49 pm: "the instagram strategy needs to be video first, with some posts scattered every 5-6 videos", and "we can use audio from the audiobook for the videos"). The daily feed post is a **Reel**; about one in every six feed posts is a **still** (a picture in one of the layouts, or a prayer-card carousel). Never more than six Reels in a row without a still, and never two stills in a row while Reels are waiting.
+   - Why: on 2 December every queued picture had reached 1 or 2 people, while Graham's own Reel reached 129. Reels reach two to three times more non-followers than pictures.
+   - **Graham's voice only from his own audiobook recordings**, cut whole from the finished files. Never change, patch, imitate or synthesise his voice (the audiobook's standing rule). The audiobook audio itself never goes in this repository; only the finished Reels do.
+6. **Variety** (Graham, 2 December 2026: "genuine variety in style and layout so its not boring"). Eight layouts, all in the brand colours and typefaces: classic, paper, headline, dawn, split, highlight, arch, modern (`tools/layouts.py`). No two days in a row have the same feed layout, and a day's Story never has the same layout as that day's feed post.
 
 ## The rules every post keeps
 
@@ -31,10 +35,10 @@ These come from the project's lens (`claude/launch-plan-summary.md`) and Instagr
 4. **Freely given.** Each post is whole: the whole verse or passage used, the whole prayer.
 5. **Loves the person.** "Keep seeing your doctor." in every caption. No blame for anyone still sick.
 6. **No pressure.** No promise of a result or a date. No "Type Amen", "Share if", "Do not scroll", or "follow for part two". At most five hashtags.
-7. **Only what is in `plan/queue.json`.** Never post Brian's video, the films, or anything else. Never use `shareNow` or `shareNext`; schedule with `customScheduled` and a `dueAt`. Never edit or delete a post that has already gone out.
+7. **Only what is in `plan/queue.json`.** Never post Brian's video, a film (unless Graham has named that film for Buffer, with `isAiGenerated: true`), or anything else. Never use `shareNow` or `shareNext`; schedule with `customScheduled` and a `dueAt`. Never edit or delete a post that has already gone out.
 8. **Captions in Graham's voice:** no contractions and no abbreviations.
 
-### Caption for a verse post
+### Caption for a verse post (a Reel uses the same, with "Listen, then read it aloud yourself. It is what God has said." in place of "Read it aloud. It is what God has said.")
 
 ```
 <Title>.
@@ -63,17 +67,21 @@ A Story has no caption. It carries a link sticker to `https://howtoprayforthesic
 2. **Is the website live?** Call Vercel `get_domain_config` for the domain with the team ID. Live means `misconfigured` is false. If it is not live, add a dated line to `log/learning.md`, push, and stop. Schedule nothing.
    Then check the Story link still lands on the prayer: Vercel `list_deployments` (project `how-to-pray-for-the-sick`, target production, state READY, limit 1), then `web_fetch_vercel_url` on that deployment's URL with path `/pray`. The page must answer 200 and contain both `id='pray'` and `data-pick='me'` (the "Pray now" page with the For me and For someone else buttons). If it does not, schedule no Stories, schedule feed posts only, and tell Graham. (26 November 2026: the website was rebuilt at 10.55 am and the free prayer moved to its own page, `/pray`, which opens on "Pray now"; the Story link changed from `/#for-you` to `/pray` that day.)
 3. **Reconcile.** `list_posts` for the channel (scheduled, sent, error). Bring `log/scheduled.json` up to date (queue id, Buffer post id, due time, status). If a post failed, note why in `log/learning.md` and do not retry it more than once.
-4. **Learn (first run of each day only).** For every sent post at least 48 hours old with no row in `log/results.csv`, call `get_post` with `includeMetrics: true` and add a row. Then rewrite the "Latest" section of `log/learning.md`: posts so far; average reach (or impressions) per post by kind (carousel, verse, Story), by slot, and by topic; the best and weakest three; the trend in reach per feed post (last 14 days against the 14 before).
+4. **Learn (first run of each day only).** For every sent post at least 48 hours old with no row in `log/results.csv`, call `get_post` with `includeMetrics: true` and add a row. Then rewrite the "Latest" section of `log/learning.md`: posts so far; average reach (or impressions) per post by kind (Reel, carousel, verse picture, Story) and by layout, by slot, and by topic; the best and weakest three; the trend in reach per feed post (last 14 days against the 14 before).
 5. **Change only by these rules, one change at a time, and write each change and its reason in `log/learning.md`:**
-   - After 14 sent feed posts: put the stronger kind (carousel or verse) first in the unscheduled queue, two of every three feed posts.
+   - Video first is Graham's decision (point 5 above); do not change the mix of Reels and stills. After 10 sent Reels, report in the Monday summary how Reels compare with stills on reach, shares and saves, and which layouts did best.
    - Topics: move unscheduled posts whose topic is like the best three earlier in the queue.
    - Times: fixed at 08:00 Eastern by Graham on 26 November 2026. Do not test or change the time. If the numbers suggest another time would do better, say so in the Monday summary and let Graham decide.
    - **Three a day:** propose a second daily feed post to Graham in the Monday summary (he chooses its time) when the last 14 days' average reach per feed post is at least that of the 14 days before, and the unscheduled queue holds at least 10 days of material. Never more than three a day.
-6. **Top up Buffer.** Keep no more than 9 posts scheduled. Take the next unscheduled items from `plan/queue.json` in order and schedule each at the next free day at 08:00 US Eastern time (the Story and the feed post of a day both at 08:00), never in the past. The queue is in day order: each day's Story is the verse of that day's feed post, so a Story and its feed post share the same date and time. Use `create_post` with `schedulingType: automatic`, `mode: customScheduled`, the `dueAt`, the caption, every image with its alt text, and `metadata.instagram`: `type` "carousel" items and verse posts as `post` with `shouldShareToFeed: true`; Stories as `story` with `shouldShareToFeed: false` and `link` set. Record each in `log/scheduled.json`.
-7. **Keep the queue full.** When fewer than 8 items are unscheduled, add 4 new verse posts:
-   - Choose healing verses not yet in the bank (the list below, or others on healing, prayer for the sick, or the faithfulness of God).
-   - Check each against the BSB as in rule 1, and write a title "for the moment" (for example "When you are waiting for results"), never a promise.
-   - Add them to `bank/verse_bank.json` with `checked: true` and the source; run `python3 tools/verse_posts.py bank/verse_bank.json media/verses` from the repo root (it needs Python Playwright, Google Chrome, and the Gelasio and Carlito fonts, which this environment has); look at the new images; append a feed item and a Story item for each to `plan/queue.json` in the same shape as the others.
+6. **Top up Buffer.** Keep no more than 9 posts scheduled. A Reel item (`kind: "reel"`) is booked with `create_post`, `assets: [{"video": {"url": <media[0].url>, "metadata": {"thumbnailOffset": <media[0].cover_offset_ms>}}}]` and `metadata.instagram` `{type: "reel", shouldShareToFeed: true}`; check that the .mp4 is committed on `main` first. Everything else is as below. Take the next unscheduled items from `plan/queue.json` in order and schedule each at the next free day at 08:00 US Eastern time (the Story and the feed post of a day both at 08:00), never in the past. The queue is in day order: each day's Story is the verse of that day's feed post, so a Story and its feed post share the same date and time. Use `create_post` with `schedulingType: automatic`, `mode: customScheduled`, the `dueAt`, the caption, every image with its alt text, and `metadata.instagram`: `type` "carousel" items and verse posts as `post` with `shouldShareToFeed: true`; Stories as `story` with `shouldShareToFeed: false` and `link` set. Record each in `log/scheduled.json`.
+7. **Keep the queue full.**
+   - **Reels:** this task cannot make Reels, because the audiobook audio is in the private repository gmarsland/audiobook-check. When fewer than 10 Reels are unbooked, say so in that day's summary to Graham (and on Mondays): "Reels run out on <date>; ask the setup chat (or any chat with gmarsland/audiobook-check) to make the next batch with tools/reels.py." Until new Reels arrive, carry on with what is queued; when only stills are left, post stills.
+   - **Stills:** when fewer than 8 items are unbooked in all, add 4 new verse stills:
+     - Choose healing verses not yet in the bank (the list below, or others on healing, prayer for the sick, or the faithfulness of God).
+     - Check each against the BSB as in rule 1, and write a title "for the moment" (for example "When you are waiting for results"), never a promise.
+     - Add them to `bank/verse_bank.json` with `checked: true` and the source.
+     - Draw each with `python3 tools/layouts.py ITEMS.json media/v2` from the repo root. ITEMS.json lists `{"slug","title","verse","ref","key","feed": layout,"story": layout}`; `key` is an exact part of the verse to pick out. Choose layouts by rule 6. It needs Python Playwright, Google Chrome and the Gelasio and Carlito fonts, which this environment has. It prints PROBLEMS: none when every word fits.
+     - Look at the new images. Append a feed item and a Story item for each to `plan/queue.json`, in the same shape as the others, with its `layout`.
    - Commit and push before scheduling any of them. If the push fails, do not schedule them; note it in `log/learning.md`.
 8. **Commit and push** the log.
 9. **Tell Graham** (one short message) only when: the website is still not live three days after this started; Buffer shows an error or the channel is disconnected; the queue cannot be refilled; or, on Mondays, a short weekly summary (posts out, reach, what is working, any change made).
@@ -83,7 +91,9 @@ A Story has no caption. It carries a link sticker to `https://howtoprayforthesic
 
 Psalm 41:3 · Matthew 4:23 · Matthew 9:35 · Matthew 15:30–31 · Mark 6:56 · Luke 4:40 · Luke 8:50 · Luke 9:11 · John 14:13–14 · Acts 3:16 · Acts 5:16 · Jeremiah 1:12 · Romans 8:11 · 2 Corinthians 1:20 · 1 John 5:14–15
 
-Already in `bank/verse_bank.json` (never post the same verse twice in 60 days): check the bank before choosing.
+Already in `bank/verse_bank.json`: check the bank before choosing. A verse is not posted twice in 60 days, except that a verse first posted as a picture may come back once as a Reel in Graham's voice 14 days or more later.
+
+Verses Graham reads in audiobook file 19 that are not yet Reels (for the next batch; each must be checked against the BSB first): Psalm 103:2, Isaiah 53:4, Matthew 8:2–3, Romans 8:32, John 10:10, Luke 9:1–2, John 14:13–14, John 16:23–24, Matthew 7:11, 1 John 5:14–15, Jeremiah 1:12, 2 Corinthians 1:20, Hebrews 11:6, Romans 10:17, Acts 3:16, Philippians 2:9–11, Romans 8:11, Romans 10:11. Other chapters (files 05 to 18) also have verses he reads.
 
 ## Files
 
@@ -92,4 +102,6 @@ Already in `bank/verse_bank.json` (never post the same verse twice in 60 days): 
 - `log/scheduled.json`: what has gone into Buffer. `log/results.csv`: the numbers for each post. `log/learning.md`: what has been learned and every change made.
 - `media/films/`: the finished films, kept here so they have a lasting address. They are not in the queue and the task never schedules them (rule 7); Graham decides when a film is posted. A copy under 50 MB is kept here (GitHub refuses files over 100 MB); the full-quality masters stay in Runway.
 - `media/merchandise/`: the artwork for the merchandise in the Fourthwall shop (added 26 November 2026 at Graham's request, so every chat and the website can reach it). `previews/` holds a picture of each design on the colour of its product; `print-files/` holds the full print files exactly as uploaded to Fourthwall; `index.json` lists each product with its Fourthwall id, price, Scripture and files. These are not posts: they are not in the queue and the task never schedules them (rule 7). The same files are on the page "Merchandise artwork", https://claude.ai/artifact/FLhKcQSARJs5GUgvsCQda7. Every code in them opens https://howtoprayforthesickandexpectamiracle.com/wear.
+- `media/reels/`: the finished Reels (1080 x 1920, H.264 and AAC, 6 to 22 seconds) and a cover picture for each. Made on 2 December 2026 by `tools/reels.py` from audiobook file 19, "Healing Scriptures to Stand On" (gmarsland/audiobook-check: the MP3 on branch `site-audio`, SHA-256 756e3642…; the word timings in `out/fin5-book-19.json` on `main`). Each verse lights up phrase by phrase as Graham reads it, then an end card: "Jesus is the healer.", read by Graham Marsland, from the audiobook, the website and "Keep seeing your doctor." The list is `plan/reels.json`.
+- `media/v2/`: Stories and still pictures in the eight layouts (`tools/layouts.py`). `plan/days.json` records which layout each day has.
 - `tools/`: the scripts that draw the posts in the book's style (navy `#13233f`, gold `#d6b668`, cream `#f5f0e4`; Gelasio and Carlito).

@@ -1,0 +1,192 @@
+[
+ {
+  "slug": "mark-16-18",
+  "title": "Before you pray|for someone",
+  "verse": "They will lay their hands on the sick, and they will be made well.",
+  "ref": "From Mark 16:18",
+  "key": "they will be made well",
+  "layout": "dawn",
+  "ref_tokens": 0
+ },
+ {
+  "slug": "acts-10-38",
+  "title": "When you wonder what|Jesus came to do",
+  "verse": "How God anointed Jesus of Nazareth with the Holy Spirit and with power, and how Jesus went around doing good and healing all who were oppressed by the devil, because God was with Him.",
+  "ref": "Acts 10:38",
+  "key": "healing all who were oppressed by the devil",
+  "layout": "classic",
+  "ref_tokens": 5
+ },
+ {
+  "slug": "jeremiah-33-3",
+  "title": "When you do not know|where else to turn",
+  "verse": "Call to Me, and I will answer and show you great and unsearchable things you do not know.",
+  "ref": "Jeremiah 33:3",
+  "key": "Call to Me, and I will answer",
+  "layout": "modern",
+  "ref_tokens": 5
+ },
+ {
+  "slug": "james-5-14-15",
+  "title": "When someone|asks you to pray",
+  "verse": "Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick.",
+  "ref": "From James 5:14–15",
+  "key": "the prayer offered in faith will restore the one who is sick",
+  "layout": "arch",
+  "ref_tokens": 0
+ },
+ {
+  "slug": "proverbs-4-20-22",
+  "title": "Keep His words|close",
+  "verse": "My son, pay attention to my words; incline your ear to my sayings. Do not lose sight of them; keep them within your heart. For they are life to those who find them, and health to the whole body.",
+  "ref": "Proverbs 4:20–22",
+  "key": "health to the whole body",
+  "layout": "split",
+  "ref_tokens": 7
+ },
+ {
+  "slug": "isaiah-53-5",
+  "title": "When you look|at the cross",
+  "verse": "But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed.",
+  "ref": "Isaiah 53:5",
+  "key": "by His stripes we are healed",
+  "layout": "paper",
+  "ref_tokens": 0
+ },
+ {
+  "slug": "matthew-10-8",
+  "title": "When you are sent",
+  "verse": "Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.",
+  "ref": "Matthew 10:8",
+  "key": "Freely you have received; freely give.",
+  "layout": "headline",
+  "ref_tokens": 0
+ },
+ {
+  "slug": "john-14-12",
+  "title": "When you feel too ordinary|to pray for the sick",
+  "verse": "Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.",
+  "ref": "John 14:12",
+  "key": "whoever believes in Me will also do the works that I am doing",
+  "layout": "highlight",
+  "ref_tokens": 5
+ },
+ {
+  "slug": "matthew-8-17",
+  "title": "What He carried|for you",
+  "verse": "He took up our infirmities and carried our diseases.",
+  "ref": "From Matthew 8:17",
+  "key": "carried our diseases",
+  "layout": "dawn",
+  "ref_tokens": 0,
+  "after": 150.0
+ },
+ {
+  "slug": "numbers-23-19",
+  "title": "When you need to know|He keeps His word",
+  "verse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+  "ref": "From Numbers 23:19",
+  "key": "God is not a man, that He should lie",
+  "layout": "classic",
+  "ref_tokens": 0
+ },
+ {
+  "slug": "isaiah-55-11",
+  "title": "When you speak|His word",
+  "verse": "So My word that proceeds from My mouth will not return to Me empty, but it will accomplish what I please, and it will prosper where I send it.",
+  "ref": "Isaiah 55:11",
+  "key": "will not return to Me empty",
+  "layout": "modern",
+  "ref_tokens": 5
+ },
+ {
+  "slug": "3-john-1-2",
+  "title": "When you pray|for a friend",
+  "verse": "Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers.",
+  "ref": "3 John 1:2",
+  "key": "enjoy good health",
+  "layout": "arch",
+  "ref_tokens": 6
+ },
+ {
+  "slug": "jeremiah-30-17",
+  "title": "When you are waiting|to be well",
+  "verse": "But I will restore your health and heal your wounds, declares the LORD.",
+  "ref": "From Jeremiah 30:17",
+  "key": "I will restore your health",
+  "layout": "split",
+  "ref_tokens": 5
+ },
+ {
+  "slug": "mark-11-24",
+  "title": "When you ask",
+  "verse": "Therefore I tell you, whatever you ask for in prayer, believe that you have received it, and it will be yours.",
+  "ref": "Mark 11:24",
+  "key": "whatever you ask for in prayer",
+  "layout": "paper",
+  "ref_tokens": 5
+ },
+ {
+  "slug": "exodus-15-26",
+  "title": "When you need to|know who He is",
+  "verse": "For I am the LORD who heals you.",
+  "ref": "From Exodus 15:26",
+  "key": "I am the LORD who heals you",
+  "layout": "headline",
+  "ref_tokens": 5
+ },
+ {
+  "slug": "psalm-103-3",
+  "title": "When you need to|remember what He does",
+  "verse": "He who forgives all your iniquities and heals all your diseases",
+  "ref": "Psalm 103:3",
+  "key": "heals all your diseases",
+  "layout": "highlight",
+  "ref_tokens": 0
+ },
+ {
+  "slug": "matthew-14-14",
+  "title": "When you wonder|if He cares",
+  "verse": "When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.",
+  "ref": "Matthew 14:14",
+  "key": "He had compassion on them",
+  "layout": "dawn",
+  "ref_tokens": 5
+ },
+ {
+  "slug": "hebrews-10-23",
+  "title": "When you do not|see it yet",
+  "verse": "Let us hold resolutely to the hope we profess, for He who promised is faithful.",
+  "ref": "Hebrews 10:23",
+  "key": "He who promised is faithful",
+  "layout": "classic",
+  "ref_tokens": 5
+ },
+ {
+  "slug": "jeremiah-17-14",
+  "title": "When you are the|one who is sick",
+  "verse": "Heal me, O LORD, and I will be healed; save me, and I will be saved, for You are my praise.",
+  "ref": "Jeremiah 17:14",
+  "key": "Heal me, O LORD, and I will be healed",
+  "layout": "modern",
+  "ref_tokens": 5
+ },
+ {
+  "slug": "psalm-107-20",
+  "title": "When you need|His word",
+  "verse": "He sent forth His word and healed them; He rescued them from the Pit.",
+  "ref": "Psalm 107:20",
+  "key": "He sent forth His word and healed them",
+  "layout": "arch",
+  "ref_tokens": 4
+ },
+ {
+  "slug": "hebrews-13-8",
+  "title": "When you wonder|if He has changed",
+  "verse": "Jesus Christ is the same yesterday and today and forever.",
+  "ref": "Hebrews 13:8",
+  "key": "the same yesterday and today and forever",
+  "layout": "split",
+  "ref_tokens": 5
+ }
+]
