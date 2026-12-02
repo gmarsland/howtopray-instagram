@@ -63,6 +63,9 @@ A Story has no caption. It carries a link sticker to `https://howtoprayforthesic
 
 ## The daily run (what the scheduled task does, in order)
 
+> **HOLD (setup chat, 2 December 2026, 4.45 pm Melbourne).** Graham has added YouTube beside Instagram, and the setup chat is rebuilding the queue and these rules for both channels. Until this note is removed: do steps 1 to 5 and 8 only, and book nothing new on either channel. The Mark 16:18 Reel and Story are Buffer drafts on purpose (moved so that film 7 could go out on 2 December): leave them as they are. Film 7 and its Acts 3:6 Story, and the YouTube Shorts for film 7, Acts 10:38 and Jeremiah 33:3, were booked by the setup chat and are in `log/scheduled.json`.
+
+
 1. **Get the repository.** Attach `gmarsland/howtopray-instagram` with push access and clone it. Read this file.
 2. **Is the website live?** Call Vercel `get_domain_config` for the domain with the team ID. Live means `misconfigured` is false. If it is not live, add a dated line to `log/learning.md`, push, and stop. Schedule nothing.
    Then check the Story link still lands on the prayer: Vercel `list_deployments` (project `how-to-pray-for-the-sick`, target production, state READY, limit 1), then `web_fetch_vercel_url` on that deployment's URL with path `/pray`. The page must answer 200 and contain both `id='pray'` and `data-pick='me'` (the "Pray now" page with the For me and For someone else buttons). If it does not, schedule no Stories, schedule feed posts only, and tell Graham. (26 November 2026: the website was rebuilt at 10.55 am and the free prayer moved to its own page, `/pray`, which opens on "Pray now"; the Story link changed from `/#for-you` to `/pray` that day.)
