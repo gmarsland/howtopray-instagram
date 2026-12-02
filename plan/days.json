@@ -1,205 +1,506 @@
 [
  {
-  "kind": "R",
-  "feed": "mark-16-18",
-  "feed_layout": "dawn",
-  "story": "mark-16-18",
-  "story_layout": "paper"
+  "day": "2026-12-06",
+  "kind": "reel",
+  "series": "stand",
+  "slug": "stand-06",
+  "layout": "highlight",
+  "refs": [
+   "Hebrews 11:6"
+  ],
+  "story_layout": "paper",
+  "story_file": "media/v2/stand-06-story_paper_story_1080x1920.png",
+  "story_alt": "Stand on this. Expectation. Expectation is faith with its eyes open. Ask for the miracle, then watch for it. God rewards those who earnestly seek Him. Chapter Six. Jesus is the healer.",
+  "story_slug": "stand-06-story"
  },
  {
-  "kind": "R",
-  "feed": "acts-10-38",
-  "feed_layout": "classic",
-  "story": "acts-10-38",
-  "story_layout": "highlight"
+  "day": "2026-12-07",
+  "kind": "reel",
+  "series": "book",
+  "slug": "book-what-do-i-say",
+  "layout": "classic",
+  "refs": [],
+  "story_layout": "highlight",
+  "story_file": "media/v2/book-what-do-i-say-story_highlight_story_1080x1920.png",
+  "story_alt": "From the book. What do I say when I pray for someone I love? It starts with the Word of God. I am not asking for something I made up. I am reminding God of what He has already said, and standing on it. From A Word Before We Begin. Jesus is the healer.",
+  "story_slug": "book-what-do-i-say-story"
  },
  {
-  "kind": "S",
-  "feed": "week-3-when-you-do-not-know-what-to-pray",
-  "feed_layout": "classic",
-  "story": "mark-10-51",
-  "story_layout": "arch"
+  "day": "2026-12-08",
+  "kind": "reel",
+  "series": "verse",
+  "slug": "mark-16-18",
+  "layout": "dawn",
+  "refs": [
+   "From Mark 16:18"
+  ],
+  "story_layout": "arch",
+  "story_file": "media/v2/mark-16-18_arch_story_1080x1920.png",
+  "story_alt": "Stand on this. They will lay their hands on the sick, and they will be made well. From Mark 16:18. Jesus is the healer.",
+  "story_slug": "mark-16-18"
  },
  {
-  "kind": "R",
-  "feed": "jeremiah-33-3",
-  "feed_layout": "modern",
-  "story": "jeremiah-33-3",
-  "story_layout": "split"
+  "day": "2026-12-09",
+  "kind": "reel",
+  "series": "stand",
+  "slug": "stand-03",
+  "layout": "modern",
+  "refs": [
+   "John 14:12"
+  ],
+  "story_layout": "split",
+  "story_file": "media/v2/stand-03-story_split_story_1080x1920.png",
+  "story_alt": "Stand on this. Lay Hands on the Sick. Laying hands on the sick is not for a gifted few. Jesus said it would follow every believer. That includes you. Chapter Three. Jesus is the healer.",
+  "story_slug": "stand-03-story"
  },
  {
-  "kind": "R",
-  "feed": "james-5-14-15",
-  "feed_layout": "arch",
-  "story": "james-5-14-15",
-  "story_layout": "headline"
- },
- {
-  "kind": "R",
-  "feed": "proverbs-4-20-22",
-  "feed_layout": "split",
-  "story": "proverbs-4-20-22",
-  "story_layout": "modern"
- },
- {
-  "kind": "R",
-  "feed": "isaiah-53-5",
-  "feed_layout": "paper",
-  "story": "isaiah-53-5",
-  "story_layout": "dawn"
- },
- {
-  "kind": "R",
-  "feed": "matthew-10-8",
-  "feed_layout": "headline",
-  "story": "matthew-10-8",
-  "story_layout": "classic"
- },
- {
-  "kind": "R",
-  "feed": "john-14-12",
-  "feed_layout": "highlight",
-  "story": "john-14-12",
-  "story_layout": "paper"
- },
- {
-  "kind": "S",
-  "feed": "week-4-if-you-are-still-sick",
-  "feed_layout": "classic",
+  "day": "2026-12-10",
+  "kind": "carousel",
+  "series": "still",
+  "slug": "week-4-if-you-are-still-sick",
   "story": "hebrews-4-16",
-  "story_layout": "highlight"
+  "layout": "classic",
+  "refs": [
+   "Hebrews 4:16"
+  ],
+  "story_layout": "headline",
+  "story_file": "media/v2/hebrews-4-16_headline_story_1080x1920.png",
+  "story_alt": "Stand on this. Let us then approach the throne of grace with confidence, so that we may receive mercy and find grace to help us in our time of need. Hebrews 4:16. Jesus is the healer.",
+  "story_slug": "hebrews-4-16"
  },
  {
-  "kind": "R",
-  "feed": "matthew-8-17",
-  "feed_layout": "dawn",
-  "story": "matthew-8-17",
-  "story_layout": "arch"
+  "day": "2026-12-11",
+  "kind": "reel",
+  "series": "book",
+  "slug": "book-is-it-my-place",
+  "layout": "arch",
+  "refs": [],
+  "story_layout": "modern",
+  "story_file": "media/v2/book-is-it-my-place-story_modern_story_1080x1920.png",
+  "story_alt": "From the book. Is it really my place to pray for the sick? If you belong to Jesus, He has already given you everything you need to pray for the sick. From A Word Before We Begin. Jesus is the healer.",
+  "story_slug": "book-is-it-my-place-story"
  },
  {
-  "kind": "R",
-  "feed": "numbers-23-19",
-  "feed_layout": "classic",
-  "story": "numbers-23-19",
-  "story_layout": "split"
+  "day": "2026-12-12",
+  "kind": "reel",
+  "series": "verse",
+  "slug": "proverbs-4-20-22",
+  "layout": "split",
+  "refs": [
+   "Proverbs 4:20–22"
+  ],
+  "story_layout": "dawn",
+  "story_file": "media/v2/proverbs-4-20-22_dawn_story_1080x1920.png",
+  "story_alt": "Stand on this. My son, pay attention to my words; incline your ear to my sayings. Do not lose sight of them; keep them within your heart. For they are life to those who find them, and health to the whole body. Proverbs 4:20–22. Jesus is the healer.",
+  "story_slug": "proverbs-4-20-22"
  },
  {
-  "kind": "R",
-  "feed": "isaiah-55-11",
-  "feed_layout": "modern",
-  "story": "isaiah-55-11",
-  "story_layout": "headline"
+  "day": "2026-12-13",
+  "kind": "reel",
+  "series": "stand",
+  "slug": "stand-07",
+  "layout": "headline",
+  "refs": [
+   "Mark 9:24"
+  ],
+  "story_layout": "classic",
+  "story_file": "media/v2/stand-07-story_classic_story_1080x1920.png",
+  "story_alt": "Stand on this. No Doubt. Faith faces the facts, then refuses to let them outrank God’s Word. Decide before you pray: God is good, His Word is true, I will not doubt. Chapter Seven. Jesus is the healer.",
+  "story_slug": "stand-07-story"
  },
  {
-  "kind": "R",
-  "feed": "3-john-1-2",
-  "feed_layout": "arch",
-  "story": "3-john-1-2",
-  "story_layout": "modern"
+  "day": "2026-12-14",
+  "kind": "reel",
+  "series": "book",
+  "slug": "book-how-do-i-lead-others",
+  "layout": "highlight",
+  "refs": [
+   "James 1:22"
+  ],
+  "story_layout": "paper",
+  "story_file": "media/v2/book-how-do-i-lead-others-story_paper_story_1080x1920.png",
+  "story_alt": "From the book. How do I lead my church to pray for the sick? Nobody learns to pray for the sick by reading about it. You learn by doing it. From A Word Before We Begin. Jesus is the healer.",
+  "story_slug": "book-how-do-i-lead-others-story"
  },
  {
-  "kind": "R",
-  "feed": "jeremiah-30-17",
-  "feed_layout": "split",
-  "story": "jeremiah-30-17",
-  "story_layout": "dawn"
+  "day": "2026-12-15",
+  "kind": "reel",
+  "series": "verse",
+  "slug": "james-5-14-15",
+  "layout": "arch",
+  "refs": [
+   "From James 5:14–15"
+  ],
+  "story_layout": "highlight",
+  "story_file": "media/v2/james-5-14-15_highlight_story_1080x1920.png",
+  "story_alt": "Stand on this. Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick. From James 5:14–15. Jesus is the healer.",
+  "story_slug": "james-5-14-15"
  },
  {
-  "kind": "S",
-  "feed": "galatians-6-9",
-  "feed_layout": "paper",
-  "story": "galatians-6-9",
-  "story_layout": "classic"
+  "day": "2026-12-16",
+  "kind": "verse",
+  "series": "still",
+  "slug": "galatians-6-9",
+  "layout": "paper",
+  "refs": [
+   "Galatians 6:9"
+  ],
+  "story_layout": "arch",
+  "story_file": "media/v2/galatians-6-9_arch_story_1080x1920.png",
+  "story_alt": "Stand on this. Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up. Galatians 6:9. Jesus is the healer.",
+  "story_slug": "galatians-6-9"
  },
  {
-  "kind": "R",
-  "feed": "mark-11-24",
-  "feed_layout": "paper",
-  "story": "mark-11-24",
-  "story_layout": "highlight"
+  "day": "2026-12-17",
+  "kind": "reel",
+  "series": "stand",
+  "slug": "stand-08",
+  "layout": "classic",
+  "refs": [
+   "Romans 10:11"
+  ],
+  "story_layout": "split",
+  "story_file": "media/v2/stand-08-story_split_story_1080x1920.png",
+  "story_alt": "Stand on this. Do Not Let Me Be Put to Shame. Step out in Jesus’ name and His name is on the line. He cares about it far more than you do. Those who hope in Him will never be put to shame. Chapter Eight. Jesus is the healer.",
+  "story_slug": "stand-08-story"
  },
  {
-  "kind": "R",
-  "feed": "exodus-15-26",
-  "feed_layout": "headline",
-  "story": "exodus-15-26",
-  "story_layout": "arch"
+  "day": "2026-12-18",
+  "kind": "reel",
+  "series": "book",
+  "slug": "book-what-is-jesus-like",
+  "layout": "modern",
+  "refs": [
+   "John 14:9",
+   "Luke 4:40",
+   "Matthew 12:15",
+   "Matthew 8:16"
+  ],
+  "story_layout": "headline",
+  "story_file": "media/v2/book-what-is-jesus-like-story_headline_story_1080x1920.png",
+  "story_alt": "From the book. What is Jesus like? Anyone who has seen Jesus has seen the Father. From Chapter One: The God Who Heals. Jesus is the healer.",
+  "story_slug": "book-what-is-jesus-like-story"
  },
  {
-  "kind": "R",
-  "feed": "psalm-103-3",
-  "feed_layout": "highlight",
-  "story": "psalm-103-3",
-  "story_layout": "split"
+  "day": "2026-12-19",
+  "kind": "reel",
+  "series": "verse",
+  "slug": "isaiah-53-5",
+  "layout": "paper",
+  "refs": [
+   "Isaiah 53:5"
+  ],
+  "story_layout": "modern",
+  "story_file": "media/v2/isaiah-53-5_modern_story_1080x1920.png",
+  "story_alt": "Stand on this. But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed. Isaiah 53:5. Jesus is the healer.",
+  "story_slug": "isaiah-53-5"
  },
  {
-  "kind": "R",
-  "feed": "matthew-14-14",
-  "feed_layout": "dawn",
-  "story": "matthew-14-14",
-  "story_layout": "headline"
+  "day": "2026-12-20",
+  "kind": "reel",
+  "series": "stand",
+  "slug": "stand-09",
+  "layout": "arch",
+  "refs": [
+   "John 14:13–14"
+  ],
+  "story_layout": "dawn",
+  "story_file": "media/v2/stand-09-story_dawn_story_1080x1920.png",
+  "story_alt": "Stand on this. In the Name of Jesus Christ of Nazareth. The name of Jesus is not a magic word. It is the authority of the risen Son of God. Ask in His name, speak in His name, and give Him all the glory. Chapter Nine. Jesus is the healer.",
+  "story_slug": "stand-09-story"
  },
  {
-  "kind": "R",
-  "feed": "hebrews-10-23",
-  "feed_layout": "classic",
-  "story": "hebrews-10-23",
-  "story_layout": "modern"
+  "day": "2026-12-21",
+  "kind": "reel",
+  "series": "book",
+  "slug": "book-keep-seeing-your-doctor",
+  "layout": "split",
+  "refs": [
+   "Colossians 4:14"
+  ],
+  "story_layout": "classic",
+  "story_file": "media/v2/book-keep-seeing-your-doctor-story_classic_story_1080x1920.png",
+  "story_alt": "From the book. Do I have to stop seeing my doctor? Nothing in this book asks you, or anyone you pray for, to stop seeing a doctor or to stop taking medicine. From A Word Before We Begin, and Chapter Eleven. Jesus is the healer.",
+  "story_slug": "book-keep-seeing-your-doctor-story"
  },
  {
-  "kind": "S",
-  "feed": "psalm-147-3",
-  "feed_layout": "headline",
-  "story": "psalm-147-3",
-  "story_layout": "dawn"
+  "day": "2026-12-22",
+  "kind": "verse",
+  "series": "still",
+  "slug": "psalm-147-3",
+  "layout": "headline",
+  "refs": [
+   "Psalm 147:3"
+  ],
+  "story_layout": "paper",
+  "story_file": "media/v2/psalm-147-3_paper_story_1080x1920.png",
+  "story_alt": "Stand on this. He heals the brokenhearted and binds up their wounds. Psalm 147:3. Jesus is the healer.",
+  "story_slug": "psalm-147-3"
  },
  {
-  "kind": "R",
-  "feed": "jeremiah-17-14",
-  "feed_layout": "modern",
-  "story": "jeremiah-17-14",
-  "story_layout": "classic"
+  "day": "2026-12-23",
+  "kind": "reel",
+  "series": "verse",
+  "slug": "matthew-8-17",
+  "layout": "dawn",
+  "refs": [
+   "From Matthew 8:17"
+  ],
+  "story_layout": "highlight",
+  "story_file": "media/v2/matthew-8-17_highlight_story_1080x1920.png",
+  "story_alt": "Stand on this. He took up our infirmities and carried our diseases. From Matthew 8:17. Jesus is the healer.",
+  "story_slug": "matthew-8-17"
  },
  {
-  "kind": "R",
-  "feed": "psalm-107-20",
-  "feed_layout": "arch",
-  "story": "psalm-107-20",
-  "story_layout": "paper"
+  "day": "2026-12-24",
+  "kind": "reel",
+  "series": "stand",
+  "slug": "stand-12",
+  "layout": "paper",
+  "refs": [
+   "Acts 4:20"
+  ],
+  "story_layout": "arch",
+  "story_file": "media/v2/stand-12-story_arch_story_1080x1920.png",
+  "story_alt": "Stand on this. What I Have Seen. I did not heal anyone. I asked, and Jesus did what He said He would do. All the glory is His. Chapter Twelve. Jesus is the healer.",
+  "story_slug": "stand-12-story"
  },
  {
-  "kind": "R",
-  "feed": "hebrews-13-8",
-  "feed_layout": "split",
-  "story": "hebrews-13-8",
-  "story_layout": "highlight"
+  "day": "2026-12-25",
+  "kind": "reel",
+  "series": "book",
+  "slug": "book-is-it-my-fault",
+  "layout": "arch",
+  "refs": [
+   "Matthew 17:20"
+  ],
+  "story_layout": "split",
+  "story_file": "media/v2/book-is-it-my-fault-story_split_story_1080x1920.png",
+  "story_alt": "From the book. Is it my fault I am still sick? Never blame the sick. This is one of the most important things I will say in this whole book. From Chapter Thirteen: When You Do Not See It Yet. Jesus is the healer.",
+  "story_slug": "book-is-it-my-fault-story"
  },
  {
-  "kind": "S",
-  "feed": "malachi-4-2",
-  "feed_layout": "dawn",
-  "story": "malachi-4-2",
-  "story_layout": "arch"
+  "day": "2026-12-26",
+  "kind": "reel",
+  "series": "verse",
+  "slug": "matthew-10-8",
+  "layout": "headline",
+  "refs": [
+   "Matthew 10:8"
+  ],
+  "story_layout": "modern",
+  "story_file": "media/v2/matthew-10-8_modern_story_1080x1920.png",
+  "story_alt": "Stand on this. Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give. Matthew 10:8. Jesus is the healer.",
+  "story_slug": "matthew-10-8"
  },
  {
-  "kind": "S",
-  "feed": "luke-6-19",
-  "feed_layout": "split",
-  "story": "luke-6-19",
-  "story_layout": "headline"
+  "day": "2026-12-27",
+  "kind": "reel",
+  "series": "stand",
+  "slug": "stand-10",
+  "layout": "split",
+  "refs": [
+   "Matthew 14:14"
+  ],
+  "story_layout": "dawn",
+  "story_file": "media/v2/stand-10-story_dawn_story_1080x1920.png",
+  "story_alt": "Stand on this. Moved with Compassion. Compassion moved Jesus to heal. If you want His power, ask Him first for His heart. Chapter Ten. Jesus is the healer.",
+  "story_slug": "stand-10-story"
  },
  {
-  "kind": "S",
-  "feed": "mark-5-34",
-  "feed_layout": "arch",
-  "story": "mark-5-34",
-  "story_layout": "modern"
+  "day": "2026-12-28",
+  "kind": "verse",
+  "series": "still",
+  "slug": "malachi-4-2",
+  "layout": "dawn",
+  "refs": [
+   "From Malachi 4:2"
+  ],
+  "story_layout": "classic",
+  "story_file": "media/v2/malachi-4-2_classic_story_1080x1920.png",
+  "story_alt": "Stand on this. But for you who fear My name, the sun of righteousness will rise with healing in its wings. From Malachi 4:2. Jesus is the healer.",
+  "story_slug": "malachi-4-2"
  },
  {
-  "kind": "S",
-  "feed": "psalm-30-2",
-  "feed_layout": "modern",
-  "story": "psalm-30-2",
-  "story_layout": "dawn"
+  "day": "2026-12-29",
+  "kind": "reel",
+  "series": "book",
+  "slug": "book-does-god-want-me-well",
+  "layout": "paper",
+  "refs": [
+   "Mark 1:40–42"
+  ],
+  "story_layout": "highlight",
+  "story_file": "media/v2/book-does-god-want-me-well-story_highlight_story_1080x1920.png",
+  "story_alt": "From the book. Does God want me well? That is the heart of God towards the sick. Not reluctance. Not a lesson He is trying to teach. Compassion. From Chapter One: The God Who Heals. Jesus is the healer.",
+  "story_slug": "book-does-god-want-me-well-story"
+ },
+ {
+  "day": "2026-12-30",
+  "kind": "reel",
+  "series": "verse",
+  "slug": "numbers-23-19",
+  "layout": "classic",
+  "refs": [
+   "From Numbers 23:19"
+  ],
+  "story_layout": "arch",
+  "story_file": "media/v2/numbers-23-19_arch_story_1080x1920.png",
+  "story_alt": "Stand on this. God is not a man, that He should lie, or a son of man, that He should change His mind. From Numbers 23:19. Jesus is the healer.",
+  "story_slug": "numbers-23-19"
+ },
+ {
+  "day": "2026-12-31",
+  "kind": "reel",
+  "series": "stand",
+  "slug": "stand-02",
+  "layout": "split",
+  "refs": [
+   "1 Peter 2:24"
+  ],
+  "story_layout": "headline",
+  "story_file": "media/v2/stand-02-story_headline_story_1080x1920.png",
+  "story_alt": "Stand on this. By His Stripes. Healing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed. Chapter Two. Jesus is the healer.",
+  "story_slug": "stand-02-story"
+ },
+ {
+  "day": "2027-01-01",
+  "kind": "reel",
+  "series": "book",
+  "slug": "book-does-god-still-heal-today",
+  "layout": "dawn",
+  "refs": [
+   "Hebrews 13:8"
+  ],
+  "story_layout": "modern",
+  "story_file": "media/v2/book-does-god-still-heal-today-story_modern_story_1080x1920.png",
+  "story_alt": "From the book. Does God still heal today? If Jesus healed yesterday, He heals today. If He was willing yesterday, He is willing today. From Chapter One: The God Who Heals. Jesus is the healer.",
+  "story_slug": "book-does-god-still-heal-today-story"
+ },
+ {
+  "day": "2027-01-02",
+  "kind": "reel",
+  "series": "verse",
+  "slug": "isaiah-55-11",
+  "layout": "modern",
+  "refs": [
+   "Isaiah 55:11"
+  ],
+  "story_layout": "dawn",
+  "story_file": "media/v2/isaiah-55-11_dawn_story_1080x1920.png",
+  "story_alt": "Stand on this. So My word that proceeds from My mouth will not return to Me empty, but it will accomplish what I please, and it will prosper where I send it. Isaiah 55:11. Jesus is the healer.",
+  "story_slug": "isaiah-55-11"
+ },
+ {
+  "day": "2027-01-03",
+  "kind": "verse",
+  "series": "still",
+  "slug": "luke-6-19",
+  "layout": "split",
+  "refs": [
+   "Luke 6:19"
+  ],
+  "story_layout": "classic",
+  "story_file": "media/v2/luke-6-19_classic_story_1080x1920.png",
+  "story_alt": "Stand on this. The entire crowd was trying to touch Him, because power was coming from Him and healing them all. Luke 6:19. Jesus is the healer.",
+  "story_slug": "luke-6-19"
+ },
+ {
+  "day": "2027-01-04",
+  "kind": "reel",
+  "series": "stand",
+  "slug": "stand-04",
+  "layout": "paper",
+  "refs": [
+   "Psalm 107:20"
+  ],
+  "story_layout": "highlight",
+  "story_file": "media/v2/stand-04-story_highlight_story_1080x1920.png",
+  "story_alt": "Stand on this. He Sent His Word. God watches over His word to perform it. When you pray His Word, you are not giving Him your opinion. You are handing Him His own promise. Chapter Four. Jesus is the healer.",
+  "story_slug": "stand-04-story"
+ },
+ {
+  "day": "2027-01-05",
+  "kind": "reel",
+  "series": "verse",
+  "slug": "3-john-1-2",
+  "layout": "arch",
+  "refs": [
+   "3 John 1:2"
+  ],
+  "story_layout": "split",
+  "story_file": "media/v2/3-john-1-2_split_story_1080x1920.png",
+  "story_alt": "Stand on this. Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers. 3 John 1:2. Jesus is the healer.",
+  "story_slug": "3-john-1-2"
+ },
+ {
+  "day": "2027-01-06",
+  "kind": "reel",
+  "series": "stand",
+  "slug": "stand-05",
+  "layout": "dawn",
+  "refs": [
+   "Mark 10:51"
+  ],
+  "story_layout": "headline",
+  "story_file": "media/v2/stand-05-story_headline_story_1080x1920.png",
+  "story_alt": "Stand on this. Ask. Asking is the key. Ask God, plainly and specifically, to do what He has promised. You do not have, because you do not ask. Chapter Five. Jesus is the healer.",
+  "story_slug": "stand-05-story"
+ },
+ {
+  "day": "2027-01-07",
+  "kind": "reel",
+  "series": "verse",
+  "slug": "jeremiah-30-17",
+  "layout": "split",
+  "refs": [
+   "From Jeremiah 30:17"
+  ],
+  "story_layout": "modern",
+  "story_file": "media/v2/jeremiah-30-17_modern_story_1080x1920.png",
+  "story_alt": "Stand on this. But I will restore your health and heal your wounds, declares the LORD. From Jeremiah 30:17. Jesus is the healer.",
+  "story_slug": "jeremiah-30-17"
+ },
+ {
+  "day": "2027-01-08",
+  "kind": "reel",
+  "series": "stand",
+  "slug": "stand-13",
+  "layout": "dawn",
+  "refs": [
+   "Hebrews 10:35–36"
+  ],
+  "story_layout": "classic",
+  "story_file": "media/v2/stand-13-story_classic_story_1080x1920.png",
+  "story_alt": "Stand on this. When You Do Not See It Yet. Disappointment is real, but it is not a theology. Keep asking, and never lower the Word of God to the level of your experience. Chapter Thirteen. Jesus is the healer.",
+  "story_slug": "stand-13-story"
+ },
+ {
+  "day": "2027-01-09",
+  "kind": "verse",
+  "series": "still",
+  "slug": "mark-5-34",
+  "layout": "arch",
+  "refs": [
+   "Mark 5:34"
+  ],
+  "story_layout": "paper",
+  "story_file": "media/v2/mark-5-34_paper_story_1080x1920.png",
+  "story_alt": "Stand on this. “Daughter,” said Jesus, “your faith has healed you. Go in peace and be free of your affliction.” Mark 5:34. Jesus is the healer.",
+  "story_slug": "mark-5-34"
+ },
+ {
+  "day": "2027-01-10",
+  "kind": "reel",
+  "series": "verse",
+  "slug": "john-14-12",
+  "layout": "highlight",
+  "refs": [
+   "John 14:12"
+  ],
+  "story_layout": "arch",
+  "story_file": "media/v2/john-14-12_arch_story_1080x1920.png",
+  "story_alt": "Stand on this. Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father. John 14:12. Jesus is the healer.",
+  "story_slug": "john-14-12"
  }
 ]

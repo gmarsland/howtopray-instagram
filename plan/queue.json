@@ -287,47 +287,6 @@
   }
  },
  {
-  "id": "story-mark-16-18",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "mark-16-18",
-  "layout": "paper",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/mark-16-18_paper_story_1080x1920.png",
-    "alt": "Stand on this. They will lay their hands on the sick, and they will be made well. From Mark 16:18. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
- },
- {
-  "id": "mark-16-18",
-  "kind": "reel",
-  "slot": "morning",
-  "topic": "Before you pray for someone",
-  "layout": "dawn",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-mark-16-18_dawn_1080x1920.mp4",
-    "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-mark-16-18_dawn_cover_1080x1920.jpg",
-    "cover_offset_ms": 3833,
-    "seconds": 7.33,
-    "alt": "Before you pray for someone. Graham Marsland reads From Mark 16:18: They will lay their hands on the sick, and they will be made well. Jesus is the healer."
-   }
-  ],
-  "caption": "Before you pray for someone.\n\n“They will lay their hands on the sick, and they will be made well.” (From Mark 16:18)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #LayingOnOfHands #PrayForTheSick",
-  "series": "verse",
-  "ai": false,
-  "youtube": {
-   "title": "Before you pray for someone | Mark 16:18 | Healing Scripture read aloud",
-   "description": "“They will lay their hands on the sick, and they will be made well.” (From Mark 16:18)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
-   "categoryId": "22",
-   "isAiGenerated": false
-  }
- },
- {
   "id": "story-acts-10-38",
   "kind": "story",
   "slot": "morning",
@@ -455,224 +414,211 @@
   }
  },
  {
-  "id": "story-james-5-14-15",
+  "id": "story-stand-06",
   "kind": "story",
-  "slot": "morning",
-  "topic": "james-5-14-15",
-  "layout": "headline",
+  "day": "2026-12-06",
+  "series": "stand",
+  "layout": "paper",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/james-5-14-15_headline_story_1080x1920.png",
-    "alt": "Stand on this. Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick. From James 5:14–15. Jesus is the healer."
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/stand-06-story_paper_story_1080x1920.png",
+    "alt": "Stand on this. Expectation. Expectation is faith with its eyes open. Ask for the miracle, then watch for it. God rewards those who earnestly seek Him. Chapter Six. Jesus is the healer."
    }
   ],
   "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Hebrews 11:6"
+  ]
  },
  {
-  "id": "james-5-14-15",
+  "id": "stand-06",
   "kind": "reel",
-  "slot": "morning",
-  "topic": "When someone asks you to pray",
+  "day": "2026-12-06",
+  "series": "stand",
+  "layout": "highlight",
+  "ai": false,
+  "verses": [
+   "Hebrews 11:6"
+  ],
+  "topic": "Expectation",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-06_highlight_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-06_highlight_cover_1080x1920.jpg",
+    "cover_offset_ms": 25433,
+    "seconds": 28.93
+   }
+  ],
+  "caption": "Expectation.\n\nExpectation is faith with its eyes open. Ask for the miracle, then watch for it. God rewards those who earnestly seek Him.\n\n“And without faith it is impossible to please God. For anyone who approaches Him must believe that He exists and that He rewards those who earnestly seek Him.” (Hebrews 11:6)\n\nFrom Chapter Six of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #Faith",
+  "youtube": {
+   "title": "Stand on this: Expectation | Chapter Six | Read by the author",
+   "description": "Expectation is faith with its eyes open. Ask for the miracle, then watch for it. God rewards those who earnestly seek Him.\n\n“And without faith it is impossible to please God. For anyone who approaches Him must believe that He exists and that He rewards those who earnestly seek Him.” (Hebrews 11:6)\n\nFrom Chapter Six of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-book-what-do-i-say",
+  "kind": "story",
+  "day": "2026-12-07",
+  "series": "book",
+  "layout": "highlight",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/book-what-do-i-say-story_highlight_story_1080x1920.png",
+    "alt": "From the book. What do I say when I pray for someone I love? It starts with the Word of God. I am not asking for something I made up. I am reminding God of what He has already said, and standing on it. From A Word Before We Begin. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": []
+ },
+ {
+  "id": "book-what-do-i-say",
+  "kind": "reel",
+  "day": "2026-12-07",
+  "series": "book",
+  "layout": "classic",
+  "ai": false,
+  "verses": [],
+  "topic": "What do I say when I pray for someone I love?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-what-do-i-say_classic_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-what-do-i-say_classic_cover_1080x1920.jpg",
+    "cover_offset_ms": 105940,
+    "seconds": 109.44
+   }
+  ],
+  "caption": "What do I say when I pray for someone I love?\n\nA passage from my book, How to Pray for the Sick and Expect a Miracle, read by me (A Word Before We Begin).\n\n“It starts with the Word of God. I am not asking for something I made up. I am reminding God of what He has already said, and standing on it.”\n\nIf you are still sick, you are not to blame. There is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #FromTheBook #JesusHeals #PrayerForHealing #HowToPray",
+  "youtube": {
+   "title": "What do I say when I pray for someone I love? | From the book, read by the author",
+   "description": "“It starts with the Word of God. I am not asking for something I made up. I am reminding God of what He has already said, and standing on it.”\n\nA passage from How to Pray for the Sick and Expect a Miracle (A Word Before We Begin), read by Graham Marsland from the audiobook.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#FromTheBook #JesusHeals #PrayerForHealing",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-mark-16-18-1208",
+  "kind": "story",
+  "day": "2026-12-08",
+  "series": "verse",
   "layout": "arch",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-james-5-14-15_arch_1080x1920.mp4",
-    "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-james-5-14-15_arch_cover_1080x1920.jpg",
-    "cover_offset_ms": 13280,
-    "seconds": 16.78,
-    "alt": "When someone asks you to pray. Graham Marsland reads From James 5:14–15: Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick. Jesus is the healer."
-   }
-  ],
-  "caption": "When someone asks you to pray.\n\n“Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick.” (From James 5:14–15)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PrayForTheSick #PrayerForHealing",
-  "series": "verse",
-  "ai": false,
-  "youtube": {
-   "title": "When someone asks you to pray | James 5:14–15 | Healing Scripture read aloud",
-   "description": "“Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick.” (From James 5:14–15)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
-   "categoryId": "22",
-   "isAiGenerated": false
-  }
- },
- {
-  "id": "story-proverbs-4-20-22",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "proverbs-4-20-22",
-  "layout": "modern",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/proverbs-4-20-22_modern_story_1080x1920.png",
-    "alt": "Stand on this. My son, pay attention to my words; incline your ear to my sayings. Do not lose sight of them; keep them within your heart. For they are life to those who find them, and health to the whole body. Proverbs 4:20–22. Jesus is the healer."
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/mark-16-18_arch_story_1080x1920.png",
+    "alt": "Stand on this. They will lay their hands on the sick, and they will be made well. From Mark 16:18. Jesus is the healer."
    }
   ],
   "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "From Mark 16:18"
+  ],
+  "buffer_draft_ids": {
+   "instagram": "6b0a1e1623fb5b770004b005"
+  },
+  "note": "The Buffer draft holds the paper-layout Story; book it by editing the draft (new picture, mode customScheduled, dueAt)."
  },
  {
-  "id": "proverbs-4-20-22",
+  "id": "mark-16-18",
   "kind": "reel",
   "slot": "morning",
-  "topic": "Keep His words close",
-  "layout": "split",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-proverbs-4-20-22_split_1080x1920.mp4",
-    "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-proverbs-4-20-22_split_cover_1080x1920.jpg",
-    "cover_offset_ms": 18040,
-    "seconds": 21.54,
-    "alt": "Keep His words close. Graham Marsland reads Proverbs 4:20–22: My son, pay attention to my words; incline your ear to my sayings. Do not lose sight of them; keep them within your heart. For they are life to those who find them, and health to the whole body. Jesus is the healer."
-   }
-  ],
-  "caption": "Keep His words close.\n\n“My son, pay attention to my words; incline your ear to my sayings. Do not lose sight of them; keep them within your heart. For they are life to those who find them, and health to the whole body.” (Proverbs 4:20–22)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #WordOfGod #Proverbs",
-  "series": "verse",
-  "ai": false,
-  "youtube": {
-   "title": "Keep His words close | Proverbs 4:20–22 | Healing Scripture read aloud",
-   "description": "“My son, pay attention to my words; incline your ear to my sayings. Do not lose sight of them; keep them within your heart. For they are life to those who find them, and health to the whole body.” (Proverbs 4:20–22)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
-   "categoryId": "22",
-   "isAiGenerated": false
-  }
- },
- {
-  "id": "story-isaiah-53-5",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "isaiah-53-5",
+  "topic": "Before you pray for someone",
   "layout": "dawn",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/isaiah-53-5_dawn_story_1080x1920.png",
-    "alt": "Stand on this. But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed. Isaiah 53:5. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
- },
- {
-  "id": "isaiah-53-5",
-  "kind": "reel",
-  "slot": "morning",
-  "topic": "When you look at the cross",
-  "layout": "paper",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-isaiah-53-5_paper_1080x1920.mp4",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-mark-16-18_dawn_1080x1920.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-isaiah-53-5_paper_cover_1080x1920.jpg",
-    "cover_offset_ms": 11670,
-    "seconds": 15.17,
-    "alt": "When you look at the cross. Graham Marsland reads Isaiah 53:5: But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed. Jesus is the healer."
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-mark-16-18_dawn_cover_1080x1920.jpg",
+    "cover_offset_ms": 3833,
+    "seconds": 7.33,
+    "alt": "Before you pray for someone. Graham Marsland reads From Mark 16:18: They will lay their hands on the sick, and they will be made well. Jesus is the healer."
    }
   ],
-  "caption": "When you look at the cross.\n\n“But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed.” (Isaiah 53:5)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #ByHisStripes #TheCross",
+  "caption": "Before you pray for someone.\n\n“They will lay their hands on the sick, and they will be made well.” (From Mark 16:18)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #LayingOnOfHands #PrayForTheSick",
   "series": "verse",
   "ai": false,
   "youtube": {
-   "title": "When you look at the cross | Isaiah 53:5 | Healing Scripture read aloud",
-   "description": "“But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed.” (Isaiah 53:5)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "title": "Before you pray for someone | Mark 16:18 | Healing Scripture read aloud",
+   "description": "“They will lay their hands on the sick, and they will be made well.” (From Mark 16:18)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  },
+  "day": "2026-12-08",
+  "verses": [
+   "From Mark 16:18"
+  ],
+  "buffer_draft_ids": {
+   "instagram": "6b0b6fb71a50ad40507c1d19"
+  }
+ },
+ {
+  "id": "story-stand-03",
+  "kind": "story",
+  "day": "2026-12-09",
+  "series": "stand",
+  "layout": "split",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/stand-03-story_split_story_1080x1920.png",
+    "alt": "Stand on this. Lay Hands on the Sick. Laying hands on the sick is not for a gifted few. Jesus said it would follow every believer. That includes you. Chapter Three. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "John 14:12"
+  ]
+ },
+ {
+  "id": "stand-03",
+  "kind": "reel",
+  "day": "2026-12-09",
+  "series": "stand",
+  "layout": "modern",
+  "ai": false,
+  "verses": [
+   "John 14:12"
+  ],
+  "topic": "Lay Hands on the Sick",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-03_modern_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-03_modern_cover_1080x1920.jpg",
+    "cover_offset_ms": 21580,
+    "seconds": 25.08
+   }
+  ],
+  "caption": "Lay Hands on the Sick.\n\nLaying hands on the sick is not for a gifted few. Jesus said it would follow every believer. That includes you.\n\n“Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.” (John 14:12)\n\nFrom Chapter Three of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #LayingOnOfHands",
+  "youtube": {
+   "title": "Stand on this: Lay Hands on the Sick | Chapter Three | Read by the author",
+   "description": "Laying hands on the sick is not for a gifted few. Jesus said it would follow every believer. That includes you.\n\n“Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.” (John 14:12)\n\nFrom Chapter Three of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
   }
  },
  {
-  "id": "story-matthew-10-8",
+  "id": "story-hebrews-4-16-1210",
   "kind": "story",
-  "slot": "morning",
-  "topic": "matthew-10-8",
-  "layout": "classic",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/verses/matthew-10-8_story_1080x1920.png",
-    "alt": "Stand on this. Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give. Matthew 10:8. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
- },
- {
-  "id": "matthew-10-8",
-  "kind": "reel",
-  "slot": "morning",
-  "topic": "When you are sent",
+  "day": "2026-12-10",
+  "series": "still",
   "layout": "headline",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-10-8_headline_1080x1920.mp4",
-    "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-10-8_headline_cover_1080x1920.jpg",
-    "cover_offset_ms": 8140,
-    "seconds": 11.64,
-    "alt": "When you are sent. Graham Marsland reads Matthew 10:8: Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give. Jesus is the healer."
-   }
-  ],
-  "caption": "When you are sent.\n\n“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.” (Matthew 10:8)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PrayForTheSick #Discipleship",
-  "series": "verse",
-  "ai": false,
-  "youtube": {
-   "title": "When you are sent | Matthew 10:8 | Healing Scripture read aloud",
-   "description": "“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.” (Matthew 10:8)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
-   "categoryId": "22",
-   "isAiGenerated": false
-  }
- },
- {
-  "id": "story-john-14-12",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "john-14-12",
-  "layout": "paper",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/john-14-12_paper_story_1080x1920.png",
-    "alt": "Stand on this. Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father. John 14:12. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
- },
- {
-  "id": "john-14-12",
-  "kind": "reel",
-  "slot": "morning",
-  "topic": "When you feel too ordinary to pray for the sick",
-  "layout": "highlight",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-14-12_highlight_1080x1920.mp4",
-    "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-14-12_highlight_cover_1080x1920.jpg",
-    "cover_offset_ms": 13933,
-    "seconds": 17.43,
-    "alt": "When you feel too ordinary to pray for the sick. Graham Marsland reads John 14:12: Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father. Jesus is the healer."
-   }
-  ],
-  "caption": "When you feel too ordinary to pray for the sick.\n\n“Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.” (John 14:12)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #FaithInJesus #PrayForTheSick",
-  "series": "verse",
-  "ai": false,
-  "youtube": {
-   "title": "When you feel too ordinary to pray for the sick | John 14:12 | Healing Scripture read aloud",
-   "description": "“Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.” (John 14:12)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
-   "categoryId": "22",
-   "isAiGenerated": false
-  }
- },
- {
-  "id": "story-hebrews-4-16",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "hebrews-4-16",
-  "layout": "highlight",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/hebrews-4-16_highlight_story_1080x1920.png",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/hebrews-4-16_headline_story_1080x1920.png",
     "alt": "Stand on this. Let us then approach the throne of grace with confidence, so that we may receive mercy and find grace to help us in our time of need. Hebrews 4:16. Jesus is the healer."
    }
   ],
   "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Hebrews 4:16"
+  ]
  },
  {
   "id": "week-4-if-you-are-still-sick",
@@ -702,22 +648,572 @@
    }
   ],
   "caption": "If you are still sick, this is for you.\n\nYou are not to blame, and you are not forgotten. Come to Him again today, and ask others to pray with you.\n\nKeep seeing your doctor. Jesus sent the man He healed to be examined (Mark 1:44).\n\nThere is a free prayer for tonight at the link in my profile.\n\n#HowToPrayForTheSick #PrayerForHealing #HealingPrayer #ChristianEncouragement #JesusHeals",
-  "layout": "classic"
+  "layout": "classic",
+  "day": "2026-12-10",
+  "series": "still",
+  "verses": [
+   "Hebrews 4:16"
+  ]
  },
  {
-  "id": "story-matthew-8-17",
+  "id": "story-book-is-it-my-place",
   "kind": "story",
+  "day": "2026-12-11",
+  "series": "book",
+  "layout": "modern",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/book-is-it-my-place-story_modern_story_1080x1920.png",
+    "alt": "From the book. Is it really my place to pray for the sick? If you belong to Jesus, He has already given you everything you need to pray for the sick. From A Word Before We Begin. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": []
+ },
+ {
+  "id": "book-is-it-my-place",
+  "kind": "reel",
+  "day": "2026-12-11",
+  "series": "book",
+  "layout": "arch",
+  "ai": false,
+  "verses": [],
+  "topic": "Is it really my place to pray for the sick?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-is-it-my-place_arch_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-is-it-my-place_arch_cover_1080x1920.jpg",
+    "cover_offset_ms": 57570,
+    "seconds": 61.07
+   }
+  ],
+  "caption": "Is it really my place to pray for the sick?\n\nA passage from my book, How to Pray for the Sick and Expect a Miracle, read by me (A Word Before We Begin).\n\n“If you belong to Jesus, He has already given you everything you need to pray for the sick.”\n\nIf you are still sick, you are not to blame. There is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #FromTheBook #JesusHeals #PrayerForHealing #PrayForTheSick",
+  "youtube": {
+   "title": "Is it really my place to pray for the sick? | From the book, read by the author",
+   "description": "“If you belong to Jesus, He has already given you everything you need to pray for the sick.”\n\nA passage from How to Pray for the Sick and Expect a Miracle (A Word Before We Begin), read by Graham Marsland from the audiobook.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#FromTheBook #JesusHeals #PrayerForHealing",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-proverbs-4-20-22-1212",
+  "kind": "story",
+  "day": "2026-12-12",
+  "series": "verse",
+  "layout": "dawn",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/proverbs-4-20-22_dawn_story_1080x1920.png",
+    "alt": "Stand on this. My son, pay attention to my words; incline your ear to my sayings. Do not lose sight of them; keep them within your heart. For they are life to those who find them, and health to the whole body. Proverbs 4:20–22. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Proverbs 4:20–22"
+  ]
+ },
+ {
+  "id": "proverbs-4-20-22",
+  "kind": "reel",
   "slot": "morning",
-  "topic": "matthew-8-17",
+  "topic": "Keep His words close",
+  "layout": "split",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-proverbs-4-20-22_split_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-proverbs-4-20-22_split_cover_1080x1920.jpg",
+    "cover_offset_ms": 18040,
+    "seconds": 21.54,
+    "alt": "Keep His words close. Graham Marsland reads Proverbs 4:20–22: My son, pay attention to my words; incline your ear to my sayings. Do not lose sight of them; keep them within your heart. For they are life to those who find them, and health to the whole body. Jesus is the healer."
+   }
+  ],
+  "caption": "Keep His words close.\n\n“My son, pay attention to my words; incline your ear to my sayings. Do not lose sight of them; keep them within your heart. For they are life to those who find them, and health to the whole body.” (Proverbs 4:20–22)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #WordOfGod #Proverbs",
+  "series": "verse",
+  "ai": false,
+  "youtube": {
+   "title": "Keep His words close | Proverbs 4:20–22 | Healing Scripture read aloud",
+   "description": "“My son, pay attention to my words; incline your ear to my sayings. Do not lose sight of them; keep them within your heart. For they are life to those who find them, and health to the whole body.” (Proverbs 4:20–22)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  },
+  "day": "2026-12-12",
+  "verses": [
+   "Proverbs 4:20–22"
+  ]
+ },
+ {
+  "id": "story-stand-07",
+  "kind": "story",
+  "day": "2026-12-13",
+  "series": "stand",
+  "layout": "classic",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/stand-07-story_classic_story_1080x1920.png",
+    "alt": "Stand on this. No Doubt. Faith faces the facts, then refuses to let them outrank God’s Word. Decide before you pray: God is good, His Word is true, I will not doubt. Chapter Seven. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Mark 9:24"
+  ]
+ },
+ {
+  "id": "stand-07",
+  "kind": "reel",
+  "day": "2026-12-13",
+  "series": "stand",
+  "layout": "headline",
+  "ai": false,
+  "verses": [
+   "Mark 9:24"
+  ],
+  "topic": "No Doubt",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-07_headline_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-07_headline_cover_1080x1920.jpg",
+    "cover_offset_ms": 18666,
+    "seconds": 22.17
+   }
+  ],
+  "caption": "No Doubt.\n\nFaith faces the facts, then refuses to let them outrank God’s Word. Decide before you pray: God is good, His Word is true, I will not doubt.\n\n“Immediately the boy’s father cried out, “I do believe; help my unbelief!”” (Mark 9:24)\n\nFrom Chapter Seven of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #Faith",
+  "youtube": {
+   "title": "Stand on this: No Doubt | Chapter Seven | Read by the author",
+   "description": "Faith faces the facts, then refuses to let them outrank God’s Word. Decide before you pray: God is good, His Word is true, I will not doubt.\n\n“Immediately the boy’s father cried out, “I do believe; help my unbelief!”” (Mark 9:24)\n\nFrom Chapter Seven of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-book-how-do-i-lead-others",
+  "kind": "story",
+  "day": "2026-12-14",
+  "series": "book",
+  "layout": "paper",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/book-how-do-i-lead-others-story_paper_story_1080x1920.png",
+    "alt": "From the book. How do I lead my church to pray for the sick? Nobody learns to pray for the sick by reading about it. You learn by doing it. From A Word Before We Begin. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "James 1:22"
+  ]
+ },
+ {
+  "id": "book-how-do-i-lead-others",
+  "kind": "reel",
+  "day": "2026-12-14",
+  "series": "book",
+  "layout": "highlight",
+  "ai": false,
+  "verses": [
+   "James 1:22"
+  ],
+  "topic": "How do I lead my church to pray for the sick?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-how-do-i-lead-others_highlight_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-how-do-i-lead-others_highlight_cover_1080x1920.jpg",
+    "cover_offset_ms": 54680,
+    "seconds": 58.18
+   }
+  ],
+  "caption": "How do I lead my church to pray for the sick?\n\nA passage from my book, How to Pray for the Sick and Expect a Miracle, read by me (A Word Before We Begin).\n\n“Nobody learns to pray for the sick by reading about it. You learn by doing it.”\n\nIf you are still sick, you are not to blame. There is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #FromTheBook #JesusHeals #PrayerForHealing #ChurchLeaders",
+  "youtube": {
+   "title": "How do I lead my church to pray for the sick? | From the book, read by the author",
+   "description": "“Nobody learns to pray for the sick by reading about it. You learn by doing it.”\n\nA passage from How to Pray for the Sick and Expect a Miracle (A Word Before We Begin), read by Graham Marsland from the audiobook.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#FromTheBook #JesusHeals #PrayerForHealing",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-james-5-14-15-1215",
+  "kind": "story",
+  "day": "2026-12-15",
+  "series": "verse",
+  "layout": "highlight",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/james-5-14-15_highlight_story_1080x1920.png",
+    "alt": "Stand on this. Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick. From James 5:14–15. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "From James 5:14–15"
+  ]
+ },
+ {
+  "id": "james-5-14-15",
+  "kind": "reel",
+  "slot": "morning",
+  "topic": "When someone asks you to pray",
   "layout": "arch",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/matthew-8-17_arch_story_1080x1920.png",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-james-5-14-15_arch_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-james-5-14-15_arch_cover_1080x1920.jpg",
+    "cover_offset_ms": 13280,
+    "seconds": 16.78,
+    "alt": "When someone asks you to pray. Graham Marsland reads From James 5:14–15: Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick. Jesus is the healer."
+   }
+  ],
+  "caption": "When someone asks you to pray.\n\n“Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick.” (From James 5:14–15)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PrayForTheSick #PrayerForHealing",
+  "series": "verse",
+  "ai": false,
+  "youtube": {
+   "title": "When someone asks you to pray | James 5:14–15 | Healing Scripture read aloud",
+   "description": "“Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick.” (From James 5:14–15)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  },
+  "day": "2026-12-15",
+  "verses": [
+   "From James 5:14–15"
+  ]
+ },
+ {
+  "id": "story-galatians-6-9-1216",
+  "kind": "story",
+  "day": "2026-12-16",
+  "series": "still",
+  "layout": "arch",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/galatians-6-9_arch_story_1080x1920.png",
+    "alt": "Stand on this. Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up. Galatians 6:9. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Galatians 6:9"
+  ]
+ },
+ {
+  "id": "galatians-6-9",
+  "kind": "verse",
+  "slot": "evening",
+  "topic": "When you are tired of praying",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/galatians-6-9_paper_feed_1080x1350.png",
+    "alt": "When you are tired of praying. Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up. Galatians 6:9. Jesus is the healer."
+   }
+  ],
+  "caption": "When you are tired of praying.\n\n“Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up.” (Galatians 6:9)\n\nRead it aloud. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #DoNotGiveUp #KeepPraying",
+  "layout": "paper",
+  "day": "2026-12-16",
+  "series": "still",
+  "verses": [
+   "Galatians 6:9"
+  ]
+ },
+ {
+  "id": "story-stand-08",
+  "kind": "story",
+  "day": "2026-12-17",
+  "series": "stand",
+  "layout": "split",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/stand-08-story_split_story_1080x1920.png",
+    "alt": "Stand on this. Do Not Let Me Be Put to Shame. Step out in Jesus’ name and His name is on the line. He cares about it far more than you do. Those who hope in Him will never be put to shame. Chapter Eight. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Romans 10:11"
+  ]
+ },
+ {
+  "id": "stand-08",
+  "kind": "reel",
+  "day": "2026-12-17",
+  "series": "stand",
+  "layout": "classic",
+  "ai": false,
+  "verses": [
+   "Romans 10:11"
+  ],
+  "topic": "Do Not Let Me Be Put to Shame",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-08_classic_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-08_classic_cover_1080x1920.jpg",
+    "cover_offset_ms": 18040,
+    "seconds": 21.54
+   }
+  ],
+  "caption": "Do Not Let Me Be Put to Shame.\n\nStep out in Jesus’ name and His name is on the line. He cares about it far more than you do. Those who hope in Him will never be put to shame.\n\n“It is just as the Scripture says: “Anyone who believes in Him will never be put to shame.”” (Romans 10:11)\n\nFrom Chapter Eight of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #Hope",
+  "youtube": {
+   "title": "Stand on this: Do Not Let Me Be Put to Shame | Chapter Eight | Read by the author",
+   "description": "Step out in Jesus’ name and His name is on the line. He cares about it far more than you do. Those who hope in Him will never be put to shame.\n\n“It is just as the Scripture says: “Anyone who believes in Him will never be put to shame.”” (Romans 10:11)\n\nFrom Chapter Eight of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-book-what-is-jesus-like",
+  "kind": "story",
+  "day": "2026-12-18",
+  "series": "book",
+  "layout": "headline",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/book-what-is-jesus-like-story_headline_story_1080x1920.png",
+    "alt": "From the book. What is Jesus like? Anyone who has seen Jesus has seen the Father. From Chapter One: The God Who Heals. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "John 14:9",
+   "Luke 4:40",
+   "Matthew 12:15",
+   "Matthew 8:16"
+  ]
+ },
+ {
+  "id": "book-what-is-jesus-like",
+  "kind": "reel",
+  "day": "2026-12-18",
+  "series": "book",
+  "layout": "modern",
+  "ai": false,
+  "verses": [
+   "John 14:9",
+   "Luke 4:40",
+   "Matthew 12:15",
+   "Matthew 8:16"
+  ],
+  "topic": "What is Jesus like?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-what-is-jesus-like_modern_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-what-is-jesus-like_modern_cover_1080x1920.jpg",
+    "cover_offset_ms": 95170,
+    "seconds": 98.67
+   }
+  ],
+  "caption": "What is Jesus like?\n\nA passage from my book, How to Pray for the Sick and Expect a Miracle, read by me (Chapter One: The God Who Heals).\n\n“Anyone who has seen Jesus has seen the Father.”\n\nIf you are still sick, you are not to blame. There is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #FromTheBook #JesusHeals #PrayerForHealing #WhoIsJesus",
+  "youtube": {
+   "title": "What is Jesus like? | From the book, read by the author",
+   "description": "“Anyone who has seen Jesus has seen the Father.”\n\nA passage from How to Pray for the Sick and Expect a Miracle (Chapter One: The God Who Heals), read by Graham Marsland from the audiobook.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#FromTheBook #JesusHeals #PrayerForHealing",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-isaiah-53-5-1219",
+  "kind": "story",
+  "day": "2026-12-19",
+  "series": "verse",
+  "layout": "modern",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/isaiah-53-5_modern_story_1080x1920.png",
+    "alt": "Stand on this. But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed. Isaiah 53:5. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Isaiah 53:5"
+  ]
+ },
+ {
+  "id": "isaiah-53-5",
+  "kind": "reel",
+  "slot": "morning",
+  "topic": "When you look at the cross",
+  "layout": "paper",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-isaiah-53-5_paper_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-isaiah-53-5_paper_cover_1080x1920.jpg",
+    "cover_offset_ms": 11670,
+    "seconds": 15.17,
+    "alt": "When you look at the cross. Graham Marsland reads Isaiah 53:5: But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed. Jesus is the healer."
+   }
+  ],
+  "caption": "When you look at the cross.\n\n“But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed.” (Isaiah 53:5)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #ByHisStripes #TheCross",
+  "series": "verse",
+  "ai": false,
+  "youtube": {
+   "title": "When you look at the cross | Isaiah 53:5 | Healing Scripture read aloud",
+   "description": "“But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed.” (Isaiah 53:5)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  },
+  "day": "2026-12-19",
+  "verses": [
+   "Isaiah 53:5"
+  ]
+ },
+ {
+  "id": "story-stand-09",
+  "kind": "story",
+  "day": "2026-12-20",
+  "series": "stand",
+  "layout": "dawn",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/stand-09-story_dawn_story_1080x1920.png",
+    "alt": "Stand on this. In the Name of Jesus Christ of Nazareth. The name of Jesus is not a magic word. It is the authority of the risen Son of God. Ask in His name, speak in His name, and give Him all the glory. Chapter Nine. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "John 14:13–14"
+  ]
+ },
+ {
+  "id": "stand-09",
+  "kind": "reel",
+  "day": "2026-12-20",
+  "series": "stand",
+  "layout": "arch",
+  "ai": false,
+  "verses": [
+   "John 14:13–14"
+  ],
+  "topic": "In the Name of Jesus Christ of Nazareth",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-09_arch_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-09_arch_cover_1080x1920.jpg",
+    "cover_offset_ms": 23033,
+    "seconds": 26.53
+   }
+  ],
+  "caption": "In the Name of Jesus Christ of Nazareth.\n\nThe name of Jesus is not a magic word. It is the authority of the risen Son of God. Ask in His name, speak in His name, and give Him all the glory.\n\n“And I will do whatever you ask in My name, so that the Father may be glorified in the Son. If you ask Me for anything in My name, I will do it.” (John 14:13–14)\n\nFrom Chapter Nine of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #NameOfJesus",
+  "youtube": {
+   "title": "Stand on this: In the Name of Jesus Christ of Nazareth | Chapter Nine | Read by the author",
+   "description": "The name of Jesus is not a magic word. It is the authority of the risen Son of God. Ask in His name, speak in His name, and give Him all the glory.\n\n“And I will do whatever you ask in My name, so that the Father may be glorified in the Son. If you ask Me for anything in My name, I will do it.” (John 14:13–14)\n\nFrom Chapter Nine of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-book-keep-seeing-your-doctor",
+  "kind": "story",
+  "day": "2026-12-21",
+  "series": "book",
+  "layout": "classic",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/book-keep-seeing-your-doctor-story_classic_story_1080x1920.png",
+    "alt": "From the book. Do I have to stop seeing my doctor? Nothing in this book asks you, or anyone you pray for, to stop seeing a doctor or to stop taking medicine. From A Word Before We Begin, and Chapter Eleven. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Colossians 4:14"
+  ]
+ },
+ {
+  "id": "book-keep-seeing-your-doctor",
+  "kind": "reel",
+  "day": "2026-12-21",
+  "series": "book",
+  "layout": "split",
+  "ai": false,
+  "verses": [
+   "Colossians 4:14"
+  ],
+  "topic": "Do I have to stop seeing my doctor?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-keep-seeing-your-doctor_split_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-keep-seeing-your-doctor_split_cover_1080x1920.jpg",
+    "cover_offset_ms": 76610,
+    "seconds": 80.11
+   }
+  ],
+  "caption": "Do I have to stop seeing my doctor?\n\nA passage from my book, How to Pray for the Sick and Expect a Miracle, read by me (A Word Before We Begin, and Chapter Eleven).\n\n“Nothing in this book asks you, or anyone you pray for, to stop seeing a doctor or to stop taking medicine.”\n\nIf you are still sick, you are not to blame. There is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #FromTheBook #JesusHeals #PrayerForHealing #FaithAndMedicine",
+  "youtube": {
+   "title": "Do I have to stop seeing my doctor? | From the book, read by the author",
+   "description": "“Nothing in this book asks you, or anyone you pray for, to stop seeing a doctor or to stop taking medicine.”\n\nA passage from How to Pray for the Sick and Expect a Miracle (A Word Before We Begin, and Chapter Eleven), read by Graham Marsland from the audiobook.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#FromTheBook #JesusHeals #PrayerForHealing",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-psalm-147-3-1222",
+  "kind": "story",
+  "day": "2026-12-22",
+  "series": "still",
+  "layout": "paper",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/psalm-147-3_paper_story_1080x1920.png",
+    "alt": "Stand on this. He heals the brokenhearted and binds up their wounds. Psalm 147:3. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Psalm 147:3"
+  ]
+ },
+ {
+  "id": "psalm-147-3",
+  "kind": "verse",
+  "slot": "evening",
+  "topic": "When the heart is broken too",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/psalm-147-3_headline_feed_1080x1350.png",
+    "alt": "When the heart is broken too. He heals the brokenhearted and binds up their wounds. Psalm 147:3. Jesus is the healer."
+   }
+  ],
+  "caption": "When the heart is broken too.\n\n“He heals the brokenhearted and binds up their wounds.” (Psalm 147:3)\n\nRead it aloud. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #Brokenhearted #GodHeals",
+  "layout": "headline",
+  "day": "2026-12-22",
+  "series": "still",
+  "verses": [
+   "Psalm 147:3"
+  ]
+ },
+ {
+  "id": "story-matthew-8-17-1223",
+  "kind": "story",
+  "day": "2026-12-23",
+  "series": "verse",
+  "layout": "highlight",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/matthew-8-17_highlight_story_1080x1920.png",
     "alt": "Stand on this. He took up our infirmities and carried our diseases. From Matthew 8:17. Jesus is the healer."
    }
   ],
   "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "From Matthew 8:17"
+  ]
  },
  {
   "id": "matthew-8-17",
@@ -743,22 +1239,299 @@
    "description": "“He took up our infirmities and carried our diseases.” (From Matthew 8:17)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
+  },
+  "day": "2026-12-23",
+  "verses": [
+   "From Matthew 8:17"
+  ]
+ },
+ {
+  "id": "story-stand-12",
+  "kind": "story",
+  "day": "2026-12-24",
+  "series": "stand",
+  "layout": "arch",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/stand-12-story_arch_story_1080x1920.png",
+    "alt": "Stand on this. What I Have Seen. I did not heal anyone. I asked, and Jesus did what He said He would do. All the glory is His. Chapter Twelve. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Acts 4:20"
+  ]
+ },
+ {
+  "id": "stand-12",
+  "kind": "reel",
+  "day": "2026-12-24",
+  "series": "stand",
+  "layout": "paper",
+  "ai": false,
+  "verses": [
+   "Acts 4:20"
+  ],
+  "topic": "What I Have Seen",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-12_paper_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-12_paper_cover_1080x1920.jpg",
+    "cover_offset_ms": 17133,
+    "seconds": 20.63
+   }
+  ],
+  "caption": "What I Have Seen.\n\nI did not heal anyone. I asked, and Jesus did what He said He would do. All the glory is His.\n\n“For we cannot stop speaking about what we have seen and heard.” (Acts 4:20)\n\nFrom Chapter Twelve of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #PraiseGod",
+  "youtube": {
+   "title": "Stand on this: What I Have Seen | Chapter Twelve | Read by the author",
+   "description": "I did not heal anyone. I asked, and Jesus did what He said He would do. All the glory is His.\n\n“For we cannot stop speaking about what we have seen and heard.” (Acts 4:20)\n\nFrom Chapter Twelve of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
   }
  },
  {
-  "id": "story-numbers-23-19",
+  "id": "story-book-is-it-my-fault",
   "kind": "story",
-  "slot": "morning",
-  "topic": "numbers-23-19",
+  "day": "2026-12-25",
+  "series": "book",
   "layout": "split",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/numbers-23-19_split_story_1080x1920.png",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/book-is-it-my-fault-story_split_story_1080x1920.png",
+    "alt": "From the book. Is it my fault I am still sick? Never blame the sick. This is one of the most important things I will say in this whole book. From Chapter Thirteen: When You Do Not See It Yet. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Matthew 17:20"
+  ]
+ },
+ {
+  "id": "book-is-it-my-fault",
+  "kind": "reel",
+  "day": "2026-12-25",
+  "series": "book",
+  "layout": "arch",
+  "ai": false,
+  "verses": [
+   "Matthew 17:20"
+  ],
+  "topic": "Is it my fault I am still sick?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-is-it-my-fault_arch_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-is-it-my-fault_arch_cover_1080x1920.jpg",
+    "cover_offset_ms": 90133,
+    "seconds": 93.63
+   }
+  ],
+  "caption": "Is it my fault I am still sick?\n\nA passage from my book, How to Pray for the Sick and Expect a Miracle, read by me (Chapter Thirteen: When You Do Not See It Yet).\n\n“Never blame the sick. This is one of the most important things I will say in this whole book.”\n\nIf you are still sick, you are not to blame. There is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #FromTheBook #JesusHeals #PrayerForHealing #ChristianEncouragement",
+  "youtube": {
+   "title": "Is it my fault I am still sick? | From the book, read by the author",
+   "description": "“Never blame the sick. This is one of the most important things I will say in this whole book.”\n\nA passage from How to Pray for the Sick and Expect a Miracle (Chapter Thirteen: When You Do Not See It Yet), read by Graham Marsland from the audiobook.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#FromTheBook #JesusHeals #PrayerForHealing",
+   "categoryId": "22",
+   "isAiGenerated": false
+  },
+  "text_source": "the recording's word-timing file, checked against the reading (the book's own text for Chapter Thirteen is not on the website)"
+ },
+ {
+  "id": "story-matthew-10-8-1226",
+  "kind": "story",
+  "day": "2026-12-26",
+  "series": "verse",
+  "layout": "modern",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/matthew-10-8_modern_story_1080x1920.png",
+    "alt": "Stand on this. Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give. Matthew 10:8. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Matthew 10:8"
+  ]
+ },
+ {
+  "id": "matthew-10-8",
+  "kind": "reel",
+  "slot": "morning",
+  "topic": "When you are sent",
+  "layout": "headline",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-10-8_headline_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-10-8_headline_cover_1080x1920.jpg",
+    "cover_offset_ms": 8140,
+    "seconds": 11.64,
+    "alt": "When you are sent. Graham Marsland reads Matthew 10:8: Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give. Jesus is the healer."
+   }
+  ],
+  "caption": "When you are sent.\n\n“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.” (Matthew 10:8)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PrayForTheSick #Discipleship",
+  "series": "verse",
+  "ai": false,
+  "youtube": {
+   "title": "When you are sent | Matthew 10:8 | Healing Scripture read aloud",
+   "description": "“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.” (Matthew 10:8)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  },
+  "day": "2026-12-26",
+  "verses": [
+   "Matthew 10:8"
+  ]
+ },
+ {
+  "id": "story-stand-10",
+  "kind": "story",
+  "day": "2026-12-27",
+  "series": "stand",
+  "layout": "dawn",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/stand-10-story_dawn_story_1080x1920.png",
+    "alt": "Stand on this. Moved with Compassion. Compassion moved Jesus to heal. If you want His power, ask Him first for His heart. Chapter Ten. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Matthew 14:14"
+  ]
+ },
+ {
+  "id": "stand-10",
+  "kind": "reel",
+  "day": "2026-12-27",
+  "series": "stand",
+  "layout": "split",
+  "ai": false,
+  "verses": [
+   "Matthew 14:14"
+  ],
+  "topic": "Moved with Compassion",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-10_split_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-10_split_cover_1080x1920.jpg",
+    "cover_offset_ms": 20970,
+    "seconds": 24.47
+   }
+  ],
+  "caption": "Moved with Compassion.\n\nCompassion moved Jesus to heal. If you want His power, ask Him first for His heart.\n\n“When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.” (Matthew 14:14)\n\nFrom Chapter Ten of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #Compassion",
+  "youtube": {
+   "title": "Stand on this: Moved with Compassion | Chapter Ten | Read by the author",
+   "description": "Compassion moved Jesus to heal. If you want His power, ask Him first for His heart.\n\n“When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.” (Matthew 14:14)\n\nFrom Chapter Ten of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-malachi-4-2-1228",
+  "kind": "story",
+  "day": "2026-12-28",
+  "series": "still",
+  "layout": "classic",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/malachi-4-2_classic_story_1080x1920.png",
+    "alt": "Stand on this. But for you who fear My name, the sun of righteousness will rise with healing in its wings. From Malachi 4:2. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "From Malachi 4:2"
+  ]
+ },
+ {
+  "id": "malachi-4-2",
+  "kind": "verse",
+  "slot": "evening",
+  "topic": "When you are waiting for the morning",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/malachi-4-2_dawn_feed_1080x1350.png",
+    "alt": "When you are waiting for the morning. But for you who fear My name, the sun of righteousness will rise with healing in its wings. From Malachi 4:2. Jesus is the healer."
+   }
+  ],
+  "caption": "When you are waiting for the morning.\n\n“But for you who fear My name, the sun of righteousness will rise with healing in its wings.” (From Malachi 4:2)\n\nRead it aloud. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #Hope #GodHeals",
+  "layout": "dawn",
+  "day": "2026-12-28",
+  "series": "still",
+  "verses": [
+   "From Malachi 4:2"
+  ]
+ },
+ {
+  "id": "story-book-does-god-want-me-well",
+  "kind": "story",
+  "day": "2026-12-29",
+  "series": "book",
+  "layout": "highlight",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/book-does-god-want-me-well-story_highlight_story_1080x1920.png",
+    "alt": "From the book. Does God want me well? That is the heart of God towards the sick. Not reluctance. Not a lesson He is trying to teach. Compassion. From Chapter One: The God Who Heals. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Mark 1:40–42"
+  ]
+ },
+ {
+  "id": "book-does-god-want-me-well",
+  "kind": "reel",
+  "day": "2026-12-29",
+  "series": "book",
+  "layout": "paper",
+  "ai": false,
+  "verses": [
+   "Mark 1:40–42"
+  ],
+  "topic": "Does God want me well?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-does-god-want-me-well_paper_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-does-god-want-me-well_paper_cover_1080x1920.jpg",
+    "cover_offset_ms": 94166,
+    "seconds": 97.67
+   }
+  ],
+  "caption": "Does God want me well?\n\nA passage from my book, How to Pray for the Sick and Expect a Miracle, read by me (Chapter One: The God Who Heals).\n\n“That is the heart of God towards the sick. Not reluctance. Not a lesson He is trying to teach. Compassion.”\n\nIf you are still sick, you are not to blame. There is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #FromTheBook #JesusHeals #PrayerForHealing #GodHeals",
+  "youtube": {
+   "title": "Does God want me well? | From the book, read by the author",
+   "description": "“That is the heart of God towards the sick. Not reluctance. Not a lesson He is trying to teach. Compassion.”\n\nA passage from How to Pray for the Sick and Expect a Miracle (Chapter One: The God Who Heals), read by Graham Marsland from the audiobook.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#FromTheBook #JesusHeals #PrayerForHealing",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-numbers-23-19-1230",
+  "kind": "story",
+  "day": "2026-12-30",
+  "series": "verse",
+  "layout": "arch",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/numbers-23-19_arch_story_1080x1920.png",
     "alt": "Stand on this. God is not a man, that He should lie, or a son of man, that He should change His mind. From Numbers 23:19. Jesus is the healer."
    }
   ],
   "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "From Numbers 23:19"
+  ]
  },
  {
   "id": "numbers-23-19",
@@ -784,22 +1557,121 @@
    "description": "“God is not a man, that He should lie, or a son of man, that He should change His mind.” (From Numbers 23:19)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
-  }
+  },
+  "day": "2026-12-30",
+  "verses": [
+   "From Numbers 23:19"
+  ]
  },
  {
-  "id": "story-isaiah-55-11",
+  "id": "story-stand-02",
   "kind": "story",
-  "slot": "morning",
-  "topic": "isaiah-55-11",
+  "day": "2026-12-31",
+  "series": "stand",
   "layout": "headline",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/isaiah-55-11_headline_story_1080x1920.png",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/stand-02-story_headline_story_1080x1920.png",
+    "alt": "Stand on this. By His Stripes. Healing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed. Chapter Two. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "1 Peter 2:24"
+  ]
+ },
+ {
+  "id": "stand-02",
+  "kind": "reel",
+  "day": "2026-12-31",
+  "series": "stand",
+  "layout": "split",
+  "ai": false,
+  "verses": [
+   "1 Peter 2:24"
+  ],
+  "topic": "By His Stripes",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-02_split_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-02_split_cover_1080x1920.jpg",
+    "cover_offset_ms": 24433,
+    "seconds": 27.93
+   }
+  ],
+  "caption": "By His Stripes.\n\nHealing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed.\n\n“He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”” (1 Peter 2:24)\n\nFrom Chapter Two of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #ByHisStripes",
+  "youtube": {
+   "title": "Stand on this: By His Stripes | Chapter Two | Read by the author",
+   "description": "Healing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed.\n\n“He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”” (1 Peter 2:24)\n\nFrom Chapter Two of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-book-does-god-still-heal-today",
+  "kind": "story",
+  "day": "2027-01-01",
+  "series": "book",
+  "layout": "modern",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/book-does-god-still-heal-today-story_modern_story_1080x1920.png",
+    "alt": "From the book. Does God still heal today? If Jesus healed yesterday, He heals today. If He was willing yesterday, He is willing today. From Chapter One: The God Who Heals. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Hebrews 13:8"
+  ]
+ },
+ {
+  "id": "book-does-god-still-heal-today",
+  "kind": "reel",
+  "day": "2027-01-01",
+  "series": "book",
+  "layout": "dawn",
+  "ai": false,
+  "verses": [
+   "Hebrews 13:8"
+  ],
+  "topic": "Does God still heal today?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-does-god-still-heal-today_dawn_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-does-god-still-heal-today_dawn_cover_1080x1920.jpg",
+    "cover_offset_ms": 60300,
+    "seconds": 63.8
+   }
+  ],
+  "caption": "Does God still heal today?\n\nA passage from my book, How to Pray for the Sick and Expect a Miracle, read by me (Chapter One: The God Who Heals).\n\n“If Jesus healed yesterday, He heals today. If He was willing yesterday, He is willing today.”\n\nIf you are still sick, you are not to blame. There is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #FromTheBook #JesusHeals #PrayerForHealing #GodHeals",
+  "youtube": {
+   "title": "Does God still heal today? | From the book, read by the author",
+   "description": "“If Jesus healed yesterday, He heals today. If He was willing yesterday, He is willing today.”\n\nA passage from How to Pray for the Sick and Expect a Miracle (Chapter One: The God Who Heals), read by Graham Marsland from the audiobook.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#FromTheBook #JesusHeals #PrayerForHealing",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "story-isaiah-55-11-0102",
+  "kind": "story",
+  "day": "2027-01-02",
+  "series": "verse",
+  "layout": "dawn",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/isaiah-55-11_dawn_story_1080x1920.png",
     "alt": "Stand on this. So My word that proceeds from My mouth will not return to Me empty, but it will accomplish what I please, and it will prosper where I send it. Isaiah 55:11. Jesus is the healer."
    }
   ],
   "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Isaiah 55:11"
+  ]
  },
  {
   "id": "isaiah-55-11",
@@ -825,22 +1697,112 @@
    "description": "“So My word that proceeds from My mouth will not return to Me empty, but it will accomplish what I please, and it will prosper where I send it.” (Isaiah 55:11)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
+  },
+  "day": "2027-01-02",
+  "verses": [
+   "Isaiah 55:11"
+  ]
+ },
+ {
+  "id": "story-luke-6-19-0103",
+  "kind": "story",
+  "day": "2027-01-03",
+  "series": "still",
+  "layout": "classic",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/luke-6-19_classic_story_1080x1920.png",
+    "alt": "Stand on this. The entire crowd was trying to touch Him, because power was coming from Him and healing them all. Luke 6:19. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Luke 6:19"
+  ]
+ },
+ {
+  "id": "luke-6-19",
+  "kind": "verse",
+  "slot": "evening",
+  "topic": "When you need to be near Him",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/luke-6-19_split_feed_1080x1350.png",
+    "alt": "When you need to be near Him. The entire crowd was trying to touch Him, because power was coming from Him and healing them all. Luke 6:19. Jesus is the healer."
+   }
+  ],
+  "caption": "When you need to be near Him.\n\n“The entire crowd was trying to touch Him, because power was coming from Him and healing them all.” (Luke 6:19)\n\nRead it aloud. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #JesusHeals #PowerOfGod",
+  "layout": "split",
+  "day": "2027-01-03",
+  "series": "still",
+  "verses": [
+   "Luke 6:19"
+  ]
+ },
+ {
+  "id": "story-stand-04",
+  "kind": "story",
+  "day": "2027-01-04",
+  "series": "stand",
+  "layout": "highlight",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/stand-04-story_highlight_story_1080x1920.png",
+    "alt": "Stand on this. He Sent His Word. God watches over His word to perform it. When you pray His Word, you are not giving Him your opinion. You are handing Him His own promise. Chapter Four. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Psalm 107:20"
+  ]
+ },
+ {
+  "id": "stand-04",
+  "kind": "reel",
+  "day": "2027-01-04",
+  "series": "stand",
+  "layout": "paper",
+  "ai": false,
+  "verses": [
+   "Psalm 107:20"
+  ],
+  "topic": "He Sent His Word",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-04_paper_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-04_paper_cover_1080x1920.jpg",
+    "cover_offset_ms": 19066,
+    "seconds": 22.57
+   }
+  ],
+  "caption": "He Sent His Word.\n\nGod watches over His word to perform it. When you pray His Word, you are not giving Him your opinion. You are handing Him His own promise.\n\n“He sent forth His word and healed them; He rescued them from the Pit.” (Psalm 107:20)\n\nFrom Chapter Four of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #WordOfGod",
+  "youtube": {
+   "title": "Stand on this: He Sent His Word | Chapter Four | Read by the author",
+   "description": "God watches over His word to perform it. When you pray His Word, you are not giving Him your opinion. You are handing Him His own promise.\n\n“He sent forth His word and healed them; He rescued them from the Pit.” (Psalm 107:20)\n\nFrom Chapter Four of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
   }
  },
  {
-  "id": "story-3-john-1-2",
+  "id": "story-3-john-1-2-0105",
   "kind": "story",
-  "slot": "morning",
-  "topic": "3-john-1-2",
-  "layout": "modern",
+  "day": "2027-01-05",
+  "series": "verse",
+  "layout": "split",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/3-john-1-2_modern_story_1080x1920.png",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/3-john-1-2_split_story_1080x1920.png",
     "alt": "Stand on this. Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers. 3 John 1:2. Jesus is the healer."
    }
   ],
   "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "3 John 1:2"
+  ]
  },
  {
   "id": "3-john-1-2",
@@ -866,22 +1828,75 @@
    "description": "“Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers.” (3 John 1:2)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
+  },
+  "day": "2027-01-05",
+  "verses": [
+   "3 John 1:2"
+  ]
+ },
+ {
+  "id": "story-stand-05",
+  "kind": "story",
+  "day": "2027-01-06",
+  "series": "stand",
+  "layout": "headline",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/stand-05-story_headline_story_1080x1920.png",
+    "alt": "Stand on this. Ask. Asking is the key. Ask God, plainly and specifically, to do what He has promised. You do not have, because you do not ask. Chapter Five. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Mark 10:51"
+  ]
+ },
+ {
+  "id": "stand-05",
+  "kind": "reel",
+  "day": "2027-01-06",
+  "series": "stand",
+  "layout": "dawn",
+  "ai": false,
+  "verses": [
+   "Mark 10:51"
+  ],
+  "topic": "Ask",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-05_dawn_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-05_dawn_cover_1080x1920.jpg",
+    "cover_offset_ms": 19580,
+    "seconds": 23.08
+   }
+  ],
+  "caption": "Ask.\n\nAsking is the key. Ask God, plainly and specifically, to do what He has promised. You do not have, because you do not ask.\n\n““What do you want Me to do for you?” Jesus asked. “Rabboni,” said the blind man, “let me see again.”” (Mark 10:51)\n\nFrom Chapter Five of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #HowToPray",
+  "youtube": {
+   "title": "Stand on this: Ask | Chapter Five | Read by the author",
+   "description": "Asking is the key. Ask God, plainly and specifically, to do what He has promised. You do not have, because you do not ask.\n\n““What do you want Me to do for you?” Jesus asked. “Rabboni,” said the blind man, “let me see again.”” (Mark 10:51)\n\nFrom Chapter Five of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
   }
  },
  {
-  "id": "story-jeremiah-30-17",
+  "id": "story-jeremiah-30-17-0107",
   "kind": "story",
-  "slot": "morning",
-  "topic": "jeremiah-30-17",
-  "layout": "dawn",
+  "day": "2027-01-07",
+  "series": "verse",
+  "layout": "modern",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/jeremiah-30-17_dawn_story_1080x1920.png",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/jeremiah-30-17_modern_story_1080x1920.png",
     "alt": "Stand on this. But I will restore your health and heal your wounds, declares the LORD. From Jeremiah 30:17. Jesus is the healer."
    }
   ],
   "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "From Jeremiah 30:17"
+  ]
  },
  {
   "id": "jeremiah-30-17",
@@ -907,51 +1922,254 @@
    "description": "“But I will restore your health and heal your wounds, declares the LORD.” (From Jeremiah 30:17)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
-  }
+  },
+  "day": "2027-01-07",
+  "verses": [
+   "From Jeremiah 30:17"
+  ]
  },
  {
-  "id": "story-galatians-6-9",
+  "id": "story-stand-13",
   "kind": "story",
-  "slot": "morning",
-  "topic": "galatians-6-9",
+  "day": "2027-01-08",
+  "series": "stand",
   "layout": "classic",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/verses/galatians-6-9_story_1080x1920.png",
-    "alt": "Stand on this. Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up. Galatians 6:9. Jesus is the healer."
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/stand-13-story_classic_story_1080x1920.png",
+    "alt": "Stand on this. When You Do Not See It Yet. Disappointment is real, but it is not a theology. Keep asking, and never lower the Word of God to the level of your experience. Chapter Thirteen. Jesus is the healer."
    }
   ],
   "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Hebrews 10:35–36"
+  ]
  },
  {
-  "id": "galatians-6-9",
-  "kind": "verse",
-  "slot": "evening",
-  "topic": "When you are tired of praying",
+  "id": "stand-13",
+  "kind": "reel",
+  "day": "2027-01-08",
+  "series": "stand",
+  "layout": "dawn",
+  "ai": false,
+  "verses": [
+   "Hebrews 10:35–36"
+  ],
+  "topic": "When You Do Not See It Yet",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/galatians-6-9_paper_feed_1080x1350.png",
-    "alt": "When you are tired of praying. Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up. Galatians 6:9. Jesus is the healer."
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-13_dawn_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-13_dawn_cover_1080x1920.jpg",
+    "cover_offset_ms": 27600,
+    "seconds": 31.1
    }
   ],
-  "caption": "When you are tired of praying.\n\n“Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up.” (Galatians 6:9)\n\nRead it aloud. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #DoNotGiveUp #KeepPraying",
-  "layout": "paper"
+  "caption": "When You Do Not See It Yet.\n\nDisappointment is real, but it is not a theology. Keep asking, and never lower the Word of God to the level of your experience.\n\n“So do not throw away your confidence; it holds a great reward. You need to persevere, so that after you have done the will of God, you will receive what He has promised.” (Hebrews 10:35–36)\n\nFrom Chapter Thirteen of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #Hope",
+  "youtube": {
+   "title": "Stand on this: When You Do Not See It Yet | Chapter Thirteen | Read by the author",
+   "description": "Disappointment is real, but it is not a theology. Keep asking, and never lower the Word of God to the level of your experience.\n\n“So do not throw away your confidence; it holds a great reward. You need to persevere, so that after you have done the will of God, you will receive what He has promised.” (Hebrews 10:35–36)\n\nFrom Chapter Thirteen of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
  },
  {
-  "id": "story-mark-11-24",
+  "id": "story-mark-5-34-0109",
   "kind": "story",
+  "day": "2027-01-09",
+  "series": "still",
+  "layout": "paper",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/mark-5-34_paper_story_1080x1920.png",
+    "alt": "Stand on this. “Daughter,” said Jesus, “your faith has healed you. Go in peace and be free of your affliction.” Mark 5:34. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "Mark 5:34"
+  ]
+ },
+ {
+  "id": "mark-5-34",
+  "kind": "verse",
+  "slot": "evening",
+  "topic": "When you reach out to Him",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/mark-5-34_arch_feed_1080x1350.png",
+    "alt": "When you reach out to Him. “Daughter,” said Jesus, “your faith has healed you. Go in peace and be free of your affliction.” Mark 5:34. Jesus is the healer."
+   }
+  ],
+  "caption": "When you reach out to Him.\n\n“Daughter,” said Jesus, “your faith has healed you. Go in peace and be free of your affliction.” (Mark 5:34)\n\nRead it aloud. It is what God has said.\n\nWhen a healing comes, have it confirmed by a doctor, and give the glory to Jesus.\n\nIf you are still waiting, you are not to blame, and you are not forgotten.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #JesusHeals #FaithOverFear",
+  "layout": "arch",
+  "day": "2027-01-09",
+  "series": "still",
+  "verses": [
+   "Mark 5:34"
+  ]
+ },
+ {
+  "id": "story-john-14-12-0110",
+  "kind": "story",
+  "day": "2027-01-10",
+  "series": "verse",
+  "layout": "arch",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/john-14-12_arch_story_1080x1920.png",
+    "alt": "Stand on this. Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father. John 14:12. Jesus is the healer."
+   }
+  ],
+  "caption": "",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story",
+  "verses": [
+   "John 14:12"
+  ]
+ },
+ {
+  "id": "john-14-12",
+  "kind": "reel",
   "slot": "morning",
-  "topic": "mark-11-24",
+  "topic": "When you feel too ordinary to pray for the sick",
   "layout": "highlight",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/mark-11-24_highlight_story_1080x1920.png",
-    "alt": "Stand on this. Therefore I tell you, whatever you ask for in prayer, believe that you have received it, and it will be yours. Mark 11:24. Jesus is the healer."
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-14-12_highlight_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-14-12_highlight_cover_1080x1920.jpg",
+    "cover_offset_ms": 13933,
+    "seconds": 17.43,
+    "alt": "When you feel too ordinary to pray for the sick. Graham Marsland reads John 14:12: Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father. Jesus is the healer."
    }
   ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  "caption": "When you feel too ordinary to pray for the sick.\n\n“Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.” (John 14:12)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #FaithInJesus #PrayForTheSick",
+  "series": "verse",
+  "ai": false,
+  "youtube": {
+   "title": "When you feel too ordinary to pray for the sick | John 14:12 | Healing Scripture read aloud",
+   "description": "“Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.” (John 14:12)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  },
+  "day": "2027-01-10",
+  "verses": [
+   "John 14:12"
+  ]
+ },
+ {
+  "id": "stand-11",
+  "kind": "reel",
+  "series": "stand",
+  "layout": "modern",
+  "ai": false,
+  "verses": [
+   "James 5:14–15"
+  ],
+  "topic": "How to Pray for the Sick",
+  "held": true,
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-11_modern_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-11_modern_cover_1080x1920.jpg",
+    "cover_offset_ms": 34210,
+    "seconds": 37.71
+   }
+  ],
+  "caption": "How to Pray for the Sick.\n\nKeep it simple. Ask permission, ask what they need, lay hands with honour, pray the Word, speak in Jesus’ name, check, pray again, give God the glory and have it confirmed by a doctor.\n\n“Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick. The Lord will raise him up. If he has sinned, he will be forgiven.” (James 5:14–15)\n\nFrom Chapter Eleven of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #PrayForTheSick",
+  "youtube": {
+   "title": "Stand on this: How to Pray for the Sick | Chapter Eleven | Read by the author",
+   "description": "Keep it simple. Ask permission, ask what they need, lay hands with honour, pray the Word, speak in Jesus’ name, check, pray again, give God the glory and have it confirmed by a doctor.\n\n“Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick. The Lord will raise him up. If he has sinned, he will be forgiven.” (James 5:14–15)\n\nFrom Chapter Eleven of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "stand-14",
+  "kind": "reel",
+  "series": "stand",
+  "layout": "highlight",
+  "ai": false,
+  "verses": [
+   "Matthew 10:7–8"
+  ],
+  "topic": "Go",
+  "held": true,
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-14_highlight_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-14_highlight_cover_1080x1920.jpg",
+    "cover_offset_ms": 25140,
+    "seconds": 28.64
+   }
+  ],
+  "caption": "Go.\n\nYou have the Word of God, the name of Jesus and the Holy Spirit. Freely you have received. Now go and freely give.\n\n“As you go, preach this message: ‘The kingdom of heaven is near.’ Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.” (Matthew 10:7–8)\n\nFrom Chapter Fourteen of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #PrayForTheSick",
+  "youtube": {
+   "title": "Stand on this: Go | Chapter Fourteen | Read by the author",
+   "description": "You have the Word of God, the name of Jesus and the Holy Spirit. Freely you have received. Now go and freely give.\n\n“As you go, preach this message: ‘The kingdom of heaven is near.’ Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.” (Matthew 10:7–8)\n\nFrom Chapter Fourteen of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "stand-01",
+  "kind": "reel",
+  "series": "stand",
+  "layout": "arch",
+  "ai": false,
+  "verses": [
+   "Mark 1:41"
+  ],
+  "topic": "The God Who Heals",
+  "held": true,
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-01_arch_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-01_arch_cover_1080x1920.jpg",
+    "cover_offset_ms": 18833,
+    "seconds": 22.33
+   }
+  ],
+  "caption": "The God Who Heals.\n\nHealing is not only what God does. It is who He is. And His answer to the sick is still, “I am willing.”\n\n“Moved with compassion, Jesus reached out His hand and touched the man. “I am willing,” He said. “Be clean!”” (Mark 1:41)\n\nFrom Chapter One of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #GodHeals",
+  "youtube": {
+   "title": "Stand on this: The God Who Heals | Chapter One | Read by the author",
+   "description": "Healing is not only what God does. It is who He is. And His answer to the sick is still, “I am willing.”\n\n“Moved with compassion, Jesus reached out His hand and touched the man. “I am willing,” He said. “Be clean!”” (Mark 1:41)\n\nFrom Chapter One of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
+ },
+ {
+  "id": "book-my-child",
+  "kind": "reel",
+  "series": "book",
+  "layout": "dawn",
+  "ai": false,
+  "verses": [
+   "Mark 9:21–24"
+  ],
+  "topic": "How do I pray for my child when I am frightened?",
+  "held": true,
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-my-child_dawn_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-my-child_dawn_cover_1080x1920.jpg",
+    "cover_offset_ms": 75833,
+    "seconds": 79.33
+   }
+  ],
+  "caption": "How do I pray for my child when I am frightened?\n\nA passage from my book, How to Pray for the Sick and Expect a Miracle, read by me (Chapter Seven: No Doubt).\n\n“He brought what faith he had to Jesus and asked Him to help with the rest.”\n\nIf you are still sick, you are not to blame. There is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #FromTheBook #JesusHeals #PrayerForHealing #PrayForYourChildren",
+  "youtube": {
+   "title": "How do I pray for my child when I am frightened? | From the book, read by the author",
+   "description": "“He brought what faith he had to Jesus and asked Him to help with the rest.”\n\nA passage from How to Pray for the Sick and Expect a Miracle (Chapter Seven: No Doubt), read by Graham Marsland from the audiobook.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#FromTheBook #JesusHeals #PrayerForHealing",
+   "categoryId": "22",
+   "isAiGenerated": false
+  }
  },
  {
   "id": "mark-11-24",
@@ -977,22 +2195,8 @@
    "description": "“Therefore I tell you, whatever you ask for in prayer, believe that you have received it, and it will be yours.” (Mark 11:24)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
-  }
- },
- {
-  "id": "story-exodus-15-26-2",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "exodus-15-26",
-  "layout": "arch",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/exodus-15-26_arch_story_1080x1920.png",
-    "alt": "Stand on this. For I am the LORD who heals you. From Exodus 15:26. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  },
+  "held": true
  },
  {
   "id": "reel-exodus-15-26",
@@ -1018,22 +2222,8 @@
    "description": "“For I am the LORD who heals you.” (From Exodus 15:26)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
-  }
- },
- {
-  "id": "story-psalm-103-3-2",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "psalm-103-3",
-  "layout": "split",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/psalm-103-3_split_story_1080x1920.png",
-    "alt": "Stand on this. He who forgives all your iniquities and heals all your diseases Psalm 103:3. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  },
+  "held": true
  },
  {
   "id": "reel-psalm-103-3",
@@ -1059,22 +2249,8 @@
    "description": "“He who forgives all your iniquities and heals all your diseases” (Psalm 103:3)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
-  }
- },
- {
-  "id": "story-matthew-14-14-2",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "matthew-14-14",
-  "layout": "headline",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/matthew-14-14_headline_story_1080x1920.png",
-    "alt": "Stand on this. When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick. Matthew 14:14. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  },
+  "held": true
  },
  {
   "id": "reel-matthew-14-14",
@@ -1100,22 +2276,8 @@
    "description": "“When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.” (Matthew 14:14)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
-  }
- },
- {
-  "id": "story-hebrews-10-23",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "hebrews-10-23",
-  "layout": "modern",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/hebrews-10-23_modern_story_1080x1920.png",
-    "alt": "Stand on this. Let us hold resolutely to the hope we profess, for He who promised is faithful. Hebrews 10:23. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  },
+  "held": true
  },
  {
   "id": "hebrews-10-23",
@@ -1141,51 +2303,8 @@
    "description": "“Let us hold resolutely to the hope we profess, for He who promised is faithful.” (Hebrews 10:23)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
-  }
- },
- {
-  "id": "story-psalm-147-3",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "psalm-147-3",
-  "layout": "dawn",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/psalm-147-3_dawn_story_1080x1920.png",
-    "alt": "Stand on this. He heals the brokenhearted and binds up their wounds. Psalm 147:3. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
- },
- {
-  "id": "psalm-147-3",
-  "kind": "verse",
-  "slot": "evening",
-  "topic": "When the heart is broken too",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/psalm-147-3_headline_feed_1080x1350.png",
-    "alt": "When the heart is broken too. He heals the brokenhearted and binds up their wounds. Psalm 147:3. Jesus is the healer."
-   }
-  ],
-  "caption": "When the heart is broken too.\n\n“He heals the brokenhearted and binds up their wounds.” (Psalm 147:3)\n\nRead it aloud. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #Brokenhearted #GodHeals",
-  "layout": "headline"
- },
- {
-  "id": "story-jeremiah-17-14-2",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "jeremiah-17-14",
-  "layout": "classic",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/verses/jeremiah-17-14_story_1080x1920.png",
-    "alt": "Stand on this. Heal me, O LORD, and I will be healed; save me, and I will be saved, for You are my praise. Jeremiah 17:14. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  },
+  "held": true
  },
  {
   "id": "reel-jeremiah-17-14",
@@ -1211,22 +2330,8 @@
    "description": "“Heal me, O LORD, and I will be healed; save me, and I will be saved, for You are my praise.” (Jeremiah 17:14)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
-  }
- },
- {
-  "id": "story-psalm-107-20-2",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "psalm-107-20",
-  "layout": "paper",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/psalm-107-20_paper_story_1080x1920.png",
-    "alt": "Stand on this. He sent forth His word and healed them; He rescued them from the Pit. Psalm 107:20. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  },
+  "held": true
  },
  {
   "id": "reel-psalm-107-20",
@@ -1252,22 +2357,8 @@
    "description": "“He sent forth His word and healed them; He rescued them from the Pit.” (Psalm 107:20)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
-  }
- },
- {
-  "id": "story-hebrews-13-8-2",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "hebrews-13-8",
-  "layout": "highlight",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/hebrews-13-8_highlight_story_1080x1920.png",
-    "alt": "Stand on this. Jesus Christ is the same yesterday and today and forever. Hebrews 13:8. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  },
+  "held": true
  },
  {
   "id": "reel-hebrews-13-8",
@@ -1293,109 +2384,8 @@
    "description": "“Jesus Christ is the same yesterday and today and forever.” (Hebrews 13:8)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
    "isAiGenerated": false
-  }
- },
- {
-  "id": "story-malachi-4-2",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "malachi-4-2",
-  "layout": "arch",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/malachi-4-2_arch_story_1080x1920.png",
-    "alt": "Stand on this. But for you who fear My name, the sun of righteousness will rise with healing in its wings. From Malachi 4:2. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
- },
- {
-  "id": "malachi-4-2",
-  "kind": "verse",
-  "slot": "evening",
-  "topic": "When you are waiting for the morning",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/malachi-4-2_dawn_feed_1080x1350.png",
-    "alt": "When you are waiting for the morning. But for you who fear My name, the sun of righteousness will rise with healing in its wings. From Malachi 4:2. Jesus is the healer."
-   }
-  ],
-  "caption": "When you are waiting for the morning.\n\n“But for you who fear My name, the sun of righteousness will rise with healing in its wings.” (From Malachi 4:2)\n\nRead it aloud. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #Hope #GodHeals",
-  "layout": "dawn"
- },
- {
-  "id": "story-luke-6-19",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "luke-6-19",
-  "layout": "headline",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/luke-6-19_headline_story_1080x1920.png",
-    "alt": "Stand on this. The entire crowd was trying to touch Him, because power was coming from Him and healing them all. Luke 6:19. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
- },
- {
-  "id": "luke-6-19",
-  "kind": "verse",
-  "slot": "evening",
-  "topic": "When you need to be near Him",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/luke-6-19_split_feed_1080x1350.png",
-    "alt": "When you need to be near Him. The entire crowd was trying to touch Him, because power was coming from Him and healing them all. Luke 6:19. Jesus is the healer."
-   }
-  ],
-  "caption": "When you need to be near Him.\n\n“The entire crowd was trying to touch Him, because power was coming from Him and healing them all.” (Luke 6:19)\n\nRead it aloud. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #JesusHeals #PowerOfGod",
-  "layout": "split"
- },
- {
-  "id": "story-mark-5-34",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "mark-5-34",
-  "layout": "modern",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/mark-5-34_modern_story_1080x1920.png",
-    "alt": "Stand on this. “Daughter,” said Jesus, “your faith has healed you. Go in peace and be free of your affliction.” Mark 5:34. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
- },
- {
-  "id": "mark-5-34",
-  "kind": "verse",
-  "slot": "evening",
-  "topic": "When you reach out to Him",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/mark-5-34_arch_feed_1080x1350.png",
-    "alt": "When you reach out to Him. “Daughter,” said Jesus, “your faith has healed you. Go in peace and be free of your affliction.” Mark 5:34. Jesus is the healer."
-   }
-  ],
-  "caption": "When you reach out to Him.\n\n“Daughter,” said Jesus, “your faith has healed you. Go in peace and be free of your affliction.” (Mark 5:34)\n\nRead it aloud. It is what God has said.\n\nWhen a healing comes, have it confirmed by a doctor, and give the glory to Jesus.\n\nIf you are still waiting, you are not to blame, and you are not forgotten.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #JesusHeals #FaithOverFear",
-  "layout": "arch"
- },
- {
-  "id": "story-psalm-30-2",
-  "kind": "story",
-  "slot": "morning",
-  "topic": "psalm-30-2",
-  "layout": "dawn",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/v2/psalm-30-2_dawn_story_1080x1920.png",
-    "alt": "Stand on this. O LORD my God, I cried to You for help, and You healed me. Psalm 30:2. Jesus is the healer."
-   }
-  ],
-  "caption": "",
-  "link": "https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=instagram&utm_medium=story"
+  },
+  "held": true
  },
  {
   "id": "psalm-30-2",
@@ -1409,6 +2399,7 @@
    }
   ],
   "caption": "When healing comes.\n\n“O LORD my God, I cried to You for help, and You healed me.” (Psalm 30:2)\n\nRead it aloud. It is what God has said.\n\nWhen a healing comes, have it confirmed by a doctor, and give the glory to Jesus.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PraiseGod #GodHeals",
-  "layout": "modern"
+  "layout": "modern",
+  "held": true
  }
 ]

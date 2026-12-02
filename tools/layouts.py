@@ -35,6 +35,9 @@ def marked(verse, key, cls="k"):
 def split_ref(ref):
     r = ref.replace("From ", "")
     m = re.match(r"^(.*?)\s+(\d+:[\d–\-]+)$", r)
+    if not m:  # not a Bible reference, e.g. "Chapter Two": the last word goes large
+        w = ref.split()
+        return "", " ".join(w[:-1]), w[-1]
     return ("From " if ref.startswith("From ") else ""), m.group(1), m.group(2)
 
 
@@ -57,6 +60,7 @@ def page(layout, size, d):
     verse = esc(d["verse"])
     ref = esc(d["ref"])
     css = base_css(W, Hh)
+    label = esc(d.get("label") or "Stand on this")
     healer_footer = "" if story else f'<div class="foot">Jesus is the healer. &nbsp;·&nbsp; {ADDRESS}</div>'
     healer_inline = '<div class="healer">Jesus is the healer.</div>' if story else ""
 
@@ -74,7 +78,7 @@ body:before{{content:"";position:absolute;inset:52px;border:1.5px solid {GOLD_LI
 .healer{{font-family:Gelasio;font-style:italic;font-size:50px;color:{GOLD_D};margin-top:56px}}
 .foot{{position:absolute;left:0;right:0;bottom:90px;text-align:center;font-size:26px;color:{GOLD_D};letter-spacing:.03em}}
 """
-        body = f"""<div class="c"><div class="label">Stand on this</div><div class="title">{title_lines}</div><div class="q">“</div>
+        body = f"""<div class="c"><div class="label">{label}</div><div class="title">{title_lines}</div><div class="q">“</div>
 <div class="verse fit">{verse}</div><div class="ref"><span></span>{ref.upper()}</div>{healer_inline}</div>{healer_footer}"""
 
     elif layout == "headline":
@@ -91,8 +95,8 @@ body{{background:{GOLD};color:{NAVY}}}
 .healer{{font-family:Gelasio;font-style:italic;font-size:48px;margin-top:44px}}
 .foot{{position:absolute;left:0;right:0;bottom:88px;text-align:center;font-size:26px;color:{NAVY};letter-spacing:.03em}}
 """
-        key = esc(d["key"])
-        body = f"""<div class="wm">{EMBLEM}</div><div class="c"><div class="label">Stand on this</div><div class="title">{title_one}</div><div class="bar"></div>
+        key = esc(d.get("key") or re.split(r"(?<=[.!?])\s", d["verse"])[0])
+        body = f"""<div class="wm">{EMBLEM}</div><div class="c"><div class="label">{label}</div><div class="title">{title_one}</div><div class="bar"></div>
 <div class="key fit">{key[0].upper() + key[1:]}</div><div class="verse">{verse}</div><div class="ref">{ref.upper()}</div>{healer_inline}</div>{healer_footer}"""
 
     elif layout == "dawn":
@@ -103,7 +107,7 @@ body{{background:linear-gradient(180deg,#0b1629 0%,{NAVY} 34%,#24365a 58%,#6b5a3
 background:radial-gradient(circle,#fff6dc 0%,#f3dc9d 34%,rgba(214,182,104,.55) 52%,rgba(214,182,104,0) 72%)}}
 svg.rays{{position:absolute;left:0;top:0;width:{W}px;height:{Hh}px}}
 svg.hills{{position:absolute;left:0;bottom:0;width:{W}px;height:{Hh - hill + 60}px}}
-.c{{position:absolute;left:120px;right:120px;top:{T}px;bottom:{(Hh - hill) + (130 if story else 90)}px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}}
+.c{{position:absolute;left:120px;right:120px;top:{T}px;bottom:{max(B, (Hh - hill) + (130 if story else 90))}px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}}
 .label{{font-size:25px;color:{GOLD}}}
 .title{{font-family:Gelasio;font-style:italic;font-weight:500;font-size:{64 if story else 54}px;line-height:1.15;color:{GOLD};margin-top:18px}}
 .verse{{font-family:Gelasio;font-size:{60 if story else 54}px;line-height:1.42;color:{CREAM};margin-top:{44 if story else 34}px;max-width:840px}}
@@ -120,7 +124,7 @@ svg.hills{{position:absolute;left:0;bottom:0;width:{W}px;height:{Hh - hill + 60}
                  f'<path d="M0 120 C 220 40, 380 60, 560 110 S 900 40, {W} 90 L {W} 2000 L 0 2000 Z" fill="#1a2b4a"/>'
                  f'<path d="M0 170 C 260 110, 470 150, 640 180 S 930 120, {W} 160 L {W} 2000 L 0 2000 Z" fill="#0e1a30"/></svg>')
         body = f"""<div class="sun"></div><svg class="rays" stroke="#f3dc9d" stroke-opacity=".10" stroke-width="3">{rays}</svg>{hills}
-<div class="c"><div class="label">Stand on this</div><div class="title">{title_lines}</div><div class="verse fit">{verse}</div>
+<div class="c"><div class="label">{label}</div><div class="title">{title_lines}</div><div class="verse fit">{verse}</div>
 <div class="orn"><span></span><i></i><span></span></div><div class="ref">{ref.upper()}</div>{healer_inline}</div>{healer_footer}"""
 
     elif layout == "split":
@@ -140,8 +144,14 @@ body{{background:{PAPER}}}
 .healer{{font-family:Gelasio;font-style:italic;font-size:46px;color:{GOLD_D};margin-top:36px}}
 .foot{{position:absolute;left:0;right:0;bottom:66px;text-align:center;font-size:25px;color:{GOLD_D};letter-spacing:.03em}}
 """
-        body = f"""<div class="top"><div class="label">Stand on this</div><div class="book">{esc(frm + book)}</div><div class="cv">{esc(cv)}</div></div>
-<div class="seam"><i></i></div><div class="c"><div class="title">{title_one}</div><div class="verse fit">{verse}</div>{healer_inline}</div>{healer_footer}"""
+        bigtop = bool(re.match(r"^\d", cv)) or bool(re.match(r"^Chapter \w+$", d["ref"]))
+        if not bigtop:  # a long source line: the question goes large at the top, the source small below
+            css += f".q{{font-family:Gelasio;font-style:italic;font-weight:500;font-size:{68 if story else 58}px;line-height:1.12;color:{CREAM};max-width:880px;text-wrap:balance}}"
+        top_inner = (f'<div class="book">{esc(frm + book)}</div><div class="cv">{esc(cv)}</div>' if bigtop
+                     else f'<div class="q">{title_one}</div>')
+        under = title_one if bigtop else ref
+        body = f"""<div class="top"><div class="label">{label}</div>{top_inner}</div>
+<div class="seam"><i></i></div><div class="c"><div class="title">{under}</div><div class="verse fit">{verse}</div>{healer_inline}</div>{healer_footer}"""
 
     elif layout == "highlight":
         css += f"""
@@ -157,7 +167,7 @@ body:after{{content:"";position:absolute;top:0;bottom:0;left:104px;width:3px;bac
 .healer{{font-family:Gelasio;font-style:italic;font-size:48px;color:{NAVY};margin-top:44px}}
 .foot{{position:absolute;left:150px;right:0;bottom:80px;font-size:26px;color:{GOLD_D};letter-spacing:.03em;background:#fffdf8;padding:6px 0}}
 """
-        body = f"""<div class="c"><div class="label">Stand on this</div><div class="title">{title_one}</div>
+        body = f"""<div class="c"><div class="label">{label}</div><div class="title">{title_one}</div>
 <div class="verse fit">{marked(d['verse'], d['key'])}</div><div class="ref">{ref}</div>{healer_inline}</div>{healer_footer}"""
 
     elif layout == "arch":
@@ -179,7 +189,7 @@ body{{background:{CREAM}}}
 .healer2{{font-family:Gelasio;font-style:italic;font-size:{50 if story else 40}px;color:{GOLD_D}}}
 .addr{{font-size:25px;color:{GOLD_D};letter-spacing:.03em;margin-top:10px}}
 """
-        body = f"""<div class="tt"><div class="label">Stand on this</div><div class="title">{title_lines if story else title_one}</div></div>
+        body = f"""<div class="tt"><div class="label">{label}</div><div class="title">{title_lines if story else title_one}</div></div>
 <div class="arch"></div><div class="em">{EMBLEM}</div><div class="c"><div class="verse fit">{verse}</div><div class="orn"><span></span><i></i><span></span></div><div class="ref">{ref.upper()}</div></div>
 <div class="below"><div class="healer2">Jesus is the healer.</div>{'' if story else f'<div class="addr">{ADDRESS}</div>'}</div>"""
 
@@ -197,14 +207,13 @@ body{{background:{NAVY}}}
 .em{{position:absolute;right:96px;bottom:{(B - 40) if story else 70}px;width:72px;height:72px;color:{GOLD};opacity:{'0' if story else '1'}}}
 .foot{{position:absolute;left:150px;bottom:88px;font-size:26px;color:{GOLD};letter-spacing:.03em}}
 """
-        body = f"""<div class="bar"></div><div class="c"><div class="label">Stand on this</div><div class="title">{title_one}</div>
+        body = f"""<div class="bar"></div><div class="c"><div class="label">{label}</div><div class="title">{title_one}</div>
 <div class="verse fit">{marked(d['verse'], d['key'])}</div><div class="ref">{ref.upper()}</div>{healer_inline}</div><div class="em">{EMBLEM}</div>{healer_footer}"""
 
     elif layout == "classic":
         r = esc(d["ref"].upper())
-        if story:
-            return gen_stories.html(title_lines, verse, r)
-        return verse_posts.feed_html(title_one, verse, r)
+        h = gen_stories.html(title_lines, verse, r) if story else verse_posts.feed_html(title_one, verse, r)
+        return h.replace(">STAND ON THIS<", f">{label.upper()}<")
     else:
         raise ValueError(layout)
     return f"<!doctype html><html><head><meta charset=utf-8><style>{css}</style></head><body>{body}</body></html>"

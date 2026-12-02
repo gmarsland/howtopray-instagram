@@ -1,0 +1,488 @@
+[
+ {
+  "slug": "stand-01",
+  "series": "stand",
+  "layout": "arch",
+  "label": "Stand on this",
+  "audio": "05",
+  "chapter": 1,
+  "title": "The God Who Heals",
+  "verses": [
+   "Mark 1:41"
+  ],
+  "segments": [
+   {
+    "text": "Healing is not only what God does. It is who He is. And His answer to the sick is still, “I am willing.”",
+    "title": "The God Who Heals",
+    "ref": "Chapter One",
+    "range": [
+     585.86,
+     598.32
+    ],
+    "lead_in": 1.91
+   },
+   {
+    "text": "Moved with compassion, Jesus reached out His hand and touched the man. “I am willing,” He said. “Be clean!”",
+    "title": "The God Who Heals",
+    "ref": "Mark 1:41",
+    "range": [
+     674.0,
+     682.5
+    ],
+    "ref_tokens": 0
+   }
+  ]
+ },
+ {
+  "slug": "stand-02",
+  "series": "stand",
+  "layout": "split",
+  "label": "Stand on this",
+  "audio": "06",
+  "chapter": 2,
+  "title": "By His Stripes",
+  "verses": [
+   "1 Peter 2:24"
+  ],
+  "segments": [
+   {
+    "text": "Healing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed.",
+    "title": "By His Stripes",
+    "ref": "Chapter Two",
+    "range": [
+     510.36,
+     522.6
+    ],
+    "lead_in": 2.31
+   },
+   {
+    "text": "He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”",
+    "title": "By His Stripes",
+    "ref": "1 Peter 2:24",
+    "range": [
+     216.5,
+     228.0
+    ],
+    "ref_tokens": 6
+   }
+  ]
+ },
+ {
+  "slug": "stand-03",
+  "series": "stand",
+  "layout": "modern",
+  "label": "Stand on this",
+  "audio": "07",
+  "chapter": 3,
+  "title": "Lay Hands on the Sick",
+  "verses": [
+   "John 14:12"
+  ],
+  "segments": [
+   {
+    "text": "Laying hands on the sick is not for a gifted few. Jesus said it would follow every believer. That includes you.",
+    "title": "Lay Hands on the Sick",
+    "ref": "Chapter Three",
+    "range": [
+     558.94,
+     570.7
+    ],
+    "lead_in": 2.09
+   },
+   {
+    "text": "Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.",
+    "title": "Lay Hands on the Sick",
+    "ref": "John 14:12",
+    "range": [
+     635.0,
+     646.5
+    ],
+    "ref_tokens": 0
+   }
+  ]
+ },
+ {
+  "slug": "stand-04",
+  "series": "stand",
+  "layout": "paper",
+  "label": "Stand on this",
+  "audio": "08",
+  "chapter": 4,
+  "title": "He Sent His Word",
+  "verses": [
+   "Psalm 107:20"
+  ],
+  "segments": [
+   {
+    "text": "God watches over His word to perform it. When you pray His Word, you are not giving Him your opinion. You are handing Him His own promise.",
+    "title": "He Sent His Word",
+    "ref": "Chapter Four",
+    "range": [
+     582.5,
+     597.3
+    ],
+    "lead_in": 0.95
+   },
+   {
+    "text": "He sent forth His word and healed them; He rescued them from the Pit.",
+    "title": "He Sent His Word",
+    "ref": "Psalm 107:20",
+    "range": [
+     7.0,
+     11.5
+    ],
+    "ref_tokens": 4
+   }
+  ]
+ },
+ {
+  "slug": "stand-05",
+  "series": "stand",
+  "layout": "dawn",
+  "label": "Stand on this",
+  "audio": "09",
+  "chapter": 5,
+  "title": "Ask",
+  "verses": [
+   "Mark 10:51"
+  ],
+  "segments": [
+   {
+    "text": "Asking is the key. Ask God, plainly and specifically, to do what He has promised. You do not have, because you do not ask.",
+    "title": "Ask",
+    "ref": "Chapter Five",
+    "range": [
+     644.4,
+     657.78
+    ],
+    "lead_in": 0.85,
+    "anchors": {
+     "0": 645.92
+    }
+   },
+   {
+    "text": "“What do you want Me to do for you?” Jesus asked. “Rabboni,” said the blind man, “let me see again.”",
+    "title": "Ask",
+    "ref": "Mark 10:51",
+    "range": [
+     734.3,
+     741.8
+    ],
+    "ref_tokens": 0
+   }
+  ]
+ },
+ {
+  "slug": "stand-06",
+  "series": "stand",
+  "layout": "highlight",
+  "label": "Stand on this",
+  "audio": "10",
+  "chapter": 6,
+  "title": "Expectation",
+  "verses": [
+   "Hebrews 11:6"
+  ],
+  "segments": [
+   {
+    "text": "Expectation is faith with its eyes open. Ask for the miracle, then watch for it. God rewards those who earnestly seek Him.",
+    "title": "Expectation",
+    "ref": "Chapter Six",
+    "range": [
+     556.32,
+     570.24
+    ],
+    "lead_in": 2.17
+   },
+   {
+    "text": "And without faith it is impossible to please God. For anyone who approaches Him must believe that He exists and that He rewards those who earnestly seek Him.",
+    "title": "Expectation",
+    "ref": "Hebrews 11:6",
+    "range": [
+     489.5,
+     500.2
+    ],
+    "ref_tokens": 5
+   }
+  ]
+ },
+ {
+  "slug": "stand-07",
+  "series": "stand",
+  "layout": "headline",
+  "label": "Stand on this",
+  "audio": "11",
+  "chapter": 7,
+  "title": "No Doubt",
+  "verses": [
+   "Mark 9:24"
+  ],
+  "segments": [
+   {
+    "text": "Faith faces the facts, then refuses to let them outrank God’s Word. Decide before you pray: God is good, His Word is true, I will not doubt.",
+    "title": "No Doubt",
+    "ref": "Chapter Seven",
+    "range": [
+     798.6,
+     813.74
+    ],
+    "lead_in": 1.25
+   },
+   {
+    "text": "Immediately the boy’s father cried out, “I do believe; help my unbelief!”",
+    "title": "No Doubt",
+    "ref": "Mark 9:24",
+    "range": [
+     888.8,
+     895.0
+    ],
+    "ref_tokens": 0
+   }
+  ]
+ },
+ {
+  "slug": "stand-08",
+  "series": "stand",
+  "layout": "classic",
+  "label": "Stand on this",
+  "audio": "12",
+  "chapter": 8,
+  "title": "Do Not Let Me Be Put to Shame",
+  "verses": [
+   "Romans 10:11"
+  ],
+  "segments": [
+   {
+    "text": "Step out in Jesus’ name and His name is on the line. He cares about it far more than you do. Those who hope in Him will never be put to shame.",
+    "title": "Do Not Let Me Be Put to Shame",
+    "ref": "Chapter Eight",
+    "range": [
+     752.3,
+     766.86
+    ],
+    "lead_in": 1.75
+   },
+   {
+    "text": "It is just as the Scripture says: “Anyone who believes in Him will never be put to shame.”",
+    "title": "Do Not Let Me Be Put to Shame",
+    "ref": "Romans 10:11",
+    "range": [
+     805.3,
+     811.0
+    ],
+    "ref_tokens": 0
+   }
+  ]
+ },
+ {
+  "slug": "stand-09",
+  "series": "stand",
+  "layout": "arch",
+  "label": "Stand on this",
+  "audio": "13",
+  "chapter": 9,
+  "title": "In the Name of Jesus Christ of Nazareth",
+  "verses": [
+   "John 14:13–14"
+  ],
+  "segments": [
+   {
+    "text": "The name of Jesus is not a magic word. It is the authority of the risen Son of God. Ask in His name, speak in His name, and give Him all the glory.",
+    "title": "In the Name of Jesus Christ of Nazareth",
+    "ref": "Chapter Nine",
+    "range": [
+     671.12,
+     688.38
+    ],
+    "lead_in": 0.0
+   },
+   {
+    "text": "And I will do whatever you ask in My name, so that the Father may be glorified in the Son. If you ask Me for anything in My name, I will do it.",
+    "title": "In the Name of Jesus Christ of Nazareth",
+    "ref": "John 14:13–14",
+    "range": [
+     746.0,
+     755.5
+    ],
+    "ref_tokens": 0
+   }
+  ]
+ },
+ {
+  "slug": "stand-10",
+  "series": "stand",
+  "layout": "split",
+  "label": "Stand on this",
+  "audio": "14",
+  "chapter": 10,
+  "title": "Moved with Compassion",
+  "verses": [
+   "Matthew 14:14"
+  ],
+  "segments": [
+   {
+    "text": "Compassion moved Jesus to heal. If you want His power, ask Him first for His heart.",
+    "title": "Moved with Compassion",
+    "ref": "Chapter Ten",
+    "range": [
+     570.34,
+     582.62
+    ],
+    "lead_in": 1.49
+   },
+   {
+    "text": "When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.",
+    "title": "Moved with Compassion",
+    "ref": "Matthew 14:14",
+    "range": [
+     7.3,
+     14.8
+    ],
+    "ref_tokens": 5
+   }
+  ]
+ },
+ {
+  "slug": "stand-11",
+  "series": "stand",
+  "layout": "modern",
+  "label": "Stand on this",
+  "audio": "15",
+  "chapter": 11,
+  "title": "How to Pray for the Sick",
+  "verses": [
+   "James 5:14–15"
+  ],
+  "segments": [
+   {
+    "text": "Keep it simple. Ask permission, ask what they need, lay hands with honour, pray the Word, speak in Jesus’ name, check, pray again, give God the glory and have it confirmed by a doctor.",
+    "title": "How to Pray for the Sick",
+    "ref": "Chapter Eleven",
+    "range": [
+     709.32,
+     729.12
+    ],
+    "lead_in": 1.67
+   },
+   {
+    "text": "Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick. The Lord will raise him up. If he has sinned, he will be forgiven.",
+    "title": "How to Pray for the Sick",
+    "ref": "James 5:14–15",
+    "range": [
+     738.4,
+     755.5
+    ],
+    "ref_tokens": 0
+   }
+  ]
+ },
+ {
+  "slug": "stand-12",
+  "series": "stand",
+  "layout": "paper",
+  "label": "Stand on this",
+  "audio": "16",
+  "chapter": 12,
+  "title": "What I Have Seen",
+  "verses": [
+   "Acts 4:20"
+  ],
+  "segments": [
+   {
+    "text": "I did not heal anyone. I asked, and Jesus did what He said He would do. All the glory is His.",
+    "title": "What I Have Seen",
+    "ref": "Chapter Twelve",
+    "range": [
+     1016.0,
+     1026.0
+    ],
+    "lead_in": 1.82,
+    "anchors": {
+     "0": 1018.35,
+     "1": 1018.62,
+     "2": 1018.88,
+     "3": 1019.12,
+     "4": 1019.36
+    }
+   },
+   {
+    "text": "For we cannot stop speaking about what we have seen and heard.",
+    "title": "What I Have Seen",
+    "ref": "Acts 4:20",
+    "range": [
+     7.3,
+     11.8
+    ],
+    "ref_tokens": 5
+   }
+  ]
+ },
+ {
+  "slug": "stand-13",
+  "series": "stand",
+  "layout": "dawn",
+  "label": "Stand on this",
+  "audio": "17",
+  "chapter": 13,
+  "title": "When You Do Not See It Yet",
+  "verses": [
+   "Hebrews 10:35–36"
+  ],
+  "segments": [
+   {
+    "text": "Disappointment is real, but it is not a theology. Keep asking, and never lower the Word of God to the level of your experience.",
+    "title": "When You Do Not See It Yet",
+    "ref": "Chapter Thirteen",
+    "range": [
+     757.03,
+     770.05
+    ],
+    "lead_in": 2.08
+   },
+   {
+    "text": "So do not throw away your confidence; it holds a great reward. You need to persevere, so that after you have done the will of God, you will receive what He has promised.",
+    "title": "When You Do Not See It Yet",
+    "ref": "Hebrews 10:35–36",
+    "range": [
+     698.0,
+     709.7
+    ],
+    "ref_tokens": 7
+   }
+  ]
+ },
+ {
+  "slug": "stand-14",
+  "series": "stand",
+  "layout": "highlight",
+  "label": "Stand on this",
+  "audio": "18",
+  "chapter": 14,
+  "title": "Go",
+  "verses": [
+   "Matthew 10:7–8"
+  ],
+  "segments": [
+   {
+    "text": "You have the Word of God, the name of Jesus and the Holy Spirit. Freely you have received. Now go and freely give.",
+    "title": "Go",
+    "ref": "Chapter Fourteen",
+    "range": [
+     440.41,
+     454.03
+    ],
+    "lead_in": 2.26
+   },
+   {
+    "text": "As you go, preach this message: ‘The kingdom of heaven is near.’ Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.",
+    "title": "Go",
+    "ref": "Matthew 10:7–8",
+    "range": [
+     502.0,
+     515.5
+    ],
+    "ref_tokens": 0
+   }
+  ]
+ }
+]
