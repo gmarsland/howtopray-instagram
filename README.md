@@ -6,14 +6,19 @@ episode a week. The built site lives in the branch `podcast-site`, which the Ver
 serves; the main site shows it at https://howtoprayforthesickandexpectamiracle.com/podcast.
 
 Graham, 2 December 2026: *"Prepare the show and the 24 episodes for Spotify and Apple Podcasts. A new episode each
-week. I will put the podcast on YouTube from its feed, with the AI label on every episode."*
+week."* (His plan for YouTube changed at 4.56 pm the same day: see below.)
 
 ## The feed
 
 `https://howtoprayforthesickandexpectamiracle.com/podcast/feed.xml` (also served directly at
-`https://howtopray-podcast.vercel.app/podcast/feed.xml`). Apple Podcasts, Spotify and YouTube all read this one
-address, so a new episode reaches all three once it is in the feed. Owner email in the feed:
-graham@howtoprayforthesickandexpectamiracle.com (Graham's choice, 2 December 2026).
+`https://howtopray-podcast.vercel.app/podcast/feed.xml`). Apple Podcasts and Spotify read this one address, so a new
+episode reaches both once it is in the feed. Owner email in the feed: graham@howtoprayforthesickandexpectamiracle.com
+(Graham's choice, 2 December 2026).
+
+**YouTube never takes the feed.** Graham, 2 December 2026, 4.56 pm: "On YouTube the episodes are full length videos,
+never a podcast. So do not send the feed to YouTube and do not make a podcast in YouTube Studio." Each episode becomes
+a full length video, made in the podcast chat and uploaded by Graham (order, titles and words:
+`claude/youtube-journey-2026-12-02.md` in the project). Every new weekly episode becomes one too.
 
 ## How a new episode is made
 
