@@ -131,8 +131,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-01T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 27 Nov 11:19 Melbourne; Psalm 107:20 checked against biblehub.com BSB line; its feed post (psalm-107-20) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story"
+  "status": "sent",
+  "note": "daily task 27 Nov 11:19 Melbourne; Psalm 107:20 checked against biblehub.com BSB line; its feed post (psalm-107-20) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story; Buffer shows it sent at 13:08:22 UTC on 1 Dec (08:08 Eastern, 00:08 Melbourne 2 Dec)"
  },
  {
   "queue_id": "psalm-107-20",
@@ -140,8 +140,8 @@
   "kind": "verse",
   "slot": "evening",
   "due_at": "2026-12-01T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 28 Nov 11:19 Melbourne; Psalm 107:20 checked word for word against the Berean Standard Bible line on biblehub.com/psalms/107-20.htm (exact match); goes with story-psalm-107-20"
+  "status": "sent",
+  "note": "daily task 28 Nov 11:19 Melbourne; Psalm 107:20 checked word for word against the Berean Standard Bible line on biblehub.com/psalms/107-20.htm (exact match); goes with story-psalm-107-20; Buffer shows it sent at 13:07:18 UTC on 1 Dec (08:07 Eastern, 00:07 Melbourne 2 Dec)"
  },
  {
   "queue_id": "story-mark-16-18",
@@ -205,5 +205,23 @@
   "due_at": "2026-12-05T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 1 Dec 11:25 Melbourne; Jeremiah 33:3 checked word for word against the Berean Standard Bible line on biblehub.com/jeremiah/33-3.htm (exact match); its feed post (jeremiah-33-3) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story"
+ },
+ {
+  "queue_id": "jeremiah-33-3",
+  "buffer_post_id": "6b0f6496a547c92df826ff14",
+  "kind": "verse",
+  "slot": "evening",
+  "due_at": "2026-12-05T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 2 Dec 11:19 Melbourne; Jeremiah 33:3 checked word for word against the Berean Standard Bible line on biblehub.com/jeremiah/33-3.htm (exact match); #PrayerWorks replaced with #ChristianEncouragement before booking (rule 6); goes with story-jeremiah-33-3"
+ },
+ {
+  "queue_id": "story-james-5-14-15",
+  "buffer_post_id": "6b0f6496667b9591ecf55d71",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-06T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 2 Dec 11:19 Melbourne; From James 5:14-15 checked word for word against the Berean Standard Bible lines on biblehub.com/james/5-14.htm and biblehub.com/james/5-15.htm (all of 5:14 and the first sentence of 5:15, exact match); its feed post (james-5-14-15) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story"
  }
 ]
