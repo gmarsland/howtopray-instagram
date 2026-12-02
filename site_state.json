@@ -1,0 +1,140 @@
+{
+ "note": "approved is set only on Graham's word that he has listened to that episode; seconds is the length of the finished file; made_seconds is the notebook length",
+ "episodes": {
+  "1": {
+   "approved": true,
+   "seconds": 685.1,
+   "made_seconds": 627
+  },
+  "2": {
+   "approved": true,
+   "seconds": 788.9,
+   "made_seconds": 730
+  },
+  "3": {
+   "approved": true,
+   "seconds": 1136.5,
+   "made_seconds": 1078
+  },
+  "4": {
+   "approved": true,
+   "seconds": 1201.6,
+   "made_seconds": 1143
+  },
+  "5": {
+   "approved": true,
+   "seconds": 772.7,
+   "made_seconds": 714
+  },
+  "6": {
+   "approved": true,
+   "seconds": 929.0,
+   "made_seconds": 871
+  },
+  "7": {
+   "approved": true,
+   "seconds": 1192.8,
+   "made_seconds": 1134
+  },
+  "8": {
+   "approved": true,
+   "seconds": 1300.8,
+   "made_seconds": 1242
+  },
+  "9": {
+   "approved": true,
+   "seconds": 937.3,
+   "made_seconds": 879
+  },
+  "10": {
+   "approved": true,
+   "seconds": 827.6,
+   "made_seconds": 769
+  },
+  "11": {
+   "approved": true,
+   "seconds": 637.2,
+   "made_seconds": 579
+  },
+  "12": {
+   "approved": true,
+   "seconds": 1178.8,
+   "made_seconds": 1120
+  },
+  "13": {
+   "approved": true,
+   "seconds": 699.3
+  },
+  "14": {
+   "approved": true,
+   "seconds": 1017.2
+  },
+  "15": {
+   "approved": true,
+   "seconds": 977.4
+  },
+  "16": {
+   "approved": true,
+   "seconds": 749.2
+  },
+  "17": {
+   "approved": true,
+   "seconds": 1020.3
+  },
+  "18": {
+   "approved": true,
+   "seconds": 736.6
+  },
+  "19": {
+   "approved": true,
+   "seconds": 1302.5
+  },
+  "20": {
+   "approved": true,
+   "seconds": 1029.3
+  },
+  "21": {
+   "approved": true,
+   "seconds": 1271.9
+  },
+  "22": {
+   "approved": true,
+   "seconds": 1300.2
+  },
+  "23": {
+   "approved": true,
+   "seconds": 549.7
+  },
+  "24": {
+   "approved": true,
+   "seconds": 603.4
+  },
+  "25": {
+   "approved": false
+  },
+  "26": {
+   "approved": false
+  },
+  "27": {
+   "approved": false
+  },
+  "28": {
+   "approved": false
+  },
+  "29": {
+   "approved": false
+  },
+  "30": {
+   "approved": false
+  },
+  "31": {
+   "approved": false
+  },
+  "32": {
+   "approved": false
+  }
+ },
+ "approved_note": "Episodes 1 to 12 approved by Graham on 26 November 2026 at 4:01 pm: \"approve 1-12 and publish on the website now\"",
+ "approved_note_13_24": "Graham, 26 November 2026, 5:21 pm, asked whether 13 to 24 go straight onto the website once his voice is added: \"Straight onto the website\".",
+ "queued_note": "From Episode 25 (2 December 2026, Graham: \"A new episode each week\"): an episode Graham approves after listening is finished and marked queued; release_next.py releases the lowest-numbered queued episode each week (sets published, removes queued) and the site and feed are rebuilt."
+}

@@ -1,0 +1,670 @@
+{
+ "show": {
+  "title": "How to Pray for the Sick and Expect a Miracle",
+  "subtitle": "The podcast of the book by Graham Marsland",
+  "cover": "covers/1000/show.jpg",
+  "coverLarge": "covers/3000/show.png",
+  "website": "https://howtoprayforthesickandexpectamiracle.com",
+  "voices": "Two voices made with artificial intelligence talk through Graham Marsland’s book and the Bible, one question at a time. Everything they say comes from the book and from the Bible."
+ },
+ "lenses": {
+  "A": "When you are the one who is sick",
+  "B": "When your child is sick",
+  "C": "When you are caring for someone",
+  "D": "When you have never prayed for anyone",
+  "E": "When you are still waiting",
+  "F": "When you are not sure God still heals",
+  "G": "When you lead others",
+  "H": "When you are getting to know Jesus"
+ },
+ "episodes": [
+  {
+   "number": 1,
+   "slug": "does-god-want-me-well",
+   "title": "Does God Want Me Well?",
+   "lens": "A",
+   "lensTitle": "When you are the one who is sick",
+   "fromTheBook": [
+    "Chapter One:"
+   ],
+   "scripture": "Exodus 15:26",
+   "description": "At Marah the water was too bitter to drink, and there God told His people one of His names: “I am the LORD who heals you.” For anyone who is sick and wonders whether God wants them well.",
+   "picture": "A piece of wood and the water at Marah",
+   "cover": "covers/1000/episode-01.jpg",
+   "coverLarge": "covers/3000/episode-01.png",
+   "length": null,
+   "pilot": true,
+   "audioFile": "episode-01.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 2,
+   "slug": "how-do-i-pray-for-my-child-when-i-am-frightened",
+   "title": "How Do I Pray for My Child When I Am Frightened?",
+   "lens": "B",
+   "lensTitle": "When your child is sick",
+   "fromTheBook": [
+    "Chapter Seven:"
+   ],
+   "scripture": "Mark 9:24",
+   "description": "A father brought his son to Jesus and cried out, “I do believe; help my unbelief!” For every parent who is frightened for their child.",
+   "picture": "A small flame (“I do believe; help my unbelief!”)",
+   "cover": "covers/1000/episode-02.jpg",
+   "coverLarge": "covers/3000/episode-02.png",
+   "length": null,
+   "pilot": true,
+   "audioFile": "episode-02.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 3,
+   "slug": "what-do-i-say-when-i-pray-for-someone-i-love",
+   "title": "What Do I Say When I Pray for Someone I Love?",
+   "lens": "C",
+   "lensTitle": "When you are caring for someone",
+   "fromTheBook": [
+    "Chapter Eleven:",
+    "Chapter Twelve:"
+   ],
+   "scripture": "James 5:14–15",
+   "description": "A simple, kind way to pray for someone you love, one step at a time, and a prayer Graham prayed for his friend in a car.",
+   "picture": "A flask of oil (James 5:14)",
+   "cover": "covers/1000/episode-03.jpg",
+   "coverLarge": "covers/3000/episode-03.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-03.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 4,
+   "slug": "is-it-really-my-place-to-pray-for-the-sick",
+   "title": "Is It Really My Place to Pray for the Sick?",
+   "lens": "D",
+   "lensTitle": "When you have never prayed for anyone",
+   "fromTheBook": [
+    "Chapter Three:",
+    "A Word Before We Begin:"
+   ],
+   "scripture": "Mark 16:17–18",
+   "description": "Ananias was an ordinary follower of Jesus when God sent him to lay his hands on Saul. For anyone who thinks praying for the sick is only for pastors.",
+   "picture": "Three people (every believer)",
+   "cover": "covers/1000/episode-04.jpg",
+   "coverLarge": "covers/3000/episode-04.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-04.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 5,
+   "slug": "is-it-my-fault-i-am-still-sick",
+   "title": "Is It My Fault I Am Still Sick?",
+   "lens": "E",
+   "lensTitle": "When you are still waiting",
+   "fromTheBook": [
+    "Chapter Thirteen:"
+   ],
+   "scripture": "Galatians 6:9",
+   "description": "For anyone who has prayed and is still sick. Why a person who is still sick is never to blame, and why it is right to keep asking.",
+   "picture": "A sunrise (when you do not see it yet)",
+   "cover": "covers/1000/episode-05.jpg",
+   "coverLarge": "covers/3000/episode-05.png",
+   "length": null,
+   "pilot": true,
+   "audioFile": "episode-05.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 6,
+   "slug": "does-god-still-heal-today",
+   "title": "Does God Still Heal Today?",
+   "lens": "F",
+   "lensTitle": "When you are not sure God still heals",
+   "fromTheBook": [
+    "Chapter Twelve:"
+   ],
+   "scripture": "Acts 4:20",
+   "description": "An honest account of a young woman in Perth, as the book tells it, and why every story like it points to Jesus.",
+   "picture": "One person walking against the crowd",
+   "cover": "covers/1000/episode-06.jpg",
+   "coverLarge": "covers/3000/episode-06.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-06.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 7,
+   "slug": "how-do-i-lead-my-church-to-pray-for-the-sick",
+   "title": "How Do I Lead My Church to Pray for the Sick?",
+   "lens": "G",
+   "lensTitle": "When you lead others",
+   "fromTheBook": [
+    "Chapter Fourteen:",
+    "Chapter Eleven:"
+   ],
+   "scripture": "Matthew 10:7–8",
+   "description": "Jesus sent seventy-two of His followers out two by two. A simple, kind way for a church or a small group to begin praying for the sick.",
+   "picture": "A road, and two people setting out",
+   "cover": "covers/1000/episode-07.jpg",
+   "coverLarge": "covers/3000/episode-07.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-07.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 8,
+   "slug": "what-is-jesus-like",
+   "title": "What Is Jesus Like?",
+   "lens": "H",
+   "lensTitle": "When you are getting to know Jesus",
+   "fromTheBook": [
+    "Chapter Five:"
+   ],
+   "scripture": "Mark 10:51",
+   "description": "Blind Bartimaeus kept calling out when the crowd told him to be quiet, and Jesus stopped. For anyone still finding out who Jesus is.",
+   "picture": "An eye (“let me see again”)",
+   "cover": "covers/1000/episode-08.jpg",
+   "coverLarge": "covers/3000/episode-08.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-08.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 9,
+   "slug": "what-do-i-hold-on-to-when-the-symptoms-shout",
+   "title": "What Do I Hold On To When the Symptoms Shout?",
+   "lens": "A",
+   "lensTitle": "When you are the one who is sick",
+   "fromTheBook": [
+    "Chapter Four:",
+    "Healing Scriptures to Stand On"
+   ],
+   "scripture": "Psalm 107:20",
+   "description": "A Roman centurion told Jesus, “just say the word.” For anyone whose symptoms seem louder than God's promise.",
+   "picture": "An open Bible (He sent His word)",
+   "cover": "covers/1000/episode-09.jpg",
+   "coverLarge": "covers/3000/episode-09.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-09.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 10,
+   "slug": "does-god-love-my-child-more-than-i-do",
+   "title": "Does God Love My Child More Than I Do?",
+   "lens": "B",
+   "lensTitle": "When your child is sick",
+   "fromTheBook": [
+    "Chapter Five:"
+   ],
+   "scripture": "Matthew 7:11",
+   "description": "If you know how to give good gifts to your children, how much more will your Father in heaven? For every parent of a sick child.",
+   "picture": "Bread and a fish (a father’s good gifts)",
+   "cover": "covers/1000/episode-10.jpg",
+   "coverLarge": "covers/3000/episode-10.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-10.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 11,
+   "slug": "how-do-i-love-them-well-while-they-are-sick",
+   "title": "How Do I Love Them Well While They Are Sick?",
+   "lens": "C",
+   "lensTitle": "When you are caring for someone",
+   "fromTheBook": [
+    "Chapter Ten:"
+   ],
+   "scripture": "1 Corinthians 13:2",
+   "description": "Jesus took a blind man by the hand and led him out of the village. For anyone caring for someone they love.",
+   "picture": "One person leading another by the hand",
+   "cover": "covers/1000/episode-11.jpg",
+   "coverLarge": "covers/3000/episode-11.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-11.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 12,
+   "slug": "what-if-i-pray-and-look-foolish",
+   "title": "What If I Pray and Look Foolish?",
+   "lens": "D",
+   "lensTitle": "When you have never prayed for anyone",
+   "fromTheBook": [
+    "Chapter Eight:"
+   ],
+   "scripture": "Psalm 25:2–3",
+   "description": "On Mount Carmel, Elijah prayed in front of everyone. For anyone afraid of looking foolish if they pray for someone.",
+   "picture": "The altar and the fire on Carmel",
+   "cover": "covers/1000/episode-12.jpg",
+   "coverLarge": "covers/3000/episode-12.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-12.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 13,
+   "slug": "how-long-do-i-keep-asking",
+   "title": "How Long Do I Keep Asking?",
+   "lens": "E",
+   "lensTitle": "When you are still waiting",
+   "fromTheBook": [
+    "Chapter Thirteen:"
+   ],
+   "scripture": "Hebrews 10:35–36",
+   "description": "Elijah prayed for rain and sent his servant to look towards the sea seven times. For anyone wondering whether to keep asking.",
+   "picture": "A small cloud rising from the sea, and seven marks",
+   "cover": "covers/1000/episode-13.jpg",
+   "coverLarge": "covers/3000/episode-13.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-13.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 14,
+   "slug": "what-did-jesus-carry-for-us",
+   "title": "What Did Jesus Carry for Us?",
+   "lens": "F",
+   "lensTitle": "When you are not sure God still heals",
+   "fromTheBook": [
+    "Chapter Two:"
+   ],
+   "scripture": "1 Peter 2:24",
+   "description": "What the Bible says Jesus carried to the cross, the friends who lowered a man through a roof, and why this truth is never a weapon.",
+   "picture": "The cross",
+   "cover": "covers/1000/episode-14.jpg",
+   "coverLarge": "covers/3000/episode-14.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-14.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 15,
+   "slug": "why-did-jesus-heal",
+   "title": "Why Did Jesus Heal?",
+   "lens": "G",
+   "lensTitle": "When you lead others",
+   "fromTheBook": [
+    "Chapter Ten:"
+   ],
+   "scripture": "Luke 7:13",
+   "description": "Nobody asked Jesus for anything at the gate of Nain. He saw a widow, and He had compassion on her.",
+   "picture": "A heart (moved with compassion)",
+   "cover": "covers/1000/episode-15.jpg",
+   "coverLarge": "covers/3000/episode-15.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-15.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 16,
+   "slug": "why-do-christians-pray-in-jesus-name",
+   "title": "Why Do Christians Pray “in Jesus’ Name”?",
+   "lens": "H",
+   "lensTitle": "When you are getting to know Jesus",
+   "fromTheBook": [
+    "Chapter Nine:"
+   ],
+   "scripture": "John 14:13–14",
+   "description": "Peter said to a man named Aeneas, “Jesus Christ heals you!” What it means to pray in the name of Jesus.",
+   "picture": "A crown (the name above every name)",
+   "cover": "covers/1000/episode-16.jpg",
+   "coverLarge": "covers/3000/episode-16.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-16.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 17,
+   "slug": "can-i-reach-out-to-jesus-myself",
+   "title": "Can I Reach Out to Jesus Myself?",
+   "lens": "A",
+   "lensTitle": "When you are the one who is sick",
+   "fromTheBook": [
+    "Chapter Six:"
+   ],
+   "scripture": "Mark 5:28",
+   "description": "A woman who had been ill for twelve years pressed through the crowd to touch Jesus' cloak. For anyone who wonders whether they can come to Jesus themselves.",
+   "picture": "The cloak she touched",
+   "cover": "covers/1000/episode-17.jpg",
+   "coverLarge": "covers/3000/episode-17.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-17.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 18,
+   "slug": "can-i-keep-asking-for-my-child",
+   "title": "Can I Keep Asking for My Child?",
+   "lens": "B",
+   "lensTitle": "When your child is sick",
+   "fromTheBook": [
+    "Chapter Thirteen:"
+   ],
+   "scripture": "Matthew 15:28",
+   "description": "A mother kept asking Jesus for her daughter, and He said, “Your faith is great.” For every parent who has asked again and again.",
+   "picture": "A person kneeling in prayer",
+   "cover": "covers/1000/episode-18.jpg",
+   "coverLarge": "covers/3000/episode-18.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-18.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 19,
+   "slug": "what-do-we-do-after-we-pray",
+   "title": "What Do We Do After We Pray?",
+   "lens": "C",
+   "lensTitle": "When you are caring for someone",
+   "fromTheBook": [
+    "Chapter Eleven:"
+   ],
+   "scripture": "Luke 17:14–16",
+   "description": "Ten men with leprosy went on their way as Jesus told them, and one came back to give thanks. What to do after you have prayed.",
+   "picture": "Ten, and the one who came back",
+   "cover": "covers/1000/episode-19.jpg",
+   "coverLarge": "covers/3000/episode-19.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-19.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 20,
+   "slug": "what-do-i-actually-say-when-i-pray",
+   "title": "What Do I Actually Say When I Pray?",
+   "lens": "D",
+   "lensTitle": "When you have never prayed for anyone",
+   "fromTheBook": [
+    "Chapter Nine:"
+   ],
+   "scripture": "Acts 9:40",
+   "description": "Peter knelt and prayed, then said, “Tabitha, get up!” The simple words of a prayer for someone who is sick.",
+   "picture": "A needle and thread (Tabitha)",
+   "cover": "covers/1000/episode-20.jpg",
+   "coverLarge": "covers/3000/episode-20.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-20.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 21,
+   "slug": "what-do-i-do-with-my-doubts",
+   "title": "What Do I Do with My Doubts?",
+   "lens": "E",
+   "lensTitle": "When you are still waiting",
+   "fromTheBook": [
+    "Chapter Seven:"
+   ],
+   "scripture": "Matthew 14:28–31",
+   "description": "Peter walked on the water, saw the wind and began to sink, and Jesus reached out His hand. For anyone whose doubts have crept in while they wait.",
+   "picture": "A rock in the waves (Peter on the water)",
+   "cover": "covers/1000/episode-21.jpg",
+   "coverLarge": "covers/3000/episode-21.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-21.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 22,
+   "slug": "is-jesus-still-the-same-today",
+   "title": "Is Jesus Still the Same Today?",
+   "lens": "F",
+   "lensTitle": "When you are not sure God still heals",
+   "fromTheBook": [
+    "Chapter One:"
+   ],
+   "scripture": "Mark 1:41",
+   "description": "A man with leprosy asked Jesus whether He was willing. Jesus touched him and said, “I am willing.” Is He the same today?",
+   "picture": "An outstretched hand (“I am willing”)",
+   "cover": "covers/1000/episode-22.jpg",
+   "coverLarge": "covers/3000/episode-22.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-22.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 23,
+   "slug": "who-gets-the-glory",
+   "title": "Who Gets the Glory?",
+   "lens": "G",
+   "lensTitle": "When you lead others",
+   "fromTheBook": [
+    "Chapter Six:",
+    "Chapter Nine:"
+   ],
+   "scripture": "Acts 3:16",
+   "description": "Peter and John at the temple gate called Beautiful, and what Peter told the crowd afterwards. Why every answered prayer points to Jesus.",
+   "picture": "The gate called Beautiful",
+   "cover": "covers/1000/episode-23.jpg",
+   "coverLarge": "covers/3000/episode-23.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-23.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 24,
+   "slug": "where-do-i-begin",
+   "title": "Where Do I Begin?",
+   "lens": "H",
+   "lensTitle": "When you are getting to know Jesus",
+   "fromTheBook": [
+    "A Word Before We Begin:",
+    "Healing Scriptures to Stand On"
+   ],
+   "scripture": "2 Corinthians 1:20",
+   "description": "One sentence to hold on to: find what God has said in His Word, ask Him to do what He said, and expect Him to do it.",
+   "picture": "A key (the key to prayer)",
+   "cover": "covers/1000/episode-24.jpg",
+   "coverLarge": "covers/3000/episode-24.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-24.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 25,
+   "slug": "do-i-have-to-talk-god-into-healing-me",
+   "title": "Do I Have to Talk God into Healing Me?",
+   "lens": "A",
+   "lensTitle": "When you are the one who is sick",
+   "fromTheBook": [
+    "Chapter Two:"
+   ],
+   "scripture": "Romans 8:32",
+   "description": "On an evening in Capernaum, Jesus healed all the sick who were brought to Him. For anyone who is sick and feels they have to talk God into healing them.",
+   "picture": "An oil lamp at evening (Capernaum)",
+   "cover": "covers/1000/episode-25.jpg",
+   "coverLarge": "covers/3000/episode-25.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-25.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 26,
+   "slug": "is-it-all-right-to-hope-for-my-child",
+   "title": "Is It All Right to Hope for My Child?",
+   "lens": "B",
+   "lensTitle": "When your child is sick",
+   "fromTheBook": [
+    "Chapter Six:",
+    "Chapter Five:"
+   ],
+   "scripture": "Hebrews 11:6",
+   "description": "Standing at the kerb, watching for the ride you were promised. For every mother and father who is afraid to hope for their sick child.",
+   "picture": "A suitcase at the kerb, waiting for the ride",
+   "cover": "covers/1000/episode-26.jpg",
+   "coverLarge": "covers/3000/episode-26.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-26.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 27,
+   "slug": "can-i-pray-for-someone-who-is-far-away",
+   "title": "Can I Pray for Someone Who Is Far Away?",
+   "lens": "C",
+   "lensTitle": "When you are caring for someone",
+   "fromTheBook": [
+    "Chapter Twelve:",
+    "Chapter Four:"
+   ],
+   "scripture": "Matthew 8:8",
+   "description": "A centurion asked Jesus only to say the word, and his servant was healed at home. For anyone whose loved one is sick far away.",
+   "picture": "A phone, for praying from far away",
+   "cover": "covers/1000/episode-27.jpg",
+   "coverLarge": "covers/3000/episode-27.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-27.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 28,
+   "slug": "who-could-i-pray-for-this-week",
+   "title": "Who Could I Pray for This Week?",
+   "lens": "D",
+   "lensTitle": "When you have never prayed for anyone",
+   "fromTheBook": [
+    "Chapter Fourteen:"
+   ],
+   "scripture": "Matthew 9:37–38",
+   "description": "The harvest is plentiful, but the workers are few. For anyone who has never prayed for a sick person and wonders where to start.",
+   "picture": "Wheat ready for the harvest",
+   "cover": "covers/1000/episode-28.jpg",
+   "coverLarge": "covers/3000/episode-28.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-28.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 29,
+   "slug": "has-god-forgotten-me",
+   "title": "Has God Forgotten Me?",
+   "lens": "E",
+   "lensTitle": "When you are still waiting",
+   "fromTheBook": [
+    "Chapter One:"
+   ],
+   "scripture": "Acts 10:38",
+   "description": "A woman was bent over for eighteen years, and Jesus set her free. For anyone who has waited so long they wonder whether God has forgotten them.",
+   "picture": "A woman standing straight, set free after eighteen years",
+   "cover": "covers/1000/episode-29.jpg",
+   "coverLarge": "covers/3000/episode-29.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-29.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 30,
+   "slug": "did-healing-stop-with-the-apostles",
+   "title": "Did Healing Stop with the Apostles?",
+   "lens": "F",
+   "lensTitle": "When you are not sure God still heals",
+   "fromTheBook": [
+    "Chapter Three:"
+   ],
+   "scripture": "Acts 6:8",
+   "description": "Stephen and Philip were chosen to serve food, and God did wonders through them. For anyone who wonders whether healing ended with the apostles.",
+   "picture": "A water jug on a table (Stephen and Philip served tables)",
+   "cover": "covers/1000/episode-30.jpg",
+   "coverLarge": "covers/3000/episode-30.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-30.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 31,
+   "slug": "what-should-our-church-pray-together",
+   "title": "What Should Our Church Pray Together?",
+   "lens": "G",
+   "lensTitle": "When you lead others",
+   "fromTheBook": [
+    "Chapter Eight:"
+   ],
+   "scripture": "Acts 4:29–30",
+   "description": "When the first believers were threatened, they prayed together for boldness and for God's hand to heal. For anyone who leads others in prayer.",
+   "picture": "A house where the believers prayed together",
+   "cover": "covers/1000/episode-31.jpg",
+   "coverLarge": "covers/3000/episode-31.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-31.mp3",
+   "audioUrl": null,
+   "approved": false
+  },
+  {
+   "number": 32,
+   "slug": "what-does-it-mean-to-have-faith-in-god",
+   "title": "What Does It Mean to Have Faith in God?",
+   "lens": "H",
+   "lensTitle": "When you are getting to know Jesus",
+   "fromTheBook": [
+    "Chapter Seven:"
+   ],
+   "scripture": "Mark 11:22",
+   "description": "Jesus said, “Have faith in God.” For anyone getting to know Jesus who wonders what faith is, and whether theirs is enough.",
+   "picture": "A mustard seed, sprouting",
+   "cover": "covers/1000/episode-32.jpg",
+   "coverLarge": "covers/3000/episode-32.png",
+   "length": null,
+   "pilot": false,
+   "audioFile": "episode-32.mp3",
+   "audioUrl": null,
+   "approved": false
+  }
+ ]
+}
