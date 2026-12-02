@@ -156,6 +156,7 @@ FOOT = f"""</main>
   <p class="care">This site and the book are not medical advice. Please keep seeing your doctor and following any treatment you have been prescribed. In an emergency, call emergency services first. And find a Bible-believing local church where the sick are prayed for: you were never meant to do this alone.</p>
   <p class="sendpage"><button class="btn sendbtn" type="button" data-send-page="">Send this page to someone</button><span class="sendmsg" role="status" aria-live="polite"></span></p>
   <nav aria-label="Footer"><a href="{SITE}/">Home</a><a href="{SITE}/pray">Free prayer</a><a href="{SITE}/cards">Prayer cards</a><a href="{SITE}/films">The films</a><a href="{SITE}/#book">The book</a><a href="{SITE}/audiobook">The audiobook</a><a href="{SITE}/podcast">The podcast</a><a href="{SITE}/privacy">Privacy</a></nav>
+  <p class="follow">Follow: <a href="https://www.instagram.com/howtoprayforthesick/" rel="noopener">Instagram</a> <a href="https://www.youtube.com/@HowtoPrayfortheSick" rel="noopener">YouTube</a></p>
   <p class="fine">© 2026 Graham Marsland. Scripture quotations from the Berean Standard Bible.</p>
 </div></footer>
 <script src="{SITE}/site.js" defer></script>
