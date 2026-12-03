@@ -256,8 +256,8 @@
   "kind": "film",
   "slot": "morning",
   "due_at": "2026-12-02T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "setup chat 2 Dec 4.43 pm Melbourne; Reel, isAiGenerated true; video is Runway's signed link (expires 22:46 3 December Melbourne); the films were renumbered on 2 December 2026: In the name of Jesus is now film 3"
+  "status": "sent",
+  "note": "setup chat 2 Dec 4.43 pm Melbourne; Reel, isAiGenerated true; video is Runway's signed link (expires 22:46 3 December Melbourne); the films were renumbered on 2 December 2026: In the name of Jesus is now film 3; Buffer shows it sent at 13:03:24 UTC on 2 Dec (08:03 Eastern, 00:03 Melbourne 3 Dec)"
  },
  {
   "queue_id": "story-acts-3-6",
@@ -266,8 +266,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-02T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "setup chat 2 Dec; Acts 3:6 checked against biblestudytools.com/bsb; link /pray"
+  "status": "sent",
+  "note": "setup chat 2 Dec; Acts 3:6 checked against biblestudytools.com/bsb; link /pray; Buffer shows it sent at 13:01:37 UTC on 2 Dec (08:01 Eastern, 00:01 Melbourne 3 Dec)"
  },
  {
   "queue_id": "film-in-the-name-of-jesus",
@@ -276,8 +276,8 @@
   "kind": "film",
   "slot": "morning",
   "due_at": "2026-12-02T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "setup chat 2 Dec; Short, isAiGenerated true, madeForKids false, category 1; the films were renumbered on 2 December 2026: In the name of Jesus is now film 3"
+  "status": "sent",
+  "note": "setup chat 2 Dec; Short, isAiGenerated true, madeForKids false, category 1; the films were renumbered on 2 December 2026: In the name of Jesus is now film 3; Buffer shows it sent at 13:01:26 UTC on 2 Dec (08:01 Eastern, 00:01 Melbourne 3 Dec); related video to set in YouTube Studio: Film 3, In the name of Jesus, https://youtu.be/PBH1Pfe7t-o"
  },
  {
   "queue_id": "acts-10-38",
@@ -298,5 +298,95 @@
   "due_at": "2026-12-05T08:00:00-05:00",
   "status": "scheduled",
   "note": "setup chat 2 Dec; Short, isAiGenerated false, madeForKids false, category 22"
+ },
+ {
+  "queue_id": "stand-06",
+  "channel": "instagram",
+  "buffer_post_id": "6b10b65dfefc08f774491641",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-06T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 3 Dec 11:19 Melbourne; Hebrews 11:6 checked word for word against the Berean Standard Bible line on biblehub.com/hebrews/11-6.htm (exact match); Reel, isAiGenerated false; goes with story-stand-06"
+ },
+ {
+  "queue_id": "story-book-what-do-i-say",
+  "channel": "instagram",
+  "buffer_post_id": "6b10b65e8d0b5219d5f10ee0",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-07T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 3 Dec 11:19 Melbourne; no verse (book passage, A Word Before We Begin); picture looked at; link /pray?utm_source=instagram&utm_medium=story; its Reel (book-what-do-i-say) waits for room in Buffer"
+ },
+ {
+  "queue_id": "stand-06",
+  "channel": "youtube",
+  "buffer_post_id": "6b10b67b31ce307e36706895",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-06T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; same day as its Reel; Hebrews 11:6 checked (exact match)"
+ },
+ {
+  "queue_id": "book-what-do-i-say",
+  "channel": "youtube",
+  "buffer_post_id": "6b10b67bfefc08f77449231f",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-07T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day (the Reel is booked by a later run)"
+ },
+ {
+  "queue_id": "mark-16-18",
+  "channel": "youtube",
+  "buffer_post_id": "6b10b67c81f496d186d1d8a7",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-08T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day (the Instagram Reel is Buffer draft 6b0b6fb71a50ad40507c1d19, booked by edit_post by a later run); From Mark 16:18 checked on biblehub.com/mark/16-18.htm (matches; first word capitalised)"
+ },
+ {
+  "queue_id": "stand-03",
+  "channel": "youtube",
+  "buffer_post_id": "6b10b67d8d0b5219d5f11bc4",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-09T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; John 14:12 checked on biblehub.com/john/14-12.htm (exact match)"
+ },
+ {
+  "queue_id": "book-is-it-my-place",
+  "channel": "youtube",
+  "buffer_post_id": "6b10b67d31ce307e36706938",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-11T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; no verse (book passage)"
+ },
+ {
+  "queue_id": "proverbs-4-20-22",
+  "channel": "youtube",
+  "buffer_post_id": "6b10b67e31ce307e36706976",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-12T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; Proverbs 4:20-22 checked on biblehub.com/proverbs/4-20.htm, 4-21.htm and 4-22.htm (exact match)"
+ },
+ {
+  "queue_id": "stand-07",
+  "channel": "youtube",
+  "buffer_post_id": "6b10b67f81f496d186d1d948",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-13T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; Mark 9:24 checked on biblehub.com/mark/9-24.htm (exact match)"
  }
 ]
