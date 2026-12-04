@@ -160,13 +160,13 @@
   "channel": "instagram"
  },
  {
-  "queue_id": "story-mark-16-18",
+  "queue_id": "story-mark-16-18-1208",
   "buffer_post_id": "6b0a1e1623fb5b770004b005",
   "kind": "story",
   "slot": "morning",
-  "due_at": "2026-12-02T08:00:00-05:00",
-  "status": "draft",
-  "note": "daily task 28 Nov 11:19 Melbourne; From Mark 16:18 checked word for word against the Berean Standard Bible line on biblehub.com/mark/16-18.htm (matches; first word capitalised, closing quotation mark of the speech left off); its feed post (mark-16-18) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story; 2 December 2026, 4.43 pm Melbourne (setup chat): moved to Buffer drafts so film 7 could go out on 2 December before its video link expires; to be booked again on a later day, keeping the same Buffer post id",
+  "due_at": "2026-12-08T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 28 Nov 11:19 Melbourne; From Mark 16:18 checked word for word against the Berean Standard Bible line on biblehub.com/mark/16-18.htm (matches; first word capitalised, closing quotation mark of the speech left off); its feed post (mark-16-18) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story; 2 December 2026, 4.43 pm Melbourne (setup chat): moved to Buffer drafts so film 7 could go out on 2 December before its video link expires; to be booked again on a later day, keeping the same Buffer post id; logged as story-mark-16-18 until 4 Dec; daily task 4 Dec 11:19 Melbourne booked the draft by edit_post (new arch picture mark-16-18_arch_story_1080x1920.png with alt text, customScheduled, dueAt 08:00 Eastern 8 Dec; a first edit with mode and dueAt left it a draft, a second with saveToDraft false made it scheduled); From Mark 16:18 checked on biblehub.com/mark/16-18.htm (matches; first word capitalised); picture looked at",
   "channel": "instagram"
  },
  {
@@ -185,8 +185,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-03T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 29 Nov 11:19 Melbourne; Acts 10:38 checked word for word against the Berean Standard Bible line on biblehub.com/acts/10-38.htm (matches; first word capitalised); its feed post (acts-10-38) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story",
+  "status": "sent",
+  "note": "daily task 29 Nov 11:19 Melbourne; Acts 10:38 checked word for word against the Berean Standard Bible line on biblehub.com/acts/10-38.htm (matches; first word capitalised); its feed post (acts-10-38) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story; Buffer shows it sent at 13:07:51 UTC on 3 Dec (08:07 Eastern, 00:07 Melbourne 4 Dec)",
   "channel": "instagram"
  },
  {
@@ -195,8 +195,8 @@
   "kind": "verse",
   "slot": "evening",
   "due_at": "2026-12-03T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 30 Nov 11:19 Melbourne; Acts 10:38 checked word for word against the Berean Standard Bible line on biblehub.com/acts/10-38.htm (matches; first word capitalised); goes with story-acts-10-38",
+  "status": "sent",
+  "note": "daily task 30 Nov 11:19 Melbourne; Acts 10:38 checked word for word against the Berean Standard Bible line on biblehub.com/acts/10-38.htm (matches; first word capitalised); goes with story-acts-10-38; Buffer shows it sent at 13:06:53 UTC on 3 Dec (08:06 Eastern, 00:06 Melbourne 4 Dec)",
   "channel": "instagram"
  },
  {
@@ -286,8 +286,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-03T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "setup chat 2 Dec; Short, isAiGenerated false, madeForKids false, category 22"
+  "status": "sent",
+  "note": "setup chat 2 Dec; Short, isAiGenerated false, madeForKids false, category 22; Buffer shows it sent at 13:03:13 UTC on 3 Dec (08:03 Eastern, 00:03 Melbourne 4 Dec); related video to set in YouTube Studio: Film 3, In the name of Jesus, https://youtu.be/PBH1Pfe7t-o (the first in the queue list, Full length: Is Jesus Still the Same Today?, is not on the channel yet)"
  },
  {
   "queue_id": "jeremiah-33-3",
@@ -388,5 +388,25 @@
   "due_at": "2026-12-13T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; Mark 9:24 checked on biblehub.com/mark/9-24.htm (exact match)"
+ },
+ {
+  "queue_id": "book-what-do-i-say",
+  "channel": "instagram",
+  "buffer_post_id": "6b12073e714919c4a84fbcfb",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-07T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 4 Dec 11:19 Melbourne; Reel, isAiGenerated false, thumbnailOffset 105940; no verse (book passage, A Word Before We Begin); goes with story-book-what-do-i-say and its Short (same day)"
+ },
+ {
+  "queue_id": "book-how-do-i-lead-others",
+  "channel": "youtube",
+  "buffer_post_id": "6b12074dbc85def9b18f8961",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-14T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 4 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day (the Reel is booked by a later run); James 1:22 (shown on screen) checked on biblehub.com/james/1-22.htm (exact match)"
  }
 ]
