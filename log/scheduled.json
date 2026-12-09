@@ -165,8 +165,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-08T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 28 Nov 11:19 Melbourne; From Mark 16:18 checked word for word against the Berean Standard Bible line on biblehub.com/mark/16-18.htm (matches; first word capitalised, closing quotation mark of the speech left off); its feed post (mark-16-18) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story; 2 December 2026, 4.43 pm Melbourne (setup chat): moved to Buffer drafts so film 7 could go out on 2 December before its video link expires; to be booked again on a later day, keeping the same Buffer post id; logged as story-mark-16-18 until 4 Dec; daily task 4 Dec 11:19 Melbourne booked the draft by edit_post (new arch picture mark-16-18_arch_story_1080x1920.png with alt text, customScheduled, dueAt 08:00 Eastern 8 Dec; a first edit with mode and dueAt left it a draft, a second with saveToDraft false made it scheduled); From Mark 16:18 checked on biblehub.com/mark/16-18.htm (matches; first word capitalised); picture looked at",
+  "status": "sent",
+  "note": "daily task 28 Nov 11:19 Melbourne; From Mark 16:18 checked word for word against the Berean Standard Bible line on biblehub.com/mark/16-18.htm (matches; first word capitalised, closing quotation mark of the speech left off); its feed post (mark-16-18) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story; 2 December 2026, 4.43 pm Melbourne (setup chat): moved to Buffer drafts so film 7 could go out on 2 December before its video link expires; to be booked again on a later day, keeping the same Buffer post id; logged as story-mark-16-18 until 4 Dec; daily task 4 Dec 11:19 Melbourne booked the draft by edit_post (new arch picture mark-16-18_arch_story_1080x1920.png with alt text, customScheduled, dueAt 08:00 Eastern 8 Dec; a first edit with mode and dueAt left it a draft, a second with saveToDraft false made it scheduled); From Mark 16:18 checked on biblehub.com/mark/16-18.htm (matches; first word capitalised); picture looked at; Buffer shows it sent at 13:06:47 UTC on 8 Dec (08:06 Eastern, 00:06 Melbourne 9 Dec)",
   "channel": "instagram"
  },
  {
@@ -176,7 +176,7 @@
   "slot": "evening",
   "due_at": "2026-12-02T08:00:00-05:00",
   "status": "draft",
-  "note": "daily task 29 Nov 11:19 Melbourne; From Mark 16:18 checked word for word against the Berean Standard Bible line on biblehub.com/mark/16-18.htm (matches; first word capitalised, closing quotation mark of the speech left off); goes with story-mark-16-18; 2 December 2026, 4.43 pm Melbourne (setup chat): moved to Buffer drafts so film 7 could go out on 2 December before its video link expires; to be booked again on a later day, keeping the same Buffer post id",
+  "note": "daily task 29 Nov 11:19 Melbourne; From Mark 16:18 checked word for word against the Berean Standard Bible line on biblehub.com/mark/16-18.htm (matches; first word capitalised, closing quotation mark of the speech left off); goes with story-mark-16-18; 2 December 2026, 4.43 pm Melbourne (setup chat): moved to Buffer drafts so film 7 could go out on 2 December before its video link expires; to be booked again on a later day, keeping the same Buffer post id; daily task 9 Dec 11:17 Melbourne: never booked, because no run between 4 Dec 17:17 and 8 Dec 17:17 Melbourne left any trace (no log line, no push, no Buffer idea), so its day (8 December New York) passed while its Story and its Short went out that day; left as a Buffer draft and marked held in plan/queue.json for the next plan (Mark 16:18 was shown on 8 December, so by the 30-day rule not again before 7 January 2027)",
   "channel": "instagram"
  },
  {
@@ -205,8 +205,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-04T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 30 Nov 11:19 Melbourne; Mark 10:51 checked word for word against the Berean Standard Bible line on biblehub.com/mark/10-51.htm (exact match); its carousel (week-3-when-you-do-not-know-what-to-pray) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story",
+  "status": "sent",
+  "note": "daily task 30 Nov 11:19 Melbourne; Mark 10:51 checked word for word against the Berean Standard Bible line on biblehub.com/mark/10-51.htm (exact match); its carousel (week-3-when-you-do-not-know-what-to-pray) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story; Buffer shows it sent at 13:07:32 UTC on 4 Dec (08:07 Eastern, 00:07 Melbourne 5 Dec)",
   "channel": "instagram"
  },
  {
@@ -215,8 +215,8 @@
   "kind": "carousel",
   "slot": "evening",
   "due_at": "2026-12-04T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 1 Dec 11:25 Melbourne; Mark 10:51 checked word for word against the Berean Standard Bible line on biblehub.com/mark/10-51.htm (exact match; caption quotes part of it with From); approved prayer card; goes with story-mark-10-51",
+  "status": "sent",
+  "note": "daily task 1 Dec 11:25 Melbourne; Mark 10:51 checked word for word against the Berean Standard Bible line on biblehub.com/mark/10-51.htm (exact match; caption quotes part of it with From); approved prayer card; goes with story-mark-10-51; Buffer shows it sent at 13:07:37 UTC on 4 Dec (08:07 Eastern, 00:07 Melbourne 5 Dec)",
   "channel": "instagram"
  },
  {
@@ -225,8 +225,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-05T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 1 Dec 11:25 Melbourne; Jeremiah 33:3 checked word for word against the Berean Standard Bible line on biblehub.com/jeremiah/33-3.htm (exact match); its feed post (jeremiah-33-3) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story",
+  "status": "sent",
+  "note": "daily task 1 Dec 11:25 Melbourne; Jeremiah 33:3 checked word for word against the Berean Standard Bible line on biblehub.com/jeremiah/33-3.htm (exact match); its feed post (jeremiah-33-3) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story; Buffer shows it sent at 13:04:54 UTC on 5 Dec (08:04 Eastern, 00:04 Melbourne 6 Dec)",
   "channel": "instagram"
  },
  {
@@ -235,8 +235,8 @@
   "kind": "verse",
   "slot": "evening",
   "due_at": "2026-12-05T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 2 Dec 11:19 Melbourne; Jeremiah 33:3 checked word for word against the Berean Standard Bible line on biblehub.com/jeremiah/33-3.htm (exact match); #PrayerWorks replaced with #ChristianEncouragement before booking (rule 6); goes with story-jeremiah-33-3",
+  "status": "sent",
+  "note": "daily task 2 Dec 11:19 Melbourne; Jeremiah 33:3 checked word for word against the Berean Standard Bible line on biblehub.com/jeremiah/33-3.htm (exact match); #PrayerWorks replaced with #ChristianEncouragement before booking (rule 6); goes with story-jeremiah-33-3; Buffer shows it sent at 13:06:26 UTC on 5 Dec (08:06 Eastern, 00:06 Melbourne 6 Dec)",
   "channel": "instagram"
  },
  {
@@ -245,8 +245,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-06T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 2 Dec 11:19 Melbourne; From James 5:14-15 checked word for word against the Berean Standard Bible lines on biblehub.com/james/5-14.htm and biblehub.com/james/5-15.htm (all of 5:14 and the first sentence of 5:15, exact match); its feed post (james-5-14-15) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story; 2 December 2026, 5.12 pm Melbourne (setup chat): picture changed to the Stand on this Story for Chapter Six (stand-06, paper layout), because the new plan puts the Stand on this Reel on 6 December and James 5:14-15 on 15 December (no verse twice in 30 days); same Buffer post, same time",
+  "status": "sent",
+  "note": "daily task 2 Dec 11:19 Melbourne; From James 5:14-15 checked word for word against the Berean Standard Bible lines on biblehub.com/james/5-14.htm and biblehub.com/james/5-15.htm (all of 5:14 and the first sentence of 5:15, exact match); its feed post (james-5-14-15) waits for room in Buffer; link /pray?utm_source=instagram&utm_medium=story; 2 December 2026, 5.12 pm Melbourne (setup chat): picture changed to the Stand on this Story for Chapter Six (stand-06, paper layout), because the new plan puts the Stand on this Reel on 6 December and James 5:14-15 on 15 December (no verse twice in 30 days); same Buffer post, same time; Buffer shows it sent at 13:06:08 UTC on 6 Dec (08:06 Eastern, 00:06 Melbourne 7 Dec)",
   "channel": "instagram"
  },
  {
@@ -296,8 +296,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-05T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "setup chat 2 Dec; Short, isAiGenerated false, madeForKids false, category 22"
+  "status": "sent",
+  "note": "setup chat 2 Dec; Short, isAiGenerated false, madeForKids false, category 22; Buffer shows it sent at 13:03:20 UTC on 5 Dec (08:03 Eastern, 00:03 Melbourne 6 Dec); https://www.youtube.com/shorts/lREP18Cvrbw; related video to set in YouTube Studio: Film 3, In the name of Jesus, https://youtu.be/PBH1Pfe7t-o (the queue lists Full length: Where Do I Begin? first, not on the channel yet)"
  },
  {
   "queue_id": "stand-06",
@@ -306,8 +306,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-06T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 3 Dec 11:19 Melbourne; Hebrews 11:6 checked word for word against the Berean Standard Bible line on biblehub.com/hebrews/11-6.htm (exact match); Reel, isAiGenerated false; goes with story-stand-06"
+  "status": "sent",
+  "note": "daily task 3 Dec 11:19 Melbourne; Hebrews 11:6 checked word for word against the Berean Standard Bible line on biblehub.com/hebrews/11-6.htm (exact match); Reel, isAiGenerated false; goes with story-stand-06; Buffer shows it sent at 13:05:10 UTC on 6 Dec (08:05 Eastern, 00:05 Melbourne 7 Dec)"
  },
  {
   "queue_id": "story-book-what-do-i-say",
@@ -316,8 +316,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-07T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 3 Dec 11:19 Melbourne; no verse (book passage, A Word Before We Begin); picture looked at; link /pray?utm_source=instagram&utm_medium=story; its Reel (book-what-do-i-say) waits for room in Buffer"
+  "status": "sent",
+  "note": "daily task 3 Dec 11:19 Melbourne; no verse (book passage, A Word Before We Begin); picture looked at; link /pray?utm_source=instagram&utm_medium=story; its Reel (book-what-do-i-say) waits for room in Buffer; Buffer shows it sent at 13:06:14 UTC on 7 Dec (08:06 Eastern, 00:06 Melbourne 8 Dec)"
  },
  {
   "queue_id": "stand-06",
@@ -326,8 +326,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-06T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; same day as its Reel; Hebrews 11:6 checked (exact match)"
+  "status": "sent",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; same day as its Reel; Hebrews 11:6 checked (exact match); Buffer shows it sent at 13:03:11 UTC on 6 Dec (08:03 Eastern, 00:03 Melbourne 7 Dec); https://www.youtube.com/shorts/fHKUnhIekxY; related video to set in YouTube Studio: Film 2, Daughter, https://youtu.be/5osmNP008wc (the queue lists Full length: Can I Reach Out to Jesus Myself? first, not on the channel yet)"
  },
  {
   "queue_id": "book-what-do-i-say",
@@ -336,8 +336,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-07T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day (the Reel is booked by a later run)"
+  "status": "sent",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day (the Reel is booked by a later run); Buffer shows it sent at 13:04:40 UTC on 7 Dec (08:04 Eastern, 00:04 Melbourne 8 Dec); https://www.youtube.com/shorts/q_QAP02w4P0; related video to set in YouTube Studio: Film 3, In the name of Jesus, https://youtu.be/PBH1Pfe7t-o (Full length: Where Do I Begin? and the Chapter One long video are not on the channel yet)"
  },
  {
   "queue_id": "mark-16-18",
@@ -346,8 +346,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-08T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day (the Instagram Reel is Buffer draft 6b0b6fb71a50ad40507c1d19, booked by edit_post by a later run); From Mark 16:18 checked on biblehub.com/mark/16-18.htm (matches; first word capitalised)"
+  "status": "sent",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day (the Instagram Reel is Buffer draft 6b0b6fb71a50ad40507c1d19, booked by edit_post by a later run); From Mark 16:18 checked on biblehub.com/mark/16-18.htm (matches; first word capitalised); Buffer shows it sent at 13:04:58 UTC on 8 Dec (08:04 Eastern, 00:04 Melbourne 9 Dec); https://www.youtube.com/shorts/8Y5tNy6mm6I; related video to set in YouTube Studio: Film 3, In the name of Jesus, https://youtu.be/PBH1Pfe7t-o"
  },
  {
   "queue_id": "stand-03",
@@ -396,8 +396,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-07T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 4 Dec 11:19 Melbourne; Reel, isAiGenerated false, thumbnailOffset 105940; no verse (book passage, A Word Before We Begin); goes with story-book-what-do-i-say and its Short (same day)"
+  "status": "sent",
+  "note": "daily task 4 Dec 11:19 Melbourne; Reel, isAiGenerated false, thumbnailOffset 105940; no verse (book passage, A Word Before We Begin); goes with story-book-what-do-i-say and its Short (same day); Buffer shows it sent at 13:07:40 UTC on 7 Dec (08:07 Eastern, 00:07 Melbourne 8 Dec)"
  },
  {
   "queue_id": "book-how-do-i-lead-others",
@@ -408,5 +408,95 @@
   "due_at": "2026-12-14T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 4 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day (the Reel is booked by a later run); James 1:22 (shown on screen) checked on biblehub.com/james/1-22.htm (exact match)"
+ },
+ {
+  "queue_id": "story-stand-03",
+  "buffer_post_id": "6b189f18a02a31f15ad4ec50",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-09T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 9 Dec 11:17 Melbourne; no verse on the picture (John 14:12 is in its Reel); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with stand-03 and its Short (booked 3 Dec)",
+  "channel": "instagram"
+ },
+ {
+  "queue_id": "stand-03",
+  "buffer_post_id": "6b189f2ec3b2b8bca2045e50",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-09T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 9 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 21580; John 14:12 checked word for word against the Berean Standard Bible line on biblehub.com/john/14-12.htm (exact match); video committed on main, 1080 x 1920, H.264 and AAC, 25.08 s; its Short is 6b10b67d8d0b5219d5f11bc4, same day",
+  "channel": "instagram"
+ },
+ {
+  "queue_id": "story-hebrews-4-16-1210",
+  "buffer_post_id": "6b189f2f545de4391399fb32",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-10T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 9 Dec 11:17 Melbourne; Hebrews 4:16 checked word for word against the Berean Standard Bible line on biblehub.com/hebrews/4-16.htm (exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with week-4-if-you-are-still-sick",
+  "channel": "instagram"
+ },
+ {
+  "queue_id": "week-4-if-you-are-still-sick",
+  "buffer_post_id": "6b189f30c3b2b8bca2045ea3",
+  "kind": "carousel",
+  "slot": "morning",
+  "due_at": "2026-12-10T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 9 Dec 11:17 Melbourne; approved prayer card (five slides, each looked at); Hebrews 4:16 checked on biblehub.com/hebrews/4-16.htm (exact match); still, so no Short",
+  "channel": "instagram"
+ },
+ {
+  "queue_id": "story-book-is-it-my-place",
+  "buffer_post_id": "6b189f30a02a31f15ad4f560",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-11T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 9 Dec 11:17 Melbourne; no verse (book passage, A Word Before We Begin); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with book-is-it-my-place",
+  "channel": "instagram"
+ },
+ {
+  "queue_id": "book-is-it-my-place",
+  "buffer_post_id": "6b189f31a02a31f15ad4f5b8",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-11T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 9 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 57570; no verse (book passage); video committed on main, 1080 x 1920, H.264 and AAC, 61.07 s; its Short is 6b10b67d31ce307e36706938, same day",
+  "channel": "instagram"
+ },
+ {
+  "queue_id": "story-proverbs-4-20-22-1212",
+  "buffer_post_id": "6b189f3cc3b2b8bca20462b2",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-12T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 9 Dec 11:17 Melbourne; Proverbs 4:20-22 checked word for word against the Berean Standard Bible lines on biblehub.com/proverbs/4-20.htm and biblehub.com/p/bsb/heb/proverbs/4.shtml (exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with proverbs-4-20-22",
+  "channel": "instagram"
+ },
+ {
+  "queue_id": "proverbs-4-20-22",
+  "buffer_post_id": "6b189f3c545de4391399feed",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-12T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 9 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 18040; Proverbs 4:20-22 checked (exact match); video committed on main, 1080 x 1920, H.264 and AAC, 21.54 s; its Short is 6b10b67e31ce307e36706976, same day",
+  "channel": "instagram"
+ },
+ {
+  "queue_id": "story-stand-07",
+  "buffer_post_id": "6b189f3da02a31f15ad4fb28",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-13T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 9 Dec 11:17 Melbourne; no verse on the picture (Mark 9:24 is in its Reel, checked 3 Dec); picture looked at; link /pray?utm_source=instagram&utm_medium=story; its Reel (stand-07) waits for room in Buffer; its Short is 6b10b67f81f496d186d1d948",
+  "channel": "instagram"
  }
 ]

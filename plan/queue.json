@@ -594,7 +594,9 @@
   ],
   "buffer_draft_ids": {
    "instagram": "6b0b6fb71a50ad40507c1d19"
-  }
+  },
+  "held": true,
+  "note": "Held by the daily task on 9 December 2026: its day (8 December, New York) passed without it being booked, because no run between 4 Dec 17:17 and 8 Dec 17:17 Melbourne left a trace. Its Story and its Short both went out on 8 December. Moving it to a later day would show Mark 16:18 twice within 30 days and put the Reel on a different day from its Short, so it waits for the next plan (not before 7 January 2027). It is still Buffer draft 6b0b6fb71a50ad40507c1d19; book it by edit_post with saveToDraft false."
  },
  {
   "id": "story-stand-03",
