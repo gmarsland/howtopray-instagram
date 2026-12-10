@@ -356,8 +356,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-09T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; John 14:12 checked on biblehub.com/john/14-12.htm (exact match)"
+  "status": "sent",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; John 14:12 checked on biblehub.com/john/14-12.htm (exact match); Buffer shows it sent at 13:05:24 UTC on 9 Dec (08:05 Eastern, 00:05 Melbourne 10 Dec); https://www.youtube.com/shorts/qEXB03nS8P8; related video to set in YouTube Studio: Film 3, In the name of Jesus, https://youtu.be/PBH1Pfe7t-o (first in the queue list and on the channel)"
  },
  {
   "queue_id": "book-is-it-my-place",
@@ -415,8 +415,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-09T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 9 Dec 11:17 Melbourne; no verse on the picture (John 14:12 is in its Reel); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with stand-03 and its Short (booked 3 Dec)",
+  "status": "sent",
+  "note": "daily task 9 Dec 11:17 Melbourne; no verse on the picture (John 14:12 is in its Reel); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with stand-03 and its Short (booked 3 Dec); Buffer shows it sent at 13:02:54 UTC on 9 Dec (08:02 Eastern, 00:02 Melbourne 10 Dec)",
   "channel": "instagram"
  },
  {
@@ -425,8 +425,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-09T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 9 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 21580; John 14:12 checked word for word against the Berean Standard Bible line on biblehub.com/john/14-12.htm (exact match); video committed on main, 1080 x 1920, H.264 and AAC, 25.08 s; its Short is 6b10b67d8d0b5219d5f11bc4, same day",
+  "status": "sent",
+  "note": "daily task 9 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 21580; John 14:12 checked word for word against the Berean Standard Bible line on biblehub.com/john/14-12.htm (exact match); video committed on main, 1080 x 1920, H.264 and AAC, 25.08 s; its Short is 6b10b67d8d0b5219d5f11bc4, same day; Buffer shows it sent at 13:02:55 UTC on 9 Dec (08:02 Eastern, 00:02 Melbourne 10 Dec)",
   "channel": "instagram"
  },
  {
@@ -498,5 +498,25 @@
   "status": "scheduled",
   "note": "daily task 9 Dec 11:17 Melbourne; no verse on the picture (Mark 9:24 is in its Reel, checked 3 Dec); picture looked at; link /pray?utm_source=instagram&utm_medium=story; its Reel (stand-07) waits for room in Buffer; its Short is 6b10b67f81f496d186d1d948",
   "channel": "instagram"
+ },
+ {
+  "queue_id": "stand-07",
+  "channel": "instagram",
+  "buffer_post_id": "6b19f00ed456f1c6e62e8594",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-13T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 10 Dec 11:19 Melbourne; Reel, isAiGenerated false, thumbnailOffset 18666; Mark 9:24 checked word for word against the Berean Standard Bible line on biblehub.com/mark/9-24.htm (exact match, caption and video); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 22.17 s; goes with story-stand-07 (6b189f3da02a31f15ad4fb28) and its Short 6b10b67f81f496d186d1d948, same day"
+ },
+ {
+  "queue_id": "story-book-how-do-i-lead-others",
+  "channel": "instagram",
+  "buffer_post_id": "6b19f00fd456f1c6e62e8595",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-14T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 10 Dec 11:19 Melbourne; no verse on the picture (James 1:22 is in its Reel; checked again on biblehub.com/james/1-22.htm, Berean Standard Bible line, matches); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with book-how-do-i-lead-others (Reel, next to book) and its Short 6b12074dbc85def9b18f8961"
  }
 ]

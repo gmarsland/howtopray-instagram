@@ -36,3 +36,6 @@ buffer_post_id,channel,queue_id,kind,topic,slot,sent_at_melbourne,impressions,re
 6b0fb8219b5c26bf10312114,youtube,"not-in-queue (film 1 I am willing, new version by Graham, F94MlEUQmN4; views in impressions; baseline only)",film,I am willing,,2026-12-02T17:17:06+11:00,2,,0,1,,,2026-12-09T11:20+11:00
 6b0fb8753f7adc990611a954,youtube,"not-in-queue (film 2 Daughter, new version by Graham, 5osmNP008wc; views in impressions; baseline only)",film,Daughter,,2026-12-02T17:18:30+11:00,2,,0,1,,,2026-12-09T11:20+11:00
 6b0fb8a39b5c26bf10312187,youtube,"not-in-queue (film 3 In the name of Jesus, new version by Graham, PBH1Pfe7t-o; views in impressions; baseline only)",film,In the name of Jesus,,2026-12-02T17:19:17+11:00,4,,0,1,,,2026-12-09T11:20+11:00
+6b12073e714919c4a84fbcfb,instagram,book-what-do-i-say,reel,What do I say when I pray for someone I love?,08:00 Eastern,2026-12-08T00:07:40+11:00,3,3,0,0,0,0,2026-12-10T11:20+11:00
+6b10b65e8d0b5219d5f10ee0,instagram,story-book-what-do-i-say,story,book-what-do-i-say,08:00 Eastern,2026-12-08T00:06:14+11:00,1,0,0,0,,,2026-12-10T11:20+11:00
+6b10b67bfefc08f77449231f,youtube,book-what-do-i-say,reel,What do I say when I pray for someone I love?,08:00 Eastern,2026-12-08T00:04:40+11:00,25,,3,0,,,2026-12-10T11:20+11:00
