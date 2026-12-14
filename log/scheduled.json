@@ -366,8 +366,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-11T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; no verse (book passage)"
+  "status": "sent",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; no verse (book passage); Buffer shows it sent at 13:06:10 UTC on 11 Dec (08:06 Eastern); https://www.youtube.com/shorts/RQu6b9q0nzU; related video to set in YouTube Studio: Film 3, In the name of Jesus, https://youtu.be/PBH1Pfe7t-o (neither queue choice is on the channel yet)"
  },
  {
   "queue_id": "proverbs-4-20-22",
@@ -376,8 +376,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-12T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; Proverbs 4:20-22 checked on biblehub.com/proverbs/4-20.htm, 4-21.htm and 4-22.htm (exact match)"
+  "status": "sent",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; Proverbs 4:20-22 checked on biblehub.com/proverbs/4-20.htm, 4-21.htm and 4-22.htm (exact match); Buffer shows it sent at 13:04:31 UTC on 12 Dec (08:04 Eastern); https://www.youtube.com/shorts/gq4eYyRMaXs; related video to set in YouTube Studio: Film 3, In the name of Jesus, https://youtu.be/PBH1Pfe7t-o (neither queue choice is on the channel yet)"
  },
  {
   "queue_id": "stand-07",
@@ -386,8 +386,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-13T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; Mark 9:24 checked on biblehub.com/mark/9-24.htm (exact match)"
+  "status": "sent",
+  "note": "daily task 3 Dec 11:19 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; on its Reel day; Mark 9:24 checked on biblehub.com/mark/9-24.htm (exact match); Buffer shows it sent at 13:04:26 UTC on 13 Dec (08:04 Eastern); https://www.youtube.com/shorts/KmdIvAE5c04; related video to set in YouTube Studio: Film 3, In the name of Jesus, https://youtu.be/PBH1Pfe7t-o (neither queue choice is on the channel yet)"
  },
  {
   "queue_id": "book-what-do-i-say",
@@ -435,8 +435,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-10T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 9 Dec 11:17 Melbourne; Hebrews 4:16 checked word for word against the Berean Standard Bible line on biblehub.com/hebrews/4-16.htm (exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with week-4-if-you-are-still-sick",
+  "status": "sent",
+  "note": "daily task 9 Dec 11:17 Melbourne; Hebrews 4:16 checked word for word against the Berean Standard Bible line on biblehub.com/hebrews/4-16.htm (exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with week-4-if-you-are-still-sick; Buffer shows it sent at 13:05:15 UTC on 10 Dec (08:05 Eastern)",
   "channel": "instagram"
  },
  {
@@ -445,8 +445,8 @@
   "kind": "carousel",
   "slot": "morning",
   "due_at": "2026-12-10T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 9 Dec 11:17 Melbourne; approved prayer card (five slides, each looked at); Hebrews 4:16 checked on biblehub.com/hebrews/4-16.htm (exact match); still, so no Short",
+  "status": "sent",
+  "note": "daily task 9 Dec 11:17 Melbourne; approved prayer card (five slides, each looked at); Hebrews 4:16 checked on biblehub.com/hebrews/4-16.htm (exact match); still, so no Short; Buffer shows it sent at 13:07:17 UTC on 10 Dec (08:07 Eastern); https://www.instagram.com/p/DgxOApYEcxv/",
   "channel": "instagram"
  },
  {
@@ -455,8 +455,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-11T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 9 Dec 11:17 Melbourne; no verse (book passage, A Word Before We Begin); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with book-is-it-my-place",
+  "status": "sent",
+  "note": "daily task 9 Dec 11:17 Melbourne; no verse (book passage, A Word Before We Begin); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with book-is-it-my-place; Buffer shows it sent at 13:07:03 UTC on 11 Dec (08:07 Eastern)",
   "channel": "instagram"
  },
  {
@@ -465,8 +465,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-11T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 9 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 57570; no verse (book passage); video committed on main, 1080 x 1920, H.264 and AAC, 61.07 s; its Short is 6b10b67d31ce307e36706938, same day",
+  "status": "sent",
+  "note": "daily task 9 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 57570; no verse (book passage); video committed on main, 1080 x 1920, H.264 and AAC, 61.07 s; its Short is 6b10b67d31ce307e36706938, same day; Buffer shows it sent at 13:06:18 UTC on 11 Dec (08:06 Eastern); https://www.instagram.com/reel/Dgzy45UouEX/",
   "channel": "instagram"
  },
  {
@@ -475,8 +475,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-12T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 9 Dec 11:17 Melbourne; Proverbs 4:20-22 checked word for word against the Berean Standard Bible lines on biblehub.com/proverbs/4-20.htm and biblehub.com/p/bsb/heb/proverbs/4.shtml (exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with proverbs-4-20-22",
+  "status": "sent",
+  "note": "daily task 9 Dec 11:17 Melbourne; Proverbs 4:20-22 checked word for word against the Berean Standard Bible lines on biblehub.com/proverbs/4-20.htm and biblehub.com/p/bsb/heb/proverbs/4.shtml (exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with proverbs-4-20-22; Buffer shows it sent at 13:04:16 UTC on 12 Dec (08:04 Eastern)",
   "channel": "instagram"
  },
  {
@@ -485,8 +485,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-12T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 9 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 18040; Proverbs 4:20-22 checked (exact match); video committed on main, 1080 x 1920, H.264 and AAC, 21.54 s; its Short is 6b10b67e31ce307e36706976, same day",
+  "status": "sent",
+  "note": "daily task 9 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 18040; Proverbs 4:20-22 checked (exact match); video committed on main, 1080 x 1920, H.264 and AAC, 21.54 s; its Short is 6b10b67e31ce307e36706976, same day; Buffer shows it sent at 13:07:03 UTC on 12 Dec (08:07 Eastern)",
   "channel": "instagram"
  },
  {
@@ -495,8 +495,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-13T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 9 Dec 11:17 Melbourne; no verse on the picture (Mark 9:24 is in its Reel, checked 3 Dec); picture looked at; link /pray?utm_source=instagram&utm_medium=story; its Reel (stand-07) waits for room in Buffer; its Short is 6b10b67f81f496d186d1d948",
+  "status": "sent",
+  "note": "daily task 9 Dec 11:17 Melbourne; no verse on the picture (Mark 9:24 is in its Reel, checked 3 Dec); picture looked at; link /pray?utm_source=instagram&utm_medium=story; its Reel (stand-07) waits for room in Buffer; its Short is 6b10b67f81f496d186d1d948; Buffer shows it sent at 13:06:43 UTC on 13 Dec (08:06 Eastern)",
   "channel": "instagram"
  },
  {
@@ -506,8 +506,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-13T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 10 Dec 11:19 Melbourne; Reel, isAiGenerated false, thumbnailOffset 18666; Mark 9:24 checked word for word against the Berean Standard Bible line on biblehub.com/mark/9-24.htm (exact match, caption and video); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 22.17 s; goes with story-stand-07 (6b189f3da02a31f15ad4fb28) and its Short 6b10b67f81f496d186d1d948, same day"
+  "status": "sent",
+  "note": "daily task 10 Dec 11:19 Melbourne; Reel, isAiGenerated false, thumbnailOffset 18666; Mark 9:24 checked word for word against the Berean Standard Bible line on biblehub.com/mark/9-24.htm (exact match, caption and video); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 22.17 s; goes with story-stand-07 (6b189f3da02a31f15ad4fb28) and its Short 6b10b67f81f496d186d1d948, same day; Buffer shows it sent at 13:06:35 UTC on 13 Dec (08:06 Eastern)"
  },
  {
   "queue_id": "story-book-how-do-i-lead-others",
@@ -518,5 +518,105 @@
   "due_at": "2026-12-14T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 10 Dec 11:19 Melbourne; no verse on the picture (James 1:22 is in its Reel; checked again on biblehub.com/james/1-22.htm, Berean Standard Bible line, matches); picture looked at; link /pray?utm_source=instagram&utm_medium=story; goes with book-how-do-i-lead-others (Reel, next to book) and its Short 6b12074dbc85def9b18f8961"
+ },
+ {
+  "queue_id": "book-how-do-i-lead-others",
+  "channel": "instagram",
+  "buffer_post_id": "6b1f37e2bee0e9daae110728",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-14T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 14 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 54680; James 1:22 (shown on screen) checked word for word against the Berean Standard Bible line on biblehub.com/james/1-22.htm (exact match); video committed on main, 1080 x 1920, H.264 and AAC, 58.18 s, uploaded to Buffer as asset 6b1f37ca2fc1563b904b0e3e; goes with story-book-how-do-i-lead-others (6b19f00fd456f1c6e62e8595) and its Short 6b12074dbc85def9b18f8961, same day"
+ },
+ {
+  "queue_id": "story-james-5-14-15-1215",
+  "channel": "instagram",
+  "buffer_post_id": "6b1f37ebbee0e9daae110e66",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-15T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 14 Dec 11:17 Melbourne; From James 5:14-15 checked: 5:14 on the Berean line of biblehub.com/parallel/james/5-14.htm (exact match), the first sentence of 5:15 on heartlight.org/bible/James5.15 (exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37cb8181bcd74619082f; goes with james-5-14-15"
+ },
+ {
+  "queue_id": "james-5-14-15",
+  "channel": "instagram",
+  "buffer_post_id": "6b1f37eccc218f1d97d8bbfd",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-15T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 14 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 13280; From James 5:14-15 checked as for its Story (exact match); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 16.78 s, asset 6b1f37cc75ca88f1d01cf52b; its Short is 6b1f37f25f81751efe3b074a, same day"
+ },
+ {
+  "queue_id": "james-5-14-15",
+  "channel": "youtube",
+  "buffer_post_id": "6b1f37f25f81751efe3b074a",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-15T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f37eccc218f1d97d8bbfd, same day; asset 6b1f37cc75ca88f1d01cf52b"
+ },
+ {
+  "queue_id": "story-galatians-6-9-1216",
+  "channel": "instagram",
+  "buffer_post_id": "6b1f38015f81751efe3b08b1",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-16T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 14 Dec 11:17 Melbourne; Galatians 6:9 checked word for word against biblestudytools.com/bsb/galatians/6-9.html (BSB; exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37cd485fe0072f212194; goes with galatians-6-9"
+ },
+ {
+  "queue_id": "galatians-6-9",
+  "channel": "instagram",
+  "buffer_post_id": "6b1f38015764005428ad0264",
+  "kind": "verse",
+  "slot": "morning",
+  "due_at": "2026-12-16T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 14 Dec 11:17 Melbourne; still (paper layout); Galatians 6:9 checked (exact match); picture looked at; asset 6b1f37ce2fc1563b904b0e41; still, so no Short"
+ },
+ {
+  "queue_id": "story-stand-08",
+  "channel": "instagram",
+  "buffer_post_id": "6b1f38025764005428ad0395",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-17T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 14 Dec 11:17 Melbourne; no verse on the picture (Romans 10:11 is in its Reel); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37cf75ca88f1d01cf52c; goes with stand-08"
+ },
+ {
+  "queue_id": "stand-08",
+  "channel": "instagram",
+  "buffer_post_id": "6b1f3802cc218f1d97d8c25c",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-17T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 14 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 18040; Romans 10:11 checked word for word against biblehub.com/p/bsb/romans/10.shtml (labelled Berean Study Bible (BSB); exact match); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 21.54 s, asset 6b1f37d075ca88f1d01cf52d; its Short is 6b1f380cbee0e9daae1110e8, same day"
+ },
+ {
+  "queue_id": "stand-08",
+  "channel": "youtube",
+  "buffer_post_id": "6b1f380cbee0e9daae1110e8",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-17T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f3802cc218f1d97d8c25c, same day; asset 6b1f37d075ca88f1d01cf52d"
+ },
+ {
+  "queue_id": "story-book-what-is-jesus-like",
+  "channel": "instagram",
+  "buffer_post_id": "6b1f380dcc218f1d97d8c51b",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-18T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 14 Dec 11:17 Melbourne; the picture quotes the book (\"Anyone who has seen Jesus has seen the Father\", Chapter One), not a verse; John 14:9 read on biblehub.com/john/14-9.htm (Berean Standard Bible line has \"Anyone who has seen Me has seen the Father\"); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37d175ca88f1d01cf52f; its Reel (book-what-is-jesus-like, 18 Dec) is next to book, with its Short; Luke 4:40, Matthew 12:15 and Matthew 8:16 in that Reel are still to be checked"
  }
 ]
