@@ -536,8 +536,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-15T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 14 Dec 11:17 Melbourne; From James 5:14-15 checked: 5:14 on the Berean line of biblehub.com/parallel/james/5-14.htm (exact match), the first sentence of 5:15 on heartlight.org/bible/James5.15 (exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37cb8181bcd74619082f; goes with james-5-14-15"
+  "status": "sent",
+  "note": "daily task 14 Dec 11:17 Melbourne; From James 5:14-15 checked: 5:14 on the Berean line of biblehub.com/parallel/james/5-14.htm (exact match), the first sentence of 5:15 on heartlight.org/bible/James5.15 (exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37cb8181bcd74619082f; goes with james-5-14-15; sent 13:04:43 UTC 15 Dec (08:04 Eastern)"
  },
  {
   "queue_id": "james-5-14-15",
@@ -546,8 +546,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-15T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 14 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 13280; From James 5:14-15 checked as for its Story (exact match); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 16.78 s, asset 6b1f37cc75ca88f1d01cf52b; its Short is 6b1f37f25f81751efe3b074a, same day"
+  "status": "sent",
+  "note": "daily task 14 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 13280; From James 5:14-15 checked as for its Story (exact match); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 16.78 s, asset 6b1f37cc75ca88f1d01cf52b; its Short is 6b1f37f25f81751efe3b074a, same day; sent 13:07:43 UTC 15 Dec (08:07 Eastern)"
  },
  {
   "queue_id": "james-5-14-15",
@@ -556,8 +556,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-15T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f37eccc218f1d97d8bbfd, same day; asset 6b1f37cc75ca88f1d01cf52b"
+  "status": "error",
+  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f37eccc218f1d97d8bbfd, same day; asset 6b1f37cc75ca88f1d01cf52b; FAILED at 08:00 Eastern 15 Dec: Buffer error \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" Not retried (daily task 16 Dec 11:17 Melbourne): the only slot that keeps it on its Reel's day, 08:00 Eastern 15 Dec, had passed; left in Buffer as it is; Graham told"
  },
  {
   "queue_id": "story-galatians-6-9-1216",
@@ -648,5 +648,35 @@
   "due_at": "2026-12-19T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 15 Dec 11:17 Melbourne; Isaiah 53:5 checked word for word against the Berean Standard Bible line on biblehub.com/isaiah/53-5.htm (exact match); picture looked at (modern layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b2087adc905d8c3939c5c81; its Reel and Short (isaiah-53-5, 19 Dec) are next to book"
+ },
+ {
+  "queue_id": "isaiah-53-5",
+  "channel": "instagram",
+  "buffer_post_id": "6b21d9268abd92cf22b58513",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-19T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 16 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 11670; Isaiah 53:5 checked again word for word against the Berean Standard Bible line on biblehub.com/isaiah/53-5.htm (exact match); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 15.17 s, uploaded to Buffer as asset 6b21d91d18bd5a2ca3bfb443; goes with story-isaiah-53-5-1219 (6b2087bcf00666398b97a5c5) and its Short 6b21d92d912e91d3ba46292a, same day; caption equal to the queue"
+ },
+ {
+  "queue_id": "isaiah-53-5",
+  "channel": "youtube",
+  "buffer_post_id": "6b21d92d912e91d3ba46292a",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-19T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 16 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b21d9268abd92cf22b58513, same day; asset 6b21d91d18bd5a2ca3bfb443; description and title equal to the queue"
+ },
+ {
+  "queue_id": "story-stand-09",
+  "channel": "instagram",
+  "buffer_post_id": "6b21d92e912e91d3ba46292b",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-20T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 16 Dec 11:17 Melbourne; the picture shows the Chapter Nine statement only, no verse text (John 14:13–14 is in its Reel, stand-09, to be checked when that is booked); picture looked at (dawn layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b21d91e7ec5c3cf406459c2; its Reel and Short (stand-09, 20 Dec) are next to book"
  }
 ]
