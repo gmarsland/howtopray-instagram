@@ -556,8 +556,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-15T08:00:00-05:00",
-  "status": "error",
-  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f37eccc218f1d97d8bbfd, same day; asset 6b1f37cc75ca88f1d01cf52b; FAILED at 08:00 Eastern 15 Dec: Buffer error \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" Not retried (daily task 16 Dec 11:17 Melbourne): the only slot that keeps it on its Reel's day, 08:00 Eastern 15 Dec, had passed; left in Buffer as it is; Graham told"
+  "status": "sent",
+  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f37eccc218f1d97d8bbfd, same day; asset 6b1f37cc75ca88f1d01cf52b; FAILED at 08:00 Eastern 15 Dec: Buffer error \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" Not retried (daily task 16 Dec 11:17 Melbourne): the only slot that keeps it on its Reel's day, 08:00 Eastern 15 Dec, had passed; left in Buffer as it is; Graham told; then re-timed OUTSIDE this task (Buffer updatedAt 13:07:35 UTC 16 Dec; dueAt now 13:00 UTC 16 Dec) and published at 13:06:10 UTC on 16 Dec (08:06 Eastern), the day after its Reel, on the Galatians 6:9 still day; the only Short that day; https://www.youtube.com/shorts/R0hBQ9hDLUc; notifySubscribers false in Buffer; related video to set in YouTube Studio: Film 3, In the name of Jesus, https://youtu.be/PBH1Pfe7t-o (the queue's first choice, Full length: Why Do Christians Pray 'in Jesus' Name'?, is not on the channel yet)"
  },
  {
   "queue_id": "story-galatians-6-9-1216",
@@ -566,8 +566,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-16T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 14 Dec 11:17 Melbourne; Galatians 6:9 checked word for word against biblestudytools.com/bsb/galatians/6-9.html (BSB; exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37cd485fe0072f212194; goes with galatians-6-9"
+  "status": "error",
+  "note": "daily task 14 Dec 11:17 Melbourne; Galatians 6:9 checked word for word against biblestudytools.com/bsb/galatians/6-9.html (BSB; exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37cd485fe0072f212194; goes with galatians-6-9; FAILED at 08:00 Eastern 16 Dec: Buffer error \"An unknown error has occurred. Please retry the post again, and get in touch if this persists.\" Not retried (daily task 17 Dec 11:21 Melbourne): its only slot (08:00 Eastern 16 Dec) had passed, another time would not be a README slot, and 17 Dec already has its own Story; left in Buffer as it is; Graham told"
  },
  {
   "queue_id": "galatians-6-9",
@@ -576,8 +576,8 @@
   "kind": "verse",
   "slot": "morning",
   "due_at": "2026-12-16T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 14 Dec 11:17 Melbourne; still (paper layout); Galatians 6:9 checked (exact match); picture looked at; asset 6b1f37ce2fc1563b904b0e41; still, so no Short"
+  "status": "sent",
+  "note": "daily task 14 Dec 11:17 Melbourne; still (paper layout); Galatians 6:9 checked (exact match); picture looked at; asset 6b1f37ce2fc1563b904b0e41; still, so no Short; Buffer shows it sent at 13:08:07 UTC on 16 Dec (08:08 Eastern)"
  },
  {
   "queue_id": "story-stand-08",
@@ -678,5 +678,35 @@
   "due_at": "2026-12-20T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 16 Dec 11:17 Melbourne; the picture shows the Chapter Nine statement only, no verse text (John 14:13–14 is in its Reel, stand-09, to be checked when that is booked); picture looked at (dawn layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b21d91e7ec5c3cf406459c2; its Reel and Short (stand-09, 20 Dec) are next to book"
+ },
+ {
+  "queue_id": "stand-09",
+  "channel": "instagram",
+  "buffer_post_id": "6b232bc555ab2eb5f02e1353",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-20T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 17 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 23033; John 14:13–14 (caption and on screen) checked word for word against the Berean Standard Bible: biblehub.com/john/14-13.htm (BSB line, exact), biblehub.com/parallel/john/14-14.htm (exact) and biblestudytools.com/bsb/john/14-13.html (13 and 14 exact); cover looked at (arch layout); video committed on main, 1080 x 1920, H.264 and AAC, 26.53 s, uploaded to Buffer as asset 6b232bbd727e82a28c5b2c41; goes with story-stand-09 (6b21d92e912e91d3ba46292b) and its Short 6b232bcc55ab2eb5f02e1551, same day; caption equal to the queue"
+ },
+ {
+  "queue_id": "stand-09",
+  "channel": "youtube",
+  "buffer_post_id": "6b232bcc55ab2eb5f02e1551",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-20T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 17 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b232bc555ab2eb5f02e1353, same day; asset 6b232bbd727e82a28c5b2c41; description and title equal to the queue"
+ },
+ {
+  "queue_id": "story-book-keep-seeing-your-doctor",
+  "channel": "instagram",
+  "buffer_post_id": "6b232bcd9cdc00899a6616b1",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-21T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 17 Dec 11:21 Melbourne; the picture shows the book's words only, no verse (Colossians 4:14 is in its Reel, book-keep-seeing-your-doctor, to be checked when that is booked); picture looked at (classic layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b232bbe449dd6505baf194b; its Reel and Short (book-keep-seeing-your-doctor, 21 Dec) are next to book"
  }
 ]
