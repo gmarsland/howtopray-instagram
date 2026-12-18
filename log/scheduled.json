@@ -708,5 +708,35 @@
   "due_at": "2026-12-21T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 17 Dec 11:21 Melbourne; the picture shows the book's words only, no verse (Colossians 4:14 is in its Reel, book-keep-seeing-your-doctor, to be checked when that is booked); picture looked at (classic layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b232bbe449dd6505baf194b; its Reel and Short (book-keep-seeing-your-doctor, 21 Dec) are next to book"
+ },
+ {
+  "queue_id": "book-keep-seeing-your-doctor",
+  "channel": "instagram",
+  "buffer_post_id": "6b247d421944729d889976af",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-21T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 18 Dec 11:22 Melbourne; Reel, isAiGenerated false, thumbnailOffset 76610; Colossians 4:14 (on screen: Paul calls him “the beloved physician” (Colossians 4:14)) checked word for word against the Berean Standard Bible line on biblehub.com/colossians/4-14.htm (“Luke, the beloved physician, and Demas send you greetings.”) and biblehub.com/bsb-strongs/colossians/4.htm (same); cover and frames looked at (split layout); video committed on main, 1080 x 1920, H.264 and AAC, 80.11 s, uploaded to Buffer as asset 6b247d38331d97ed3434c6e5; goes with story-book-keep-seeing-your-doctor (6b232bcd9cdc00899a6616b1) and its Short 6b247d464487d8c9690e45a4, same day; caption equal to the queue"
+ },
+ {
+  "queue_id": "book-keep-seeing-your-doctor",
+  "channel": "youtube",
+  "buffer_post_id": "6b247d464487d8c9690e45a4",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-21T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 18 Dec 11:22 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b247d421944729d889976af, same day; asset 6b247d38331d97ed3434c6e5; description and title equal to the queue"
+ },
+ {
+  "queue_id": "story-psalm-147-3-1222",
+  "channel": "instagram",
+  "buffer_post_id": "6b247d4ac0c7ba1de1666cfc",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-22T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 18 Dec 11:22 Melbourne; Psalm 147:3 checked word for word against the Berean Standard Bible line on biblehub.com/psalms/147-3.htm (“He heals the brokenhearted and binds up their wounds.”, exact match); picture looked at (paper layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b247d39eecd35674980dbcb; its still (psalm-147-3, 22 Dec, headline layout) is next to book; a still, so no Short that day"
  }
 ]
