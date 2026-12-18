@@ -586,8 +586,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-17T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 14 Dec 11:17 Melbourne; no verse on the picture (Romans 10:11 is in its Reel); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37cf75ca88f1d01cf52c; goes with stand-08"
+  "status": "sent",
+  "note": "daily task 14 Dec 11:17 Melbourne; no verse on the picture (Romans 10:11 is in its Reel); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37cf75ca88f1d01cf52c; goes with stand-08; Buffer shows it sent at 13:06:47 UTC on 17 Dec (08:06 Eastern)"
  },
  {
   "queue_id": "stand-08",
@@ -596,8 +596,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-17T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 14 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 18040; Romans 10:11 checked word for word against biblehub.com/p/bsb/romans/10.shtml (labelled Berean Study Bible (BSB); exact match); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 21.54 s, asset 6b1f37d075ca88f1d01cf52d; its Short is 6b1f380cbee0e9daae1110e8, same day"
+  "status": "sent",
+  "note": "daily task 14 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 18040; Romans 10:11 checked word for word against biblehub.com/p/bsb/romans/10.shtml (labelled Berean Study Bible (BSB); exact match); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 21.54 s, asset 6b1f37d075ca88f1d01cf52d; its Short is 6b1f380cbee0e9daae1110e8, same day; Buffer shows it sent at 13:09:29 UTC on 17 Dec (08:09 Eastern)"
  },
  {
   "queue_id": "stand-08",
@@ -606,8 +606,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-17T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f3802cc218f1d97d8c25c, same day; asset 6b1f37d075ca88f1d01cf52d"
+  "status": "error",
+  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f3802cc218f1d97d8c25c, same day; asset 6b1f37d075ca88f1d01cf52d; FAILED at 08:00 Eastern 17 Dec: Buffer error \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" (Buffer updatedAt unchanged since 14 Dec). Not retried (daily task 18 Dec 11:22 Melbourne): its only slot, 08:00 Eastern 17 Dec, had passed; another time would not be a README slot; 18 Dec already has its own Short (book-what-is-jesus-like), and at most one Short a day; left in Buffer as it is; Graham told"
  },
  {
   "queue_id": "story-book-what-is-jesus-like",
