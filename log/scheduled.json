@@ -758,5 +758,35 @@
   "due_at": "2026-12-23T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 19 Dec 11:21 Melbourne; From Matthew 8:17 (“He took up our infirmities and carried our diseases.”) checked word for word against the Berean Standard Bible line on biblehub.com/matthew/8-17.htm and biblestudytools.com/bsb/matthew/8-17.html (both “took up”, exact match; the older Berean Study Bible line on biblehub.com/parallel/matthew/8-17.htm and the page titles say “took on”, which is not the Standard text); picture looked at (highlight layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b25ce98cf44dece5f731e23; its Reel and Short (matthew-8-17, 23 Dec, dawn layout) are next to book"
+ },
+ {
+  "queue_id": "matthew-8-17",
+  "channel": "instagram",
+  "buffer_post_id": "6b272185c7a6e541bdfc90e2",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-23T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 20 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 3910; From Matthew 8:17 (caption and on screen: “He took up our infirmities and carried our diseases.”) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/8-17.htm and on biblestudytools.com/matthew/8-17-compare.html (both “took up”, exact match; the biblehub page title and its interlinear context read “took on”, not the Standard line); cover and a sheet of frames looked at (dawn layout); video committed on main, 1080 x 1920, H.264 and AAC, 7.41 s, uploaded to Buffer as asset 6b27217f4068b6b35bd35128; goes with story-matthew-8-17-1223 (6b25cea347b676a5063c3936) and its Short 6b27218c8853afb10bf7bada, same day; caption equal to the queue"
+ },
+ {
+  "queue_id": "matthew-8-17",
+  "channel": "youtube",
+  "buffer_post_id": "6b27218c8853afb10bf7bada",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-23T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue"
+ },
+ {
+  "queue_id": "story-stand-12",
+  "channel": "instagram",
+  "buffer_post_id": "6b27218d544619e160d07df9",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-24T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 20 Dec 11:21 Melbourne; the picture shows the Chapter Twelve statement only, no verse text (Acts 4:20 is in its Reel, stand-12, to be checked when that is booked); picture looked at (arch layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b272180437a3cfb8ff85375; alt text equal to the queue; its Reel and Short (stand-12, 24 Dec, paper layout) are next to book"
  }
 ]
