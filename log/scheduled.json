@@ -646,8 +646,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-19T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 15 Dec 11:17 Melbourne; Isaiah 53:5 checked word for word against the Berean Standard Bible line on biblehub.com/isaiah/53-5.htm (exact match); picture looked at (modern layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b2087adc905d8c3939c5c81; its Reel and Short (isaiah-53-5, 19 Dec) are next to book"
+  "status": "sent",
+  "note": "daily task 15 Dec 11:17 Melbourne; Isaiah 53:5 checked word for word against the Berean Standard Bible line on biblehub.com/isaiah/53-5.htm (exact match); picture looked at (modern layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b2087adc905d8c3939c5c81; its Reel and Short (isaiah-53-5, 19 Dec) are next to book; Buffer shows it sent at 13:07:43 UTC on 19 Dec (08:07 Eastern)"
  },
  {
   "queue_id": "isaiah-53-5",
@@ -656,8 +656,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-19T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 16 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 11670; Isaiah 53:5 checked again word for word against the Berean Standard Bible line on biblehub.com/isaiah/53-5.htm (exact match); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 15.17 s, uploaded to Buffer as asset 6b21d91d18bd5a2ca3bfb443; goes with story-isaiah-53-5-1219 (6b2087bcf00666398b97a5c5) and its Short 6b21d92d912e91d3ba46292a, same day; caption equal to the queue"
+  "status": "sent",
+  "note": "daily task 16 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 11670; Isaiah 53:5 checked again word for word against the Berean Standard Bible line on biblehub.com/isaiah/53-5.htm (exact match); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 15.17 s, uploaded to Buffer as asset 6b21d91d18bd5a2ca3bfb443; goes with story-isaiah-53-5-1219 (6b2087bcf00666398b97a5c5) and its Short 6b21d92d912e91d3ba46292a, same day; caption equal to the queue; Buffer shows it sent at 13:07:56 UTC on 19 Dec (08:07 Eastern)"
  },
  {
   "queue_id": "isaiah-53-5",
@@ -666,8 +666,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-19T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 16 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b21d9268abd92cf22b58513, same day; asset 6b21d91d18bd5a2ca3bfb443; description and title equal to the queue"
+  "status": "error",
+  "note": "daily task 16 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b21d9268abd92cf22b58513, same day; asset 6b21d91d18bd5a2ca3bfb443; description and title equal to the queue; ERROR in Buffer at its due time, 13:00 UTC on 19 Dec, exactly: \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" Not retried (its only slot, 08:00 Eastern on 19 Dec, has passed; 20 Dec has its own Short; at most one Short a day); left in Buffer as it is (daily task 20 Dec 11:21 Melbourne)"
  },
  {
   "queue_id": "story-stand-09",
