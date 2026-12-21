@@ -528,7 +528,7 @@
     if (g.label || g.hero) { if (g.ref) h += '<p class="lx-pd-ref">' + esc(g.ref) + '</p>'; }
     else if (g.words) h += '<p class="lx-pd-w">' + esc(g.words) + (g.ref ? ' <span class="lx-pd-ref in">' + esc(g.ref) + '</span>' : '') + '</p>';
     h += '<p class="lx-pd-price" id="sh-price"></p>';
-    if (lines.length > 1) h += '<div class="opt"><p class="opt-l"><label for="lx-pl"><b>Line on the back</b></label><span>' + lines.length + ' to choose from</span></p>' +
+    if (lines.length > 1) h += '<div class="opt"><p class="opt-l"><label for="lx-pl"><b>' + (g.base ? 'Line on the back' : 'Design') + '</b></label><span>' + lines.length + ' to choose from</span></p>' +
       '<div class="lx-sel full"><select id="lx-pl">' + lines.map(function (k) {
         return '<option value="' + esc(k.key) + '"' + (k === g ? ' selected' : '') + '>' + esc(k.words + (k.ref ? ' (' + k.ref + ')' : '')) + '</option>';
       }).join('') + '</select></div></div>';
