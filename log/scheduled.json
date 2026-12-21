@@ -605,9 +605,9 @@
   "buffer_post_id": "6b1f380cbee0e9daae1110e8",
   "kind": "reel",
   "slot": "morning",
-  "due_at": "2026-12-17T08:00:00-05:00",
-  "status": "error",
-  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f3802cc218f1d97d8c25c, same day; asset 6b1f37d075ca88f1d01cf52d; FAILED at 08:00 Eastern 17 Dec: Buffer error \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" (Buffer updatedAt unchanged since 14 Dec). Not retried (daily task 18 Dec 11:22 Melbourne): its only slot, 08:00 Eastern 17 Dec, had passed; another time would not be a README slot; 18 Dec already has its own Short (book-what-is-jesus-like), and at most one Short a day; left in Buffer as it is; Graham told"
+  "due_at": "2026-12-22T08:35:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f3802cc218f1d97d8c25c, same day; asset 6b1f37d075ca88f1d01cf52d; FAILED at 08:00 Eastern 17 Dec: Buffer error \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" (Buffer updatedAt unchanged since 14 Dec). Not retried (daily task 18 Dec 11:22 Melbourne): its only slot, 08:00 Eastern 17 Dec, had passed; another time would not be a README slot; 18 Dec already has its own Short (book-what-is-jesus-like), and at most one Short a day; left in Buffer as it is; Graham told; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-17T08:00:00-05:00 (error) to keep 24 h 15 min between Shorts; the one retry after the 17 Dec failure, on a still day"
  },
  {
   "queue_id": "story-book-what-is-jesus-like",
@@ -725,9 +725,9 @@
   "buffer_post_id": "6b247d464487d8c9690e45a4",
   "kind": "reel",
   "slot": "morning",
-  "due_at": "2026-12-21T08:00:00-05:00",
+  "due_at": "2026-12-21T08:20:00-05:00",
   "status": "scheduled",
-  "note": "daily task 18 Dec 11:22 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b247d421944729d889976af, same day; asset 6b247d38331d97ed3434c6e5; description and title equal to the queue"
+  "note": "daily task 18 Dec 11:22 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b247d421944729d889976af, same day; asset 6b247d38331d97ed3434c6e5; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-21T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts"
  },
  {
   "queue_id": "story-psalm-147-3-1222",
@@ -775,9 +775,9 @@
   "buffer_post_id": "6b27218c8853afb10bf7bada",
   "kind": "reel",
   "slot": "morning",
-  "due_at": "2026-12-23T08:00:00-05:00",
+  "due_at": "2026-12-23T08:50:00-05:00",
   "status": "scheduled",
-  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue"
+  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-23T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts"
  },
  {
   "queue_id": "story-stand-12",
@@ -805,9 +805,9 @@
   "buffer_post_id": "6b2871cc1ade8fa540d3cb23",
   "kind": "reel",
   "slot": "morning",
-  "due_at": "2026-12-24T08:00:00-05:00",
+  "due_at": "2026-12-24T09:05:00-05:00",
   "status": "scheduled",
-  "note": "daily task 21 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b2871cc69ca630ae25fc0c6, same day; asset 6b2871bfcbd811272168ae4d; description and title equal to the queue; may fail with the daily posting limit if the 23 Dec Short goes out (see learning.md, 21 Dec)"
+  "note": "daily task 21 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b2871cc69ca630ae25fc0c6, same day; asset 6b2871bfcbd811272168ae4d; description and title equal to the queue; may fail with the daily posting limit if the 23 Dec Short goes out (see learning.md, 21 Dec); growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-24T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts"
  },
  {
   "queue_id": "story-book-is-it-my-fault",
