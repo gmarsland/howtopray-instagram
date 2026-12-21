@@ -676,8 +676,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-20T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 16 Dec 11:17 Melbourne; the picture shows the Chapter Nine statement only, no verse text (John 14:13–14 is in its Reel, stand-09, to be checked when that is booked); picture looked at (dawn layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b21d91e7ec5c3cf406459c2; its Reel and Short (stand-09, 20 Dec) are next to book"
+  "status": "sent",
+  "note": "daily task 16 Dec 11:17 Melbourne; the picture shows the Chapter Nine statement only, no verse text (John 14:13–14 is in its Reel, stand-09, to be checked when that is booked); picture looked at (dawn layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b21d91e7ec5c3cf406459c2; its Reel and Short (stand-09, 20 Dec) are next to book; sent 2026-12-20T13:05:08Z"
  },
  {
   "queue_id": "stand-09",
@@ -686,8 +686,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-20T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 17 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 23033; John 14:13–14 (caption and on screen) checked word for word against the Berean Standard Bible: biblehub.com/john/14-13.htm (BSB line, exact), biblehub.com/parallel/john/14-14.htm (exact) and biblestudytools.com/bsb/john/14-13.html (13 and 14 exact); cover looked at (arch layout); video committed on main, 1080 x 1920, H.264 and AAC, 26.53 s, uploaded to Buffer as asset 6b232bbd727e82a28c5b2c41; goes with story-stand-09 (6b21d92e912e91d3ba46292b) and its Short 6b232bcc55ab2eb5f02e1551, same day; caption equal to the queue"
+  "status": "sent",
+  "note": "daily task 17 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 23033; John 14:13–14 (caption and on screen) checked word for word against the Berean Standard Bible: biblehub.com/john/14-13.htm (BSB line, exact), biblehub.com/parallel/john/14-14.htm (exact) and biblestudytools.com/bsb/john/14-13.html (13 and 14 exact); cover looked at (arch layout); video committed on main, 1080 x 1920, H.264 and AAC, 26.53 s, uploaded to Buffer as asset 6b232bbd727e82a28c5b2c41; goes with story-stand-09 (6b21d92e912e91d3ba46292b) and its Short 6b232bcc55ab2eb5f02e1551, same day; caption equal to the queue; sent 2026-12-20T13:06:52Z"
  },
  {
   "queue_id": "stand-09",
@@ -696,8 +696,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-20T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 17 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b232bc555ab2eb5f02e1353, same day; asset 6b232bbd727e82a28c5b2c41; description and title equal to the queue"
+  "status": "sent",
+  "note": "daily task 17 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b232bc555ab2eb5f02e1353, same day; asset 6b232bbd727e82a28c5b2c41; description and title equal to the queue; sent 2026-12-20T13:03:30Z"
  },
  {
   "queue_id": "story-book-keep-seeing-your-doctor",
