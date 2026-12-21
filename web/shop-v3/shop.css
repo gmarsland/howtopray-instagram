@@ -305,17 +305,15 @@ body.lx main { overflow-x: clip; }
 
 /* ---------- the opening: a man and a woman wearing the label, the lockup over them ---------- */
 .lx-hero { position: relative; background: #13233f; color: #f5f0e4; isolation: isolate; }
-.lx-hero-pics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; height: clamp(440px, 78vh, 820px); }
+.lx-hero-pics { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; height: clamp(380px, 66vh, 720px); }
+.lx-hero-pics::after { content: ''; position: absolute; inset: auto 0 0 0; height: 22%; pointer-events: none; background: linear-gradient(to top, #13233f, rgba(19, 35, 63, 0)); }
 .lx-hero-pic { position: relative; display: block; overflow: hidden; background: #1a2b49; }
 .lx-hero-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-.lx-hero::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  background: linear-gradient(to top, rgba(10, 19, 36, 0.92) 0%, rgba(10, 19, 36, 0.62) 30%, rgba(10, 19, 36, 0.08) 62%, rgba(10, 19, 36, 0) 78%); }
-.lx-hero.plain::after { display: none; }
-.lx-hero-copy { position: absolute; inset: auto 0 0 0; z-index: 2; padding-block: 0 clamp(2rem, 5vw, 3.6rem); text-align: center; }
-.lx-hero.plain .lx-hero-copy { position: relative; padding-block: clamp(3rem, 8vw, 5rem); }
+.lx-hero-copy { position: relative; padding-block: clamp(1.4rem, 3vw, 2.2rem) clamp(2.4rem, 5vw, 3.6rem); text-align: center; }
+.lx-hero.plain .lx-hero-copy { padding-block: clamp(3rem, 8vw, 5rem); }
 .lx-hero .lx-kicker { color: #d6b668; }
 .lx-lock { margin: 0; color: #f5f0e4; line-height: 0.95; text-wrap: balance; }
-.lx-lock .j { display: block; font-family: var(--serif); font-weight: 700; font-size: clamp(3.4rem, 11vw, 8.2rem); letter-spacing: 0.06em; text-shadow: 0 2px 30px rgba(0, 0, 0, 0.25); }
+.lx-lock .j { display: block; font-family: var(--serif); font-weight: 700; font-size: clamp(3.2rem, 9vw, 6.6rem); letter-spacing: 0.08em; padding-left: 0.08em; }
 .lx-lock .h { display: block; margin-top: 0.35rem; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(1.45rem, 3.4vw, 2.6rem); color: #d6b668; letter-spacing: 0.01em; }
 .lx-lede { margin: 1.1rem auto 0; max-width: 34rem; font-size: clamp(1.08rem, 2vw, 1.3rem); line-height: 1.45; color: #e9e2d0; }
 .lx-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; margin-top: 1.6rem; }
@@ -326,7 +324,7 @@ body.lx main { overflow-x: clip; }
 .btn.lx-btn-ghost:hover { background: rgba(245, 240, 228, 0.12); }
 @media (max-width: 759px) {
   .lx-hero-pics { grid-template-columns: 1fr; height: auto; }
-  .lx-hero-pic { display: none; aspect-ratio: 4 / 5.6; max-height: 88vh; }
+  .lx-hero-pic { display: none; aspect-ratio: 4 / 4.4; max-height: 64vh; }
   .lx-hero-pic.mid { display: block; }
   .lx-cta .btn { min-width: 0; flex: 1 1 8rem; }
 }
@@ -340,6 +338,7 @@ body.lx main { overflow-x: clip; }
 @media (max-width: 759px) { .lx-promise ul { grid-template-columns: 1fr; gap: 0.7rem; padding-block: 1.1rem; } }
 
 /* ---------- shop by person ---------- */
+.lx-tiles, .lx-grid, .lx-four, .lx-promise ul, .lx-trust ul, .lx-facts { padding: 0; }
 .lx-tiles { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sh-gap); }
 .lx-tile { position: relative; display: block; overflow: hidden; border-radius: 6px; aspect-ratio: 4 / 5; background: var(--tile); color: #f5f0e4; text-decoration: none; isolation: isolate; }
 .lx-tile-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--sh-ease), opacity 0.55s var(--sh-ease); }
@@ -358,13 +357,13 @@ body.lx main { overflow-x: clip; }
 }
 
 /* ---------- the lines: navy cards, set like the backs ---------- */
-.lx-linerail { grid-auto-columns: clamp(176px, 17vw, 236px); }
-.lx-line { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; width: 100%; aspect-ratio: 3 / 4;
-  padding: 1.2rem 1rem; border: 0; border-radius: 6px; background: #13233f; color: #f5f0e4; font: inherit; cursor: pointer;
+.lx-linerail { grid-auto-columns: clamp(180px, 17vw, 240px); }
+.lx-line { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; width: 100%; aspect-ratio: 4 / 4.6;
+  padding: 1.4rem 1.1rem 2.6rem; border: 0; border-radius: 6px; background: #13233f; color: #f5f0e4; font: inherit; cursor: pointer;
   box-shadow: inset 0 0 0 1px rgba(214, 182, 104, 0.28); transition: box-shadow 0.25s, transform 0.4s var(--sh-ease); }
 .lx-line::before { content: ''; position: absolute; inset: 8px; border: 1px solid rgba(214, 182, 104, 0.35); border-radius: 3px; pointer-events: none; }
 .lx-line-e svg { width: 1.9rem; height: 1.9rem; color: #d6b668; }
-.lx-line-w { display: block; margin-top: 0.9rem; font-family: var(--serif); font-weight: 700; font-size: clamp(1.15rem, 1.5vw, 1.4rem); line-height: 1.2; text-wrap: balance; }
+.lx-line-w { display: block; margin-top: 0.9rem; font-family: var(--serif); font-weight: 700; font-size: clamp(1.3rem, 1.75vw, 1.65rem); line-height: 1.18; text-wrap: balance; }
 .lx-line-r { display: block; margin-top: 0.75rem; padding-top: 0.6rem; border-top: 1px solid rgba(214, 182, 104, 0.6); font: 700 0.72rem var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: #d6b668; }
 .lx-line-n { position: absolute; left: 0; right: 0; bottom: 1.05rem; display: inline-flex; justify-content: center; align-items: center; gap: 0.35rem; font-size: 0.85rem; color: #c9cfdb; opacity: 0.9; }
 .lx-line-n svg { width: 14px; height: 14px; }
@@ -382,12 +381,14 @@ body.lx main { overflow-x: clip; }
 .lx-seg button { min-height: 40px; padding: 0 1rem; border: 0; border-radius: 999px; background: transparent; color: var(--ink); font: inherit; font-weight: 700; font-size: 0.98rem; cursor: pointer; transition: background 0.2s, color 0.2s; }
 .lx-seg button[aria-pressed='true'] { background: var(--btn-bg); color: var(--btn-fg); }
 .lx-seg button:focus-visible, .lx-chip:focus-visible { outline: 2px solid var(--gold-soft); outline-offset: 2px; }
-.lx-chips { display: flex; gap: 0.45rem; flex: 1 1 22rem; min-width: 0; overflow-x: auto; scrollbar-width: none; padding-block: 2px; }
+.lx-chips { display: flex; gap: 0.45rem; flex: 1 1 22rem; min-width: 0; overflow-x: auto; scrollbar-width: none; padding-block: 2px; padding-right: 2rem;
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); }
 .lx-chips::-webkit-scrollbar { display: none; }
 .lx-chip { flex: none; min-height: 40px; padding: 0 0.95rem; border-radius: 999px; border: 1.5px solid var(--edge); background: transparent; color: var(--ink); font: inherit; font-weight: 700; font-size: 0.95rem; cursor: pointer; white-space: nowrap; transition: border-color 0.2s, background 0.2s; }
 .lx-chip:hover { border-color: var(--ink); }
 .lx-chip[aria-pressed='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.lx-sels { display: flex; gap: 0.6rem; flex: none; margin-left: auto; }
+.lx-sels { display: flex; gap: 0.6rem; flex: none; }
+.lx-hd-cat { align-items: flex-end; flex-wrap: wrap; }
 .lx-sel { position: relative; display: inline-block; color: var(--ink); }
 .lx-sel select { -webkit-appearance: none; appearance: none; min-height: 40px; max-width: 15rem; padding: 0 2.3rem 0 0.95rem; border-radius: 6px; border: 1.5px solid var(--edge); background: var(--paper); color: var(--ink);
   font: inherit; font-weight: 700; font-size: 0.95rem; cursor: pointer; text-overflow: ellipsis; }
@@ -400,7 +401,7 @@ body.lx main { overflow-x: clip; }
   .lx-seg { width: 100%; }
   .lx-seg button { flex: 1; padding: 0 0.4rem; }
   .lx-chips { flex-basis: 100%; margin-inline: calc(-1 * var(--sh-pad)); padding-inline: var(--sh-pad); }
-  .lx-sels { width: 100%; margin-left: 0; }
+  .lx-sels { width: 100%; }
   .lx-sels .lx-sel { flex: 1; min-width: 0; }
   .lx-sels select { width: 100%; max-width: none; }
 }
@@ -437,7 +438,7 @@ body.lx main { overflow-x: clip; }
 /* ---------- on the back ---------- */
 .lx-back { margin-top: clamp(2.6rem, 6vw, 4.8rem); padding-block: clamp(2.6rem, 6vw, 4.8rem); background: var(--warm); border-block: 1px solid var(--rule); }
 .lx-back-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.6rem, 5vw, 5rem); align-items: center; }
-.lx-back-pic { position: relative; aspect-ratio: 4 / 5; border-radius: 6px; overflow: hidden; background: var(--tile); max-height: 720px; }
+.lx-back-pic { position: relative; aspect-ratio: 1 / 1; border-radius: 6px; overflow: hidden; background: var(--tile); }
 .lx-back-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .lx-back-copy h2 { font-size: clamp(1.8rem, 3.8vw, 2.8rem); line-height: 1.12; max-width: 15em; }
 .lx-back-copy p:not(.lx-kicker) { margin-top: 1rem; font-size: 1.12rem; line-height: 1.6; max-width: 34em; }

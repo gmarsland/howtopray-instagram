@@ -70,7 +70,11 @@
   // Every product from Fourthwall becomes part of a "group": one kind of piece with one line on it, in every colour it
   // comes in (the original navy hoodie and the white or pink hoodie are one group). A card shows one group.
   var S = null, BY = {}, PIECES = [], PIECE_OF = {}, GROUPS = [], GKEY = {}, LINES = [];
-  var KIND_RANK = ['Premium Hoodie', 'Heavyweight Hoodie', 'Premium Crew Jumper', 'Heavyweight Crew Sweatshirt', 'Knitted Jumper', 'Heavyweight T-Shirt', "Women's Relaxed T-Shirt", "Kids' Hoodie", "Kids' T-Shirt"];
+  var KIND_RANK = ['Premium Hoodie', 'Heavyweight Hoodie', "Women's Relaxed T-Shirt", 'Heavyweight T-Shirt', 'Premium Crew Jumper', 'Heavyweight Crew Sweatshirt', 'Knitted Jumper', "Kids' Hoodie", "Kids' T-Shirt"];
+  // For the original pieces, when no person is chosen, the card's colour and picture (Graham's own Fourthwall pictures),
+  // so the first row shows men and women alike, and no card leads with a picture of a back made by artificial intelligence.
+  var CARD_LEAD = { 'heavyweight-t-shirt--jesus-is-the-healer': ['white', 0], 'heavyweight-crew-sweatshirt--jesus-is-the-healer': ['pink', 1], "women-s-relaxed-t-shirt--jesus-is-the-healer": ['pink', 0] };
+  var GIFT_ORDER = ['calendar', 'candle', 'tote', 'poster', 'enamel', 'coaster', 'journal', 'beanie', 'puzzle', 'blanket', 'greeting', 'mug', 'bottle', 'cap', 'socks', 'hand-out', 'case'];
   var CATS = [['hoodies', 'Hoodies'], ['jumpers', 'Jumpers'], ['t-shirts', 'T-shirts'], ['accessories', 'Hats and more'], ['home', 'Home'], ['wall-art', 'Wall art'], ['cards', 'Cards and journals']];
   var CAT_NAME = {}; CATS.forEach(function (c) { CAT_NAME[c[0]] = c[1]; });
   var PEOPLE = [['', 'Everyone'], ['men', 'Men'], ['women', 'Women'], ['kids', 'Kids']];
@@ -153,6 +157,7 @@
   // Which colour a card leads with: pink or white for women, navy for men and kids (Graham's rule for the pictures:
   // pink for women only, navy for men only, white for both).
   function lead(g, who) {
+    if (!who && CARD_LEAD[g.key]) { var o = g.colours.filter(function (k) { return k.key === CARD_LEAD[g.key][0]; })[0]; if (o) return o; }
     var want = who === 'women' || (!who && g.person === 'women') ? ['pink', 'white', 'navy'] : ['navy', 'white', 'pink'];
     for (var i = 0; i < want.length; i++) for (var j = 0; j < g.colours.length; j++) if (g.colours[j].key === want[i]) return g.colours[j];
     return g.colours[0] || null;
@@ -165,9 +170,10 @@
   }
   // The card's two pictures. For the label, the back leads (it is where the lines differ) and the front follows: in
   // Graham's Fourthwall order the back is the first picture on navy and the second on white and pink.
-  function pics(g, c) {
-    var ph = photosOf(g, c), a = 0, b = 1;
+  function pics(g, c, who) {
+    var ph = photosOf(g, c), a = 0, b = 1, o = CARD_LEAD[g.key];
     if (g.label && ph.length > 1 && c && c.key !== 'navy') { a = 1; b = 0; }
+    if (o && c && c.key === o[0] && ph.length > o[1]) { a = o[1]; b = a + 1 < ph.length ? a + 1 : 0; }
     return { a: ph[a] || ph[0], b: ph.length > 1 ? ph[b] : null };
   }
   function title(g) { return g.label || g.hero ? g.words : g.kind; }
@@ -183,7 +189,7 @@
   // ---------- a card ----------
   function card(g, o) {
     o = o || {};
-    var c = lead(g, o.who), pp = pics(g, c), dots = g.colours.filter(function (k) { return /^#/.test(k.hex || ''); });
+    var c = lead(g, o.who), pp = pics(g, c, o.who), dots = g.colours.filter(function (k) { return /^#/.test(k.hex || ''); });
     var badge = g.hero && g.base ? '<span class="lx-badge">The original</span>' : '';
     var dotHtml = dots.length > 1 ? '<span class="card-dots" role="group" aria-label="Colours">' + dots.map(function (k) {
       return '<button type="button" class="card-dot" data-dot="' + esc(k.key) + '" aria-label="' + esc(k.label) + '" title="' + esc(k.label) + '" aria-pressed="' + (c && k.key === c.key) + '" style="--c:' + esc(k.hex) + '"><i></i></button>';
@@ -356,7 +362,9 @@
   function catalogue() {
     var lineOpts = '<option value="">Every line</option>' + LINES.map(function (l) { return '<option value="' + esc(l.key) + '">' + esc(l.words + (l.ref ? ' (' + l.ref + ')' : '')) + '</option>'; }).join('');
     return '<section class="lx-sec lx-catalogue" id="shop-all" aria-labelledby="all-h">' +
-      '<div class="sh-wide"><div class="lx-hd"><div><h2 id="all-h">Everything in the shop</h2><p class="lx-sub lx-count" aria-live="polite"></p></div></div></div>' +
+      '<div class="sh-wide"><div class="lx-hd lx-hd-cat"><div><h2 id="all-h">Everything in the shop</h2><p class="lx-sub lx-count" aria-live="polite"></p></div>' +
+      '<div class="lx-sels">' + (LINES.length ? '<label class="lx-sel"><span class="vh">Line</span><select id="lx-line">' + lineOpts + '</select></label>' : '') +
+      '<label class="lx-sel"><span class="vh">Sort</span><select id="lx-sort"><option value="">Featured</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option></select></label></div></div></div>' +
       '<div class="lx-bar"><div class="sh-wide lx-bar-in">' +
       '<div class="lx-seg" role="group" aria-label="Who it is for">' + PEOPLE.map(function (k) {
         return '<button type="button" data-who="' + k[0] + '" aria-pressed="false">' + k[1] + '</button>';
@@ -364,8 +372,6 @@
       '<div class="lx-chips" role="group" aria-label="What kind">' + [['', 'Everything']].concat(CATS).filter(function (c) { return !c[0] || GROUPS.some(function (g) { return g.cat === c[0]; }); }).map(function (c) {
         return '<button type="button" class="lx-chip" data-cat="' + c[0] + '" aria-pressed="false">' + esc(c[1]) + '</button>';
       }).join('') + '</div>' +
-      '<div class="lx-sels">' + (LINES.length ? '<label class="lx-sel"><span class="vh">Line</span><select id="lx-line">' + lineOpts + '</select></label>' : '') +
-      '<label class="lx-sel"><span class="vh">Sort</span><select id="lx-sort"><option value="">Featured</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option></select></label></div>' +
       '</div></div>' +
       '<div class="sh-wide"><p class="lx-active" hidden></p><ul class="lx-grid"></ul>' +
       '<p class="lx-none" hidden>Nothing matches all of those. <button type="button" class="lx-clear">Show everything</button></p>' +
@@ -382,7 +388,8 @@
       '<p class="lx-back-go"><a class="btn line" href="/wear">See where the code leads</a></p></div></div></section>';
   }
   function giftsRail() {
-    var list = GROUPS.filter(function (g) { return !g.base; });
+    var rank = function (g) { var k = g.kind.toLowerCase(); for (var i = 0; i < GIFT_ORDER.length; i++) if (k.indexOf(GIFT_ORDER[i]) >= 0) return i; return 99; };
+    var list = GROUPS.filter(function (g) { return !g.base && !/socks/i.test(g.kind); }).sort(function (a, b) { return rank(a) - rank(b) || a.order - b.order; });
     if (list.length < 4) return '';
     return '<section class="lx-sec lx-gifts" id="gifts" aria-labelledby="gifts-h"><div class="sh-wide">' +
       railHead('gifts-h', 'For the home, and for giving', 'For someone you are praying for.', '<a class="lx-link" href="' + esc(shopHref('cat=home', '#shop-all')) + '" data-cat-go="home">See all</a>') +
