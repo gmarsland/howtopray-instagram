@@ -338,7 +338,7 @@ body.lx main { overflow-x: clip; }
 @media (max-width: 759px) { .lx-promise ul { grid-template-columns: 1fr; gap: 0.7rem; padding-block: 1.1rem; } }
 
 /* ---------- shop by person ---------- */
-.lx-tiles, .lx-grid, .lx-four, .lx-promise ul, .lx-trust ul, .lx-facts { padding: 0; }
+.lx-tiles, .lx-grid, .lx-four, .lx-facts { padding: 0; }
 .lx-tiles { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sh-gap); }
 .lx-tile { position: relative; display: block; overflow: hidden; border-radius: 6px; aspect-ratio: 4 / 5; background: var(--tile); color: #f5f0e4; text-decoration: none; isolation: isolate; }
 .lx-tile-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--sh-ease), opacity 0.55s var(--sh-ease); }

@@ -301,7 +301,8 @@
   }
   function listNow() {
     var list = GROUPS.filter(matches);
-    if (F.who === 'women') list.sort(function (a, b) { return (a.person === 'women' ? 0 : 1) - (b.person === 'women' ? 0 : 1) || a.order - b.order; });
+    // for women, each line shows the women's T-shirt first, then the hoodie and the crew jumper in pink
+    if (F.who === 'women') list.sort(function (a, b) { return (a.order - (a.person === 'women' ? 2.5 : 0)) - (b.order - (b.person === 'women' ? 2.5 : 0)); });
     if (F.sort === 'lo') list.sort(function (a, b) { return a.price - b.price || a.order - b.order; });
     if (F.sort === 'hi') list.sort(function (a, b) { return b.price - a.price || a.order - b.order; });
     return list;
