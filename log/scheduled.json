@@ -818,5 +818,35 @@
   "due_at": "2026-12-25T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 21 Dec 11:21 Melbourne; the picture shows two sentences from Chapter Thirteen, no verse text (Matthew 17:20 is in its Reel, to be checked when that is booked); picture looked at (split layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b2871c0543423896f216aea; alt text equal to the queue; its Reel and Short (book-is-it-my-fault, 25 Dec, arch layout) are next to book"
+ },
+ {
+  "queue_id": "book-is-it-my-fault",
+  "channel": "instagram",
+  "buffer_post_id": "6b29aa5fde49ca2bc5fe201c",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-25T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 22 Dec 09:35 Melbourne; Reel, isAiGenerated false, thumbnailOffset 90133; Matthew 17:20 (on screen: The disciples. “Because you have so little faith,” He told them. Matthew 17:20.) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/17-20.htm (“Because you have so little faith,” He answered. ...; the quoted words match exactly; “He told them” is Graham's own reading, outside the quotation marks); cover and a sheet of frames looked at (arch layout): never blame the sick, no promise, nothing against treatment (“Never suggest they stop their treatment to prove their faith.”); video committed on main, 1080 x 1920, H.264 and AAC, 93.63 s, uploaded to Buffer as asset 6b29aa522c2725a38c571fd0; goes with story-book-is-it-my-fault (6b2871cd544619e1604b4f03) and its Short 6b29aa66de49ca2bc5fe21c1, same day; caption equal to the queue; one of the videos Graham was asked to look at before it goes out (claude/status-instagram-2026-12-02.md; no answer found)"
+ },
+ {
+  "queue_id": "book-is-it-my-fault",
+  "channel": "youtube",
+  "buffer_post_id": "6b29aa66de49ca2bc5fe21c1",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-25T09:20:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 22 Dec 09:35 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b29aa5fde49ca2bc5fe201c, same day; 09:20 Eastern = 24 h 15 min after the stand-12 Short (09:05 Eastern on 24 Dec); asset 6b29aa522c2725a38c571fd0; description and title equal to the queue"
+ },
+ {
+  "queue_id": "story-matthew-10-8-1226",
+  "channel": "instagram",
+  "buffer_post_id": "6b29aa66df84f6ddc5e9f4fa",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-26T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 22 Dec 09:35 Melbourne; Matthew 10:8 checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/10-8.htm (“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.”, exact match with the picture and alt text); picture looked at (modern layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b29aa54ef79ff36acfc5ac0; alt text equal to the queue; its Reel and Short (matthew-10-8, 26 Dec, headline layout) are next to book"
  }
 ]
