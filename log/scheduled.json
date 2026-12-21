@@ -788,5 +788,35 @@
   "due_at": "2026-12-24T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 20 Dec 11:21 Melbourne; the picture shows the Chapter Twelve statement only, no verse text (Acts 4:20 is in its Reel, stand-12, to be checked when that is booked); picture looked at (arch layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b272180437a3cfb8ff85375; alt text equal to the queue; its Reel and Short (stand-12, 24 Dec, paper layout) are next to book"
+ },
+ {
+  "queue_id": "stand-12",
+  "channel": "instagram",
+  "buffer_post_id": "6b2871cc69ca630ae25fc0c6",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-24T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02)"
+ },
+ {
+  "queue_id": "stand-12",
+  "channel": "youtube",
+  "buffer_post_id": "6b2871cc1ade8fa540d3cb23",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-24T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 21 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b2871cc69ca630ae25fc0c6, same day; asset 6b2871bfcbd811272168ae4d; description and title equal to the queue; may fail with the daily posting limit if the 23 Dec Short goes out (see learning.md, 21 Dec)"
+ },
+ {
+  "queue_id": "story-book-is-it-my-fault",
+  "channel": "instagram",
+  "buffer_post_id": "6b2871cd544619e1604b4f03",
+  "kind": "story",
+  "slot": "morning",
+  "due_at": "2026-12-25T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 21 Dec 11:21 Melbourne; the picture shows two sentences from Chapter Thirteen, no verse text (Matthew 17:20 is in its Reel, to be checked when that is booked); picture looked at (split layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b2871c0543423896f216aea; alt text equal to the queue; its Reel and Short (book-is-it-my-fault, 25 Dec, arch layout) are next to book"
  }
 ]
