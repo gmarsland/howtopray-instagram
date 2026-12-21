@@ -295,6 +295,8 @@
     if (F.who === 'kids' && g.person !== 'kids') return false;
     if (F.who === 'men' && !(g.wear && g.person === 'all')) return false;
     if (F.who === 'women' && !(g.wear && (g.person === 'all' || g.person === 'women'))) return false;
+    // pink for women only, navy for men only, white for both: a piece that comes only in navy is shown to men
+    if (F.who === 'women' && g.person === 'all' && !g.colours.some(function (c) { return c.key === 'pink' || c.key === 'white'; })) return false;
     if (F.cat && g.cat !== F.cat) return false;
     if (F.line && g.lineKey !== F.line) return false;
     return true;
