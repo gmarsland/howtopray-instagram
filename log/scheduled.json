@@ -706,8 +706,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-21T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 17 Dec 11:21 Melbourne; the picture shows the book's words only, no verse (Colossians 4:14 is in its Reel, book-keep-seeing-your-doctor, to be checked when that is booked); picture looked at (classic layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b232bbe449dd6505baf194b; its Reel and Short (book-keep-seeing-your-doctor, 21 Dec) are next to book"
+  "status": "sent",
+  "note": "daily task 17 Dec 11:21 Melbourne; the picture shows the book's words only, no verse (Colossians 4:14 is in its Reel, book-keep-seeing-your-doctor, to be checked when that is booked); picture looked at (classic layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b232bbe449dd6505baf194b; its Reel and Short (book-keep-seeing-your-doctor, 21 Dec) are next to book; sent 2026-12-21T13:10:51Z"
  },
  {
   "queue_id": "book-keep-seeing-your-doctor",
@@ -716,8 +716,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-21T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 18 Dec 11:22 Melbourne; Reel, isAiGenerated false, thumbnailOffset 76610; Colossians 4:14 (on screen: Paul calls him “the beloved physician” (Colossians 4:14)) checked word for word against the Berean Standard Bible line on biblehub.com/colossians/4-14.htm (“Luke, the beloved physician, and Demas send you greetings.”) and biblehub.com/bsb-strongs/colossians/4.htm (same); cover and frames looked at (split layout); video committed on main, 1080 x 1920, H.264 and AAC, 80.11 s, uploaded to Buffer as asset 6b247d38331d97ed3434c6e5; goes with story-book-keep-seeing-your-doctor (6b232bcd9cdc00899a6616b1) and its Short 6b247d464487d8c9690e45a4, same day; caption equal to the queue"
+  "status": "sent",
+  "note": "daily task 18 Dec 11:22 Melbourne; Reel, isAiGenerated false, thumbnailOffset 76610; Colossians 4:14 (on screen: Paul calls him “the beloved physician” (Colossians 4:14)) checked word for word against the Berean Standard Bible line on biblehub.com/colossians/4-14.htm (“Luke, the beloved physician, and Demas send you greetings.”) and biblehub.com/bsb-strongs/colossians/4.htm (same); cover and frames looked at (split layout); video committed on main, 1080 x 1920, H.264 and AAC, 80.11 s, uploaded to Buffer as asset 6b247d38331d97ed3434c6e5; goes with story-book-keep-seeing-your-doctor (6b232bcd9cdc00899a6616b1) and its Short 6b247d464487d8c9690e45a4, same day; caption equal to the queue; sent 2026-12-21T13:08:28Z"
  },
  {
   "queue_id": "book-keep-seeing-your-doctor",
@@ -726,8 +726,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-21T08:20:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 18 Dec 11:22 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b247d421944729d889976af, same day; asset 6b247d38331d97ed3434c6e5; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-21T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts"
+  "status": "sent",
+  "note": "daily task 18 Dec 11:22 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b247d421944729d889976af, same day; asset 6b247d38331d97ed3434c6e5; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-21T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; sent 2026-12-21T13:20:13Z (https://www.youtube.com/shorts/hRZi8Q-WWik; the first Short under the 24 h 15 min rule, no error)"
  },
  {
   "queue_id": "story-psalm-147-3-1222",
