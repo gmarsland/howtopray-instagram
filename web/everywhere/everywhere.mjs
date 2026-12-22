@@ -169,7 +169,7 @@ ${STYLE}
 <input id="nm" class="nm-in" type="text" autocomplete="off" autocapitalize="words" placeholder="${p.namePlace}">
 <p class="small muted">${p.nameNote}</p>
 <div class="prayer" id="p-them">${p.them.map((t) => `<p>${t}</p>`).join('')}</div>
-<p class="acts"><button type="button" class="btn cp" data-from="p-them">${p.copy}</button>${prayed(p.path, p.prayed)}</p>`)
+<p class="acts"><button type="button" class="btn cp" data-from="p-them">${p.copy}</button>${prayed(p.path, p.prayed)}</p>${counts ? `\n<p class="small muted">${p.counted}</p>` : ''}`)
       + band(p.sendId, true, `<h2>${p.sendH}</h2>
 <p>${p.sendP}</p>
 <p class="msg" id="m-group">${show(group)}</p>
