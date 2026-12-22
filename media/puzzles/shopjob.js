@@ -1,0 +1,12 @@
+// In the open puzzle designer: window.__job('code','<commit>') builds one puzzle and leaves it on the details page, filled in, for a look.
+window.__job=async(n,sha,rm)=>{const J=window.__J={n,s:'start'};const W=window.__W||(window.__W=new Worker(URL.createObjectURL(new Blob(['onmessage=e=>setTimeout(()=>postMessage(e.data.i),e.data.m)'],{type:'text/javascript'}))));let k=window.__k||0;const cb=window.__cb||(window.__cb={});W.onmessage=e=>{const f=cb[e.data];delete cb[e.data];f&&f()};
+const sl=m=>new Promise(r=>{const i=window.__k=++k;cb[i]=r;W.postMessage({i,m})});const un=async(f,m)=>{const t=Date.now();while(Date.now()-t<m){try{const v=f();if(v)return v}catch(e){}await sl(400)}throw new Error('waited too long: '+J.s)};
+const B=t=>[...document.querySelectorAll('button')].find(b=>b.textContent.trim()===t);const base='https://raw.githubusercontent.com/gmarsland/howtopray-instagram/'+sha+'/media/puzzles/';
+try{const D=(await fetch(base+'products.json').then(r=>r.json()))[n];
+await un(()=>B('Sizes'),6e4);B('Sizes').click();await sl(1200);for(const s of ['100 pieces','500 pieces','1000 pieces'])if(!(s in D.price)){J.s='remove '+s;(await un(()=>document.querySelector(`[aria-label="Remove ${s}"]`),2e4)).click();await sl(1200)}
+B('Artwork').click();await sl(1000);J.s='upload';const b=await fetch(base+'puzzle-'+n+'.jpg').then(r=>r.blob());const f=new File([b],'puzzle-'+n+'.jpg',{type:'image/jpeg'});const i=document.querySelectorAll('input[type=file]')[1];const d=new DataTransfer();d.items.add(f);i.files=d.files;i.dispatchEvent(new Event('change',{bubbles:true}));
+J.s='placing';J.size=(await un(()=>[...document.querySelectorAll('*')].find(e=>!e.childElementCount&&/^\d+\.\d+"\s*x\s*\d+\.\d+"$/.test(e.textContent.trim())),24e4)).textContent;await un(()=>{const a=B('Add to shop');return a&&!a.disabled},12e4);await sl(6000);
+J.s='add to shop';B('Add to shop').click();const nm=await un(()=>document.querySelector('#name__input'),3e5);await sl(2500);J.s='details';
+const set=(e,v)=>{Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(e,v);e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('blur',{bubbles:true}))};
+set(nm,D.name);const ce=document.querySelector('[contenteditable=true]');ce.focus();document.execCommand('selectAll');document.execCommand('insertHTML',false,D.desc.map(p=>'<p>'+p+'</p>').join(''));
+J.inputs=[...document.querySelectorAll('input')].map(e=>[e.name,e.id,e.value]);J.s='READY'}catch(e){J.s='ERROR '+e.message}};
