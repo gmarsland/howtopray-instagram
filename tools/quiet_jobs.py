@@ -15,7 +15,7 @@ for k in LINES:
             j = json.loads(json.dumps(m[0]))
             assert j['sides'][1]['button'] == 'Back Printed' and 'large code' in j['html'], (k, g, ink)
             j['sides'][1]['url'] = f'{RAW}{k}-quiet{"-hood" if g == "hood" else ""}-15x18-{ink}.png'
-            j['html'] = j['html'].replace('above a large code that opens', 'small, with a small code near the hem that opens')
+            j['html'] = j['html'].replace('above a large code that opens', 'small, with a small code low down that opens')
             assert 'large code' not in j['html'], j['html']
             j['name'] = j['name'].replace(': ', ', quiet: ', 1)
             j['combined'] = j['combined'].replace(': ', ', quiet: ', 1)

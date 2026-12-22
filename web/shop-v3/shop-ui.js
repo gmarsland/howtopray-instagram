@@ -122,7 +122,7 @@
     var lineOrder = LINEN = {};
     s.products.forEach(function (p) {
       var x = PIECE_OF[p.id]; if (!x || !current(x)) return;
-      if (p._label && !(p._lineKey in lineOrder)) { lineOrder[p._lineKey] = LINES.length; LINES.push({ key: p._lineKey, words: p._words, ref: p._ref, groups: [] }); }
+      if (p._label && !p._quiet && !(p._lineKey in lineOrder)) { lineOrder[p._lineKey] = LINES.length; LINES.push({ key: p._lineKey, words: p._words, ref: p._ref, groups: [] }); }
       var key = slug(p._kind) + (p._quiet ? '-quiet' : '') + '--' + (p._lineKey || 'x');
       var g = GKEY[key];
       if (!g) {
@@ -132,6 +132,8 @@
       }
       g.items.push(p);
     });
+    // a quieter piece never moves the order of the lines (the photographs follow it); a line that only it has goes last
+    GROUPS.forEach(function (g) { if (g.quiet && !(g.lineKey in lineOrder)) { lineOrder[g.lineKey] = LINES.length; LINES.push({ key: g.lineKey, words: g.words, ref: g.ref, groups: [] }); } });
     GROUPS.forEach(function (g) {
       var seen = {}; g.colours = [];
       g.items.forEach(function (p) {
@@ -434,7 +436,7 @@
       '<p class="lx-none" hidden>Nothing matches all of those. <button type="button" class="lx-clear">Show everything</button></p>' +
       '<p class="lx-more" hidden><button type="button" class="btn line" data-more>Show more</button></p></div></section>';
   }
-  // the quieter collection: the same front, the line small on the back, a small code near the hem
+  // the quieter collection: the same front, the line small on the back, a small code low down
   function quietRail() {
     var by = {}, keys = [], list = [];
     GROUPS.filter(function (g) { return g.quiet; }).forEach(function (g) { if (!by[g.lineKey]) { by[g.lineKey] = []; keys.push(g.lineKey); } by[g.lineKey].push(g); });
@@ -442,7 +444,7 @@
     // neighbours differ in line and in kind of piece
     for (var n = 0; n < 4; n++) keys.forEach(function (k, i) { var a = by[k], g = a[(n + i) % 4]; if (g) list.push(g); });
     return '<section class="lx-sec lx-quiet" id="quieter" aria-labelledby="quiet-h"><div class="sh-wide">' +
-      railHead('quiet-h', 'The quieter collection', 'The same front. The line is smaller on the back, and a small code sits near the hem. It opens the same free prayer.') +
+      railHead('quiet-h', 'The quieter collection', 'The same front. The line is smaller on the back, with a small code low down. It opens the same free prayer.') +
       rail(list, 'The quieter collection') + '</div></section>';
   }
   function backStory() {
@@ -451,7 +453,7 @@
     return '<section class="lx-sec lx-back" aria-labelledby="back-h"><div class="sh-wide lx-back-in">' +
       '<div class="lx-back-pic">' + img(b.src, 'The back of the navy hoodie: the line, and the large code above the web address', { sizes: '(min-width: 900px) 44vw, 92vw' }) + '</div>' +
       '<div class="lx-back-copy"><p class="lx-kicker">On the back</p><h2 id="back-h">A line of Scripture, and a prayer in the code.</h2>' +
-      '<p>Each piece of the label carries a line on the back, and a code that opens a prayer: large under the line, or small near the hem on the quieter pieces. Anyone who points a phone at it is taken to a short, free prayer for the sick.</p>' +
+      '<p>Each piece of the label carries a line on the back, and a code that opens a prayer: large under the line, or small and low down on the quieter pieces. Anyone who points a phone at it is taken to a short, free prayer for the sick.</p>' +
       '<p>People will ask what it says. That is the point.</p>' +
       '<p class="lx-back-go"><a class="btn line" href="/wear">See where the code leads</a></p></div></div></section>';
   }
@@ -618,7 +620,7 @@
       return '<button type="button" class="pill" data-fit="' + esc(k.key) + '" aria-pressed="' + (k === g) + '">' + esc(fitName(k, fits)) + '</button>';
     }).join('') + '</div></div>';
     var ob = otherBack(g);
-    if (ob) h += '<div class="opt"><p class="opt-l" id="ol-b"><b>Code on the back</b><span>' + (g.quiet ? 'Small, near the hem' : 'Large') + '</span></p><div class="seg" role="group" aria-labelledby="ol-b">' + [g.quiet ? ob : g, g.quiet ? g : ob].map(function (k) {
+    if (ob) h += '<div class="opt"><p class="opt-l" id="ol-b"><b>Code on the back</b><span>' + (g.quiet ? 'Small, low down' : 'Large') + '</span></p><div class="seg" role="group" aria-labelledby="ol-b">' + [g.quiet ? ob : g, g.quiet ? g : ob].map(function (k) {
       return '<button type="button" class="pill" data-fit="' + esc(k.key) + '" aria-pressed="' + (k === g) + '">' + (k.quiet ? 'Small' : 'Large') + '</button>';
     }).join('') + '</div></div>';
     if (g.colours.length > 1) h += '<div class="opt"><p class="opt-l" id="ol-c"><b>Colour</b><span>' + esc(ch.c ? ch.c.label : '') + '</span></p><div class="seg" role="group" aria-labelledby="ol-c">' + g.colours.map(function (c) {
@@ -638,7 +640,7 @@
     if (w.gospel || (w.more && w.more.length)) h += '<details open><summary>The words on it</summary><div>' + (w.gospel ? '<p class="lead">' + esc(w.gospel) + '</p>' : '') +
       (w.more || []).map(function (m) { return '<p>' + esc(m) + '</p>'; }).join('') + '</div></details>';
     if (w.receive) h += '<details><summary>What you receive</summary><div><p>' + esc(w.receive) + '</p></div></details>';
-    if (g.label) h += '<details><summary>The code on the back</summary><div><p>' + (g.quiet ? 'The line sits small on the back, and near the hem is a small code, two inches across.' : 'Under the line on the back is a large code.') + ' Anyone who points a phone at it is taken to a short, free prayer for the sick, at howtoprayforthesickandexpectamiracle.com.</p></div></details>';
+    if (g.label) h += '<details><summary>The code on the back</summary><div><p>' + (g.quiet ? 'The line sits small on the back, and lower down is a small code, two inches across.' : 'Under the line on the back is a large code.') + ' Anyone who points a phone at it is taken to a short, free prayer for the sick, at howtoprayforthesickandexpectamiracle.com.</p></div></details>';
     if (g.label || g.hero) h += '<details><summary>When someone asks about it</summary><div><p>Ask them, \u201cCan I pray for you?\u201d Then ask, \u201cWhat would you like Jesus to do for you?\u201d You do not need to be a pastor. <a href="/wear#wearing">What to say, step by step</a></p></div></details>';
     h += '<details><summary>Made, paid for and posted</summary><div><p>Each piece is made when you order it, by our shop partner Fourthwall, who takes the payment and posts your order to you. Shipping and taxes are worked out at checkout, and the checkout shows your own currency.</p></div></details>';
     h += '</div>';
