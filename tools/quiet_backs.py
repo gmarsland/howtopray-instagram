@@ -16,19 +16,22 @@ def grid(im,bgc): # the modules of the real code, read from the print file
     raise SystemExit('no code')
 SW=.56;PX=16
 names=sorted(os.path.basename(f)[:-len('-back-15x18-dark.png')] for f in glob.glob(L+'*-back-15x18-dark.png'))
-names=[x for x in names if not sys.argv[1:] or x in sys.argv[1:]]
+HOOD='--hood' in sys.argv # the hood of a worn hoodie covers the first two inches, so its line starts lower
+Y,TAG=(840,'-quiet-hood-15x18-') if HOOD else (240,'-quiet-15x18-')
+args=[a for a in sys.argv[1:] if a!='--hood']
+names=[x for x in names if not args or x in args]
 for n in names:
     for tone,src in(('dark','dark'),('light','light-v3')):
         im=Image.open(f'{L}{n}-back-15x18-{src}.png').convert('RGBA');m,txt=grid(im,(19,35,63,255) if tone=='dark' else (245,240,228,255))
         top=im.crop((0,0,4500,2270));bb=top.getchannel('A').getbbox();t=top.crop(bb);t=t.resize((round(t.width*SW),round(t.height*SW)),Image.LANCZOS)
-        out=Image.new('RGBA',(4500,5400),(0,0,0,0));out.alpha_composite(t,((4500-t.width)//2,240))
+        out=Image.new('RGBA',(4500,5400),(0,0,0,0));out.alpha_composite(t,((4500-t.width)//2,Y))
         k=len(m);q=k*PX;pad=4*PX
         if tone=='dark':
             box=np.zeros((q+2*pad,q+2*pad,4),'uint8');box[...]=(245,240,228,255);ink=np.repeat(np.repeat(m,PX,0),PX,1);v=box[pad:pad+q,pad:pad+q];v[ink]=(0,0,0,0)
         else:
             box=np.zeros((q+2*pad,q+2*pad,4),'uint8');ink=np.repeat(np.repeat(m,PX,0),PX,1);box[pad:pad+q,pad:pad+q][ink]=(19,35,63,255)
         c=Image.fromarray(box);out.alpha_composite(c,((4500-c.width)//2,5400-c.height-120))
-        f=f'{O}{n}-quiet-15x18-{tone}.png';out.save(f)
+        f=f'{O}{n}{TAG}{tone}.png';out.save(f)
         res=[]
         for col in (['#1f2a44'] if tone=='dark' else ['#f1ebdd','#ffffff','#efc4cf']):
             g=Image.new('RGBA',out.size,col);g.alpha_composite(out);s=g.convert('RGB').resize((1500,1800),Image.BILINEAR);r=zxingcpp.read_barcodes(np.asarray(s));res.append(r[0].text if r else 'FAIL')
