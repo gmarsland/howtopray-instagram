@@ -1,7 +1,7 @@
 // 23 December 2026: pages for people who know someone who is sick.
 //   /night    the 2 am prayer: four minutes in Graham's own audiobook voice, by lamplight
 //   /hand     put your hand here: hold the light and pray for someone by name
-//   /evening  tonight's verse and prayer (calendar buttons off until Graham has read the prayers)
+//   /evening  tonight's verse and prayer (calendar buttons off, and only verses in the calendar files, until Graham has read the prayers)
 //   /healings twelve people who asked Jesus for someone else: a town whose windows light as you read
 //   /hardest  one question, six answers and six Bible stories; api/hardest.js counts the answers
 //   /privacy  one line that says what is counted
@@ -12,7 +12,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
 const SITE = 'https://howtoprayforthesickandexpectamiracle.com';
-const REPO = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/d5c0caa3094075a652fd32eac5dbf64f02371453/web/avenues/';
+const REPO = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/d77fee6f213fe0c9bade0efae45fba4952d38f29/web/avenues/';
 const fail = (m) => { console.error('Avenues: ' + m); process.exit(1); };
 const swap = (file, find, put) => {
   const text = readFileSync(file, 'utf8'), n = text.split(find).length - 1;
@@ -24,12 +24,12 @@ const FILES = [
   ['night/2am.m4a', 'night/2am.m4a', 'd25f7075d7c40744419baca325f8fbd705b304b4'],
   ['hand/hand.html', 'hand.html', '391018a1169b85d0085ff3434e528678e4096987'],
   ['evening/evening.html', 'evening.html', 'db1886f30a30aba4faf5b643899cc549fbe538fc'],
-  ['evening/1800.ics', 'evening/1800.ics', '52477b4ac02a8362f424e7baaeb31781cca9f6a5'],
-  ['evening/1900.ics', 'evening/1900.ics', 'f354f06e54cc726429d4063e3b957a8ce05f4b53'],
-  ['evening/2000.ics', 'evening/2000.ics', '5a9f9b2408586bcf17394dfe8e2de4f05a7fadab'],
-  ['evening/2030.ics', 'evening/2030.ics', 'c43d89da5b2c40b2c9c0bc93ee39e7075e7bff2a'],
-  ['evening/2100.ics', 'evening/2100.ics', 'e9f167a3754835b3e43059fc3799333c45271fad'],
-  ['evening/2200.ics', 'evening/2200.ics', '17e3548c0cd5928febc11787dbe066faf9c1ae63'],
+  ['evening/1800.ics', 'evening/1800.ics', '0bf94972085bf19cda452967581873a3249b75bd'],
+  ['evening/1900.ics', 'evening/1900.ics', 'b66aad3e89417b8aae04ad868ad54c9a23e06794'],
+  ['evening/2000.ics', 'evening/2000.ics', '062aa51f6dcd2353fc0c8b45a99456a6e83660c9'],
+  ['evening/2030.ics', 'evening/2030.ics', 'fe6501c8790a72225b3ef7a8565fe657b5801a3e'],
+  ['evening/2100.ics', 'evening/2100.ics', '9e996d9e9cc69284b7ce89eda586f4885bf1b04c'],
+  ['evening/2200.ics', 'evening/2200.ics', 'bbc7d27c14c2dc01f872a489af031d55e8c54c3b'],
   ['link/night.jpg', 'link/night.jpg', 'bd7874be5c7330fe1a3c952df46cca8ed675d3b4'],
   ['link/hand.jpg', 'link/hand.jpg', 'fc540843a22b2ed79b9da5a1cab7200c5782a6f6'],
   ['link/evening.jpg', 'link/evening.jpg', 'aba2c8886d02a8e8470c2562f5deca2983996d07'],
