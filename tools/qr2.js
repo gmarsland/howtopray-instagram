@@ -67,9 +67,19 @@
     if (!(await until(() => dragImgs().length < before, 8000, 200))) throw new Error('artwork not deleted');
     // upload the new back
     const resp = await fetch(RAW + j.f); if (!resp.ok) throw new Error('fetch ' + resp.status);
-    const blob = await resp.blob(); const file = new W.File([blob], j.f, {type: 'image/png'});
-    const inp = [...D.querySelectorAll('input[type=file]')][1]; const dt = new W.DataTransfer(); dt.items.add(file); inp.files = dt.files; inp.dispatchEvent(new W.Event('change', {bubbles: true}));
-    if (!(await until(() => dragImgs().length >= before && sizeLabel(), 120000, 500))) throw new Error('new back did not appear');
+    const blob = await resp.blob();
+    const imgCount = () => D.querySelectorAll('img').length;
+    let appeared = null;
+    for (let attempt = 0; attempt < 4 && !appeared; attempt++) {
+      const n0 = imgCount();
+      const file = new W.File([blob], j.f, {type: 'image/png'});
+      const inp = [...D.querySelectorAll('input[type=file]')][1]; const dt = new W.DataTransfer(); dt.items.add(file); inp.files = dt.files; inp.dispatchEvent(new W.Event('change', {bubbles: true}));
+      // the upload has started once a new picture shows in the uploads list
+      const started = await until(() => imgCount() > n0 || dragImgs().length >= before, 20000, 400);
+      if (!started) { log('upload did not start, trying again'); await sleep(1500); continue; }
+      appeared = await until(() => dragImgs().length >= before && sizeLabel(), 180000, 500);
+    }
+    if (!appeared) throw new Error('new back did not appear');
     await sleep(1500);
     const lab2 = sizeLabel() ? sizeLabel().textContent.trim() : '?';
     if (lab2 !== lab) throw new Error('size changed ' + lab + ' -> ' + lab2);
