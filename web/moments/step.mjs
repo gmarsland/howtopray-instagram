@@ -21,6 +21,8 @@ for (const [, , list] of GROUPS) for (const c of list) if (!c.keep) cards[c[0]] 
 const titles = Object.fromEntries(MOMENTS.map((m) => [m[1], m[2]]));
 const dash = (ref) => ref.replace(/(\d)-(\d)/g, '$1–$2');
 const attr = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+// These headings would hurt if the sick person received them, so their words are sent without the address of the page.
+const ALONE = ['bad-news', 'valley', 'older', 'grief', 'impossible'];
 const NAME = '<span class="say">their name</span>';
 
 let list = read('public/cards.html'), map = read('public/sitemap.xml');
@@ -30,7 +32,7 @@ for (const [id, slug, title, description, before, todo, words, more] of MOMENTS)
   if (!card) fail('no card called ' + id);
   const [, , verse, ref, prayer] = card, quote = words.match(/“([^”]+)”/)?.[1];
   if (quote && /^(Do not|Be anx|When I am|I will lie|Come to)/.test(quote) && !verse.startsWith(quote.replace(/\.$/, ''))) fail('the verse in the words to send is not the verse of the card: ' + slug);
-  const url = `${SITE}/prayer/${slug}`, send = encodeURIComponent(`${words} ${url}?utm_source=sent-prayer`);
+  const url = `${SITE}/prayer/${slug}`, link = ALONE.includes(id) ? '' : ` ${url}?utm_source=sent-prayer`, send = encodeURIComponent(words + link);
   const lines = prayer.replace(/ Amen\.$/, '').split('{}').join(NAME);
   const page = `<!doctype html>
 <html lang="en">
@@ -119,7 +121,7 @@ ${footer}
   cp.addEventListener('click', function () {
     function pick() { var r = document.createRange(); r.selectNodeContents(words); var s = getSelection(); s.removeAllRanges(); s.addRange(r); cp.textContent = 'Now press copy'; }
     if (!navigator.clipboard) { pick(); return; }
-    navigator.clipboard.writeText(words.textContent.trim() + ' ${url}?utm_source=sent-prayer').then(function () { sent(); cp.textContent = 'Copied'; setTimeout(function () { cp.textContent = 'Copy the words'; }, 2500); }, pick);
+    navigator.clipboard.writeText(words.textContent.trim() + '${link}').then(function () { sent(); cp.textContent = 'Copied'; setTimeout(function () { cp.textContent = 'Copy the words'; }, 2500); }, pick);
   });
 })();
 </script>
@@ -129,7 +131,7 @@ ${footer}
   if (/undefined|\{\}/.test(page)) fail('the page has a gap in it: ' + slug);
   writeFileSync(`public/prayer/${slug}.html`, page);
   // the card on /cards: shared by its own page, and a link to it
-  list = swap(list, `data-share-url="/cards#${id}"`, `data-share-url="/prayer/${slug}"`, 'cards.html');
+  if (link) list = swap(list, `data-share-url="/cards#${id}"`, `data-share-url="/prayer/${slug}"`, 'cards.html');
   const at = list.indexOf(`<article class="pcard" id="${id}"`), end = list.indexOf('<p class="sharemsg"', at);
   if (at < 0 || end < 0 || end > list.indexOf('</article>', at)) fail('the card was not found on /cards: ' + id);
   list = list.slice(0, end) + `<p class="small"><a href="/prayer/${slug}">${title}, and what you can do now</a></p>\n    ` + list.slice(end);
