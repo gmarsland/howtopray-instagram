@@ -22,7 +22,7 @@
   const load = async (url) => {
     const w = win(); try { w.__qrOld = 1; } catch (e) {}
     w.location.href = url;
-    const ok = await until(() => { try { return !w.__qrOld && w.document.readyState === 'complete' && w.location.pathname === url.split('?')[0] ? 1 : null; } catch (e) { return null; } }, 90000, 500);
+    const ok = await until(() => { try { const want = url.split('?')[0]; const p = w.location.pathname; const same = want.includes('/offer/') ? p.split('/offer/')[1] === want.split('/offer/')[1] : p === want; return !w.__qrOld && w.document.readyState === 'complete' && same ? 1 : null; } catch (e) { return null; } }, 90000, 500);
     if (!ok) throw new Error('page did not load');
     return {contentWindow: w};
   };
