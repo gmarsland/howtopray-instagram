@@ -1,7 +1,7 @@
 // 23 December 2026: pages for people who know someone who is sick.
 //   /night    the 2 am prayer: four minutes in Graham's own audiobook voice, by lamplight
 //   /hand     put your hand here: hold the light and pray for someone by name
-//   /evening  tonight's verse and prayer, and calendar files so that it arrives by itself each evening
+//   /evening  tonight's verse and prayer (calendar buttons off until Graham has read the prayers)
 //   /healings twelve people who asked Jesus for someone else: a town whose windows light as you read
 //   /hardest  one question, six answers and six Bible stories; api/hardest.js counts the answers
 //   /privacy  one line that says what is counted
@@ -12,7 +12,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
 const SITE = 'https://howtoprayforthesickandexpectamiracle.com';
-const REPO = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/a925e44374ad428d1bc9318c2fcc3c7877886df3/web/avenues/';
+const REPO = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/d5c0caa3094075a652fd32eac5dbf64f02371453/web/avenues/';
 const fail = (m) => { console.error('Avenues: ' + m); process.exit(1); };
 const swap = (file, find, put) => {
   const text = readFileSync(file, 'utf8'), n = text.split(find).length - 1;
@@ -20,10 +20,10 @@ const swap = (file, find, put) => {
   writeFileSync(file, text.replace(find, () => put));
 };
 const FILES = [
-  ['night/night.html', 'night.html', '17066d193b2b4bc56223614189fb3c2539aac476'],
+  ['night/night.html', 'night.html', '4a81ba4bc1621c587ae7289c7cf2ab247015a448'],
   ['night/2am.m4a', 'night/2am.m4a', 'd25f7075d7c40744419baca325f8fbd705b304b4'],
   ['hand/hand.html', 'hand.html', '391018a1169b85d0085ff3434e528678e4096987'],
-  ['evening/evening.html', 'evening.html', 'f6731561edd3fc81695272ada588ba26286e271a'],
+  ['evening/evening.html', 'evening.html', 'db1886f30a30aba4faf5b643899cc549fbe538fc'],
   ['evening/1800.ics', 'evening/1800.ics', '52477b4ac02a8362f424e7baaeb31781cca9f6a5'],
   ['evening/1900.ics', 'evening/1900.ics', 'f354f06e54cc726429d4063e3b957a8ce05f4b53'],
   ['evening/2000.ics', 'evening/2000.ics', '5a9f9b2408586bcf17394dfe8e2de4f05a7fadab'],
@@ -61,7 +61,7 @@ swap('public/index.html', '<section class="band" aria-label="Where are you in th
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.8rem;margin-top:1.4rem">
     ${door('/hand', 'hand', 'Put your hand here', 'Pray for them by name, now. It takes less than a minute.')}
     ${door('/healings', 'healings', 'They asked Jesus for someone else', 'Twelve Bible stories of a father, a mother or a friend. Find the one closest to yours.')}
-    ${door('/evening', 'evening', 'Tonight’s prayer', 'One verse and one short prayer each evening, in your phone’s own calendar.')}
+    ${door('/evening', 'evening', 'Tonight’s prayer', 'One verse and one short prayer each evening.')}
     ${door('/night', 'night', 'Awake in the night?', 'Four minutes of prayer, read slowly by Graham Marsland.')}
     </div>
     <div style="margin-top:2.4rem;padding-top:2rem;border-top:1px solid rgba(214,182,104,.35);text-align:center">
