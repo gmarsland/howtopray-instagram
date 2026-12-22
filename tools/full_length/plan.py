@@ -3,9 +3,16 @@ import json,re,sys,words,motifs2,importlib.util
 B='/home/user/work/bsb/get-bible-verses-1.0.12/package/data/'
 V=json.load(open(B+'berean/berean_verses.json'))['verses'];O=json.load(open(B+'clarkson/index_conversions.json'))['osisRef']
 BK=dict(zip('Exodus Numbers Deuteronomy Joshua 1_Samuel 1_Kings 2_Kings 2_Chronicles Job Psalm Proverbs Ecclesiastes Isaiah Jeremiah Lamentations Daniel Malachi Matthew Mark Luke John Acts Romans 1_Corinthians 2_Corinthians Galatians Ephesians Philippians Colossians 1_Thessalonians 1_Timothy 2_Timothy Hebrews James 1_Peter 1_John 3_John Revelation Genesis Leviticus'.replace('_','~').split(),'Exod Num Deut Josh 1Sam 1Kgs 2Kgs 2Chr Job Ps Prov Eccl Isa Jer Lam Dan Mal Matt Mark Luke John Acts Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 1Tim 2Tim Heb Jas 1Pet 1John 3John Rev Gen Lev'.split()))
+# where today's BSB (read on biblehub.com, 22 December 2026) is worded differently from the file
+NOW={'Matthew 14:30':('he was afraid, and beginning to sink,','he was afraid and, beginning to sink,'),'Galatians 5:6':('All that matters is faith, expressed through love.','What matters is faith expressing itself through love.')}
 def bible(ref):
     b,c,v=re.match(r'(.+) (\d+):([\d–-]+)$',ref).groups();a,_,z=v.replace('-','–').partition('–');z=z or a
-    return ' '.join(V[O[f"{BK[b.replace(' ','~')]}.{c}.{i}"]] for i in range(int(a),int(z)+1))
+    out=[]
+    for i in range(int(a),int(z)+1):
+        t=V[O[f"{BK[b.replace(' ','~')]}.{c}.{i}"]];k=NOW.get(f'{b} {c}:{i}')
+        if k: assert k[0] in t,ref;t=t.replace(*k)
+        out.append(t)
+    return ' '.join(out)
 def quote(ref,frm=None,to=None):
     t=bible(ref);full=t;i=t.index(frm) if frm else 0
     if to: j=t.index(to,i)+len(to);t=t[i:j]

@@ -1,0 +1,204 @@
+{
+ "pic": "shield",
+ "close": 905.35,
+ "chapters": [
+  {
+   "t": 24.63,
+   "title": "What do I hold on to when the symptoms shout?",
+   "pics": [
+    [
+     24.63,
+     "bed"
+    ],
+    [
+     64.32,
+     "table"
+    ]
+   ]
+  },
+  {
+   "t": 83.47,
+   "title": "You are not to blame",
+   "pics": [
+    [
+     83.47,
+     "shield"
+    ],
+    [
+     107.51,
+     "doctor"
+    ]
+   ]
+  },
+  {
+   "t": 137.04,
+   "title": "When the symptoms shout",
+   "pics": [
+    [
+     137.04,
+     "clock"
+    ],
+    [
+     204.63,
+     "bible"
+    ]
+   ]
+  },
+  {
+   "t": 238.05,
+   "title": "He sent His word",
+   "pics": [
+    [
+     238.05,
+     "letter"
+    ],
+    [
+     285.08,
+     "cloud"
+    ],
+    [
+     326.26,
+     "seed"
+    ]
+   ]
+  },
+  {
+   "t": 385.2,
+   "title": "Just say the word",
+   "pics": [
+    [
+     385.2,
+     "house"
+    ],
+    [
+     452.56,
+     "voice"
+    ],
+    [
+     483.73,
+     "crown"
+    ]
+   ]
+  },
+  {
+   "t": 517.23,
+   "title": "Faith is not a feeling",
+   "pics": [
+    [
+     517.23,
+     "heart"
+    ],
+    [
+     551.97,
+     "rock"
+    ]
+   ]
+  },
+  {
+   "t": 586.65,
+   "title": "Praying the promises",
+   "pics": [
+    [
+     586.65,
+     "bible"
+    ],
+    [
+     625.13,
+     "letter"
+    ]
+   ]
+  },
+  {
+   "t": 676.53,
+   "title": "Every promise is “Yes” in Christ",
+   "pics": [
+    [
+     676.53,
+     "cross"
+    ],
+    [
+     723.59,
+     "ear"
+    ]
+   ]
+  },
+  {
+   "t": 741.12,
+   "title": "A promise to say out loud",
+   "pics": [
+    [
+     741.12,
+     "voice"
+    ],
+    [
+     789.85,
+     "lamp"
+    ]
+   ]
+  },
+  {
+   "t": 819.94,
+   "title": "One thing to do this week",
+   "pics": [
+    [
+     819.94,
+     "letter"
+    ]
+   ]
+  },
+  {
+   "t": 857.36,
+   "title": "Pray with us",
+   "pics": [
+    [
+     857.36,
+     "kneel"
+    ]
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "t": 211,
+   "d": 9.153846153846153,
+   "text": "Heaven and earth will pass away, but My words will never pass away.",
+   "ref": "Matthew 24:35"
+  },
+  {
+   "t": 243,
+   "d": 9.307692307692307,
+   "text": "He sent forth His word and healed them; He rescued them from the Pit.",
+   "ref": "Psalm 107:20"
+  },
+  {
+   "t": 312,
+   "d": 14.923076923076923,
+   "text": "So My word that proceeds from My mouth will not return to Me empty, but it will accomplish what I please, and it will prosper where I send it.",
+   "ref": "Isaiah 55:11"
+  },
+  {
+   "t": 441,
+   "d": 12.23076923076923,
+   "text": "Lord, I am not worthy to have You come under my roof. But just say the word, and my servant will be healed.",
+   "ref": "From Matthew 8:8"
+  },
+  {
+   "t": 507,
+   "d": 9.692307692307693,
+   "text": "Truly I tell you, I have not found anyone in Israel with such great faith.",
+   "ref": "From Matthew 8:10"
+  },
+  {
+   "t": 691,
+   "d": 9,
+   "text": "For all the promises of God are “Yes” in Christ.",
+   "ref": "From 2 Corinthians 1:20"
+  },
+  {
+   "t": 757,
+   "d": 9.384615384615385,
+   "text": "But I will restore your health and heal your wounds, declares the LORD",
+   "ref": "From Jeremiah 30:17"
+  }
+ ]
+}

@@ -83,7 +83,7 @@ def e11(): ep(11,'heart',[
 (506,'Love keeps going',['bread',(524,'lamp')]),
 (551,'One thing to do this week',['eye']),
 (568,'Pray with us',['kneel'])],
-[(192,'Mark 8:23','He took the blind man','out of the village.'),(313,'Luke 7:13'),(378,'Mark 9:21','Jesus asked','with him?”'),(466,'1 Corinthians 13:2'),(489,'Galatians 5:6','All that matters'),(540,'Romans 5:5','God has poured')])
+[(192,'Mark 8:23','He took the blind man','out of the village.'),(313,'Luke 7:13'),(378,'Mark 9:21','Jesus asked','with him?”'),(466,'1 Corinthians 13:2'),(489,'Galatians 5:6','What matters'),(540,'Romans 5:5','God has poured')])
 def e07(): ep(7,'people',[
 (0,'How do I lead my church to pray for the sick?',['people']),
 (100,'You do not do this alone',['road',(159,'wheat'),(214,'hand-in-hand')]),
@@ -97,5 +97,54 @@ def e07(): ep(7,'people',[
 (1043,'One thing to do this week',['road']),
 (1081,'Pray with us',['kneel'])],
 [(140,'Luke 10:1'),(154,'Luke 10:2'),(192,'Matthew 10:7–8'),(428,'Mark 10:51','“What do you want','Jesus asked.'),(676,'Mark 8:24'),(704,'Mark 8:25'),(822,'Luke 17:14'),(964,'Luke 17:15–16'),(992,'Revelation 12:11','They have conquered','their testimony.')])
+def e09(): ep(9,'shield',[
+(0,'What do I hold on to when the symptoms shout?',['bed',(66,'table')]),
+(82,'You are not to blame',['shield',(108,'doctor')]),
+(137,'When the symptoms shout',['clock',(205,'bible')]),
+(238,'He sent His word',['letter',(284,'cloud'),(326,'seed')]),
+(385,'Just say the word',['house',(453,'voice'),(484,'crown')]),
+(517,'Faith is not a feeling',['heart',(552,'rock')]),
+(587,'Praying the promises',['bible',(625,'letter')]),
+(677,'Every promise is “Yes” in Christ',['cross',(724,'ear')]),
+(741,'A promise to say out loud',['voice',(790,'lamp')]),
+(819,'One thing to do this week',['letter']),
+(858,'Pray with us',['kneel'])],
+[(211,'Matthew 24:35'),(243,'Psalm 107:20'),(312,'Isaiah 55:11'),(441,'Matthew 8:8','“Lord,','will be healed.'),(507,'Matthew 8:10','“Truly I tell you'),(691,'2 Corinthians 1:20','For all the promises','in Christ.'),(757,'Jeremiah 30:17','But I will restore','declares the LORD')])
+def e13(): ep(13,'cloud',[
+(0,'How long do I keep asking?',['table',(73,'jug')]),
+(126,'When nothing seems to change',['clock']),
+(164,'Never blame the sick person',['shield',(206,'doctor'),(254,'hand-in-hand')]),
+(291,'Elijah looked for rain',['mountain',(340,'cloud'),(406,'clock')]),
+(420,'The widow who kept asking',['door',(480,'heart')]),
+(511,'When it hurts most',['flame',(549,'rock')]),
+(569,'Do not throw away your confidence',['wheat']),
+(603,'One thing to do this week',['letter']),
+(626,'Pray with us',['kneel'])],
+[(274,'Mark 9:24','“I do believe;'),(377,'1 Kings 18:44','“There is a cloud','from the sea.”'),(434,'Luke 18:1'),(543,'Deuteronomy 29:29','The secret things belong','our God'),(576,'Hebrews 10:35–36')])
+def e10(): ep(10,'bread',[
+(0,'Does God love my child more than I do?',['house',(68,'heart')]),
+(92,'Gentle ground rules first',['shield',(134,'doctor')]),
+(158,'Who are you talking to?',['door']),
+(209,'How much more will your Father',['bread',(281,'heart')]),
+(330,'A child, not a beggar',['house',(356,'crown')]),
+(389,'When you are too tired to be bold',['clock',(439,'crown')]),
+(485,'God sees honest tears',['heart']),
+(519,'Ask, do not only describe',['letter',(605,'road'),(638,'cloak')]),
+(660,'Tell God plainly',['voice',(711,'bread')]),
+(717,'One thing to do this week',['letter']),
+(752,'Pray with us',['kneel'])],
+[(224,'Matthew 7:9–11'),(284,'James 1:17','Every good and perfect gift is from above'),(348,'Hebrews 4:16'),(478,'2 Kings 20:5','I have heard','heal you.'),(576,'James 4:2','You do not have,','do not ask.'),(667,'Mark 10:51')])
+def e18(): ep(18,'door',[
+(0,'Can I keep asking for my child?',['clock',(73,'table')]),
+(106,'A mother who was told to leave',['hand-in-hand',(145,'door'),(176,'cloud')]),
+(228,'She knelt, and she asked again',['kneel',(268,'heart')]),
+(300,'Does God want us to stop?',['clock']),
+(334,'The widow and the judge',['door',(420,'heart')]),
+(447,'Is it a lack of faith to ask again?',['fire',(490,'cloud')]),
+(532,'Never blame the sick',['shield',(567,'hand-in-hand')]),
+(595,'Prayer and medicine',['doctor']),
+(636,'One thing to do this week',['letter']),
+(655,'Pray with us',['kneel'])],
+[(178,'Matthew 15:23','But Jesus','a word.'),(240,'Matthew 15:25'),(260,'Matthew 15:28'),(338,'Luke 18:1'),(434,'Luke 18:7'),(504,'1 Kings 18:44','“There is a cloud','from the sea.”')])
 if __name__=='__main__':
     for n in sys.argv[1:]: globals()['e'+n]()
