@@ -29,7 +29,7 @@ writeFileSync(FILE, page.replace(LIST, () => `${LIST}
     <p class="film-ref">All four films <span>41 seconds</span></p>
     <p>Four people no one could help, and the question Jesus asked one of them. Start here, with the sound on. Then watch each story below.</p>
     <p class="film-made">The pictures, the music and the voices were made with artificial intelligence. The words spoken are from the Bible (Mark 1:40, 5:28, 10:48 and 10:51, and Acts 3:4 and 3:6, Berean Standard Bible). The lines on the black screens are our own.</p>
-    <details class="film-tr"><summary>Read the transcript</summary><div class="tr-in"><p class="muted">Every word that is heard or shown, with what is seen.</p><dl class="tr">${rows}</dl></div></details>
+    <details class="film-tr"><summary>Read the transcript</summary><div class="tr-in"><p class="muted">What is heard, and what is seen.</p><dl class="tr">${rows}</dl></div></details>
   </div>
 </article>`));
 console.log('Films teaser: at the top of the films page.');
