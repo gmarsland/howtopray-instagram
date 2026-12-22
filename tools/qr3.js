@@ -39,10 +39,10 @@
     const btnText = t => [...D.querySelectorAll('button')].find(b => b.textContent.replace(/\s+/g, '') === t.replace(/\s+/g, ''));
     const dragImgs = () => { const st = W.Konva && W.Konva.stages[0]; return st ? st.find('Image').filter(n => n.draggable() && n.isVisible()) : []; };
     const sizeLabel = () => [...D.querySelectorAll('*')].find(e => e.childElementCount === 0 && /^\d+\.\d+"\s*x\s*\d+\.\d+"$/.test(e.textContent.trim()));
-    const back = await until(() => sides.map(btnText).find(Boolean), 60000); if (!back) throw new Error('no side ' + sides.join('/'));
+    const back = sides.length ? await until(() => sides.map(btnText).find(Boolean), 60000) : 'none'; if (!back) throw new Error('no side ' + sides.join('/'));
     await until(() => W.Konva && W.Konva.stages[0] && (j.empty || dragImgs().length), 30000);
     await sleep(1000);
-    back.click(); await sleep(2500);
+    if (back !== 'none') back.click(); await sleep(2500);
     let before = dragImgs().length;
     let lab = j.expect || '';
     if (j.empty) { if (before) throw new Error('side is not empty'); before = 1; }
