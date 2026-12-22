@@ -863,10 +863,50 @@
   "queue_id": "film-clip-i-am-willing-b",
   "buffer_post_id": "6b2a7197567320170e7926c2",
   "kind": "short",
-  "slot": "10:35 Eastern",
-  "due_at": "2026-12-30T10:35:00-05:00",
+  "slot": "11:35 Eastern",
+  "due_at": "2027-01-03T11:35:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1, notifySubscribers true; 10:35 Eastern is 24 h 15 min after the latest the 29 Dec Short can be (10:20 if 28 Dec has a Short), so it holds whatever 28 and 29 Dec get; asset 6b2a718313dd7b0da5c36d57 (35.26 s, MD5 51e06a80a362adaef39e77153334ebde); Mark 1:40–42 checked word for word against the Berean Standard Bible lines on biblehub.com/mark/1-40.htm, 1-41.htm and 1-42.htm; replaces the numbers-23-19 Short; related video to set: Film 1 https://youtu.be/F94MlEUQmN4"
+  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1, notifySubscribers true; first booked for 10:35 Eastern on 30 Dec; moved at 13:10 UTC on 22 Dec to 11:35 Eastern on 3 Jan (a still day with no Short; 24 h 15 min after the 2 Jan Short at 11:20 by the rule), because another chat had booked the whole film as a Short on 29 Dec; asset 6b2a718313dd7b0da5c36d57 (35.26 s, MD5 51e06a80a362adaef39e77153334ebde); Mark 1:40–42 checked word for word against the Berean Standard Bible lines on biblehub.com/mark/1-40.htm, 1-41.htm and 1-42.htm; the numbers-23-19 Short on 30 Dec is back in the plan; related video to set: Film 1 https://youtu.be/F94MlEUQmN4"
+ },
+ {
+  "queue_id": "film-i-am-willing",
+  "buffer_post_id": "6b2a6c978c14d634a8648376",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2026-12-29T08:00:00-05:00",
+  "status": "scheduled",
+  "channel": "instagram",
+  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1, asset 6b2a6c177c96926b705e28cb (53.2 s)"
+ },
+ {
+  "queue_id": "film-short-i-am-willing",
+  "buffer_post_id": "6b2a6c987e85aa5318d39f18",
+  "kind": "short",
+  "slot": "10:20 Eastern",
+  "due_at": "2026-12-29T10:20:00-05:00",
+  "status": "scheduled",
+  "channel": "youtube",
+  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1 as a Short, AI Yes, category 1; related video to set: Film 1 https://youtu.be/F94MlEUQmN4"
+ },
+ {
+  "queue_id": "film-short-daughter",
+  "buffer_post_id": "6b2a6c987e85aa5318d39fd4",
+  "kind": "short",
+  "slot": "11:05 Eastern",
+  "due_at": "2027-01-01T11:05:00-05:00",
+  "status": "scheduled",
+  "channel": "youtube",
+  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 2 as a Short, AI Yes, category 1; related video to set: Film 2 https://youtu.be/5osmNP008wc"
+ },
+ {
+  "queue_id": "film-daughter",
+  "buffer_post_id": "6b2a76ae7e85aa5318d8122e",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2027-01-01T12:00:00-05:00",
+  "status": "scheduled",
+  "channel": "instagram",
+  "note": "booked in the chat 23 Dec 00:10 Melbourne at Graham's word (Reels too for I am willing and Daughter); whole film 2, Buffer asset 6b2a6c1a05a31d0ef9dbe1dd (1080 x 1920, 55.5 s), cover at 1 s, isAiGenerated true; Mark 5:34 checked word for word against the Berean Standard Bible line on biblehub.com/mark/5-34.htm; second feed post that day (with the book-does-god-still-heal-today Reel and its Story: three)"
  }
 ]

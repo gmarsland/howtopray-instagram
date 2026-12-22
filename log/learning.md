@@ -44,10 +44,16 @@ Updated 22 December 2026, 09:45 Melbourne (21 December, 17:45 US Eastern), by th
   - YouTube: whether to pay for Buffer, book a Short every second day, or ask Buffer's support is put to Graham today. Not changed by the task.
 - 2026-12-22 23:50 Melbourne (a chat, at Graham's word): **the films are cut into clips for Shorts, and the clips go out sooner, in place of planned Shorts.** Graham: "Can you cut the youtube videos that we made so far into shorts", then "and post these". Asked how, he chose several clips per film (not one Short per film), sooner in place of planned Shorts (not only on the free still days), and Instagram Reels too for I am willing and Daughter, which had never been on Instagram.
   - Why it should help: the one film Short so far (film 3) has 546 views, the most of any Short; Shorts in Graham's voice average 132.
-  - Done so far, film 1 "I am willing": two clips cut from the upright version 21 by `tools/film_clips.py`. Clip A "No one would touch him" (0:00 to 0:16.6, 25.1 s with the closing words over the card) goes out at 09:50 Eastern on 27 December, in place of the stand-10 Short. Clip B "I am willing" (0:12.5 to 0:38.3, 35.3 s) goes out at 10:35 Eastern on 30 December, in place of the numbers-23-19 Short.
+  - Done so far, film 1 "I am willing": two clips cut from the upright version 21 by `tools/film_clips.py`. Clip A "No one would touch him" (0:00 to 0:16.6, 25.1 s with the closing words over the card) goes out at 09:50 Eastern on 27 December, in place of the stand-10 Short. Clip B "I am willing" (0:12.5 to 0:38.3, 35.3 s) goes out at 11:35 Eastern on 3 January, a still day with no Short. It was first booked for 30 December, in place of the numbers-23-19 Short, then moved, because the whole film is a Short on 29 December (below). So numbers-23-19 has its Short on 30 December again.
   - Each clip ends on the film's own card, with its heading "Send this to them." replaced by "Jesus is the healer." (the heading Graham chose for the simple card on 12 November). The words spoken over it are the film's own: "If you are still sick, you are not to blame. There is a prayer you can pray tonight. It is free."
-  - The whole film goes to Instagram as a Reel at 12:00 Eastern on 27 December, a second feed post that day.
-  - Films 2 and 4 wait: their upright files are in Runway and Buffer, which this chat could not download from, and the edit room was not opened without Graham's OK. Until clips are booked for those days, the planned Shorts on 26, 29 and 31 December stay as they are, and 28 December (a still day) has no Short.
+  - **Another chat booked whole films at 12:27 UTC on 22 December**, about 20 minutes before the clips, and did not record them here. They are now recorded in the queue and `log/scheduled.json`:
+    - film 1 as an Instagram Reel at 08:00 Eastern on 29 December, so the chat's own plan for a 27 December Reel was dropped;
+    - film 1 as a Short at 10:20 Eastern on 29 December, in place of the book-does-god-want-me-well Short;
+    - film 2, Daughter, as a Short at 11:05 Eastern on 1 January, in place of the book-does-god-still-heal-today Short.
+    - The same chat, or the roll call, also gave the Isaiah 53:5 Short its one retry, at 10:05 Eastern on 28 December.
+  - Daughter as an Instagram Reel: booked by this chat for 12:00 Eastern on 1 January, the day of its Short. It uses the upright file the other chat uploaded to Buffer.
+  - Film 1 on YouTube now runs: clip A on 27 December, the whole film on 29 December, clip B on 3 January.
+  - Clips of Daughter and Call him wait. Their upright files are in Runway and Buffer, which this chat could not download from, and the edit room was not opened without Graham's OK. The planned Shorts on 26 and 31 December stay as they are.
   - README point 7 now says how the daily task treats clip items (`kind: "short"`) and the Reels whose Short was replaced (`youtube_replaced`).
 
 ## Run notes
