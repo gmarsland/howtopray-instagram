@@ -1,0 +1,655 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//How to Pray for the Sick//Evening prayer//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Evening prayer for someone sick
+NAME:Evening prayer for someone sick
+X-APPLE-CALENDAR-COLOR:#d6b668
+COLOR:goldenrod
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:evening-01-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261224T200000
+DTEND:20261224T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, it is evening\, and I bring You the o
+ ne I love.
+DESCRIPTION:“At sunset\, all who were ill with various diseases were br
+ ought to Jesus\, and laying His hands on each one\, He healed them.”\n
+ Luke 4:40\n\nSay it out loud\, with their name:\nLord Jesus\, it is even
+ ing\, and I bring You the one I love. Lay Your hands on them\, and heal 
+ them.\nAmen.\n\nTonight on the page: https://howtoprayforthesickandexpec
+ tamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-02-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261225T200000
+DTEND:20261225T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, I cannot carry the one I love by myse
+ lf.
+DESCRIPTION:“Then a paralytic was brought to Him\, carried by four men.
+ ”\nMark 2:3\n\nSay it out loud\, with their name:\nLord Jesus\, I cann
+ ot carry the one I love by myself. I bring them to You. Heal them.\nAmen
+ .\n\nTonight on the page: https://howtoprayforthesickandexpectamiracle.c
+ om/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-03-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261226T200000
+DTEND:20261226T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, I come to You for the one I love toni
+ ght.
+DESCRIPTION:“When Jesus saw their faith\, He said\, ‘Friend\, your si
+ ns are forgiven.’”\nLuke 5:20\n\nSay it out loud\, with their name:\
+ nLord Jesus\, I come to You for the one I love tonight. I trust You. Ple
+ ase heal them.\nAmen.\n\nTonight on the page: https://howtoprayforthesic
+ kandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-04-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261227T200000
+DTEND:20261227T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, You are not too far away.
+DESCRIPTION:“But just say the word\, and my servant will be healed.”\
+ nMatthew 8:8\n\nSay it out loud\, with their name:\nLord Jesus\, You are
+  not too far away. Say the word over the one I love.\nAmen.\n\nTonight o
+ n the page: https://howtoprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-05-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261228T200000
+DTEND:20261228T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, You are willing.
+DESCRIPTION:“Moved with compassion\, Jesus reached out His hand and tou
+ ched the man. ‘I am willing\,’ He said. ‘Be clean!’”\nMark 1:4
+ 1\n\nSay it out loud\, with their name:\nLord Jesus\, You are willing. R
+ each out Your hand to the one I love tonight.\nAmen.\n\nTonight on the p
+ age: https://howtoprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-06-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261229T200000
+DTEND:20261229T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Father\, heal what hurts in the one I love\, the p
+ art we can see and the part we cannot.
+DESCRIPTION:“He heals the brokenhearted and binds up their wounds.”\n
+ Psalm 147:3\n\nSay it out loud\, with their name:\nFather\, heal what hu
+ rts in the one I love\, the part we can see and the part we cannot.\nAme
+ n.\n\nTonight on the page: https://howtoprayforthesickandexpectamiracle.
+ com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-07-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261230T200000
+DTEND:20261230T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord\, I do believe.
+DESCRIPTION:“Immediately the boy’s father cried out\, ‘I do believe
+ \; help my unbelief!’”\nMark 9:24\n\nSay it out loud\, with their na
+ me:\nLord\, I do believe. Help the part of me that does not. Heal the on
+ e I love.\nAmen.\n\nTonight on the page: https://howtoprayforthesickande
+ xpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-08-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20261231T200000
+DTEND:20261231T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Father\, hold the one I love up tonight.
+DESCRIPTION:“Do not fear\, for I am with you\; do not be afraid\, for I
+  am your God. I will strengthen you\; I will surely help you\; I will up
+ hold you with My right hand of righteousness.”\nIsaiah 41:10\n\nSay it
+  out loud\, with their name:\nFather\, hold the one I love up tonight. T
+ ake the fear\, and give them strength.\nAmen.\n\nTonight on the page: ht
+ tps://howtoprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-09-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270101T200000
+DTEND:20270101T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, the one I love is tired.
+DESCRIPTION:“Come to Me\, all you who are weary and burdened\, and I wi
+ ll give you rest.”\nMatthew 11:28\n\nSay it out loud\, with their name
+ :\nLord Jesus\, the one I love is tired. Give them real rest tonight.\nA
+ men.\n\nTonight on the page: https://howtoprayforthesickandexpectamiracl
+ e.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-10-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270102T200000
+DTEND:20270102T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord\, heal the one I love\, and they will be heal
+ ed.
+DESCRIPTION:“Heal me\, O LORD\, and I will be healed\; save me\, and I 
+ will be saved\, for You are my praise.”\nJeremiah 17:14\n\nSay it out 
+ loud\, with their name:\nLord\, heal the one I love\, and they will be h
+ ealed. You are our praise.\nAmen.\n\nTonight on the page: https://howtop
+ rayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-11-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270103T200000
+DTEND:20270103T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord\, walk beside the one I love tonight.
+DESCRIPTION:“Even though I walk through the valley of the shadow of dea
+ th\, I will fear no evil\, for You are with me.”\nPsalm 23:4\n\nSay it
+  out loud\, with their name:\nLord\, walk beside the one I love tonight.
+  Do not let them feel alone.\nAmen.\n\nTonight on the page: https://howt
+ oprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-12-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270104T200000
+DTEND:20270104T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, You went to the ones who suffered.
+DESCRIPTION:“Jesus went around doing good and healing all who were oppr
+ essed by the devil\, because God was with Him.”\nActs 10:38\n\nSay it 
+ out loud\, with their name:\nLord Jesus\, You went to the ones who suffe
+ red. Come to the one I love tonight.\nAmen.\n\nTonight on the page: http
+ s://howtoprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-13-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270105T200000
+DTEND:20270105T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, You have not changed.
+DESCRIPTION:“Jesus Christ is the same yesterday and today and forever.
+ ”\nHebrews 13:8\n\nSay it out loud\, with their name:\nLord Jesus\, Yo
+ u have not changed. What You did then\, please do now\, for the one I lo
+ ve.\nAmen.\n\nTonight on the page: https://howtoprayforthesickandexpecta
+ miracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-14-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270106T200000
+DTEND:20270106T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Father\, I am praying for the one I love\, as You 
+ asked.
+DESCRIPTION:“pray for each other so that you may be healed.”\nJames 5
+ :16\n\nSay it out loud\, with their name:\nFather\, I am praying for the
+  one I love\, as You asked. Please heal them.\nAmen.\n\nTonight on the p
+ age: https://howtoprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-15-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270107T200000
+DTEND:20270107T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord\, be close to the one I love in their bed ton
+ ight.
+DESCRIPTION:“The LORD will sustain him on his bed of illness and restor
+ e him from his bed of sickness.”\nPsalm 41:3\n\nSay it out loud\, with
+  their name:\nLord\, be close to the one I love in their bed tonight. Li
+ ft them up from it.\nAmen.\n\nTonight on the page: https://howtoprayfort
+ hesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-16-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270108T200000
+DTEND:20270108T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, take away my fear for the one I love.
+DESCRIPTION:“Do not be afraid\; just believe.”\nMark 5:36\n\nSay it o
+ ut loud\, with their name:\nLord Jesus\, take away my fear for the one I
+  love. I trust You with them.\nAmen.\n\nTonight on the page: https://how
+ toprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-17-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270109T200000
+DTEND:20270109T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: God\, be the help that the one I love needs tonigh
+ t\, in the middle of it.
+DESCRIPTION:“God is our refuge and strength\, an ever-present help in t
+ imes of trouble.”\nPsalm 46:1\n\nSay it out loud\, with their name:\nG
+ od\, be the help that the one I love needs tonight\, in the middle of it
+ .\nAmen.\n\nTonight on the page: https://howtoprayforthesickandexpectami
+ racle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-18-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270110T200000
+DTEND:20270110T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, give the one I love Your peace\, and 
+ a quiet night.
+DESCRIPTION:“Do not let your hearts be troubled\; do not be afraid.”\
+ nJohn 14:27\n\nSay it out loud\, with their name:\nLord Jesus\, give the
+  one I love Your peace\, and a quiet night.\nAmen.\n\nTonight on the pag
+ e: https://howtoprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-19-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270111T200000
+DTEND:20270111T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Father\, I ask for good health for the one I love\
+ , in every part of the body.
+DESCRIPTION:“I pray that in every way you may prosper and enjoy good he
+ alth.”\n3 John 1:2\n\nSay it out loud\, with their name:\nFather\, I a
+ sk for good health for the one I love\, in every part of the body.\nAmen
+ .\n\nTonight on the page: https://howtoprayforthesickandexpectamiracle.c
+ om/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-20-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270112T200000
+DTEND:20270112T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Father\, thank You for the one I love.
+DESCRIPTION:“Be anxious for nothing\, but in everything\, by prayer and
+  petition\, with thanksgiving\, present your requests to God.”\nPhilip
+ pians 4:6\n\nSay it out loud\, with their name:\nFather\, thank You for 
+ the one I love. Here is what I am asking: please heal them.\nAmen.\n\nTo
+ night on the page: https://howtoprayforthesickandexpectamiracle.com/even
+ ing
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-21-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270113T200000
+DTEND:20270113T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, You were hurt for the one I love.
+DESCRIPTION:“by His stripes we are healed.”\nIsaiah 53:5\n\nSay it ou
+ t loud\, with their name:\nLord Jesus\, You were hurt for the one I love
+ . By Your wounds\, heal them.\nAmen.\n\nTonight on the page: https://how
+ toprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-22-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270114T200000
+DTEND:20270114T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord\, be near to the one I love tonight\, and nea
+ r to everyone who loves them.
+DESCRIPTION:“The LORD is near to the brokenhearted\; He saves the contr
+ ite in spirit.”\nPsalm 34:18\n\nSay it out loud\, with their name:\nLo
+ rd\, be near to the one I love tonight\, and near to everyone who loves 
+ them.\nAmen.\n\nTonight on the page: https://howtoprayforthesickandexpec
+ tamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-23-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270115T200000
+DTEND:20270115T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Father\, thank You for bringing the one I love thr
+ ough today.
+DESCRIPTION:“Because of the loving devotion of the LORD we are not cons
+ umed\, for His mercies never fail. They are new every morning\; great is
+  Your faithfulness!”\nLamentations 3:22–23\n\nSay it out loud\, with
+  their name:\nFather\, thank You for bringing the one I love through tod
+ ay. Be kind to them again tomorrow.\nAmen.\n\nTonight on the page: https
+ ://howtoprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-24-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270116T200000
+DTEND:20270116T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, You see our tears for the one I love.
+DESCRIPTION:“When the Lord saw her\, He had compassion on her and said\
+ , ‘Do not weep.’”\nLuke 7:13\n\nSay it out loud\, with their name:
+ \nLord Jesus\, You see our tears for the one I love. Have compassion on 
+ us\, and heal them.\nAmen.\n\nTonight on the page: https://howtoprayfort
+ hesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-25-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270117T200000
+DTEND:20270117T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Holy Spirit\, I have no words left for the one I l
+ ove.
+DESCRIPTION:“the Spirit helps us in our weakness.”\nRomans 8:26\n\nSa
+ y it out loud\, with their name:\nHoly Spirit\, I have no words left for
+  the one I love. Please pray with me.\nAmen.\n\nTonight on the page: htt
+ ps://howtoprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-26-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270118T200000
+DTEND:20270118T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord\, send Your word to the one I love tonight\, 
+ and heal them.
+DESCRIPTION:“He sent forth His word and healed them.”\nPsalm 107:20\n
+ \nSay it out loud\, with their name:\nLord\, send Your word to the one I
+  love tonight\, and heal them.\nAmen.\n\nTonight on the page: https://ho
+ wtoprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-27-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270119T200000
+DTEND:20270119T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: God\, when the body of the one I love is weak\, be
+  their strength.
+DESCRIPTION:“My flesh and my heart may fail\, but God is the strength o
+ f my heart and my portion forever.”\nPsalm 73:26\n\nSay it out loud\, 
+ with their name:\nGod\, when the body of the one I love is weak\, be the
+ ir strength.\nAmen.\n\nTonight on the page: https://howtoprayforthesicka
+ ndexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-28-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270120T200000
+DTEND:20270120T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord Jesus\, look at the one I love the way You lo
+ oked at them.
+DESCRIPTION:“When He saw the crowds\, He was moved with compassion for 
+ them.”\nMatthew 9:36\n\nSay it out loud\, with their name:\nLord Jesus
+ \, look at the one I love the way You looked at them. Have compassion.\n
+ Amen.\n\nTonight on the page: https://howtoprayforthesickandexpectamirac
+ le.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-29-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270121T200000
+DTEND:20270121T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord\, I am calling on You for the one I love.
+DESCRIPTION:“The LORD is near to all who call on Him\, to all who call 
+ out to Him in truth.”\nPsalm 145:18\n\nSay it out loud\, with their na
+ me:\nLord\, I am calling on You for the one I love. Thank You that You a
+ re near.\nAmen.\n\nTonight on the page: https://howtoprayforthesickandex
+ pectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:evening-30-2000@howtoprayforthesickandexpectamiracle.com
+DTSTAMP:20261223T000000Z
+DTSTART:20270122T200000
+DTEND:20270122T200500
+RRULE:FREQ=DAILY;INTERVAL=30
+SUMMARY:Pray for them: Lord\, bless the one I love and keep them.
+DESCRIPTION:“May the LORD bless you and keep you\; may the LORD cause H
+ is face to shine upon you and be gracious to you\; may the LORD lift up 
+ His countenance toward you and give you peace.”\nNumbers 6:24–26\n\n
+ Say it out loud\, with their name:\nLord\, bless the one I love and keep
+  them. Look on them with kindness\, and give them peace.\nAmen.\n\nTonig
+ ht on the page: https://howtoprayforthesickandexpectamiracle.com/evening
+URL:https://howtoprayforthesickandexpectamiracle.com/evening
+TRANSP:TRANSPARENT
+CLASS:PRIVATE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0M
+DESCRIPTION:Pray for them
+END:VALARM
+END:VEVENT
+END:VCALENDAR
