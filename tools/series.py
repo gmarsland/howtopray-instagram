@@ -14,7 +14,11 @@ Each item: {"slug", "series", "layout", "label", "audio": "05", "segments": [{
     "anchors": {"word index": seconds} (optional, where the transcript missed words),
     "lead_in": seconds to start the cut before the first word (optional, e.g. to keep a spoken heading),
     "ref_tokens": spoken words of a reference to keep after the text (optional),
-    "max_words": words per page (optional, default 44)}]}
+    "max_words": words per page (optional, default 44)}],
+  "title_px": size of the title (optional; larger, so the point can be read at once),
+  "verse_px": size of the whole verse under the key words of the headline layout (optional),
+  "hook": true to light the first phrase from the first frame (optional),
+  "church": true for one line for churches on the end card (optional)}
 Graham's voice is never changed: each segment is one whole stretch of the recording; segments are joined with a short fade."""
 import json, pathlib, re, subprocess, sys, tempfile, difflib
 from playwright.sync_api import sync_playwright
@@ -135,6 +139,10 @@ def build(item, audio_dir, tr_dir, out_dir, browser):
             d = dict(title=seg.get("title", item.get("title", "")), verse=ptext, ref=seg.get("ref", ""), key=seg.get("key") if seg.get("key") and seg["key"] in ptext else None,
                      label=item.get("label", "Stand on this"))
             pg.set_content(layouts.page(item["layout"], "story", d), wait_until="load")
+            if item.get("title_px"):
+                pg.add_style_tag(content=".title{font-size:%dpx !important}" % item["title_px"])
+            if item.get("verse_px"):
+                pg.add_style_tag(content=".verse{font-size:%dpx !important}" % item["verse_px"])
             pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(80)
             pg.evaluate(layouts.FIT_JS, [34, layouts.GROW.get(item["layout"], 1)])
             nw = pg.evaluate(KARAOKE_JS)
@@ -142,7 +150,7 @@ def build(item, audio_dir, tr_dir, out_dir, browser):
             pw = [dw[j] for j in page]
             starts = phrases(pw) + [len(pw)]
             first_t = t_cursor + (al["times"][page[0]] - a0) if page[0] != 0 else t_cursor
-            seq = [(first_t, 0, False)]
+            seq = [(first_t, starts[1] if item.get("hook") else 0, False)]
             for q, s0 in enumerate(starts[:-1]):
                 seq.append((t_cursor + al["times"][page[s0]] - a0 - 0.05, starts[q + 1], False))
             is_last_page = page[-1] == len(dw) - 1
@@ -152,7 +160,7 @@ def build(item, audio_dir, tr_dir, out_dir, browser):
                 pg.evaluate(LIGHT_JS, [nlit, ref_on])
                 f = work / f"s{len(frames):03d}.png"; pg.screenshot(path=str(f)); frames.append((max(t, frames[-1][0] if frames else 0), f))
         t_cursor += (a1 - a0) + GAP
-    pg.set_content(end_card_html(), wait_until="load"); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(80)
+    pg.set_content(end_card_html(item.get("church")), wait_until="load"); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(80)
     endf = work / "end.png"; pg.screenshot(path=str(endf)); pg.close()
     main_len = t_cursor - GAP + 0.4
     lines = []

@@ -113,8 +113,9 @@ LIGHT_JS = """([n, refOn]) => {
 }"""
 
 
-def end_card_html():
+def end_card_html(church=False):
     W, H = 1080, 1920
+    extra = ('<div class="d">For your church: This Sunday, in ten minutes.<br>Free, at the website address, then /church/kit</div>' if church else "")
     return f"""<!doctype html><html><head><meta charset=utf-8><style>{FONTS}
 *{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:{W}px;height:{H}px;overflow:hidden;background:{NAVY}}}
 body{{font-family:Carlito,sans-serif;-webkit-font-smoothing:antialiased}}
@@ -129,7 +130,7 @@ body{{font-family:Carlito,sans-serif;-webkit-font-smoothing:antialiased}}
 </style></head><body><div class="f1"></div><div class="f2"></div><div class="c"><div class="em">{EMBLEM}</div>
 <div class="h">Jesus is the healer.</div><div class="bar"></div>
 <div class="by">Read by Graham Marsland, from the audiobook of<br><i>How to Pray for the Sick and Expect a Miracle</i></div>
-<div class="a">HowToPrayForTheSickAndExpectAMiracle.com</div><div class="d">Keep seeing your doctor.</div></div></body></html>"""
+<div class="a">HowToPrayForTheSickAndExpectAMiracle.com</div><div class="d">Keep seeing your doctor.</div>{extra}</div></body></html>"""
 
 
 def phrases(vw):
