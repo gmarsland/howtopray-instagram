@@ -6,7 +6,7 @@
    "The waves were breaking over the boat, and the men were sure they would drown. “But Jesus was in the stern, sleeping on the cushion.” Mark 4:38",
    "This side is the storm. Turn it over and it is the other side of the story: a level sea, the sun coming up, and “Be still!”",
    "Give it to somebody in the middle of it. Or keep it, and turn it over when you need to.",
-   "<strong>What you get:</strong> a full cushion, not only a cover, printed on both sides. The cover comes off for washing. Made when you order it.",
+   "<strong>What you get:</strong> a full cushion, not only a cover, printed on both sides, in two sizes: 18 or 22 inches square (46 or 56 cm). The cover has a hidden zip and goes in the washing machine. Made when you order it.",
    "Scripture from the Berean Standard Bible. The picture was drawn by computer code."
   ],
   "price": {
@@ -26,13 +26,13 @@
   "fill": 19.1
  },
  "hem": {
-  "name": "The Hem, a Blanket with a Fringe to Hold",
+  "name": "The Hem, a Knitted Blanket with a Fringe to Hold",
   "desc": [
    "<strong>All the gold is at the edge.</strong>",
    "People brought all the sick to Him, “and begged Him just to let them touch the fringe of His cloak.” Matthew 14:36",
    "So this blanket is plain and dark, like a cloak, until you come to the hem. Along the foot is a gold band with the verse, and a fringe with a thread of blue in it.",
    "It is only a blanket. There is no power in the cloth. It is something to hold while you pray to Him.",
-   "<strong>What you get:</strong> a soft throw. The band and the fringe are printed, not sewn. Machine washable. Made when you order it.",
+   "<strong>What you get:</strong> a soft knitted blanket, cotton and polyester, in four colours of yarn. The band, the words and the fringe are knitted into it: the fringe is a picture, not loose threads. Three sizes: 30 by 42 inches for a lap or a hospital bed (76 by 107 cm), 40 by 56 (102 by 142 cm), and 50 by 70 for a couch (127 by 178 cm). Machine washable. Made when you order it.",
    "Keep seeing your doctor, and keep taking your medicine. Scripture from the Berean Standard Bible. The picture was drawn by computer code."
   ],
   "sides": [
@@ -40,7 +40,12 @@
     null,
     "hem.png"
    ]
-  ]
+  ],
+  "price": {
+   "30\" x 42\"": 69,
+   "40\" x 56\"": 89,
+   "50\" x 70\"": 109
+  }
  },
  "mat": {
   "name": "The Mat, a Rug for Coming Home",
@@ -83,6 +88,17 @@
    "The same words are on both sides, so nobody has to turn round.",
    "<strong>What you get:</strong> a rigid sign, 24 by 18 inches (61 by 46 cm), printed on both sides, with a metal stake. Made when you order it.",
    "The sign tells people to keep seeing their doctor. Please say so at the door too."
+  ]
+ },
+ "bowl": {
+  "name": "The Crumbs, a Bowl for the Dog",
+  "desc": [
+   "<strong>The cleverest answer anybody gave Jesus had a dog in it.</strong>",
+   "A mother came to Him for her sick daughter, and she would not go away. “Yes, Lord,” she said, “even the dogs eat the crumbs that fall from their master’s table.”",
+   "“O woman,” Jesus answered, “your faith is great! Let it be done for you as you desire.” And her daughter was healed from that very hour. Matthew 15:27-28",
+   "So here is the table, in gold, and here are the crumbs. Every time you fill the bowl, think of somebody else’s son or daughter, and ask Him.",
+   "<strong>What you get:</strong> a stainless steel bowl with a base that does not slip, printed all the way round, in two sizes. It suits a dog or a cat. Made when you order it.",
+   "Scripture from the Berean Standard Bible. The picture was drawn by computer code."
   ]
  }
 }
