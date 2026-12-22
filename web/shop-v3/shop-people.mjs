@@ -10,9 +10,9 @@ import { gunzipSync } from 'node:zlib';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import sharp from 'sharp';
 
-const RAW = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/COMMIT_HERE/web/shop-v3/';
+const RAW = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/d1a83727633baac27e9fb26abc6ecb537dfeb109/web/shop-v3/';
 const LIVE = 'https://howtoprayforthesickandexpectamiracle.com/shop-people/';
-const SUMS = SUMS_HERE;
+const SUMS = {"shop-ui.js": "a5f8c1e85fb7d01e688e62bf2670b6675d9cd889", "shop-v3.css": "16e697e66e6fb36dc0d2a790f427bf3e564769b9", "wear-main.html": "41a197715f84775b8b0a77bd95769e69c1f5253e", "people.bin": "4dc56c566f19177431558d556266dac4196d1089"};
 const sha1 = (b) => createHash('sha1').update(b).digest('hex');
 
 async function get(url) {
@@ -39,9 +39,9 @@ function once(text, from, to, what) {
 const js = (await part('shop-ui.js')).toString('utf8'), wear = (await part('wear-main.html')).toString('utf8');
 const ids = [...new Set([...js.matchAll(/\["([0-9a-f]{8})","[mw]",/g), ...js.matchAll(/\['([0-9a-f]{8})', '/g), ...wear.matchAll(/shop-people\/([0-9a-f]{8})-s\.webp/g)].map((m) => m[1]))];
 let links = {};
-if (process.env.SHOP_PEOPLE_KEY || KEY_HERE) {
+if (process.env.SHOP_PEOPLE_KEY) {
   try {
-    const b = await part('people.bin'), d = createDecipheriv('aes-256-gcm', Buffer.from(process.env.SHOP_PEOPLE_KEY || KEY_HERE, 'hex'), b.subarray(0, 12));
+    const b = await part('people.bin'), d = createDecipheriv('aes-256-gcm', Buffer.from(process.env.SHOP_PEOPLE_KEY, 'hex'), b.subarray(0, 12));
     d.setAuthTag(b.subarray(12, 28));
     links = JSON.parse(gunzipSync(Buffer.concat([d.update(b.subarray(28)), d.final()])).toString('utf8'));
   } catch (e) { console.log('shop-people: the list of links could not be read: ' + e.message); }
