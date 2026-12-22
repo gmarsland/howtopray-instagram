@@ -44,15 +44,22 @@
     back.click(); await sleep(2500);
     const before = dragImgs().length;
     if (!before) throw new Error('no artwork on back');
-    // select the back artwork
-    const st = W.Konva.stages[0]; const imgs = dragImgs(); const img = imgs[imgs.length - 1];
-    const r = img.getClientRect(); const c = st.container().getBoundingClientRect();
-    const x = c.x + r.x + r.width / 2, y = c.y + r.y + r.height / 2; const el = D.elementFromPoint(x, y);
-    const o = {bubbles: true, cancelable: true, clientX: x, clientY: y, button: 0, buttons: 1, pointerId: 1, pointerType: 'mouse', isPrimary: true, view: W};
-    for (const t of ['pointerover', 'mouseover', 'pointermove', 'mousemove', 'pointerdown', 'mousedown']) el.dispatchEvent(t.startsWith('pointer') ? new W.PointerEvent(t, o) : new W.MouseEvent(t, o));
-    await sleep(80);
-    for (const t of ['pointerup', 'mouseup', 'click']) el.dispatchEvent(t.startsWith('pointer') ? new W.PointerEvent(t, {...o, buttons: 0}) : new W.MouseEvent(t, {...o, buttons: 0}));
-    if (!(await until(sizeLabel, 6000, 200))) throw new Error('could not select back artwork');
+    // select the back artwork (draw first: a hidden window does not redraw by itself)
+    const st = W.Konva.stages[0];
+    let picked = false;
+    for (let tries = 0; tries < 4 && !picked; tries++) {
+      try { st.draw(); } catch (e) {}
+      const imgs = dragImgs(); const img = imgs[imgs.length - 1];
+      const r = img.getClientRect(); const c = st.container().getBoundingClientRect();
+      const x = c.x + r.x + r.width / 2, y = c.y + r.y + r.height / 2; const el = D.elementFromPoint(x, y) || st.content;
+      const o = {bubbles: true, cancelable: true, clientX: x, clientY: y, button: 0, buttons: 1, pointerId: 1, pointerType: 'mouse', isPrimary: true, view: W};
+      for (const t of ['pointerover', 'mouseover', 'pointermove', 'mousemove', 'pointerdown', 'mousedown']) el.dispatchEvent(t.startsWith('pointer') ? new W.PointerEvent(t, o) : new W.MouseEvent(t, o));
+      await sleep(80);
+      for (const t of ['pointerup', 'mouseup', 'click']) el.dispatchEvent(t.startsWith('pointer') ? new W.PointerEvent(t, {...o, buttons: 0}) : new W.MouseEvent(t, {...o, buttons: 0}));
+      picked = !!(await until(sizeLabel, 3000, 200));
+      if (!picked) await sleep(1500);
+    }
+    if (!picked) throw new Error('could not select back artwork');
     const lab = sizeLabel().textContent.trim();
     let p = sizeLabel(); for (let k = 0; k < 4 && p; k++) { if (p.querySelectorAll('button').length >= 2) break; p = p.parentElement; }
     const del = p && p.querySelectorAll('button')[0]; if (!del) throw new Error('no delete button');
