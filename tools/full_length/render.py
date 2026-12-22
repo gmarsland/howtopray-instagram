@@ -43,7 +43,7 @@ def motif(s,key,n=44):
     for i in range(n+1): s.pg.evaluate(f'go({i/n})');fr.append(yuv(s.png()))
     z=c.with_name(f'{os.getpid()}-{c.name}');np.save(z,np.stack([np.concatenate([p.ravel() for p in f]) for f in fr]));os.replace(z,c);return rd()
 def verse(s,text,ref):
-    size=54 if len(text)<90 else 46 if len(text)<150 else 40 if len(text)<220 else 34
+    size=54 if len(text)<90 else 46 if len(text)<150 else 40 if len(text)<215 else 34 if len(text)<262 else 30
     s.html(f'<div style="position:absolute;inset:20px 0;background:{PANEL};border:2px solid {GOLD}"></div><div style="position:absolute;inset:32px 12px;border:1px solid {GOLD};opacity:.5"></div><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px 62px"><svg width=64 height=64 viewBox="0 0 64 64" style="color:{GOLD};margin-bottom:26px">{EMB}</svg><div style="font:italic {size}px/1.36 Gelasio;color:{GOLD};text-wrap:balance">{esc(text)}</div><div class=cap style="font-size:25px;margin-top:32px;color:{CREAM}">{esc(ref)}</div><div style="font-size:19px;margin-top:12px;opacity:.65">Berean Standard Bible</div></div>',LS,LS)
     return yuv(s.png())
 def main():
