@@ -20,18 +20,19 @@
   window.__qbOne = async (j) => {
     const w = win(); w.__old = 1;
     // a design of ours that failed part way is thrown away without the "Leave site?" question, which would stop the run
-    if (w.__qbMine) w.addEventListener('beforeunload', e => e.stopImmediatePropagation(), true);
+    w.__qbDrop = 1;
     w.location.href = S + '/catalog/products/' + j.slug;
     const btn = await until(() => !w.__old && w.location.pathname.endsWith(j.slug) && [...w.document.querySelectorAll('button,a')].find(b => b.textContent.trim() === 'Design now'), 60000);
     if (!btn) throw new Error('no Design now'); await sleep(1500); btn.click();
     if (!(await until(() => /\/designer\//.test(w.location.pathname) && w.document.readyState === 'complete' && [...w.document.querySelectorAll('button')].some(b => /Back/.test(b.textContent)), 60000))) throw new Error('designer did not open');
-    await sleep(3000); w.eval(localStorage.fwjob); w.__qbMine = 1; w.__res = ''; w.__buildJob(j);
-    const end = await until(() => (!/\/designer\//.test(w.location.pathname) && 'left') || (/DONE|ERROR/.test(w.__res || '') && w.__res), 300000, 700); // saving loads a new page
-    if (!end || /ERROR/.test(end)) throw new Error('build: ' + String(end).slice(-120));
+    w.addEventListener('beforeunload', e => { if (w.__qbDrop) e.stopImmediatePropagation(); }, true); // put in before the page adds its own
+    await sleep(3000); w.eval(localStorage.fwjob); w.__res = ''; w.__buildJob(j);
+    const end = await until(() => (!/\/designer\//.test(w.location.pathname) && 'left') || (/DONE|ERROR|saving/.test(w.__res || '') && w.__res), 1800000, 700); // saving loads a new page
+    if (!end || /ERROR/.test(w.__res || end)) throw new Error('build: ' + String(end).slice(-120));
     // a save asked for while the window was covered does nothing: ask again once it can be seen
     let at = null;
-    for (let n = 0; n < 6 && !at; n++) {
-      at = await until(() => !/\/designer\//.test(w.location.pathname) && w.location.pathname, 60000, 1000);
+    for (let n = 0; n < 90 && !at; n++) {
+      at = await until(() => !/\/designer\//.test(w.location.pathname) && w.location.pathname, 45000, 1000);
       const b = !at && w.document.visibilityState === 'visible' && [...w.document.querySelectorAll('button')].find(x => x.textContent.trim() === 'Save as hidden' && !x.disabled);
       if (b) { log('saving again'); b.click(); }
     }
