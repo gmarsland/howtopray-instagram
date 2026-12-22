@@ -1,4 +1,4 @@
-// Runs every remaining back replacement inside a same-origin frame, so the driver survives page loads.
+// Runs every remaining back replacement in a second window, so the driver survives page loads.
 // Jobs in localStorage 'qrjobs'; log in 'qrlog'. Start with __qrAll(); stop with window.__qrStop = true.
 (() => {
   const B = '/store/howtoprayforthesickandexpectamiracle/api';
@@ -17,13 +17,22 @@
   const api = async (path) => { const r = await fetch(B + path, {headers: __H()}); return r.json(); };
   const setCombined = async (cid, ids) => { await __cset(cid, {combinedOffers: ids}); const c = await __cget(cid); return (c.combinedOffers || []).map(o => o.id).join(',') === ids.join(','); };
 
-  const frame = () => {
-    let f = document.getElementById('__qrf');
-    if (!f) { f = document.createElement('iframe'); f.id = '__qrf'; f.style.cssText = 'position:fixed;inset:0;width:100vw;height:100vh;z-index:2147483000;border:0;background:#fff'; document.body.appendChild(f); }
-    return f;
+  // The work happens in a second window opened by a real click (frames are refused by the admin site).
+  const win = () => { const w = window.__qrW; if (!w || w.closed) throw new Error('work window is closed'); return w; };
+  const load = async (url) => {
+    const w = win(); try { w.__qrOld = 1; } catch (e) {}
+    w.location.href = url;
+    const ok = await until(() => { try { return !w.__qrOld && w.document.readyState === 'complete' && w.location.pathname === url.split('?')[0] ? 1 : null; } catch (e) { return null; } }, 90000, 500);
+    if (!ok) throw new Error('page did not load');
+    return {contentWindow: w};
   };
-  const load = async (url) => { const f = frame(); await new Promise(res => { f.onload = () => res(); f.src = url; }); return f; };
-
+  window.__qrButton = () => {
+    let b = document.getElementById('__qrb'); if (b) return;
+    b = document.createElement('button'); b.id = '__qrb'; b.textContent = 'Open work window';
+    b.style.cssText = 'position:fixed;left:20px;top:20px;z-index:2147483000;padding:24px 40px;font-size:22px;background:#1e2b4a;color:#fff;border-radius:12px';
+    b.onclick = () => { window.__qrW = window.open('/store/howtoprayforthesickandexpectamiracle', 'qrwork'); b.remove(); };
+    document.body.appendChild(b);
+  };
   const designer = async (W, j) => {
     const D = W.document;
     const btnText = t => [...D.querySelectorAll('button')].find(b => b.textContent.replace(/\s+/g, '') === t.replace(/\s+/g, ''));
@@ -72,7 +81,7 @@
       const f = await load(ADM + '/admin/v3/designer/' + o.customizationId + '/offer/' + id);
       info = await designer(f.contentWindow, j);
       // wait for the save to finish and the frame to land on the product page
-      const ok = await until(() => { try { const w = frame().contentWindow; return w.location.pathname.includes('/products/all/' + id) && w.document.readyState === 'complete' && !/Uploading assets/.test(w.document.body.innerText); } catch (e) { return null; } }, 600000, 1500);
+      const ok = await until(() => { try { const w = win(); return w.location.pathname.includes('/products/all/' + id) && w.document.readyState === 'complete' && !/Uploading assets/.test(w.document.body.innerText); } catch (e) { return null; } }, 600000, 1500);
       if (!ok) throw new Error('save did not finish');
       await sleep(1500);
     } finally {
@@ -96,7 +105,6 @@
       await sleep(1500);
     }
     window.__qrState = 'finished'; log('ALL DONE or stopped');
-    const f = document.getElementById('__qrf'); if (f) f.remove();
   };
   window.__qr2Loaded = true;
 })();
