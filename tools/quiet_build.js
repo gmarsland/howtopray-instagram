@@ -28,7 +28,13 @@
     await sleep(3000); w.eval(localStorage.fwjob); w.__qbMine = 1; w.__res = ''; w.__buildJob(j);
     const end = await until(() => (!/\/designer\//.test(w.location.pathname) && 'left') || (/DONE|ERROR/.test(w.__res || '') && w.__res), 300000, 700); // saving loads a new page
     if (!end || /ERROR/.test(end)) throw new Error('build: ' + String(end).slice(-120));
-    const at = await until(() => !/\/designer\//.test(w.location.pathname) && w.location.pathname, 120000, 1000);
+    // a save asked for while the window was covered does nothing: ask again once it can be seen
+    let at = null;
+    for (let n = 0; n < 6 && !at; n++) {
+      at = await until(() => !/\/designer\//.test(w.location.pathname) && w.location.pathname, 60000, 1000);
+      const b = !at && w.document.visibilityState === 'visible' && [...w.document.querySelectorAll('button')].find(x => x.textContent.trim() === 'Save as hidden' && !x.disabled);
+      if (b) { log('saving again'); b.click(); }
+    }
     if (!at) throw new Error('did not leave the designer after saving');
     await sleep(1500); return win().location.pathname;
   };
