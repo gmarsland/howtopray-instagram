@@ -1,0 +1,41 @@
+// Builds the pieces in localStorage 'fwquiet' one at a time in a second window.
+// Needs 'fwjob' (__buildJob). Progress in localStorage 'fwquietdone' {name: address}, log in 'fwquietlog'.
+// Open the second window with the button from __qbButton(), then __qbAll(). Stop with window.__qbStop = true.
+(() => {
+  const S = '/store/howtoprayforthesickandexpectamiracle';
+  const W0 = new Worker(URL.createObjectURL(new Blob(['onmessage=e=>setTimeout(()=>postMessage(e.data.id),e.data.ms)'], {type: 'text/javascript'})));
+  const cb = {}; let n = 0; W0.onmessage = e => { const f = cb[e.data]; delete cb[e.data]; if (f) f(); };
+  const sleep = ms => new Promise(r => { cb[++n] = r; W0.postMessage({id: n, ms}); });
+  const until = async (fn, ms, step = 500) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { try { const v = fn(); if (v) return v; } catch (e) {} await sleep(step); } return null; };
+  const log = m => localStorage.setItem('fwquietlog', ((localStorage.fwquietlog || '') + new Date().toISOString().slice(11, 19) + ' ' + m + '\n').slice(-9000));
+  const done = () => JSON.parse(localStorage.fwquietdone || '{}');
+  const win = () => { if (!window.__qbW || window.__qbW.closed) throw new Error('second window is closed'); return window.__qbW; };
+  window.__qbButton = () => {
+    const b = document.createElement('button'); b.textContent = 'Open work window';
+    b.style.cssText = 'position:fixed;left:20px;top:20px;z-index:2147483000;padding:24px 40px;font-size:22px;background:#13233f;color:#fff;border-radius:12px';
+    b.onclick = () => { window.__qbW = window.open(S, 'qbwork', 'width=1300,height=950'); b.remove(); };
+    document.body.appendChild(b);
+  };
+  window.__qbOne = async (j) => {
+    const w = win(); w.__old = 1; w.location.href = S + '/catalog/products/' + j.slug;
+    const btn = await until(() => !w.__old && w.location.pathname.endsWith(j.slug) && [...w.document.querySelectorAll('button,a')].find(b => b.textContent.trim() === 'Design now'), 60000);
+    if (!btn) throw new Error('no Design now'); await sleep(1500); btn.click();
+    if (!(await until(() => /\/designer\//.test(w.location.pathname) && w.document.readyState === 'complete' && [...w.document.querySelectorAll('button')].some(b => /Back/.test(b.textContent)), 60000))) throw new Error('designer did not open');
+    await sleep(3000); w.eval(localStorage.fwjob); w.__res = ''; w.__buildJob(j);
+    const end = await until(() => /DONE|ERROR/.test(w.__res || '') && w.__res, 300000, 1000);
+    if (!end || /ERROR/.test(end)) throw new Error('build: ' + String(end).slice(-120));
+    const at = await until(() => !/\/designer\//.test(w.location.pathname) && w.location.pathname, 120000, 1000);
+    if (!at) throw new Error('did not leave the designer after saving');
+    await sleep(3000); return win().location.pathname;
+  };
+  window.__qbAll = async (max = 99) => {
+    window.__qbStop = false; let fails = 0, made = 0;
+    for (const j of JSON.parse(localStorage.fwquiet)) {
+      if (window.__qbStop || made >= max) break; if (done()[j.name]) continue;
+      log('start ' + j.name);
+      try { const at = await window.__qbOne(j); const d = done(); d[j.name] = at; localStorage.fwquietdone = JSON.stringify(d); made++; fails = 0; log('ok ' + at.split('/').pop()); }
+      catch (e) { log('ERROR ' + e.message); if (++fails >= 2) break; }
+    }
+    log('RUN ENDED');
+  };
+})();
