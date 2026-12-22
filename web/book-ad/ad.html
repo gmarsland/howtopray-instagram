@@ -1,0 +1,89 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:Gelasio;src:url(f/Gelasio-Regular.ttf)}
+@font-face{font-family:Gelasio;font-style:italic;src:url(f/Gelasio-Italic.ttf)}
+@font-face{font-family:Gelasio;font-weight:700;src:url(f/Gelasio-Bold.ttf)}
+html,body{margin:0;background:#13233f}canvas{display:block}
+</style><canvas id="c"></canvas><img id="cov" src="front.jpg" style="display:none">
+<script>
+const Q=new URLSearchParams(location.search),WIDE=Q.get('s')=='w';
+const W=WIDE?1920:1080,H=WIDE?1080:1920,c=document.getElementById('c');c.width=W;c.height=H;
+const g=c.getContext('2d'),NAVY='#13233f',GOLD='#d6b668',CREAM='#f5f0e4',cov=document.getElementById('cov');
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=x=>{x=cl(x);return x*x*(3-2*x)},out=x=>1-Math.pow(1-cl(x),3);
+const mix=(a,b,t)=>a+(b-a)*t;
+// Each drawing: a box 1000 wide, the ground at 800. [path, filled with navy first]
+const D={
+chair:[['M330 560V410C330 340 370 305 430 305H610C670 305 710 340 710 410V560'],['M330 650V610C330 560 300 535 268 535C232 535 210 562 210 600V752H830V600C830 562 808 535 772 535C740 535 710 560 710 610V650',1],['M330 650C400 632 640 632 710 650V752M330 650V752'],['M262 752V800M778 752V800'],['M945 800V350M900 800H990'],['M885 350L912 235H978L1005 350Z',1],['M520 305V632']],
+bed:[['M130 800V250C130 215 205 215 205 250V275M95 800H165'],['M180 275H230V375C230 395 180 395 180 375ZM205 392V470C205 520 260 540 330 585'],['M270 480V800M270 700H880V800M880 600V800'],['M270 640H880V700H270Z',1],['M290 640C280 585 320 575 400 590C430 596 432 625 425 640'],['M352 588C345 540 380 512 418 520C455 528 466 560 450 592',1],['M425 640C450 585 520 575 590 588C700 606 800 580 880 640'],['M520 700C530 660 520 620 505 588']],
+cafe:[['M250 610H750M500 610V800M400 800H600'],['M395 440H585V505C585 565 555 598 490 598C425 598 395 565 395 505Z',1],['M585 460C648 450 648 545 578 540'],['M350 610C400 622 580 622 630 610'],['M450 395C425 360 475 335 450 295M530 395C505 360 555 335 530 295'],['M130 420V800M130 640H235V800M130 480H150'],['M870 420V800M870 640H765V800']],
+church:[['M300 800V520L440 422M700 800V520L560 422'],['M440 800V265L500 150L560 265V800',1],['M500 150V60M470 95H530'],['M300 600L165 668V800M700 600L835 668V800'],['M462 800V690C462 635 538 635 538 690V800'],['M352 712V625C352 588 398 588 398 625V712ZM602 712V625C602 588 648 588 648 625V712Z'],['M480 400V345C480 318 520 318 520 345V400Z'],['M215 735V705H250V735ZM750 735V705H785V735Z']],
+cart:[['M430 450C425 370 505 370 510 450M560 450V360H578V318H612V360H630V450M660 450C660 400 740 400 745 450'],['M160 370H245L345 690H740'],['M270 450H800L745 620H323Z',1],['M297 535H772M390 450L418 620M500 450L512 620M610 450L606 620M715 450L690 620'],['M350 752a24 24 0 1 0 48 0a24 24 0 1 0-48 0M680 752a24 24 0 1 0 48 0a24 24 0 1 0-48 0M374 690V728M704 690V728']],
+two:[['M285 660C280 545 325 478 398 472C468 470 508 530 512 660',1],['M352 412C345 362 380 335 418 340C458 346 478 380 466 420C456 455 430 472 404 470C374 466 356 445 352 412Z',1],['M478 660C478 520 530 440 612 436C700 436 742 520 742 660',1],['M555 352C555 312 582 288 615 288C650 288 676 314 676 352C676 392 650 420 615 420C582 420 555 392 555 352Z',1],['M548 468C480 478 400 510 338 548C322 558 312 580 326 588C340 594 352 580 366 574C430 552 510 545 556 540',1],['M190 650H840V712H190Z',1],['M250 712V800M780 712V800']],
+bible:[['M500 745C420 690 290 680 160 712V420C290 388 420 398 500 455C580 398 710 388 840 420V712C710 680 580 690 500 745Z',1],['M500 455V745'],['M160 445L125 455V752C270 718 400 725 500 775C600 725 730 718 875 752V455L840 445'],['M215 480C300 462 385 470 445 502M215 535C300 517 385 525 445 557M215 590C300 572 385 580 445 612M215 645C270 633 325 634 365 645'],['M785 480C700 462 615 470 555 502M785 535C700 517 615 525 555 557M785 590C700 572 615 580 555 612M785 645C730 633 675 634 635 645']]};
+const RAYS=['M500 380V215','M432 385L385 235','M568 385L615 235','M362 372L278 250','M638 372L722 250','M290 368L175 290','M710 368L825 290'];
+const ns='http://www.w3.org/2000/svg',pl=d=>{const p=document.createElementNS(ns,'path');p.setAttribute('d',d);return p.getTotalLength()};
+for(const k in D){D[k]=D[k].map(([d,f])=>({p:new Path2D(d),l:pl(d),f}));D[k].sum=D[k].reduce((a,b)=>a+b.l,0)}
+const R=RAYS.map(d=>({p:new Path2D(d),l:pl(d)}));
+// name, place in the world, when the pen reaches it, how long it draws, spoken words
+const O=1.62-67.10,t2=x=>x+O;
+const SC=[['chair',1150,t2(70.95),1.05],['bed',2300,t2(72.10),.85],['cafe',3450,t2(73.02),.95],['church',4600,t2(74.25),1.35],['cart',5750,t2(76.24),1.95],['two',6900,t2(78.95),1.75]];
+const B=18.95-98.0,BI=['bible',0,98.0+B-.25,1.6];
+const CAP=[[.0,1.42,'Someone you love is sick.',1],[t2(67.15),t2(69.55),'I want to show you|how to pray for the sick.',2],[t2(69.60),t2(70.85),'In real life.',2],
+[t2(71.02),t2(72.12),'In a lounge room,'],[t2(72.12),t2(73.05),'a hospital ward,'],[t2(73.05),t2(74.10),'a café.'],[t2(74.15),t2(75.95),'At the back of a church.'],[t2(76.15),t2(78.75),'On the footpath|outside the supermarket.'],
+[t2(78.95),t2(80.70),WIDE?'Anywhere someone is hurting':'Anywhere|someone is hurting'],[t2(80.70),t2(82.12),'and Jesus is with you,'],[t2(82.15),t2(84.0),'which is everywhere.'],
+[98.0+B-.05,100.45+B,'Find what God has said|in His Word,'],[100.6+B,102.5+B,'ask Him to do|what He said,'],[102.55+B,104.45+B,'and expect Him to do it.']];
+const END=104.45+B+.15,TOTAL=END+5.6;window.TOTAL=TOTAL;window.INFO={SC,END,CAP};
+const S0=WIDE?.74:.98,CY=WIDE?400:800,GY=800; // drawing size, and the height of the box's middle (y 520)
+function foil(){const q=g.createLinearGradient(0,CY-420*S0,W,CY+420*S0);q.addColorStop(0,'#c79f4e');q.addColorStop(.35,'#ecd79c');q.addColorStop(.6,'#d6b668');q.addColorStop(1,'#b88f3f');return q}
+const F=foil();
+function stroke(o,p,w){const n=o.l*cl(p);if(n<=0)return;if(o.f&&p>=.02){g.save();g.globalAlpha*=cl(p*1.6);g.fillStyle=NAVY;g.fill(o.p);g.restore()}
+ g.setLineDash([n,o.l*2]);g.save();g.globalAlpha*=.13;g.lineWidth=w*4;g.stroke(o.p);g.restore();g.lineWidth=w;g.stroke(o.p);g.setLineDash([])}
+function draw(k,p,w){const d=D[k];let at=0;const need=p*d.sum*1.0;for(const o of d){stroke(o,(need-at)/o.l,w);at+=o.l}}
+function emblem(x,y,r,a,p=1){g.save();g.globalAlpha*=a;g.translate(x,y);g.scale(r/13,r/13);g.lineWidth=1.5;g.strokeStyle=F0;g.lineCap='round';
+ g.beginPath();g.arc(0,0,13,-Math.PI/2,-Math.PI/2+Math.PI*2*cl(p*1.5));g.stroke();g.globalAlpha*=cl(p*2-.6);g.beginPath();g.moveTo(0,-8);g.lineTo(0,8);g.moveTo(-5,-3);g.lineTo(5,-3);
+ const q=cl(p*2-1);for(let i=0;i<8;i++){const an=i*Math.PI/4,c1=Math.sin(an),s1=-Math.cos(an);g.moveTo(c1*18.5,s1*18.5);g.lineTo(c1*(18.5+7*q),s1*(18.5+7*q))}g.stroke();g.restore()}
+const F0=GOLD;
+function glow(x,y,r,a){const q=g.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,`rgba(236,215,156,${a})`);q.addColorStop(1,'rgba(236,215,156,0)');g.fillStyle=q;g.fillRect(x-r,y-r,2*r,2*r)}
+function text(s,x,y,size,o={}){g.font=`${o.it?'italic ':''}${o.b?'700 ':''}${size}px ${o.f||'Gelasio'}`;g.fillStyle=o.c||CREAM;g.textAlign='center';g.letterSpacing=(o.ls||0)+'px';g.fillText(s,x+(o.ls||0)/2,y);g.letterSpacing='0px'}
+const PATHX=[[0,-420],[1.2,-150],[2.9,260]];for(const s of SC){PATHX.push([s[2]-.18,PATHX.at(-1)[1]]);PATHX.push([s[2]+.42,s[1]])}
+function camx(t){let x=PATHX[0][1];for(let i=1;i<PATHX.length;i++){const[a,b]=PATHX[i-1],[a2,b2]=PATHX[i];if(t>=a2)x=b2;else{return mix(b,b2,ease((t-a)/(a2-a)))}}return x}
+function pen(t){ // how far along the ground the line has run, in world x (left edge of box = place-500)
+ let x=mix(-900,700,out((t-1.15)/1.9));if(t>t2(69.6))x=mix(700,SC[0][1]+480,ease((t-t2(69.6))/1.5));
+ for(let i=0;i<SC.length;i++){const s=SC[i];if(t>s[2]-.1)x=Math.max(x,mix(s[1]-560,s[1]+(i==5?560:620),ease((t-s[2]+.1)/.75)))}return x}
+window.frame=t=>{
+ g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.fillStyle=NAVY;g.fillRect(0,0,W,H);
+ const vg=g.createRadialGradient(W/2,CY,100,W/2,CY,Math.max(W,H)*.75);vg.addColorStop(0,'rgba(36,60,102,.55)');vg.addColorStop(1,'rgba(10,20,40,.55)');g.fillStyle=vg;g.fillRect(0,0,W,H);
+ g.lineCap='round';g.lineJoin='round';
+ const wa=1-ease((t-(98.0+B-.75))/.5);
+ if(wa>0&&t>1.3){ // the long line and its places
+  const zt=t2(82.10),z=ease((t-zt)/1.15);let cx=camx(t),sc=S0*(1+.03*Math.sin(t*.6));
+  const span=6*1150+300,far=(W*(WIDE?.9:.94))/span;const s=Math.exp(mix(Math.log(sc),Math.log(far),z));
+  cx=mix(cx,1150+5*1150/2+20,z);const gy=mix(CY+(GY-520)*sc,CY+(WIDE?150:140),z);
+  g.save();g.globalAlpha=wa;g.translate(W/2,gy);g.scale(s,s);g.translate(-cx,-GY);g.strokeStyle='#d6b668';
+  const w=mix(6.5,17,z),wk=window.WK=pen(t);
+  const gr=g.createLinearGradient(cx-600/s*.5,0,cx+600/s*.5,GY);gr.addColorStop(0,'#c79f4e');gr.addColorStop(.4,'#ecd79c');gr.addColorStop(.7,'#d6b668');gr.addColorStop(1,'#b88f3f');g.strokeStyle=gr;
+  g.beginPath();g.moveTo(mix(-1000,650,z),GY);g.lineTo(Math.max(wk,-999),GY);g.save();g.globalAlpha*=.13;g.lineWidth=w*4;g.stroke();g.restore();g.lineWidth=w;g.stroke();
+  for(const[k,x,a,d]of SC){const p=(t-a)/d;if(p<=0)continue;if(z<.01&&Math.abs(x-cx)>1300/ s*.98)continue;g.save();g.translate(x-500,0);draw(k,ease(p*.9+.1),w);g.restore()}
+  if(wk<SC[5][1]+555&&t>1.2){g.fillStyle='#fff3cf';g.beginPath();g.arc(wk,GY,8,0,7);g.fill()}
+  g.restore();
+  const e=(t-t2(80.75))/1.2;if(e>0){const ex=W/2,ey=mix(CY-(WIDE?330:395)*1,CY-(WIDE?185:170),z),er=mix(WIDE?44:58,WIDE?74:96,z);g.save();g.globalAlpha=wa;glow(ex,ey,er*(6+4*z),.20*cl(e)+.16*z);emblem(ex,ey,er,1,cl(e));g.restore()}
+ }
+ const bt=(t-BI[2]);
+ if(bt>-.2&&t<END+.6){const a=ease((bt+.2)/.3)*(1-ease((t-END+.1)/.45));g.save();g.globalAlpha=a;const sc=S0*(1+.012*bt)*1.02;
+  const rp=(t-(102.55+B))/1.1;if(rp>0){glow(W/2,CY-40*S0,620*S0,.26*cl(rp))}
+  g.translate(W/2,CY+(GY-560)*sc*.9);g.scale(sc,sc);g.translate(-500,-GY);g.strokeStyle='#e2c67f';draw('bible',ease(bt/BI[3]*.92+.08),6.5);
+  const m=(t-(100.6+B))/1.2;if(m>0)R.slice(0,3).forEach((r,i)=>stroke(r,ease(m*1.4-i*.2),6.5));if(rp>0)R.slice(3).forEach((r,i)=>stroke(r,ease(rp*1.6-i*.12),6.5));g.restore()}
+ for(const[a,b,s,big]of CAP){if(t<a||t>=b)continue;const al=(big&&t<.1?1:ease((t-a)/.12))*(1-ease((t-b+.1)/.1)),L=s.split('|'),sz=WIDE?74:78,y0=big?H/2-(L.length-1)*sz*.6+20:(WIDE?868:1330)-(WIDE&&L.length==2?0:0);g.save();g.globalAlpha=al;
+   if(big==2){const z2=WIDE?100:88,yb=(WIDE?430:890)-(L.length-1)*z2*1.25;L.forEach((l,i)=>text(l,W/2,yb+i*z2*1.25,z2))}else if(big&&!WIDE){text('Someone you love',W/2,H/2-40,104);text('is sick.',W/2,H/2+90,104)}else if(big)text(s,W/2,H/2+20,112);else if(big==2)0;else if(WIDE&&L.length==2&&(L.join(' ').length<46))text(L.join(' '),W/2,y0+30,sz);else L.forEach((l,i)=>text(l,W/2,y0+i*sz*1.28,sz));g.restore()}
+ const e=t-END;if(e>0){const a=ease(e/.6);g.save();g.globalAlpha=a;
+  const bh=WIDE?760:860,bw=bh*cov.naturalWidth/cov.naturalHeight,k=mix(.94,1,out(e/1.2))*(1+.004*e),bx=WIDE?560:W/2,by=WIDE?H/2:680;
+  glow(bx,by,bh*.95,.17);g.save();g.translate(bx,by);g.scale(k,k);g.shadowColor='rgba(0,0,0,.55)';g.shadowBlur=60;g.shadowOffsetY=26;g.drawImage(cov,-bw/2,-bh/2,bw,bh);g.shadowColor='transparent';g.lineWidth=1.5;g.strokeStyle='rgba(214,182,104,.55)';g.strokeRect(-bw/2,-bh/2,bw,bh);g.restore();
+  const q=ease((e-.45)/.5);g.globalAlpha=q;const tx=WIDE?1330:W/2,y=WIDE?330:1225;
+  if(WIDE){emblem(tx,y-95,34,1,1)}
+  text('Paperback, Kindle and hardcover',tx,y+(WIDE?40:0),WIDE?46:50,{f:'Carlito',b:1});text('Or hear the whole audiobook, free',tx,y+(WIDE?100:62),WIDE?40:44,{f:'Carlito',c:'#d8d6d0'});
+  text('HowToPrayForTheSickAnd',tx,y+(WIDE?200:158),WIDE?46:52,{f:'Carlito',b:1,c:GOLD});text('ExpectAMiracle.com',tx,y+(WIDE?254:218),WIDE?46:52,{f:'Carlito',b:1,c:GOLD});
+  text('Jesus is the healer.',tx,y+(WIDE?360:310),WIDE?46:48,{it:1});text('Keep seeing your doctor.',tx,y+(WIDE?414:366),WIDE?36:38,{it:1,c:'#d8d6d0'});
+  text('READ BY GRAHAM MARSLAND, FROM THE AUDIOBOOK',tx,y+(WIDE?500:446),WIDE?22:26,{f:'Carlito',ls:2,c:'#a9b0bf'});text('DRAWINGS AND MUSIC MADE WITH AI',tx,y+(WIDE?533:484),WIDE?22:26,{f:'Carlito',ls:2,c:'#a9b0bf'});g.restore()}
+};
+document.fonts.load('40px Gelasio').then(()=>Promise.all([document.fonts.load('italic 40px Gelasio'),document.fonts.load('700 40px Gelasio'),cov.decode()])).then(()=>{window.ready=1;frame(+Q.get('t')||0)});
+</script>
