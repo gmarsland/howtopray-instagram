@@ -87,7 +87,7 @@
     if (!appeared) throw new Error('new back did not appear');
     await sleep(1500);
     const lab2 = sizeLabel() ? sizeLabel().textContent.trim() : '?';
-    if (lab && lab2 !== lab) throw new Error('size changed ' + lab + ' -> ' + lab2);
+    if (j.size ? lab2 !== j.size : (lab && lab2 !== lab)) throw new Error('size changed ' + lab + ' -> ' + lab2);
     const cont = await until(() => { const b = btnText('Continue'); return b && !b.disabled ? b : null; }, 30000); if (!cont) throw new Error('no continue');
     cont.click();
     return lab + ' ' + blob.size;
