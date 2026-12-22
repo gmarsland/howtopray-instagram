@@ -1,0 +1,150 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:Gelasio;src:url(f/Gelasio-Regular.ttf)}
+@font-face{font-family:Gelasio;font-style:italic;src:url(f/Gelasio-Italic.ttf)}
+@font-face{font-family:Gelasio;font-weight:700;src:url(f/Gelasio-Bold.ttf)}
+@font-face{font-family:Carlito;src:url(f/Carlito-Regular.ttf)}
+@font-face{font-family:Carlito;font-weight:700;src:url(f/Carlito-Bold.ttf)}
+html,body{margin:0;background:#13233f}canvas{display:block}
+</style><canvas id="c"></canvas>
+<script>
+// The shop advertisement, drawn by time. ?s=t upright, ?s=w wide. The artwork on the clothes is the true print file.
+const WIDE=new URLSearchParams(location.search).get('s')=='w',W=WIDE?1920:1080,H=WIDE?1080:1920;
+const c=document.getElementById('c');c.width=W;c.height=H;const g=c.getContext('2d');
+const NAVY='#13233f',CLOTH='#1c2b4c',DEEP='#0c1830',GOLD='#d6b668',CREAM='#f5f0e4',BONE='#ece3d1',PINK='#f3bcc8',INK='#1f3a63';
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=x=>{x=cl(x);return x*x*(3-2*x)},out=x=>1-Math.pow(1-cl(x),3),mix=(a,b,t)=>a+(b-a)*t;
+const back=x=>{x=cl(x);const s=1.5;return 1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2)};
+const BEAT=.6,BAR=2.4,TOTAL=26.4;window.TOTAL=TOTAL;
+const IM={};for(const n of['back','fdark','flight']){IM[n]=new Image();IM[n].src=n+'.png'}
+const P=d=>new Path2D(d);
+function text(s,x,y,size,col,font='700 $px Gelasio',al='center',lh=1.12){g.font=font.replace('$',size);g.fillStyle=col;g.textAlign=al;g.textBaseline='alphabetic';s.split('|').forEach((l,i)=>g.fillText(l,x,y+i*size*lh))}
+function spaced(s,x,y,size,col,sp){g.font=`700 ${size}px Carlito`;g.letterSpacing=sp+'px';g.fillStyle=col;g.textAlign='center';g.fillText(s,x+sp/2,y);g.letterSpacing='0px'}
+function at(x,y,s,f,r=0){g.save();g.translate(x,y);g.rotate(r);g.scale(s,s);f();g.restore()}
+function shape(d,fill,line,w=7){const p=P(d);if(fill){g.fillStyle=fill;g.fill(p)}if(line){g.strokeStyle=line;g.lineWidth=w;g.lineJoin='round';g.lineCap='round';g.stroke(p)}}
+const M=d=>{let i=0;return d.replace(/-?\d+(\.\d+)?/g,n=>(i++%2?n:String(1000-n)))}; // the same drawing, turned left to right
+
+// ---- the clothes: a box 1000 wide, 24 units to the inch ----
+const SLEEVE='M330 248C250 268 188 312 160 400C125 520 98 690 84 850L74 930C98 950 150 958 186 948L198 862C214 740 232 620 250 540Z';
+const BODY='M330 248C420 285 580 285 670 248C730 262 780 290 806 330L770 560C764 700 764 830 770 946C600 976 400 976 230 946C236 830 236 700 230 560L194 330C220 290 270 262 330 248Z';
+function hoodie(front,cloth,line,art,rays=0){
+  // the head and neck of the one who wears it: no features, so that it can be anyone
+  shape(SLEEVE,cloth,line);shape(M(SLEEVE),cloth,line);
+  shape('M420 170H580V300H420Z',line==INK?INK:DEEP);
+  shape('M500 -10C420 -10 382 48 384 112C386 180 436 232 500 232C564 232 614 180 616 112C618 48 580 -10 500 -10Z',DEEP,line);
+  shape(BODY,cloth,line);
+  shape('M234 888C400 918 600 918 766 888',null,line,5);
+  if(!front){
+    shape('M330 248C318 330 390 398 500 402C610 398 682 330 670 248C640 214 570 206 500 206C430 206 360 214 330 248Z',cloth,line);
+    shape('M368 262C400 330 600 330 632 262',null,line,5);
+    g.drawImage(IM[art],295,398,410,492);
+  }else{
+    shape('M330 250C340 196 420 178 500 178C580 178 660 196 670 250C640 318 560 356 500 358C440 356 360 318 330 250Z',cloth,line);
+    shape('M392 236C420 300 580 300 608 236C590 212 550 204 500 204C450 204 410 212 392 236Z',DEEP,line,5);
+    shape('M352 700H648L706 880H294Z',null,line,5);
+    g.drawImage(IM[art],340,364,320,320);
+  }
+}
+function tee(cloth,line,art){
+  shape('M340 250C260 270 170 320 130 380L70 560C120 590 190 606 236 606L262 520Z',cloth,line);shape(M('M340 250C260 270 170 320 130 380L70 560C120 590 190 606 236 606L262 520Z'),cloth,line);
+  shape('M340 250C400 310 600 310 660 250C720 262 770 290 800 330L752 540C748 700 750 850 756 960C600 980 400 980 244 960C250 850 252 700 248 540L200 330C230 290 280 262 340 250Z',cloth,line);
+  shape('M362 262C420 332 580 332 638 262',null,line,5);g.drawImage(IM[art],340,356,320,320);
+}
+// ---- the two people in the queue, seen from the side: feet at 0,0 and 1000 tall ----
+function wearer(){ // looks to the right; the hood lies on the back
+  shape('M-62 -430L-70 -30H-10L6 -330L30 -30H92L76 -430Z',DEEP,GOLD,8);shape('M-72 -30H4C10 -8 6 0 -2 0H-74ZM28 -30H112C122 -10 116 0 108 0H28Z',DEEP,GOLD,8);
+  shape('M-30 -900C-30 -960 10 -992 58 -990C108 -988 134 -950 132 -900C130 -846 100 -806 52 -806C4 -806 -30 -846 -30 -900Z',DEEP,GOLD,8);
+  shape('M-34 -800C-84 -770 -104 -690 -102 -600L-88 -416H94L104 -600C108 -700 92 -780 62 -806C40 -790 0 -786 -34 -800Z',CLOTH,GOLD,8);
+  shape('M-34 -806C-86 -806 -110 -770 -100 -730C-70 -716 -10 -740 40 -790C16 -800 -10 -806 -34 -806Z',CLOTH,GOLD,8);
+  shape('M0 -720C-24 -660 -20 -590 6 -540L130 -520C150 -530 150 -562 132 -570L64 -590C60 -640 56 -690 44 -724Z',CLOTH,GOLD,8);
+}
+function reader(){ // stands behind, a phone in the hand
+  shape('M-56 -400L-50 -26H4L10 -300L30 -26H84L72 -400Z',DEEP,GOLD,8);shape('M-54 -28H18C24 -8 18 0 10 0H-54ZM28 -28H104C112 -8 106 0 98 0H28Z',DEEP,GOLD,8);
+  shape('M-40 -742C-84 -700 -88 -560 -84 -380C-30 -360 50 -360 90 -380C94 -560 84 -700 46 -742Z',BONE,GOLD,8);
+  shape('M44 -900C54 -878 72 -862 70 -852C66 -844 58 -844 58 -834C58 -800 44 -772 14 -774L-20 -780L-10 -900Z',DEEP,GOLD,8);
+  shape('M14 -936C-60 -940 -92 -888 -86 -820C-82 -774 -92 -730 -66 -714C-36 -704 -8 -720 -6 -760C-6 -804 8 -846 52 -872C62 -910 46 -934 14 -936Z',GOLD,GOLD,6);
+  shape('M-6 -680C-22 -620 -10 -560 20 -530L120 -580C130 -600 112 -622 94 -614L42 -592C42 -630 40 -660 34 -690Z',BONE,GOLD,8);
+}
+function emblem(x,y,s,col,p=1,w=2.4){at(x,y,s/64,()=>{g.translate(-32,-32);g.strokeStyle=col;g.lineWidth=w;g.lineCap='round';const a=P('M32 24v16M27 29h10');g.stroke(a);g.beginPath();g.arc(32,32,13,0,7);g.stroke();
+  for(let i=0;i<8;i++){const q=cl(p*8-i);if(!q)continue;const t=i*Math.PI/4;g.beginPath();g.moveTo(32+19*Math.cos(t),32+19*Math.sin(t));g.lineTo(32+(19+7*q)*Math.cos(t),32+(19+7*q)*Math.sin(t));g.stroke()}})}
+function button(x,y,w,h,s,fill,col,size){g.beginPath();g.roundRect(x-w/2,y,w,h,h/2);if(fill){g.fillStyle=fill;g.fill()}else{g.strokeStyle=INK;g.lineWidth=3;g.stroke()}text(s,x,y+h*.66,size,col,'700 $px Carlito')}
+// ---- the phone: a box 520 by 1060, its middle at 0,0. The words are the true words of the page the code opens ----
+function phone(open,tap,bw=520,bh=1060){
+  g.beginPath();g.roundRect(-bw/2,-bh/2,bw,bh,66);g.fillStyle=DEEP;g.fill();g.strokeStyle=GOLD;g.lineWidth=7;g.stroke();
+  g.save();g.beginPath();g.roundRect(-bw/2+20,-bh/2+20,bw-40,bh-40,50);g.clip();
+  if(open>0){g.fillStyle='#fff';g.fillRect(-bw/2,-bh/2,bw,bh);g.globalAlpha=out(open*1.6);const y=-bh/2+mix(70,0,out(open));
+    emblem(0,y+120,92,'#a98431');text('Jesus is|the healer.',0,y+262,68,NAVY);
+    text('You followed the code.|Here is a prayer, for you|or for someone you love.',0,y+430,34,'#262a31','400 $px Carlito','center',1.32);
+    text('It is free, and no email|is needed.',0,y+582,34,'#262a31','400 $px Carlito','center',1.32);
+    button(0,y+690,400,92,'Pray for me',NAVY,CREAM,37);const k=1-.05*Math.sin(Math.PI*cl(tap*2));
+    g.save();g.translate(0,y+860);g.scale(k,k);button(0,-46,400,92,'Pray for someone else',tap>.25?GOLD:null,tap>.25?NAVY:INK,37);g.restore();
+    if(tap>0&&tap<1){g.strokeStyle=GOLD;g.globalAlpha=1-tap;g.lineWidth=9;g.beginPath();g.arc(70,y+862,30+130*out(tap),0,7);g.stroke()}
+  }
+  g.restore();
+}
+function flat(col){g.fillStyle=col;g.fillRect(0,0,W,H)}
+function wipe(p,col,dir,f){ // a panel of colour comes across, and carries the next picture with it
+  if(p<=0)return;const e=ease(p);g.save();g.beginPath();if(dir=='up')g.rect(0,H*(1-e),W,H);else g.rect(W*(1-e),0,W,H);g.clip();flat(col);f();g.restore()}
+function pop(t,a,f){const p=(t-a)/.32;if(p<=0)return;const s=mix(.82,1,back(p));g.save();g.globalAlpha=cl(p*2.5);f(s);g.restore()}
+function say(t,a,s,x,y,size,col,font){pop(t,a,k=>{g.translate(x,y);g.scale(k,k);text(s,0,0,size,col,font)})}
+const lines=(s)=>s.split('|').length;
+
+// ---- the scenes ----
+function queue(t){flat(NAVY);
+  const s=WIDE?.78:1.0,gy=WIDE?1000:1660,cx=WIDE?1290:560,dx=mix(-40,0,out(t/1.2));
+  g.strokeStyle=GOLD;g.lineWidth=7;g.beginPath();g.moveTo(0,gy);g.lineTo(W*cl(t/.35+.3),gy);g.stroke();
+  // the counter, and a cup of coffee
+  at(cx+(WIDE?420:390),gy,s,()=>{shape('M-60 0V-470H400V0M-90 -470H420V-512H-90Z',NAVY,GOLD,8);shape('M-30 -512V-590H70V-512C70 -512 60 -512 -30 -512ZM70 -576C108 -580 108 -530 70 -532',NAVY,GOLD,8);
+    g.globalAlpha=.8;for(const q of[0,44]){const w=Math.sin(t*3+q)*7;shape(`M${2+q} -612C${-14+q+w} -640 ${20+q-w} -662 ${2+q} -694`,null,GOLD,6)}});
+  at(cx+30*s,gy,s,wearer);at(cx-(330+dx)*s,gy,s,reader);
+  // what she reads
+  const e=cl((t-.55)/.5);if(e>0){g.save();g.setLineDash([4,22]);g.lineCap='round';g.strokeStyle=GOLD;g.lineWidth=9;const x0=cx-(330)*s+84*s,x1=cx-84*s,y0=gy-866*s,y1=gy-700*s;g.beginPath();g.moveTo(x0,y0);g.lineTo(mix(x0,x1,e),mix(y0,y1,e));g.stroke();g.restore()}
+  if(WIDE){say(t,-.3,'Someone|is reading|your back.',480,430,128,CREAM)}else say(t,-.3,'Someone is|reading|your back.',540,300,140,CREAM);
+}
+function reads(t){ // t from 0: the back, as she sees it
+  const z=mix(1,1.14,ease(t/3.6)),s=(WIDE?1.02:1.24)*z,x=WIDE?1330:540,y=WIDE?-10:560;
+  at(x,y,s,()=>{g.translate(-500,-60);hoodie(false,CLOTH,DEEP,'back')});
+  if(WIDE){say(t,.5,'You did not|say a word.',480,500,112,NAVY)}else say(t,.5,'You did not|say a word.',540,220,124,NAVY);
+}
+function scan(t){reads(3.6+t*.2);
+  const x=WIDE?1330:540,s=(WIDE?1.02:1.24)*1.14,y=WIDE?-10:560,qx=x,qy=y+(IM.q||(398+492*.632)-60)*s; // the middle of the code
+  const k=ease(t/.45),r=mix(330,190,k)*(WIDE?.84:1);g.save();g.translate(qx,qy);g.strokeStyle='#fff';g.lineWidth=12;g.lineCap='round';g.lineJoin='round';g.globalAlpha=k;
+  for(let i=0;i<4;i++){g.rotate(Math.PI/2);g.beginPath();g.moveTo(-r,-r+80);g.lineTo(-r,-r);g.lineTo(-r+80,-r);g.stroke()}g.restore();
+  if(t>1.02&&t<1.4){g.fillStyle='#fff';g.globalAlpha=1-(t-1.02)/.38;g.fillRect(0,0,W,H);g.globalAlpha=1}
+}
+function opens(t){const s=WIDE?.92:1.16,x=WIDE?1330:540,y=WIDE?540:1130;
+  at(x,mix(y+500,y,out(t/.5)),s,()=>phone((t-.25)/.6,(t-3.0)/.7),-.0);
+  if(WIDE){say(t,.45,'A free prayer|opens.',480,500,120,CREAM);say(t,3.05,'She taps this one.',480,745,54,GOLD,'italic 400 $px Gelasio')}
+  else{say(t,.45,'A free prayer|opens.',540,230,132,CREAM)}
+}
+function turns(t){const s=(WIDE?1.04:1.26)*mix(1,1.05,ease(t/3.6)),x=WIDE?1330:540,y=WIDE?40:640,sq=Math.max(.04,out(t/.42)); // he turns round
+  g.save();g.translate(x,y);g.scale(s*sq,s);g.translate(-500,-20);hoodie(true,CLOTH,DEEP,'fdark');g.restore();
+  if(WIDE){say(t,.3,'You turn around.',480,360,64,INK,'italic 400 $px Gelasio');say(t,1.2,'“Can I pray|for you?”',480,520,132,NAVY)}
+  else{say(t,.3,'You turn around.',540,190,66,INK,'italic 400 $px Gelasio');say(t,1.2,'“Can I pray|for you?”',540,360,146,NAVY)}
+}
+const KIT=[[PINK,'hoodie',PINK,INK,'flight','Hoodies','#fbe9ec'],[0,'tee',BONE,INK,'flight','T-shirts',GOLD],[0,'hoodie',CLOTH,GOLD,'fdark','For men',NAVY],[0,'tee',PINK,INK,'flight','For women',CREAM]];
+function kit(t){const i=Math.min(3,Math.floor(t/BEAT/1)),k=KIT[i],u=t-i*BEAT;flat(k[6]);const dark=k[6]==NAVY;
+  const s=(WIDE?.98:1.18)*mix(1.09,1,out(u/.28)),x=WIDE?1330:540,y=WIDE?70:640;
+  at(x,y,s,()=>{g.translate(-500,-20);k[1]=='tee'?tee(k[2],k[3],k[4]):hoodie(true,k[2],k[3],k[4])});
+  text(k[5],WIDE?470:540,WIDE?580:330,WIDE?124:160,dark?CREAM:NAVY);
+}
+function end(t){const cx=W/2,o=WIDE?0:1;
+  const y0=WIDE?150:360;emblem(cx,y0,WIDE?150:210,GOLD,cl(t/.8));
+  say(t,.15,WIDE?'What will your back say?':'What will|your back say?',cx,WIDE?340:610,WIDE?118:122,CREAM);
+  say(t,.8,'Hoodies, jumpers and T-shirts.|A free prayer on every one.',cx,WIDE?460:880,WIDE?50:60,CREAM,'400 $px Carlito');
+  pop(t,1.4,k=>{g.translate(cx,WIDE?690:1160);g.scale(k,k);const w=WIDE?1240:900,h=WIDE?104:190;g.beginPath();g.roundRect(-w/2,-h/2,w,h,h/2);g.fillStyle=GOLD;g.fill();
+    if(WIDE)text('HowToPrayForTheSickAndExpectAMiracle.com/shop',0,17,52,NAVY,'700 $px Carlito');else text('HowToPrayForTheSickAnd|ExpectAMiracle.com/shop',0,-10,60,NAVY,'700 $px Carlito')});
+  if(t>1.9){g.globalAlpha=cl((t-1.9)/.4);text('Jesus is the healer. Nothing sold here is a promise of healing.',cx,WIDE?850:1370,WIDE?38:36,CREAM,'italic 400 $px Gelasio');
+    text('Keep seeing your doctor.',cx,WIDE?904:1424,WIDE?38:36,CREAM,'italic 400 $px Gelasio');spaced('DRAWINGS AND MUSIC MADE WITH AI. THE DESIGNS ARE THE REAL ONES.',cx,WIDE?990:1510,WIDE?24:23,GOLD,2);g.globalAlpha=1}
+}
+const T={reads:2.4,scan:6.0,opens:7.2,turns:12.0,kit:16.8,end:19.2};
+window.frame=function(t){g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.setLineDash([]);
+  if(t<T.reads)queue(t);
+  else if(t<T.scan){if(t<T.reads+.36)queue(t);wipe((t-T.reads)/.34,GOLD,'side',()=>reads(t-T.reads))}
+  else if(t<T.opens){flat(GOLD);scan(t-T.scan)}
+  else if(t<T.turns){flat(GOLD);if(t<T.opens+.36)scan(1.4);wipe((t-T.opens)/.34,NAVY,'up',()=>opens(t-T.opens))}
+  else if(t<T.kit){if(t<T.turns+.36){flat(NAVY);opens(t-T.opens)}wipe((t-T.turns)/.34,CREAM,'side',()=>turns(t-T.turns))}
+  else if(t<T.end)kit(t-T.kit);
+  else{if(t<T.end+.36)kit(2.39);wipe((t-T.end)/.34,NAVY,'up',()=>end(t-T.end))}
+};
+Promise.all([...Object.values(IM).map(i=>i.decode()),...['700 40px Gelasio','italic 400 40px Gelasio','400 40px Gelasio','700 40px Carlito','400 40px Carlito'].map(f=>document.fonts.load(f))]).then(()=>{frame(0);window.ready=true});
+</script>
