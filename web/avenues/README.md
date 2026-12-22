@@ -4,6 +4,7 @@
 - `hand/` is /hand, "Put your hand here".
 - `evening/` is /evening, tonight's prayer, and the calendar files. `build.py` holds the 30 prayers and reads the verses from the Berean Standard Bible file.
 - `healings/` is /healings, twelve people who asked Jesus for someone else. `stories.py` holds the words; `build.py` draws the town, checks every quotation against the Berean Standard Bible file and writes the page. The voice pieces are cut from Graham Marsland's own audiobook.
+- `hardest/` is /hardest, one question with six answers, and `api-hardest.js`, which counts them (it is api/hardest.js on the website). `stories.py` holds the words; `build.py` checks every quotation and writes the page.
 - `link/` holds the pictures shown when a page is shared.
 - `build-step.mjs` is the last step of the website's build. It reads these files at one fixed commit and checks each one.
 
