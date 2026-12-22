@@ -55,12 +55,12 @@
    "“I tell you, get up, pick up your mat, and go home.” Mark 2:11",
    "It is striped like a bedroll, in navy, cream and gold. Put it inside the front door, where the coming home happens.",
    "A gift for a first house, a long-awaited day, or somebody who has been away too long.",
-   "<strong>What you get:</strong> a woven chenille rug, printed on the top, with hemmed edges and a coated back. Made when you order it.",
+   "<strong>What you get:</strong> a chenille rug, printed on the top, with hemmed edges and a coated back. Two sizes: 36 by 24 inches for a door (91 by 61 cm), or 72 by 48 for a room (183 by 122 cm). Made in the United States when you order it.",
    "Scripture from the Berean Standard Bible. The pattern was drawn by computer code."
   ],
   "price": {
    "36\" x 24\"": 59,
-   "60\" x 36\"": 0
+   "72\" x 48\"": 159
   },
   "sides": [
    [
@@ -87,8 +87,22 @@
    "Most people on your street will never walk into a church. They do walk past your house.",
    "Put this in the front garden. Then learn the six short steps, so that you know what to do when the bell rings. They are free on our website.",
    "The same words are on both sides, so nobody has to turn round.",
-   "<strong>What you get:</strong> a rigid sign, 24 by 18 inches (61 by 46 cm), printed on both sides, with a metal stake. Made when you order it.",
+   "<strong>What you get:</strong> a rigid plastic sign, printed on both sides, with a metal stake for the lawn. Two sizes: 24 by 18 inches (61 by 46 cm) or 36 by 24 (91 by 61 cm). The maker says it is for a season outdoors, or for years in a window. Made when you order it.",
    "The sign tells people to keep seeing their doctor. Please say so at the door too."
+  ],
+  "price": {
+   "24 x 18": 45,
+   "36 x 24": 69
+  },
+  "sides": [
+   [
+    "Front",
+    "sign.jpg"
+   ],
+   [
+    "Back",
+    "sign.jpg"
+   ]
   ]
  },
  "bowl": {
@@ -100,6 +114,16 @@
    "So here is the table, in gold, and here are the crumbs. Every time you fill the bowl, think of somebody else’s son or daughter, and ask Him.",
    "<strong>What you get:</strong> a stainless steel bowl with a base that does not slip, printed all the way round, in two sizes. It suits a dog or a cat. Made when you order it.",
    "Scripture from the Berean Standard Bible. The picture was drawn by computer code."
+  ],
+  "price": {
+   "18oz": 49,
+   "32oz": 55
+  },
+  "sides": [
+   [
+    null,
+    "bowl.jpg"
+   ]
   ]
  }
 }
