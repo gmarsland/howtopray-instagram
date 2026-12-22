@@ -73,7 +73,9 @@ def ics(hm):
             'DESCRIPTION:'+esc(f'“{v}”\n{ref}\n\nSay it out loud, with their name:\n{pr}\nAmen.\n\nTonight on the page: {SITE}/evening'),f'URL:{SITE}/evening','TRANSP:TRANSPARENT','CLASS:PRIVATE','BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:PT0M','DESCRIPTION:Pray for them','END:VALARM','END:VEVENT']
     x.append('END:VCALENDAR'); return b'\r\n'.join(fold(l) for l in x)+b'\r\n'
 TIMES=['1800','1900','2000','2030','2100','2200']
-for t in TIMES: open(f'{t}.ics','wb').write(ics(t))
+# The calendar buttons are off the page since 23 December 2026, until Graham has read the prayers. The files stay as they are for anyone who has them already.
+if '--calendar' in sys.argv:
+    for t in TIMES: open(f'{t}.ics','wb').write(ics(t))
 s=open('evening.src.html').read()
 for k,v in {'/*NIGHTS*/':json.dumps(L,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')}.items():
     assert s.count(k)==1,k; s=s.replace(k,v)
