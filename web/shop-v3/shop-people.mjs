@@ -10,9 +10,9 @@ import { gunzipSync } from 'node:zlib';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import sharp from 'sharp';
 
-const RAW = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/1c23eab6e750844c33e625df5cdafee2361c423f/web/shop-v3/';
+const RAW = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/df00907c1bdf96436496c4d82201273d0bb4bdf6/web/shop-v3/';
 const LIVE = 'https://howtoprayforthesickandexpectamiracle.com/shop-people/';
-const SUMS = {"shop-ui.js": "a5f8c1e85fb7d01e688e62bf2670b6675d9cd889", "shop-v3.css": "16e697e66e6fb36dc0d2a790f427bf3e564769b9", "wear-main.html": "2091a4ce6c8174bc968043c2fdfe50c6edfdd526", "people.bin": "4dc56c566f19177431558d556266dac4196d1089"};
+const SUMS = {"shop-ui.js": "621b213592c9741bdda289c27cb804f8c3df0ec9", "shop-v3.css": "16e697e66e6fb36dc0d2a790f427bf3e564769b9", "wear-main.html": "2091a4ce6c8174bc968043c2fdfe50c6edfdd526", "people.bin": "4dc56c566f19177431558d556266dac4196d1089"};
 const sha1 = (b) => createHash('sha1').update(b).digest('hex');
 
 async function get(url) {
