@@ -1,0 +1,101 @@
+from plan import ep
+F1='/home/user/work/film/f1.mp4';F2='/home/user/work/film/f2.mp4';F4='/home/user/work/film/f4.mp4'
+import sys
+def e17(): ep(17,'cloak',[
+(0,'Can I reach out to Jesus myself?',['table',(69,'people')]),
+(134,'She had been ill for twelve years',['clock',(197,'doctor')]),
+(235,'She pressed through the crowd',['crowd',(290,'cloak')]),
+(330,'She kept saying',['voice',(364,'heart')]),
+(388,'Is it only positive thinking?',['eye',(447,'hand')]),
+(454,'Faith with its eyes open',['eye']),
+(505,'Expectation is not pressure',['heart']),
+(561,'You are not to blame',['shield',(612,'doctor')]),
+(674,'When Jesus went home to Nazareth',['house']),
+(746,'Waiting at the curb',['curb',(812,'bible')]),
+(908,'One thing to do this week',['voice']),
+(950,'Pray with us',['kneel'])],
+[(150,'Mark 5:25'),(333,'Mark 5:28'),(436.5,'Mark 5:34'),(721,'Mark 6:6','He was amazed','unbelief.'),(811,'Hebrews 11:1'),(936,'Hebrews 11:6','He rewards')],
+(F2,[[254,281.8,2.1],[300,315.6,16.1],[371,383.8,17.6],[430,436.4,24.2],[449,463,28.2]]))
+def e08(): ep(8,'eye',[
+(0,'What is Jesus like?',['table',(85,'heart')]),
+(105,'We describe the problem, but we do not ask',['voice',(180,'jug')]),
+(224,'The blind man beside the road',['road',(265,'eye')]),
+(318,'When the crowd tells you to be quiet',['crowd']),
+(410,'Jesus stopped',['road',(460,'cloak')]),
+(531,'“What do you want Me to do for you?”',['voice',(577,'hand'),(607,'eye')]),
+(634,'It is not your fault',['shield',(688,'heart'),(728,'doctor')]),
+(776,'Honest words are enough',['letter',(841,'bible')]),
+(868,'“I have seen your tears”',['crown',(900,'heart')]),
+(934,'A child, not a beggar',['house',(972,'bread')]),
+(1030,'Ask now',['clock',(1091,'sunrise')]),
+(1162,'One thing to do this week',['letter',(1195,'road')]),
+(1220,'Pray with us',['kneel'])],
+[(152,'James 4:2','You do not have,','do not ask.'),(312.6,'Mark 10:47','“Jesus,','on me!”'),(430.5,'Mark 10:49','“Take courage!”','calling for you.”'),(549,'Mark 10:51'),(624,'Mark 10:52'),(905,'2 Kings 20:5','I have heard','heal you.'),(970,'Hebrews 4:16'),(1012,'Matthew 7:11'),(1099,'2 Corinthians 6:2','Behold,')],
+(F4,[[296.5,312,2.1],[376.5,384.2,10.1],[411,430,14.1],[460.5,469,18.2],[541.5,549,24.1],[604,623.6,28.1]]))
+def e02(): ep(2,'flame',[
+(0,'How do I pray for my child when I am frightened?',['bed',(77,'table')]),
+(104,'No one is to blame',['shield',(140,'doctor')]),
+(181,'A frightened father came to Jesus',['hand-in-hand',(214,'fire'),(264,'heart')]),
+(297,'Doubt you feed, and doubt you fight',['flame',(338,'jug')]),
+(353,'Faith as small as a mustard seed',['seed',(387,'mountain')]),
+(427,'Honest about the facts',['clock',(453,'sunrise'),(496,'bible')]),
+(512,'Keep your eyes on Jesus',['rock']),
+(550,'“God is good. His word is true.”',['bible',(594,'shield')]),
+(644,'How faith is fed',['ear',(656,'bread')]),
+(678,'The fear can be a doorway',['door']),
+(702,'One thing to do this week',['letter',(713,'house')]),
+(720,'Pray with us',['kneel'])],
+[(233,'Mark 9:22','if You can','help us.”'),(270,'Mark 9:23','All things',None),(283,'Mark 9:24'),(388,'Matthew 17:20','if you have faith','will move.'),(474,'Romans 4:19'),(532,'Matthew 14:30–31'),(627,'James 1:6'),(645,'Romans 10:17')])
+def e05(): ep(5,'rock',[
+(0,'Is it my fault I am still sick?',['table',(78,'heart')]),
+(98,'Keep seeing your doctor',['doctor']),
+(146,'Never blame the sick person',['shield',(178,'jug')]),
+(234,'Jesus sent no one away',['road',(272,'heart')]),
+(324,'When the disciples prayed and nothing happened',['people',(377,'hand-in-hand')]),
+(434,'Take the disappointment to Jesus',['voice',(461,'kneel')]),
+(485,'The things we do not understand',['cloud']),
+(528,'Elijah asked seven times',['fire',(543,'cloud')]),
+(566,'Disappointment is not a theology',['rock',(611,'wheat')]),
+(630,'One thing to do this week',['letter',(668,'sunrise')]),
+(687,'Pray with us',['kneel'])],
+[(274,'Matthew 14:14'),(385,'Mark 9:24','“I do believe;'),(441,'Matthew 17:19'),(487,'Deuteronomy 29:29','The secret things belong','our God'),(616,'Galatians 6:9')])
+def e12(): ep(12,'fire',[
+(0,'What if I pray and look foolish?',['table']),
+(97,'Three gentle truths first',['shield',(127,'doctor')]),
+(136,'The fear of looking foolish',['crowd',(208,'bed'),(261,'heart')]),
+(296,'One of the oldest prayers in the Bible',['crown',(366,'people')]),
+(432,'Fire on Carmel',['mountain',(492,'fire'),(568,'jug'),(628,'fire')]),
+(664,'The child, the pool and the father',['hand-in-hand']),
+(745,'Whose name is on the line?',['cloud',(779,'tomb'),(818,'crown')]),
+(829,'What if nothing seems to happen?',['clock',(922,'heart'),(985,'sunrise')]),
+(1035,'It may be an invitation',['door']),
+(1070,'One thing to do this week',['voice']),
+(1093,'Pray with us',['kneel'])],
+[(331,'Psalm 25:2–3','in You, my God','put to shame;'),(346,'Romans 10:11','“Anyone','shame.”'),(523,'1 Kings 18:24','Then you may call','He is God.”'),(630,'1 Kings 18:37'),(788,'John 11:41–42','“Father, I thank You','sent Me.”'),(1130,'Acts 4:30')])
+def e11(): ep(11,'heart',[
+(0,'How do I love them well while they are sick?',['table']),
+(85,'Moved with compassion',['heart']),
+(182,'He took the blind man by the hand',['hand-in-hand',(250,'house')]),
+(258,'Nobody asked',['gate',(302,'heart')]),
+(322,'People, not projects',['people',(366,'ear')]),
+(405,'Honor the one who is sick',['shield',(446,'doctor')]),
+(458,'Without love, I am nothing',['mountain',(488,'jug')]),
+(506,'Love keeps going',['bread',(524,'lamp')]),
+(551,'One thing to do this week',['eye']),
+(568,'Pray with us',['kneel'])],
+[(192,'Mark 8:23','He took the blind man','out of the village.'),(313,'Luke 7:13'),(378,'Mark 9:21','Jesus asked','with him?”'),(466,'1 Corinthians 13:2'),(489,'Galatians 5:6','All that matters'),(540,'Romans 5:5','God has poured')])
+def e07(): ep(7,'people',[
+(0,'How do I lead my church to pray for the sick?',['people']),
+(100,'You do not do this alone',['road',(159,'wheat'),(214,'hand-in-hand')]),
+(288,'Start exactly where you are',['house']),
+(340,'Ask permission, and ask what they need',['voice',(423,'eye')]),
+(473,'Lay hands with honor',['hand']),
+(515,'What we never say',['shield']),
+(600,'Check, and pray again',['eye',(686,'sunrise')]),
+(751,'Go and show yourself to your doctor',['ten',(837,'doctor')]),
+(898,'Every sign points to Jesus',['road',(954,'ten'),(990,'letter')]),
+(1043,'One thing to do this week',['road']),
+(1081,'Pray with us',['kneel'])],
+[(140,'Luke 10:1'),(154,'Luke 10:2'),(192,'Matthew 10:7–8'),(428,'Mark 10:51','“What do you want','Jesus asked.'),(676,'Mark 8:24'),(704,'Mark 8:25'),(822,'Luke 17:14'),(964,'Luke 17:15–16'),(992,'Revelation 12:11','They have conquered','their testimony.')])
+if __name__=='__main__':
+    for n in sys.argv[1:]: globals()['e'+n]()
