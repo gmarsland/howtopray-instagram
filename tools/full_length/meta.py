@@ -22,6 +22,12 @@ T={
 21:("For you, if you have prayed and doubts have come while you wait.","What do I do with my doubts?","Peter walked on the water, saw the wind and began to sink, and Jesus reached out His hand.",None,4),
 15:("For you, if you lead a church, a group or a team.","Why did Jesus heal?","At the gate of Nain nobody asked Him for anything. He saw a widow, and He had compassion on her.",None,1),
 23:("For you, if you lead a church, a group or a team.","Who gets the glory?","Peter and John met a man at the gate called Beautiful. Every answered prayer points to Jesus.",3,2),
+3:("For you, if someone you love is sick.","What do I say when I pray for them?","The book tells how Graham prayed for his friend Brian in a car, in the rain, with a few plain words.",None,2),
+19:("For you, if you have just prayed for someone you love.","What do we do after we pray?","Ten men with leprosy went on their way as Jesus told them, and one came back to give thanks.",None,1),
+4:("For you, if you think praying for the sick is only for pastors.","Is it really my place?","Ananias was an ordinary follower of Jesus when God sent him to lay his hands on Saul.",None,3),
+20:("For you, if you want to pray for a friend and do not know the words.","What do I actually say?","Peter knelt and prayed, then he said, “Tabitha, get up!”",None,3),
+24:("For you, if you are new to faith, or coming back.","Where do I begin?","With one sentence: find what God has said in His Word, ask Him to do what He said, and expect Him to do it.",None,1),
+6:("For you, if you are not sure God still heals today.","Does God still heal today?","An honest account of a young woman in Perth, as the book tells it, and why every story like it points to Jesus.",None,1),
 }
 def ts(t): t=int(t); return f'{t//60}:{t%60:02d}'
 E=json.load(open('/home/user/podcast-src/episodes.json'));E=E if isinstance(E,list) else E['episodes'];E={e['number']:e for e in E}

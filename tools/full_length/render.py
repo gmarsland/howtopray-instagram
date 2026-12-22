@@ -6,6 +6,7 @@ from PIL import Image,ImageDraw,ImageFont
 from playwright.sync_api import sync_playwright
 import words
 HERE=pathlib.Path(__file__).parent;SRC=pathlib.Path('/home/user/podcast-src');W,H,FPS=1920,1080,24
+import os;CD=pathlib.Path(os.environ.get('MKCACHE',HERE/'cache'));CD.mkdir(exist_ok=True);XH=CD/f'x{os.getpid()}.html'   # one scratch page for each run: two runs must never share it
 F='/home/user/prayer-app/assets/fonts/';NAVY,GOLD,CREAM,PANEL='#13233f','#d6b668','#f5f0e4','#1a2b49'
 sp=importlib.util.spec_from_file_location('mc',SRC/'plan/make_covers.py');mc=importlib.util.module_from_spec(sp);sp.loader.exec_module(mc);M=mc.M;import motifs2;M.update(motifs2.M2);EMB=mc.EMBLEM
 FONT=f"""@font-face{{font-family:Gelasio;src:url(file://{F}Gelasio-Regular.ttf)}}@font-face{{font-family:Gelasio;font-weight:700;src:url(file://{F}Gelasio-Bold.ttf)}}@font-face{{font-family:Gelasio;font-style:italic;src:url(file://{F}Gelasio-Italic.ttf)}}
@@ -23,15 +24,15 @@ def yuv(rgb):
 def mix(a,b,k):   # k 0..1
     k=int(k*256);return [((p.astype(np.uint16)*(256-k)+q.astype(np.uint16)*k)>>8).astype(np.uint8) for p,q in zip(a,b)]
 class Shots:
-    def __enter__(s): s.p=sync_playwright().start();s.b=s.p.chromium.launch(executable_path='/opt/pw-browsers/chromium');s.pg=s.b.new_page(viewport={'width':W,'height':H});(HERE/'cache/x.html').write_text('<html></html>');s.pg.goto('file://'+str(HERE/'cache/x.html'));return s
+    def __enter__(s): s.p=sync_playwright().start();s.b=s.p.chromium.launch(executable_path='/opt/pw-browsers/chromium');s.pg=s.b.new_page(viewport={'width':W,'height':H});XH.write_text('<html></html>');s.pg.goto('file://'+str(XH));return s
     def __exit__(s,*a): s.b.close();s.p.stop()
     def html(s,body,w=W,h=H):
-        s.pg.set_viewport_size({'width':w,'height':h});(HERE/'cache/x.html').write_text(f'<!doctype html><meta charset=utf-8><style>{FONT}body{{width:{w}px;height:{h}px}}</style>{body}')
-        s.pg.goto('file://'+str(HERE/'cache/x.html'));s.pg.evaluate('document.fonts.ready')
+        s.pg.set_viewport_size({'width':w,'height':h});XH.write_text(f'<!doctype html><meta charset=utf-8><style>{FONT}body{{width:{w}px;height:{h}px}}</style>{body}')
+        s.pg.goto('file://'+str(XH));s.pg.evaluate('document.fonts.ready')
     def png(s):
         import io;return Image.open(io.BytesIO(s.pg.screenshot())).convert('RGB')
 def motif(s,key,n=44):
-    c=HERE/f'cache/m-{key}.npy';q=LS//2
+    c=CD/f'm-{key}.npy';q=LS//2
     def rd(): z=np.load(c,mmap_mode='r');return [[f[:LS*LS].reshape(LS,LS),f[LS*LS:LS*LS+q*q].reshape(q,q),f[LS*LS+q*q:].reshape(q,q)] for f in z]
     if c.exists(): return rd()
     s.html(f'<svg style="position:absolute;inset:0" width={LS} height={LS} viewBox="-22 -22 244 244" stroke-width=2.6><circle class=ring cx=100 cy=100 r=112 stroke-width=1.4 /><circle class=ring cx=100 cy=100 r=117 stroke-width=.6 opacity=.6 />{M[key]}</svg>',LS,LS)
@@ -40,7 +41,7 @@ def motif(s,key,n=44):
         const a=e.classList.contains('ring')?0:.12+.45*i/n,q=Math.min(1,Math.max(0,(p-a)/.43)),k=q*q*(3-2*q);e.style.strokeDasharray=k>=1?'none':(k+' 2');e.style.strokeOpacity=k>0?1:0})}}""")
     fr=[]
     for i in range(n+1): s.pg.evaluate(f'go({i/n})');fr.append(yuv(s.png()))
-    np.save(c,np.stack([np.concatenate([p.ravel() for p in f]) for f in fr]));return rd()
+    z=c.with_name(f'{os.getpid()}-{c.name}');np.save(z,np.stack([np.concatenate([p.ravel() for p in f]) for f in fr]));os.replace(z,c);return rd()
 def verse(s,text,ref):
     size=54 if len(text)<90 else 46 if len(text)<150 else 40 if len(text)<220 else 34
     s.html(f'<div style="position:absolute;inset:20px 0;background:{PANEL};border:2px solid {GOLD}"></div><div style="position:absolute;inset:32px 12px;border:1px solid {GOLD};opacity:.5"></div><div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px 62px"><svg width=64 height=64 viewBox="0 0 64 64" style="color:{GOLD};margin-bottom:26px">{EMB}</svg><div style="font:italic {size}px/1.36 Gelasio;color:{GOLD};text-wrap:balance">{esc(text)}</div><div class=cap style="font-size:25px;margin-top:32px;color:{CREAM}">{esc(ref)}</div><div style="font-size:19px;margin-top:12px;opacity:.65">Berean Standard Bible</div></div>',LS,LS)
@@ -206,4 +207,4 @@ def main():
             Image.merge('YCbCr',[Image.fromarray(np.clip((G[0].astype(np.int32)-16)*255//219,0,255).astype(np.uint8)),Image.fromarray(G[1].repeat(2,0).repeat(2,1)),Image.fromarray(G[2].repeat(2,0).repeat(2,1))]).convert('RGB').save(HERE/f'out/{n:02d}-{f//FPS:04d}.jpg',quality=88)
     if want is None:
         ff.stdin.close();ff.wait();tmp.rename(HERE/f'out/{n:02d}.mp4');print(n,'done',round(time.time()-t_),'s',(HERE/f'out/{n:02d}.mp4').stat().st_size>>20,'MB')
-main()
+if __name__=='__main__': main()
