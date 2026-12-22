@@ -1,4 +1,4 @@
-// In the open puzzle designer: window.__job('code','<commit>') builds one puzzle and leaves it on the details page, filled in, for a look.
+// In the open puzzle designer: window.__job('code','<commit>') builds one puzzle and saves it hidden.
 window.__job=async(n,sha,rm)=>{const J=window.__J={n,s:'start'};const W=window.__W||(window.__W=new Worker(URL.createObjectURL(new Blob(['onmessage=e=>setTimeout(()=>postMessage(e.data.i),e.data.m)'],{type:'text/javascript'}))));let k=window.__k||0;const cb=window.__cb||(window.__cb={});W.onmessage=e=>{const f=cb[e.data];delete cb[e.data];f&&f()};
 const sl=m=>new Promise(r=>{const i=window.__k=++k;cb[i]=r;W.postMessage({i,m})});const un=async(f,m)=>{const t=Date.now();while(Date.now()-t<m){try{const v=f();if(v)return v}catch(e){}await sl(400)}throw new Error('waited too long: '+J.s)};
 const B=t=>[...document.querySelectorAll('button')].find(b=>b.textContent.trim()===t);const base='https://raw.githubusercontent.com/gmarsland/howtopray-instagram/'+sha+'/media/puzzles/';
@@ -9,4 +9,4 @@ J.s='placing';J.size=(await un(()=>[...document.querySelectorAll('*')].find(e=>!
 J.s='add to shop';B('Add to shop').click();const nm=await un(()=>document.querySelector('#name__input'),3e5);await sl(2500);J.s='details';
 const set=(e,v)=>{Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(e,v);e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('blur',{bubbles:true}))};
 set(nm,D.name);const ce=document.querySelector('[contenteditable=true]');ce.focus();document.execCommand('selectAll');document.execCommand('insertHTML',false,D.desc.map(p=>'<p>'+p+'</p>').join(''));
-J.inputs=[...document.querySelectorAll('input')].map(e=>[e.name,e.id,e.value]);J.s='READY'}catch(e){J.s='ERROR '+e.message}};
+const pe=document.querySelector('#price__input'),P=String(Math.min(...Object.values(D.price)));pe.focus();pe.select();document.execCommand('insertText',false,P);pe.blur();await sl(1500);if(pe.value!==P)throw new Error('price '+pe.value);J.inputs=[...document.querySelectorAll('input')].map(e=>[e.name,e.id,e.value]);J.s='saving';B('Save as hidden').click();J.path=await un(()=>/products\/[0-9a-f-]{36}/.test(location.pathname)&&location.pathname,18e4);J.s='SAVED'}catch(e){J.s='ERROR '+e.message}};
