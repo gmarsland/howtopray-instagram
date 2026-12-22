@@ -1,8 +1,0 @@
-{
- "source": "media/films/I-am-willing_Mark-1_Instagram-Reel_1080x1920_24p_v21.mp4",
- "card": "media/films/clips/i-am-willing_card_jesus-is-the-healer_1080x1920.png",
- "clips": [
-  {"slug": "i-am-willing-a_no-one-would-touch-him", "picture": [0.0, 16.56], "sound": [[0.0, 16.56], [39.22, 47.36]]},
-  {"slug": "i-am-willing-b_i-am-willing", "picture": [12.5, 38.25], "sound": [[12.5, 47.36]]}
- ]
-}
