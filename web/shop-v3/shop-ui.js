@@ -102,6 +102,8 @@
     var kind = (i > 0 ? name.slice(0, i) : plain(p.title || name)).replace(/ in (White or Pink|Navy|White|Pink)$/, '');
     var line = i > 0 ? name.slice(i + 2) : plain(p.sub || '');
     var m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(line);
+    // the quieter collection (22 December 2026): "Premium Hoodie, quiet: It is written (Matthew 4:4)"
+    p._quiet = /, quiet$/i.test(kind); kind = kind.replace(/, quiet$/i, '');
     p._kind = kind; p._words = m ? m[1] : line; p._ref = m ? m[2] : '';
     if (/^from the book$/i.test(p._ref)) p._ref = 'From the book';
     p._lineKey = slug(p._words);
@@ -121,11 +123,11 @@
     s.products.forEach(function (p) {
       var x = PIECE_OF[p.id]; if (!x || !current(x)) return;
       if (p._label && !(p._lineKey in lineOrder)) { lineOrder[p._lineKey] = LINES.length; LINES.push({ key: p._lineKey, words: p._words, ref: p._ref, groups: [] }); }
-      var key = slug(p._kind) + '--' + (p._lineKey || 'x');
+      var key = slug(p._kind) + (p._quiet ? '-quiet' : '') + '--' + (p._lineKey || 'x');
       var g = GKEY[key];
       if (!g) {
         g = GKEY[key] = { key: key, kind: p._kind, words: p._words, ref: p._ref, lineKey: p._lineKey, person: p._person, base: p._base, cat: p._cat,
-          hero: p._hero, label: p._label, wear: p._wear, items: [], piece: x, ai: !!x.ai, n: GROUPS.length };
+          hero: p._hero, label: p._label, quiet: p._quiet, wear: p._wear, items: [], piece: x, ai: !!x.ai, n: GROUPS.length };
         GROUPS.push(g);
       }
       g.items.push(p);
@@ -142,7 +144,7 @@
       g.price = ps.length ? Math.min.apply(null, ps) : g.items[0].price; g.from = ps.length ? Math.max.apply(null, ps) > g.price : !!g.items[0].from;
       var kr = KIND_RANK.indexOf(g.kind); if (kr < 0) kr = 9;
       var ci = 0; CATS.forEach(function (c, i) { if (c[0] === g.cat) ci = i; });
-      g.order = g.hero ? kr : g.label ? 100 + (lineOrder[g.lineKey] || 0) * 10 + kr : 1000 + ci * 100 + (g.piece.order || 0) + g.n / 1000;
+      g.order = g.hero ? kr : g.label ? 100 + (lineOrder[g.lineKey] || 0) * 10 + kr + (g.quiet ? 0.5 : 0) : 1000 + ci * 100 + (g.piece.order || 0) + g.n / 1000;
       if (g.label) LINES[lineOrder[g.lineKey]].groups.push(g);
     });
     GROUPS.sort(function (a, b) { return a.order - b.order; });
@@ -167,7 +169,7 @@
   // Which colour a card leads with: pink or white for women, navy for men and kids (Graham's rule for the pictures:
   // pink for women only, navy for men only, white for both).
   function shotOf(g, c) {
-    if (!g.label || g.person === 'kids' || !c) return null;
+    if (!g.label || g.quiet || g.person === 'kids' || !c) return null;
     var set = SHOTS[g.person === 'women' ? 'women' : g.base], n = LINEN[g.lineKey], x = set && n != null && set[n] && set[n][c.key];
     if (!x) return null;
     return { src: '/shop-people/' + x[0] + '.webp', who: x[1], alt: (x[1] === 'w' ? 'A woman' : 'A man') + ' in the ' + c.label.toLowerCase() + ' ' + (g.base === 'tee' ? 'T-shirt' : g.base) + ' ' + x[2] + ', the front', caption: '', shot: true };
@@ -185,14 +187,21 @@
     if (!who && CARD_LEAD[g.key]) { var o = g.colours.filter(function (k) { return k.key === CARD_LEAD[g.key][0]; })[0]; if (o) return o; }
     var sh = shotColours(g, who); if (sh.length) return sh[0];
     var want = who === 'women' || (!who && g.person === 'women') ? ['pink', 'white', 'navy'] : ['navy', 'white', 'pink'];
+    if (g.quiet && !who && g.person !== 'women' && (LINEN[g.lineKey] || 0) % 2) want = ['white', 'navy', 'pink']; // the row shows navy and light in turn
     for (var i = 0; i < want.length; i++) for (var j = 0; j < g.colours.length; j++) if (g.colours[j].key === want[i]) return g.colours[j];
     return g.colours[0] || null;
   }
   // every picture of a piece in one colour: the photograph of a person first, then Graham's Fourthwall pictures, the back leading
   function photosOf(g, c) {
+    if (g.quiet) return quietPhotos(g, c);
     var ph = realPhotos(g, c), sh = shotOf(g, c); if (!sh) return ph;
     var b = c.key !== 'navy' && ph.length > 1 ? 1 : 0;
     return [sh, ph[b]].concat(ph.filter(function (x, i) { return i !== b; }));
+  }
+  // A quieter piece shows its back first: the front is the same on every piece. In Fourthwall's order the front is first and the back second.
+  function quietPhotos(g, c) {
+    var ph = realPhotos(g, c);
+    return ph.length > 1 ? [ph[1], ph[0]].concat(ph.slice(2)) : ph;
   }
   function realPhotos(g, c) {
     if (c && c.photos && c.photos.length) return c.photos;
@@ -203,6 +212,7 @@
   // The card's two pictures. For the label, the back leads (it is where the lines differ) and the front follows: in
   // Graham's Fourthwall order the back is the first picture on navy and the second on white and pink.
   function pics(g, c, who) {
+    if (g.quiet) { var qp = quietPhotos(g, c); return { a: qp[0], b: qp[1] || null }; }
     var ph = realPhotos(g, c), a = 0, b = 1, o = CARD_LEAD[g.key], sh = shotOf(g, c);
     if (g.label && ph.length > 1 && c && c.key !== 'navy') { a = 1; b = 0; }
     if (o && c && c.key === o[0] && ph.length > o[1]) { a = o[1]; b = a + 1 < ph.length ? a + 1 : 0; }
@@ -212,7 +222,7 @@
   function title(g) { return g.label || g.hero ? g.words : g.kind; }
   function meta(g, who) {
     var bits = [];
-    if (g.label || g.hero) { bits.push(g.kind); if (g.ref) bits.push(g.ref); }
+    if (g.label || g.hero) { bits.push(g.kind); if (g.quiet) bits.push('Small code'); if (g.ref) bits.push(g.ref); }
     else { if (g.words) bits.push(g.words); }
     if (who === 'women' && g.person === 'all' && g.base) bits.push('Unisex fit');
     return bits.join(' · ');
@@ -225,7 +235,7 @@
   function card(g, o) {
     o = o || {};
     var c = lead(g, o.who), pp = pics(g, c, o.who), dots = g.colours.filter(function (k) { return /^#/.test(k.hex || ''); });
-    var badge = g.hero && g.base ? '<span class="lx-badge">The original</span>' : '';
+    var badge = g.hero && g.base ? '<span class="lx-badge">The original</span>' : g.quiet ? '<span class="lx-badge">Quieter</span>' : '';
     var dotHtml = dots.length > 1 ? '<span class="card-dots" role="group" aria-label="Colours">' + dots.map(function (k) {
       return '<button type="button" class="card-dot" data-dot="' + esc(k.key) + '" aria-label="' + esc(k.label) + '" title="' + esc(k.label) + '" aria-pressed="' + (c && k.key === c.key) + '" style="--c:' + esc(k.hex) + '"><i></i></button>';
     }).join('') + '</span>' : '';
@@ -342,6 +352,7 @@
   function mixed(g) {
     if (g.hero) return 120 + g.order / 100; // the originals follow the first eight
     if (!g.label) return g.order;
+    if (g.quiet) return 290 + g.order / 1000; // they have a row of their own above the catalogue
     if (g.person === 'kids') return 300 + g.order / 1000;
     var k = g.person === 'women' ? 1 : g.base === 'hoodie' ? 0 : g.base === 'tee' ? 2 : 3, n = LINES.length || 1;
     var round = ((LINEN[g.lineKey] || 0) - [0, 5, 9, 13][k] + n) % n;
@@ -423,13 +434,24 @@
       '<p class="lx-none" hidden>Nothing matches all of those. <button type="button" class="lx-clear">Show everything</button></p>' +
       '<p class="lx-more" hidden><button type="button" class="btn line" data-more>Show more</button></p></div></section>';
   }
+  // the quieter collection: the same front, the line small on the back, a small code near the hem
+  function quietRail() {
+    var by = {}, keys = [], list = [];
+    GROUPS.filter(function (g) { return g.quiet; }).forEach(function (g) { if (!by[g.lineKey]) { by[g.lineKey] = []; keys.push(g.lineKey); } by[g.lineKey].push(g); });
+    if (!keys.length) return '';
+    // neighbours differ in line and in kind of piece
+    for (var n = 0; n < 4; n++) keys.forEach(function (k, i) { var a = by[k], g = a[(n + i) % 4]; if (g) list.push(g); });
+    return '<section class="lx-sec lx-quiet" id="quieter" aria-labelledby="quiet-h"><div class="sh-wide">' +
+      railHead('quiet-h', 'The quieter collection', 'The same front. The line is smaller on the back, and a small code sits near the hem. It opens the same free prayer.') +
+      rail(list, 'The quieter collection') + '</div></section>';
+  }
   function backStory() {
     var b = photo('Heavyweight Hoodie: Jesus is the healer', 'navy', 5);
     if (!b) return '';
     return '<section class="lx-sec lx-back" aria-labelledby="back-h"><div class="sh-wide lx-back-in">' +
       '<div class="lx-back-pic">' + img(b.src, 'The back of the navy hoodie: the line, and the large code above the web address', { sizes: '(min-width: 900px) 44vw, 92vw' }) + '</div>' +
       '<div class="lx-back-copy"><p class="lx-kicker">On the back</p><h2 id="back-h">A line of Scripture, and a prayer in the code.</h2>' +
-      '<p>Each piece of the label carries a line on the back, and under it a large code, the same size on every piece. Anyone who points a phone at it is taken to a short, free prayer for the sick.</p>' +
+      '<p>Each piece of the label carries a line on the back, and a code that opens a prayer: large under the line, or small near the hem on the quieter pieces. Anyone who points a phone at it is taken to a short, free prayer for the sick.</p>' +
       '<p>People will ask what it says. That is the point.</p>' +
       '<p class="lx-back-go"><a class="btn line" href="/wear">See where the code leads</a></p></div></div></section>';
   }
@@ -469,7 +491,7 @@
   function shopPage(box) {
     readFilters();
     box.innerHTML = (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') +
-      opening() + promise() + people() + linesRail() + catalogue() + backStory() + journey() + giftsRail() + trust() + verse();
+      opening() + promise() + people() + linesRail() + quietRail() + catalogue() + backStory() + journey() + giftsRail() + trust() + verse();
     document.body.classList.add('lx');
     draw(true);
     wire(box);
@@ -555,7 +577,7 @@
     if (!g.base) return [];
     var seen = {}, out = [];
     [g].concat(GROUPS).forEach(function (h) {
-      if (h.base === g.base && h.lineKey === g.lineKey && h.hero === g.hero && !seen[h.person]) { seen[h.person] = 1; out.push(h); }
+      if (h.base === g.base && h.lineKey === g.lineKey && h.hero === g.hero && h.quiet === g.quiet && !seen[h.person]) { seen[h.person] = 1; out.push(h); }
     });
     return out.sort(function (a, b) { var r = { all: 0, women: 1, kids: 2 }; return r[a.person] - r[b.person]; });
   }
@@ -564,7 +586,9 @@
     if (h.person === 'kids') return "Kids'";
     return list.some(function (k) { return k.person === 'women'; }) ? 'Unisex' : 'Adult';
   }
-  function linesOf(g) { return GROUPS.filter(function (h) { return h.kind === g.kind; }); }
+  function linesOf(g) { return GROUPS.filter(function (h) { return h.kind === g.kind && h.quiet === g.quiet; }); }
+  // the same piece with the other size of code
+  function otherBack(g) { return GROUPS.filter(function (h) { return g.label && h.kind === g.kind && h.lineKey === g.lineKey && h.quiet !== g.quiet; })[0] || null; }
   function gallery(ch) {
     var all = photosOf(ch.g, ch.c), max = 6;
     var list = ST.all || all.length <= max + 1 ? all : all.slice(0, max), n = list.length;
@@ -576,7 +600,7 @@
     }).join('') + '</div>';
     if (n > 1) h += '<p class="lx-gal-n" aria-hidden="true"><span id="lx-gi">1</span> / ' + n + '</p>';
     if (n < all.length) h += '<p class="g-more"><button type="button" class="btn line" data-gmore>See all ' + all.length + ' pictures</button></p>';
-    if (ch.g.ai || shotOf(ch.g, ch.c)) h += '<p class="sh-small g-ai">Some pictures show the real design in a scene made with artificial intelligence.</p>';
+    if ((ch.g.ai && !ch.g.quiet) || shotOf(ch.g, ch.c)) h += '<p class="sh-small g-ai">Some pictures show the real design in a scene made with artificial intelligence.</p>';
     return h;
   }
   function info(ch) {
@@ -592,6 +616,10 @@
       }).join('') + '</select></div></div>';
     if (fits.length > 1) h += '<div class="opt"><p class="opt-l" id="ol-f"><b>Fit</b><span>' + esc(fitName(g, fits)) + '</span></p><div class="seg" role="group" aria-labelledby="ol-f">' + fits.map(function (k) {
       return '<button type="button" class="pill" data-fit="' + esc(k.key) + '" aria-pressed="' + (k === g) + '">' + esc(fitName(k, fits)) + '</button>';
+    }).join('') + '</div></div>';
+    var ob = otherBack(g);
+    if (ob) h += '<div class="opt"><p class="opt-l" id="ol-b"><b>Code on the back</b><span>' + (g.quiet ? 'Small, near the hem' : 'Large') + '</span></p><div class="seg" role="group" aria-labelledby="ol-b">' + [g.quiet ? ob : g, g.quiet ? g : ob].map(function (k) {
+      return '<button type="button" class="pill" data-fit="' + esc(k.key) + '" aria-pressed="' + (k === g) + '">' + (k.quiet ? 'Small' : 'Large') + '</button>';
     }).join('') + '</div></div>';
     if (g.colours.length > 1) h += '<div class="opt"><p class="opt-l" id="ol-c"><b>Colour</b><span>' + esc(ch.c ? ch.c.label : '') + '</span></p><div class="seg" role="group" aria-labelledby="ol-c">' + g.colours.map(function (c) {
       return '<button type="button" class="sw" data-colour="' + esc(c.key) + '" title="' + esc(c.label) + '" aria-label="' + esc(c.label) + '" aria-pressed="' + (ch.c && c.key === ch.c.key) + '" style="--c:' + esc(c.hex) + '"><i></i></button>';
@@ -610,7 +638,7 @@
     if (w.gospel || (w.more && w.more.length)) h += '<details open><summary>The words on it</summary><div>' + (w.gospel ? '<p class="lead">' + esc(w.gospel) + '</p>' : '') +
       (w.more || []).map(function (m) { return '<p>' + esc(m) + '</p>'; }).join('') + '</div></details>';
     if (w.receive) h += '<details><summary>What you receive</summary><div><p>' + esc(w.receive) + '</p></div></details>';
-    if (g.label) h += '<details><summary>The code on the back</summary><div><p>Under the line on the back is a large code, the same size on every piece. Anyone who points a phone at it is taken to a short, free prayer for the sick, at howtoprayforthesickandexpectamiracle.com.</p></div></details>';
+    if (g.label) h += '<details><summary>The code on the back</summary><div><p>' + (g.quiet ? 'The line sits small on the back, and near the hem is a small code, two inches across.' : 'Under the line on the back is a large code.') + ' Anyone who points a phone at it is taken to a short, free prayer for the sick, at howtoprayforthesickandexpectamiracle.com.</p></div></details>';
     if (g.label || g.hero) h += '<details><summary>When someone asks about it</summary><div><p>Ask them, \u201cCan I pray for you?\u201d Then ask, \u201cWhat would you like Jesus to do for you?\u201d You do not need to be a pastor. <a href="/wear#wearing">What to say, step by step</a></p></div></details>';
     h += '<details><summary>Made, paid for and posted</summary><div><p>Each piece is made when you order it, by our shop partner Fourthwall, who takes the payment and posts your order to you. Shipping and taxes are worked out at checkout, and the checkout shows your own currency.</p></div></details>';
     h += '</div>';
@@ -685,6 +713,7 @@
     if (v && v.out) { say('That size is sold out at the moment. Please choose another.'); return; }
     var o = [];
     if (g.label || g.hero) o.push(g.words);
+    if (g.quiet) o.push('Small code');
     var fits = fitsOf(g); if (fits.length > 1) o.push(fitName(g, fits));
     if (c && g.colours.length > 1) o.push(c.label);
     if (sz.length > 1) o.push(ST.size);
