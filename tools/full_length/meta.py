@@ -34,7 +34,8 @@ def main():
         assert all(b[0]-a[0]>=10 for a,b in zip(ch,ch[1:])),n
         films=(f"Watch the film of this story: {F[fl][0]} {F[fl][1]}\n" if fl else '')+f"Watch {'next' if fl else 'a short film from the book'}: {F[nx][0]} {F[nx][1]}"
         t=e['title'].strip();title=f'{t} | Full length'
-        desc=f"""Pray tonight, free: https://howtoprayforthesickandexpectamiracle.com/pray
+        ch0="Do you lead a church? The free kit: https://howtoprayforthesickandexpectamiracle.com/church?utm_source=youtube\n" if e['lens']=='G' else ''
+        desc=ch0+f"""Pray tonight, free: https://howtoprayforthesickandexpectamiracle.com/pray
 The book, How to Pray for the Sick and Expect a Miracle: https://howtoprayforthesickandexpectamiracle.com/#book
 Listen to the whole book, free: https://howtoprayforthesickandexpectamiracle.com/free-copy
 
