@@ -1,4 +1,5 @@
 from plan import ep
+F3=None;F3C=None
 F1='/home/user/work/film/f1.mp4';F2='/home/user/work/film/f2.mp4';F4='/home/user/work/film/f4.mp4'
 import sys
 def e17(): ep(17,'cloak',[
@@ -146,5 +147,87 @@ def e18(): ep(18,'door',[
 (636,'One thing to do this week',['letter']),
 (655,'Pray with us',['kneel'])],
 [(178,'Matthew 15:23','But Jesus','a word.'),(240,'Matthew 15:25'),(260,'Matthew 15:28'),(338,'Luke 18:1'),(434,'Luke 18:7'),(504,'1 Kings 18:44','“There is a cloud','from the sea.”')])
+def e14(): ep(14,'cross',[
+(0,'Did Jesus carry my sickness too?',['cross',(70,'table')]),
+(119,'Isaiah saw it first',['bible',(171,'heart')]),
+(206,'Sickness and pain',['needle',(236,'cross')]),
+(257,'That evening in Capernaum',['crowd',(289,'letter')]),
+(322,'By His stripes',['cross',(391,'letter')]),
+(425,'You are healed',['letter',(463,'cross')]),
+(501,'Then why does it still hurt?',['cloud',(548,'rock')]),
+(564,'Through the roof',['house',(631,'people')]),
+(702,'He did not spare His own Son',['heart']),
+(745,'Never a weapon',['shield',(841,'doctor')]),
+(875,'One thing to do this week',['bible']),
+(906,'Pray with us',['kneel'])],
+[(145,'Isaiah 53:4–5'),(291,'Matthew 8:17','“He took on','our diseases.'),(436,'1 Peter 2:24'),(655,'Mark 2:9'),(712,'Romans 8:32')])
+def e01(): ep(1,'jug',[
+(0,'Does God want me well?',['table',(72,'heart')]),
+(98,'Keep seeing your doctor',['doctor']),
+(143,'The coin flip',['coin',(185,'jug')]),
+(219,'I am the LORD who heals you',['marah',(256,'sunrise')]),
+(268,'He forgives, and He heals',['cross',(341,'heart')]),
+(378,'Look at Jesus',['eye',(398,'hand')]),
+(468,'You are not to blame',['hand-in-hand',(533,'shield')]),
+(586,'One thing to do this week',['letter']),
+(613,'Pray with us',['kneel'])],
+[(236,'Exodus 15:26','For I am the LORD','heals you.'),(314,'Psalm 103:2–3'),(388,'John 14:9','Anyone who has seen Me','the Father.'),(453,'Mark 1:41'),(464,'Hebrews 13:8'),(526,'John 9:3','“Neither this man','sinned')],
+film=(F1,[[404,421,2.1],[424,437,9.9],[440,452.5,16.6]]))
+def e16(): ep(16,'crown',[
+(0,'Why do we say “in Jesus’ name”?',['table',(86,'hand')]),
+(103,'Ask in My name',['bible']),
+(154,'Jesus Christ of Nazareth',['door',(224,'crown')]),
+(263,'Sent by someone you know',['house',(314,'cross')]),
+(336,'Not a formula',['shield',(416,'heart')]),
+(455,'Aeneas, get up',['bed',(488,'hand')]),
+(498,'You are not to blame',['shield',(524,'doctor')]),
+(549,'Pray, and then speak',['kneel',(594,'voice')]),
+(625,'Who gets the glory?',['crown']),
+(652,'One thing to do this week',['bible']),
+(676,'Pray with us',['kneel'])],
+[(139,'John 14:13–14'),(172,'Acts 3:6'),(236,'Philippians 2:9–10'),(388,'Acts 19:15'),(480,'Acts 9:34')],film=(F3,F3C) if F3C else None)
+def e21(): ep(21,'rock',[
+(0,'What do I do with my doubts?',['clock',(73,'table')]),
+(114,'I have no doubt',['letter']),
+(163,'Faith is not pretending',['mountain',(196,'sunrise'),(263,'phone')]),
+(316,'Faith is not pressure',['heart',(341,'shield'),(388,'doctor')]),
+(437,'Peter on the water',['rock',(521,'hand')]),
+(553,'I do believe; help my unbelief',['hand-in-hand']),
+(642,'Doubt you feed, and doubt you fight',['seed',(700,'cloud')]),
+(751,'Decide before you pray',['rock']),
+(788,'Where faith comes from',['ear',(857,'bible'),(912,'heart')]),
+(938,'A quiet hour',['bread',(985,'doctor')]),
+(1015,'When the doubt comes',['cloud',(1054,'eye')]),
+(1080,'Faith as small as a mustard seed',['seed']),
+(1150,'One thing to do this week',['letter']),
+(1191,'Pray with us',['kneel'])],
+[(241,'Romans 4:20–21'),(461,'Matthew 14:28–29'),(527,'Matthew 14:31'),(600,'Mark 9:24','“I do believe;'),(714,'James 1:6','he who doubts','by the wind.'),(805,'Romans 10:17'),(1100,'Matthew 17:20','if you have faith','for you.”')])
+def e15(): ep(15,'heart',[
+(0,'Why did Jesus heal?',['table',(80,'heart')]),
+(109,'Gentle ground rules first',['shield']),
+(126,'He had compassion on them',['crowd',(175,'heart'),(200,'house')]),
+(228,'Sheep without a shepherd',['people']),
+(293,'Nobody asked',['gate',(359,'heart'),(397,'eye')]),
+(462,'Eyes that see people',['eye']),
+(511,'Without love, nothing',['cross',(561,'cloud')]),
+(577,'Learn their name',['hand-in-hand',(642,'ear'),(674,'house')]),
+(700,'Rules that keep people safe',['shield',(773,'doctor'),(797,'bread')]),
+(820,'When you feel empty',['jug']),
+(885,'One thing to do this week',['eye']),
+(906,'Pray with us',['kneel'])],
+[(142,'Matthew 14:14'),(236,'Matthew 9:36'),(427,'Luke 7:13'),(532,'1 Corinthians 13:2','if I have absolute faith'),(553,'Galatians 5:6','What matters is'),(858,'Romans 5:5','God has poured out')])
+def e23(): ep(23,'gate',[
+(0,'Who gets the glory?',['people',(68,'shield')]),
+(98,'The gate called Beautiful',['gate',(126,'eye')]),
+(159,'Waiting at the curb',['curb',(198,'upright')]),
+(219,'It is Jesus’ name',['crown',(261,'letter')]),
+(302,'Not a magic word',['shield',(334,'heart')]),
+(342,'Ask, and then speak',['kneel',(365,'voice')]),
+(381,'No pressure on the sick',['hand-in-hand']),
+(409,'One sentence about Jesus',['voice']),
+(429,'The Nazareth problem',['door']),
+(466,'One thing to do this week',['letter']),
+(480,'Pray with us',['kneel'])],
+[(196,'Acts 3:6'),(240,'Acts 3:16'),(369,'Acts 9:40'),(444,'Mark 6:6','And He was','unbelief.')])
 if __name__=='__main__':
     for n in sys.argv[1:]: globals()['e'+n]()

@@ -44,6 +44,7 @@ def join(n,show=False):
         if not hit and [old0] not in [[q[0]] for q in ALL]: print('fix not found',n,old,file=sys.stderr)
     for k,x in enumerate(a):
         x[2]=re.sub(r"(?<=\w)'|'(?=\d0s)","\u2019",x[2]).replace('"','\u201d') if x[2][:1]!='"' else '\u201c'+x[2][1:].replace("'","\u2019")
+        if k and a[k-1][2][-1] not in '.?!:”' and x[2].strip(',') in ('Well','But','And','So','Or','Because'): x[2]=x[2][0].lower()+x[2][1:]
         if (k==0 or a[k-1][2][-1] in '.?!') and x[2][0].islower(): x[2]=x[2][0].upper()+x[2][1:]
     if show:
         for d in diffs: print(f'{d[0]:7.1f} …{d[1]} [{d[2]}] / [{d[3]}]')
