@@ -13,9 +13,9 @@ const swap = (find, make) => {
   page = page.replace(find, () => make);
 };
 
-const picture = await fetch('https://raw.githubusercontent.com/gmarsland/howtopray-instagram/__COMMIT__/web/films/link-films.jpg');
+const picture = await fetch('https://raw.githubusercontent.com/gmarsland/howtopray-instagram/1ba110084267bd82e02b967b090913da866bb477/web/films/link-films.jpg');
 const data = picture.ok ? Buffer.from(await picture.arrayBuffer()) : Buffer.alloc(0);
-if (createHash('sha1').update(data).digest('hex') !== '__SHA__') fail('the link picture could not be read');
+if (createHash('sha1').update(data).digest('hex') !== '030260f1790141ffa368b0f55ac30e3df16af07a') fail('the link picture could not be read');
 mkdirSync('public/link', { recursive: true });
 writeFileSync('public/link/films.jpg', data);
 swap('<meta name="theme-color"', `<meta property="og:image" content="${SITE}/link/films.jpg">
