@@ -848,5 +848,25 @@
   "due_at": "2026-12-26T08:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 22 Dec 09:35 Melbourne; Matthew 10:8 checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/10-8.htm (“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.”, exact match with the picture and alt text); picture looked at (modern layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b29aa54ef79ff36acfc5ac0; alt text equal to the queue; its Reel and Short (matthew-10-8, 26 Dec, headline layout) are next to book"
+ },
+ {
+  "queue_id": "film-clip-i-am-willing-a",
+  "buffer_post_id": "6b2a7196567320170e7926c0",
+  "kind": "short",
+  "slot": "09:50 Eastern",
+  "due_at": "2026-12-27T09:50:00-05:00",
+  "status": "scheduled",
+  "channel": "youtube",
+  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1 (Film and Animation), notifySubscribers true; 24 h 15 min after the 26 Dec Short (09:35 Eastern by the rule); asset 6b2a71816b687b80131e99a9 (25.1 s, MD5 05e3843c58b279de6514b6775521da74); Mark 1:40 checked word for word against the Berean Standard Bible line on biblehub.com/mark/1-40.htm; replaces the stand-10 Short; related video to set: Film 1 https://youtu.be/F94MlEUQmN4"
+ },
+ {
+  "queue_id": "film-clip-i-am-willing-b",
+  "buffer_post_id": "6b2a7197567320170e7926c2",
+  "kind": "short",
+  "slot": "10:35 Eastern",
+  "due_at": "2026-12-30T10:35:00-05:00",
+  "status": "scheduled",
+  "channel": "youtube",
+  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1, notifySubscribers true; 10:35 Eastern is 24 h 15 min after the latest the 29 Dec Short can be (10:20 if 28 Dec has a Short), so it holds whatever 28 and 29 Dec get; asset 6b2a718313dd7b0da5c36d57 (35.26 s, MD5 51e06a80a362adaef39e77153334ebde); Mark 1:40–42 checked word for word against the Berean Standard Bible lines on biblehub.com/mark/1-40.htm, 1-41.htm and 1-42.htm; replaces the numbers-23-19 Short; related video to set: Film 1 https://youtu.be/F94MlEUQmN4"
  }
 ]

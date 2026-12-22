@@ -1573,7 +1573,7 @@
    }
   ],
   "caption": "Moved with Compassion.\n\nCompassion moved Jesus to heal. If you want His power, ask Him first for His heart.\n\n“When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.” (Matthew 14:14)\n\nFrom Chapter Ten of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #Compassion",
-  "youtube": {
+  "youtube_replaced": {
    "title": "Stand on this: Moved with Compassion | Chapter Ten | Read by the author",
    "description": "Compassion moved Jesus to heal. If you want His power, ask Him first for His heart.\n\n“When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.” (Matthew 14:14)\n\nFrom Chapter Ten of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
    "categoryId": "22",
@@ -1584,6 +1584,66 @@
      "Full length: Is Jesus Still the Same Today?"
     ],
     "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "youtube_replaced_note": "No Short for this item: on its day the Short is film-clip-i-am-willing-a (Graham, 22 December 2026: film clips go out sooner, in place of planned Shorts). Its Reel still goes out on Instagram as planned."
+ },
+ {
+  "id": "film-i-am-willing",
+  "kind": "reel",
+  "channels": [
+   "instagram"
+  ],
+  "day": "2026-12-27",
+  "time_eastern": "12:00",
+  "series": "film",
+  "ai": true,
+  "verses": [
+   "Mark 1:40–42"
+  ],
+  "topic": "I am willing",
+  "note": "Graham, 22 December 2026 (in the chat): \"Can you cut the youtube videos that we made so far into shorts\", then \"and post these\". Asked how, he chose several clips per film, posted sooner in place of planned Shorts, and Instagram Reels too for the two films not yet on Instagram (I am willing and Daughter), on the same day as their Shorts. The whole film (upright version 21, the copy kept in media/films/) as an Instagram Reel, a second feed post on 27 December at 12:00 Eastern (time chosen by the chat; Graham may change it). No Short: its clips are the Shorts.",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/I-am-willing_Mark-1_Instagram-Reel_1080x1920_24p_v21.mp4",
+    "type": "video",
+    "cover_offset_ms": 1000,
+    "seconds": 53.2
+   }
+  ],
+  "caption": "No one would touch him. Then Jesus did.\n\n“Then a leper came to Jesus, begging on his knees: “If You are willing, You can make me clean.” Moved with compassion, Jesus reached out His hand and touched the man. “I am willing,” He said. “Be clean!” And immediately the leprosy left him, and the man was cleansed.” (Mark 1:40–42)\n\nThe pictures, the music and the voices in this film were made with artificial intelligence. Every word spoken in the story is from the Bible (Berean Standard Bible). The opening line and the closing words are our own.\n\nJesus is the healer. If you are still sick, you are not to blame. There is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #JesusHeals #BibleStory #IAmWilling #ChristianFilm"
+ },
+ {
+  "id": "film-clip-i-am-willing-a",
+  "kind": "short",
+  "channels": [
+   "youtube"
+  ],
+  "day": "2026-12-27",
+  "series": "film-clip",
+  "ai": true,
+  "verses": [
+   "Mark 1:40"
+  ],
+  "topic": "No one would touch him",
+  "note": "Graham, 22 December 2026 (in the chat): \"Can you cut the youtube videos that we made so far into shorts\", then \"and post these\". Asked how, he chose several clips per film, posted sooner in place of planned Shorts, and Instagram Reels too for the two films not yet on Instagram (I am willing and Daughter), on the same day as their Shorts. A clip of film 1 (0:00 to 0:16.6, then the film's own closing words over its card, headed \"Jesus is the healer.\"), cut by tools/film_clips.py from the upright version 21; it replaces the stand-10 Short of this day. Booked by hand in the chat, not by the daily task.",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/clips/i-am-willing-a_no-one-would-touch-him_1080x1920.mp4",
+    "type": "video",
+    "seconds": 25.1
+   }
+  ],
+  "youtube": {
+   "title": "No one would touch him (from the film I am willing, Mark 1:40)",
+   "description": "No one would touch him. Then a man with leprosy came to Jesus.\n\n“Then a leper came to Jesus, begging on his knees: “If You are willing, You can make me clean.”” (Mark 1:40)\n\nA moment from the film “I am willing” (Mark 1:40–42). The whole film is on this channel.\n\nEvery word spoken in the story is from the Bible (Berean Standard Bible). The opening line and the closing words are our own. The pictures, the music and the voices in this film were made with artificial intelligence.\n\nJesus is the healer. If you are still sick, you are not to blame. There is a free prayer you can pray tonight at HowToPrayForTheSickAndExpectAMiracle.com/pray\n\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#JesusHeals #BibleStory #Mark1",
+   "categoryId": "1",
+   "isAiGenerated": true,
+   "related": {
+    "best": [
+     "Film 1: I am willing (https://youtu.be/F94MlEUQmN4)"
+    ],
+    "until_then": "Film 1: I am willing (https://youtu.be/F94MlEUQmN4)"
    }
   }
  },
@@ -1715,7 +1775,11 @@
   "caption": "When you need to know He keeps His word.\n\n“God is not a man, that He should lie, or a son of man, that He should change His mind.” (From Numbers 23:19)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #GodIsFaithful #GodsPromises",
   "series": "verse",
   "ai": false,
-  "youtube": {
+  "day": "2026-12-30",
+  "verses": [
+   "From Numbers 23:19"
+  ],
+  "youtube_replaced": {
    "title": "When you need to know He keeps His word | Numbers 23:19 | Healing Scripture read aloud",
    "description": "“God is not a man, that He should lie, or a son of man, that He should change His mind.” (From Numbers 23:19)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
@@ -1728,10 +1792,42 @@
     "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
    }
   },
+  "youtube_replaced_note": "No Short for this item: on its day the Short is film-clip-i-am-willing-b (Graham, 22 December 2026: film clips go out sooner, in place of planned Shorts). Its Reel still goes out on Instagram as planned."
+ },
+ {
+  "id": "film-clip-i-am-willing-b",
+  "kind": "short",
+  "channels": [
+   "youtube"
+  ],
   "day": "2026-12-30",
+  "series": "film-clip",
+  "ai": true,
   "verses": [
-   "From Numbers 23:19"
-  ]
+   "From Mark 1:40",
+   "Mark 1:41–42"
+  ],
+  "topic": "I am willing",
+  "note": "Graham, 22 December 2026 (in the chat): \"Can you cut the youtube videos that we made so far into shorts\", then \"and post these\". Asked how, he chose several clips per film, posted sooner in place of planned Shorts, and Instagram Reels too for the two films not yet on Instagram (I am willing and Daughter), on the same day as their Shorts. A clip of film 1 (0:12.5 to 0:38.3, then the film's own closing words over its card), cut by tools/film_clips.py from the upright version 21; it replaces the numbers-23-19 Short of this day. Booked by hand in the chat, not by the daily task.",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/clips/i-am-willing-b_i-am-willing_1080x1920.mp4",
+    "type": "video",
+    "seconds": 35.26
+   }
+  ],
+  "youtube": {
+   "title": "I am willing: Jesus and the man with leprosy (Mark 1:40–42)",
+   "description": "“If You are willing, You can make me clean.” (From Mark 1:40)\n\n“Moved with compassion, Jesus reached out His hand and touched the man. “I am willing,” He said. “Be clean!” And immediately the leprosy left him, and the man was cleansed.” (Mark 1:41–42)\n\nA moment from the film “I am willing” (Mark 1:40–42). The whole film is on this channel.\n\nEvery word spoken in the story is from the Bible (Berean Standard Bible). The closing words are our own. The pictures, the music and the voices in this film were made with artificial intelligence.\n\nJesus is the healer. If you are still sick, you are not to blame. There is a free prayer you can pray tonight at HowToPrayForTheSickAndExpectAMiracle.com/pray\n\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#JesusHeals #BibleStory #Mark1",
+   "categoryId": "1",
+   "isAiGenerated": true,
+   "related": {
+    "best": [
+     "Film 1: I am willing (https://youtu.be/F94MlEUQmN4)"
+    ],
+    "until_then": "Film 1: I am willing (https://youtu.be/F94MlEUQmN4)"
+   }
+  }
  },
  {
   "id": "story-stand-02",
