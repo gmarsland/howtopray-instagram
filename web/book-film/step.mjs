@@ -17,7 +17,7 @@ const FILE = 'public/index.html', EACH = '<p class="offer-each">';
 let page = readFileSync(FILE, 'utf8');
 for (const mark of [EACH, '</body>']) if (page.split(mark).length !== 2) fail(mark + ' was not found once');
 page = page.replace(EACH, () => `<figure class="bookfilm">
-      <div class="bf-frame"><video id="bookfilm" src="/books/book-film-v1.mp4" poster="/books/book-film-v1.webp" width="1280" height="720" preload="none" playsinline controls aria-label="A film about the book, 31 seconds, read by Graham Marsland"></video><button type="button" class="bf-play" hidden><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#13233f"/><path d="M13 10l10 6-10 6z" fill="#d6b668"/></svg>Hear why he wrote it</button></div>
+      <div class="bf-frame"><video id="bookfilm" src="/books/book-film-v1.mp4" poster="/books/book-film-v1.webp" width="1280" height="720" preload="none" playsinline controls aria-label="A film about the book, 31 seconds, read by Graham Marsland"></video><button type="button" class="bf-play" hidden><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#13233f"/><path d="M13 10l10 6-10 6z" fill="#d6b668"/></svg>Watch the film</button></div>
       <figcaption class="muted">31 seconds. The voice is Graham’s own, from the audiobook. The drawings and the music were made with artificial intelligence.</figcaption>
     </figure>
     ${EACH}`).replace('</body>', () => `<script>
