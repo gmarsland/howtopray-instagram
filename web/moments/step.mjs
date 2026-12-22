@@ -59,6 +59,8 @@ for (const [id, slug, title, description, before, todo, words, more] of MOMENTS)
 <link rel="stylesheet" href="/site.css">
 <style>
 .wrap.narrow { max-width: calc(var(--measure) + 32px); }
+.pagehead { padding-block: 1.9rem; }
+.pagehead + .band { padding-top: 1.8rem; }
 .say { font-weight: 700; font-style: normal; border-bottom: 1.5px dotted var(--gold); padding-inline: 0.1em; }
 .who { display: grid; gap: 0.35rem; max-width: 22rem; }
 .who label { font-weight: 700; }
@@ -75,9 +77,11 @@ for (const [id, slug, title, description, before, todo, words, more] of MOMENTS)
 <body>
 ${header}
 <main id="main">
-<section class="band"><div class="wrap narrow stack">
+<section class="pagehead"><div class="wrap narrow">
   <h1>${title}</h1>
-  <p>${before}</p>
+  <p class="lede">${before}</p>
+</div></section>
+<section class="band"><div class="wrap narrow stack">
   <blockquote class="verse">${verse}<cite class="ref">${dash(ref)}</cite></blockquote>
   <div class="who"><label for="nm">Who are you praying for? A first name is enough.</label><input id="nm" type="text" maxlength="40" autocomplete="off" autocapitalize="words" aria-describedby="nm-s"><span class="small muted" id="nm-s">The name stays on this page. It is not kept or sent.</span></div>
   <div class="prayer" id="prayer"><p>${lines}</p><p>Amen.</p></div>
