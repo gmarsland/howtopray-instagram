@@ -3,14 +3,16 @@
 //   /hand     put your hand here: hold the light and pray for someone by name
 //   /evening  tonight's verse and prayer, and calendar files so that it arrives by itself each evening
 //   /healings twelve people who asked Jesus for someone else: a town whose windows light as you read
-//   home page  a panel with the four doors, above "Where are you in the crowd?"
+//   /hardest  one question, six answers and six Bible stories; api/hardest.js counts the answers
+//   /privacy  one line that says what is counted
+//   home page  a panel with the four doors and the question, above "Where are you in the crowd?"
 // The files are kept in GitHub, gmarsland/howtopray-instagram, web/avenues. To change one: commit there, then put
 // the new commit and the new SHA-1 number here. Runs last. The build stops if anything is not as expected.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
 const SITE = 'https://howtoprayforthesickandexpectamiracle.com';
-const REPO = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/0b70a5f76fc239e5a1dc8a103f73510ee5ca4654/web/avenues/';
+const REPO = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/a925e44374ad428d1bc9318c2fcc3c7877886df3/web/avenues/';
 const fail = (m) => { console.error('Avenues: ' + m); process.exit(1); };
 const swap = (file, find, put) => {
   const text = readFileSync(file, 'utf8'), n = text.split(find).length - 1;
@@ -39,6 +41,8 @@ const FILES = [
   ['healings/father.m4a', 'healings/father.m4a', 'e4d4b7c5813eb05338acbe4850f030bdc77eb573'],
   ['healings/sunset.m4a', 'healings/sunset.m4a', 'ee6fbabee22aeb8c11da8475b9e6a446d299b807'],
   ['link/healings.jpg', 'link/healings.jpg', 'b7966b1aeb8d488e67070f21ffe32c56c81a0da8'],
+  ['hardest/hardest.html', 'hardest.html', '66bef83e6dee14e84f6ca12b987ad2e83e4424c8'],
+  ['link/hardest.jpg', 'link/hardest.jpg', '9b1899d5f004422f891333ee6463b68cf0874c46'],
 ];
 for (const d of ['public/link', 'public/night', 'public/evening', 'public/healings']) mkdirSync(d, { recursive: true });
 await Promise.all(FILES.map(async ([from, to, sha]) => {
@@ -60,8 +64,13 @@ swap('public/index.html', '<section class="band" aria-label="Where are you in th
     ${door('/evening', 'evening', 'Tonight’s prayer', 'One verse and one short prayer each evening, in your phone’s own calendar.')}
     ${door('/night', 'night', 'Awake in the night?', 'Four minutes of prayer, read slowly by Graham Marsland.')}
     </div>
+    <div style="margin-top:2.4rem;padding-top:2rem;border-top:1px solid rgba(214,182,104,.35);text-align:center">
+      <p style="font:400 1.6rem/1.25 Gelasio,Georgia,serif;color:#f5f0e4;text-wrap:balance">What is the hardest part of praying for someone who is sick?</p>
+      <p style="margin-top:1rem"><a href="/hardest?utm_source=home" style="display:inline-block;padding:.8rem 1.7rem;border-radius:99px;background:#d6b668;color:#13233f;font-weight:700;text-decoration:none">Choose your answer</a></p>
+    </div>
   </div></section>
 
 <section class="band" aria-label="Where are you in the crowd?"`);
-swap('public/sitemap.xml', '</urlset>', ['night', 'hand', 'evening', 'healings'].map((p) => `  <url><loc>${SITE}/${p}</loc></url>\n`).join('') + '</urlset>');
-console.log('Avenues: /night, /hand, /evening, /healings, their calendar files and pictures, and the home page panel are written.');
+swap('public/sitemap.xml', '</urlset>', ['night', 'hand', 'evening', 'healings', 'hardest'].map((p) => `  <url><loc>${SITE}/${p}</loc></url>\n`).join('') + '</urlset>');
+swap('public/privacy.html', 'These use no cookies and do not identify you.</li>', 'These use no cookies and do not identify you.</li>\n    <li>On “What is the hardest part?”: your answer, counted once. Your browser keeps a random number, so that you are counted once. We keep only a code made from it. We do not ask who you are, or who is sick.</li>');
+console.log('Avenues: /night, /hand, /evening, /healings, /hardest, their calendar files and pictures, and the home page panel are written.');
