@@ -87,12 +87,11 @@
    "Most people on your street will never walk into a church. They do walk past your house.",
    "Put this in the front garden. Then learn the six short steps, so that you know what to do when the bell rings. They are free on our website.",
    "The same words are on both sides, so nobody has to turn round.",
-   "<strong>What you get:</strong> a rigid plastic sign, printed on both sides, with a metal stake for the lawn. Two sizes: 24 by 18 inches (61 by 46 cm) or 36 by 24 (91 by 61 cm). The maker says it is for a season outdoors, or for years in a window. Made when you order it.",
+   "<strong>What you get:</strong> a rigid plastic sign, 24 by 18 inches (61 by 46 cm), printed on both sides, with a metal stake for the lawn. The maker says it is for a season outdoors, or for years in a window. Made when you order it.",
    "The sign tells people to keep seeing their doctor. Please say so at the door too."
   ],
   "price": {
-   "24 x 18": 45,
-   "36 x 24": 69
+   "24 x 18": 45
   },
   "sides": [
    [
@@ -103,7 +102,8 @@
     "Back",
     "sign.jpg"
    ]
-  ]
+  ],
+  "fill": 24.3
  },
  "bowl": {
   "name": "The Crumbs, a Bowl for the Dog",
