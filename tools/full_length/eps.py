@@ -160,7 +160,7 @@ def e14(): ep(14,'cross',[
 (745,'Never a weapon',['shield',(841,'doctor')]),
 (875,'One thing to do this week',['bible']),
 (906,'Pray with us',['kneel'])],
-[(145,'Isaiah 53:4–5'),(291,'Matthew 8:17','“He took on','our diseases.'),(436,'1 Peter 2:24'),(655,'Mark 2:9'),(712,'Romans 8:32')])
+[(145,'Isaiah 53:4–5'),(291,'Matthew 8:17','“He took up','our diseases.'),(436,'1 Peter 2:24'),(655,'Mark 2:9'),(712,'Romans 8:32')])
 def e01(): ep(1,'jug',[
 (0,'Does God want me well?',['table',(72,'heart')]),
 (98,'Keep seeing your doctor',['doctor']),

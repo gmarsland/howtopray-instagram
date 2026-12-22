@@ -16,6 +16,12 @@ T={
 13:("For you, if you have prayed and you are still waiting.","How long do I keep asking?","Elijah prayed for rain and sent his servant to look towards the sea seven times.",None,4),
 10:("For you, if your child is sick.","Does God love my child more than I do?","If you know how to give good gifts to your children, how much more will your Father in heaven?",None,2),
 18:("For you, if your child is sick and you are tired of asking.","Can I keep asking for my child?","A mother kept asking Jesus for her daughter, and He said, “Your faith is great.”",None,2),
+1:("For you, if you are the one who is sick.","Does God want me well?","At Marah the water was too bitter to drink, and there God told His people one of His names: “I am the LORD who heals you.”",1,2),
+14:("For you, if you are not sure God still heals today.","What did Jesus carry for us?","Four friends lowered a man through a roof, and Jesus forgave him and healed him. The cross is never a weapon against anyone who is still sick.",None,1),
+16:("For you, if you are getting to know Jesus.","Why do Christians pray “in Jesus’ name”?","Peter said to a man named Aeneas, “Jesus Christ heals you!”",None,3),
+21:("For you, if you have prayed and doubts have come while you wait.","What do I do with my doubts?","Peter walked on the water, saw the wind and began to sink, and Jesus reached out His hand.",None,4),
+15:("For you, if you lead a church, a group or a team.","Why did Jesus heal?","At the gate of Nain nobody asked Him for anything. He saw a widow, and He had compassion on her.",None,1),
+23:("For you, if you lead a church, a group or a team.","Who gets the glory?","Peter and John met a man at the gate called Beautiful. Every answered prayer points to Jesus.",3,2),
 }
 def ts(t): t=int(t); return f'{t//60}:{t%60:02d}'
 E=json.load(open('/home/user/podcast-src/episodes.json'));E=E if isinstance(E,list) else E['episodes'];E={e['number']:e for e in E}
