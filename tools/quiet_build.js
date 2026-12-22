@@ -18,11 +18,14 @@
     document.body.appendChild(b);
   };
   window.__qbOne = async (j) => {
-    const w = win(); w.__old = 1; w.location.href = S + '/catalog/products/' + j.slug;
+    const w = win(); w.__old = 1;
+    // a design of ours that failed part way is thrown away without the "Leave site?" question, which would stop the run
+    if (w.__qbMine) w.addEventListener('beforeunload', e => e.stopImmediatePropagation(), true);
+    w.location.href = S + '/catalog/products/' + j.slug;
     const btn = await until(() => !w.__old && w.location.pathname.endsWith(j.slug) && [...w.document.querySelectorAll('button,a')].find(b => b.textContent.trim() === 'Design now'), 60000);
     if (!btn) throw new Error('no Design now'); await sleep(1500); btn.click();
     if (!(await until(() => /\/designer\//.test(w.location.pathname) && w.document.readyState === 'complete' && [...w.document.querySelectorAll('button')].some(b => /Back/.test(b.textContent)), 60000))) throw new Error('designer did not open');
-    await sleep(3000); w.eval(localStorage.fwjob); w.__res = ''; w.__buildJob(j);
+    await sleep(3000); w.eval(localStorage.fwjob); w.__qbMine = 1; w.__res = ''; w.__buildJob(j);
     const end = await until(() => (!/\/designer\//.test(w.location.pathname) && 'left') || (/DONE|ERROR/.test(w.__res || '') && w.__res), 300000, 700); // saving loads a new page
     if (!end || /ERROR/.test(end)) throw new Error('build: ' + String(end).slice(-120));
     const at = await until(() => !/\/designer\//.test(w.location.pathname) && w.location.pathname, 120000, 1000);
