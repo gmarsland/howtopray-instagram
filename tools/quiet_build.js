@@ -33,9 +33,10 @@
     window.__qbStop = false; let fails = 0, made = 0;
     for (const j of JSON.parse(localStorage.fwquiet)) {
       if (window.__qbStop || made >= max) break; if (done()[j.name]) continue;
+      if (win().document.visibilityState !== 'visible') { log('waiting for the window to be seen'); await until(() => win().document.visibilityState === 'visible', 6 * 3600000, 3000); }
       log('start ' + j.name);
       try { const at = await window.__qbOne(j); const d = done(); d[j.name] = at; localStorage.fwquietdone = JSON.stringify(d); made++; fails = 0; log('ok ' + at.split('/').pop()); }
-      catch (e) { log('ERROR ' + e.message); if (++fails >= 2) break; }
+      catch (e) { log('ERROR ' + e.message); if (++fails >= 5) break; }
     }
     log('RUN ENDED');
   };
