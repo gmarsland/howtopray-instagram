@@ -1,12 +1,13 @@
 """Eight layouts for single-verse posts, so that the feed does not look the same every day.
-Feed 1080 x 1350, Story 1080 x 1920. Same brand everywhere: navy, gold, cream and paper; Gelasio and Carlito.
+Feed 1080 x 1350, Story 1080 x 1920, Pinterest pin 1080 x 1920. Same brand everywhere: navy, gold, cream and paper; Gelasio and Carlito.
 Story words stay between y 250 and y 1450, clear of Instagram's top bar, the reply bar and the link sticker.
+A pin has the Story's large words, uses the whole height, and carries the website's address at the foot.
 
 Layouts: classic (the first design, navy with a double gold frame), paper, headline, dawn, split, highlight, arch, modern.
 "headline", "highlight" and "modern" pick out a key phrase, which must be an exact part of the verse.
 
 Usage: python3 tools/layouts.py plan/styles.json media/v2
-plan/styles.json lists {"slug", "title", "verse", "ref", "key", "feed": layout or null, "story": layout or null}.
+plan/styles.json lists {"slug", "title", "verse", "ref", "key", "feed": layout or null, "story": layout or null, "pin": layout or null}.
 Every verse must already be checked word for word against the Berean Standard Bible (see README rule 1)."""
 import json, pathlib, re, sys, html as H
 from playwright.sync_api import sync_playwright
@@ -15,7 +16,7 @@ from gen_carousels import NAVY, GOLD, GOLD_D, GOLD_LINE, CREAM, PAPER, EMBLEM, F
 import gen_stories, verse_posts
 
 LAYOUTS = ["classic", "paper", "headline", "dawn", "split", "highlight", "arch", "modern"]
-SIZES = {"feed": (1080, 1350, 120, 150), "story": (1080, 1920, 250, 470)}  # width, height, safe top, safe bottom
+SIZES = {"feed": (1080, 1350, 120, 150), "story": (1080, 1920, 250, 470), "pin": (1080, 1920, 130, 190)}  # width, height, safe top, safe bottom
 ADDRESS = "HowToPrayForTheSickAndExpectAMiracle.com"
 
 
@@ -54,14 +55,15 @@ body{{font-family:Carlito,sans-serif;-webkit-font-smoothing:antialiased;text-ren
 
 def page(layout, size, d):
     W, Hh, T, B = SIZES[size]
-    story = size == "story"
+    story = size != "feed"  # tall: a Story or a pin
     title_lines = esc(d["title"]).replace("|", "<br>")
     title_one = esc(d["title"]).replace("|", " ")
     verse = esc(d["verse"])
     ref = esc(d["ref"])
     css = base_css(W, Hh)
     label = esc(d.get("label") or "Stand on this")
-    healer_footer = "" if story else f'<div class="foot">Jesus is the healer. &nbsp;·&nbsp; {ADDRESS}</div>'
+    healer_footer = {"story": "", "pin": f'<div class="foot">{ADDRESS}</div>'}.get(
+        size, f'<div class="foot">Jesus is the healer. &nbsp;·&nbsp; {ADDRESS}</div>')
     healer_inline = '<div class="healer">Jesus is the healer.</div>' if story else ""
 
     if layout == "paper":
@@ -191,7 +193,7 @@ body{{background:{CREAM}}}
 """
         body = f"""<div class="tt"><div class="label">{label}</div><div class="title">{title_lines if story else title_one}</div></div>
 <div class="arch"></div><div class="em">{EMBLEM}</div><div class="c"><div class="verse fit">{verse}</div><div class="orn"><span></span><i></i><span></span></div><div class="ref">{ref.upper()}</div></div>
-<div class="below"><div class="healer2">Jesus is the healer.</div>{'' if story else f'<div class="addr">{ADDRESS}</div>'}</div>"""
+<div class="below"><div class="healer2">Jesus is the healer.</div>{'' if size == "story" else f'<div class="addr">{ADDRESS}</div>'}</div>"""
 
     elif layout == "modern":
         css += f"""
@@ -204,18 +206,21 @@ body{{background:{NAVY}}}
 .k{{color:{GOLD}}}
 .ref{{font-weight:700;font-size:{32 if story else 29}px;letter-spacing:.22em;color:{GOLD};margin-top:{40 if story else 30}px}}
 .healer{{font-family:Gelasio;font-style:italic;font-size:48px;color:{GOLD};margin-top:40px}}
-.em{{position:absolute;right:96px;bottom:{(B - 40) if story else 70}px;width:72px;height:72px;color:{GOLD};opacity:{'0' if story else '1'}}}
+.em{{position:absolute;right:96px;bottom:{(B - 40) if story else 140}px;width:72px;height:72px;color:{GOLD};opacity:{'0' if story else '1'}}}
 .foot{{position:absolute;left:150px;bottom:88px;font-size:26px;color:{GOLD};letter-spacing:.03em}}
 """
         body = f"""<div class="bar"></div><div class="c"><div class="label">{label}</div><div class="title">{title_one}</div>
 <div class="verse fit">{marked(d['verse'], d['key'])}</div><div class="ref">{ref.upper()}</div>{healer_inline}</div><div class="em">{EMBLEM}</div>{healer_footer}"""
 
     elif layout == "classic":
+        assert size != "pin", "classic has no pin"
         r = esc(d["ref"].upper())
         h = gen_stories.html(title_lines, verse, r) if story else verse_posts.feed_html(title_one, verse, r)
         return h.replace(">STAND ON THIS<", f">{label.upper()}<")
     else:
         raise ValueError(layout)
+    if size == "pin":  # Pinterest shows a pin small, so its small words are larger
+        css += ".label{font-size:32px} .title{font-size:64px} .foot,.addr{font-size:36px}\n"
     return f"<!doctype html><html><head><meta charset=utf-8><style>{css}</style></head><body>{body}</body></html>"
 
 
@@ -233,6 +238,10 @@ FIT_JS = """([minSize, grow]) => {
 # How far each layout may enlarge a short verse to fill its space (1 = never larger than its set size).
 GROW = {"paper": 1.25, "headline": 1.15, "dawn": 1.2, "split": 1.25, "highlight": 1.25, "arch": 1.15, "modern": 1.5}
 
+
+def grow(layout, size):
+    return GROW.get(layout, 1) * (1.25 if size == "pin" else 1)
+
 BOUNDS_JS = """() => { let t=1e9,b=0; for (const e of document.querySelectorAll('.c *, .tt *, .below *, .foot, .top *')) {
   const r=e.getBoundingClientRect(); if (r.height && getComputedStyle(e).opacity !== '0') { t=Math.min(t,r.top); b=Math.max(b,r.bottom);} }
   return [Math.round(t), Math.round(b)]; }"""
@@ -245,18 +254,18 @@ def render(items, out):
         b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
         pages = {s: b.new_page(viewport={"width": SIZES[s][0], "height": SIZES[s][1]}) for s in SIZES}
         for d in items:
-            for size in ("feed", "story"):
+            for size in SIZES:
                 layout = d.get(size)
                 if not layout:
                     continue
                 pg = pages[size]
                 pg.set_content(page(layout, size, d), wait_until="load")
                 pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(100)
-                fit = pg.evaluate(FIT_JS, [34, GROW.get(layout, 1)])
+                fit = pg.evaluate(FIT_JS, [34, grow(layout, size)])
                 top, bottom = pg.evaluate(BOUNDS_JS)
                 name = f"{d['slug']}_{layout}_{size}_{SIZES[size][0]}x{SIZES[size][1]}.png"
                 pg.screenshot(path=str(out / name))
-                ok = (fit is None or not fit[1]) and (size == "feed" or (top >= 240 and bottom <= 1460))
+                ok = (fit is None or not fit[1]) and (size != "story" or (top >= 240 and bottom <= 1460))
                 report[name] = {"fit": fit, "top": top, "bottom": bottom, "ok": ok}
         b.close()
     return report
