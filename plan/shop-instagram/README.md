@@ -23,3 +23,7 @@ Graham, 24 December 2026, 12.20 am Melbourne: "make a shop Instagram and make a 
 - Every post carries the AI mark. A new film goes out only after Graham's own yes.
 - Picture posts: `tools/shop_carousels.js`. Prices are those of 23 December 2026: read them again before booking.
 - Read on 6 January 2027, with the rest: sends for each 100 people reached, and visits to the shop marked instagram-shop.
+
+## Spare pictures
+
+Three more clothing pictures (four hoodie backs, four T-shirt backs, "Christian gifts for women") are described under "Clothes" in the project file `plan/posts/pin-pictures/words.md`. They are 1000 x 1500: draw them again at 4:5 before using them here. They go to Pinterest on 27 and 31 December and 3 January.
