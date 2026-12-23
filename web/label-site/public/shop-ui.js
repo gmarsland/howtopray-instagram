@@ -120,7 +120,7 @@
   function startHere() {
     var list = START.filter(function (x) { return GKEY[x[0]]; }); if (list.length < 3) return '';
     return '<section class="lx-sec lx-start" id="start" aria-labelledby="start-h"><div class="sh-wide"><div class="lx-hd"><div><h2 id="start-h">Start with one of these</h2><p class="lx-sub">JESUS is the healer on the front. A line and a free prayer on the back.</p></div></div>' +
-      '<ul class="lx-start-grid">' + list.map(function (x) { return card(GKEY[x[0]], { colour: x[1], why: x[2], sizes: '(min-width: 760px) 23vw, 46vw' }); }).join('') + '</ul><p class="lx-ai">The people and places are made with artificial intelligence. The designs are the real ones.</p></div></section>';
+      '<ul class="lx-start-grid">' + list.map(function (x) { return card(GKEY[x[0]], { colour: x[1], why: x[2], sizes: '(min-width: 760px) 23vw, 46vw' }); }).join('') + '</ul><p class="lx-ai">The people and places are made with artificial intelligence. The designs are the real ones.</p><p class="lx-start-all"><a class="btn navy" href="' + esc(shopHref('', '#shop-all')) + '" data-for="">See everything</a></p></div></section>';
   }
 
   // ---------- getting up ----------
@@ -444,7 +444,8 @@
     clearTimeout(turnT);
     turnT = setTimeout(function () {
       inView = inView.filter(function (b) { return document.contains(b); });
-      var box = inView[(inView.indexOf(last) + 1) % (inView.length || 1)]; if (!box) { unlight(); return; }
+      if (last) last.setAttribute('data-done', '');
+      var box = inView.filter(function (b) { return !b.hasAttribute('data-done'); })[0]; if (!box) { unlight(); return; }
       if (box === LIT) { start($('.card-live', box)); return; }
       light(box);
     }, last ? 0 : 300);
@@ -454,7 +455,7 @@
     liveIO = liveIO || new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         var at = inView.indexOf(e.target), ok = e.intersectionRatio >= 0.7 && e.target.hasAttribute('data-live');
-        if (ok && at < 0) inView.push(e.target); else if (!ok && at >= 0) { inView.splice(at, 1); if (LIT === e.target) unlight(); }
+        if (ok && at < 0) inView.push(e.target); else if (!ok && at >= 0) { inView.splice(at, 1); e.target.removeAttribute('data-done'); if (LIT === e.target) unlight(); }
       });
       if (!LIT) nextLive(null);
     }, { threshold: [0, 0.7] });
@@ -523,6 +524,7 @@
   var STEP = window.innerWidth < 760 ? 12 : 24; // a phone shows two cards side by side: twelve are already six rows
   function readFilters() {
     var sp = new URLSearchParams(location.search);
+    F.n = STEP;
     F.who = ['men', 'women', 'kids'].indexOf(sp.get('for')) >= 0 ? sp.get('for') : '';
     F.cat = CAT_NAME[sp.get('cat')] ? sp.get('cat') : '';
     F.line = LINES.some(function (l) { return l.key === sp.get('line'); }) ? sp.get('line') : '';
@@ -574,12 +576,11 @@
     }).join('') + '<button type="button" class="lx-hero-stop" data-hero-stop hidden>Pause</button></div>';
     return '<section class="lx-hero' + (pics3 ? '' : ' plain') + '" aria-labelledby="lx-h1">' + pics3 +
       '<div class="lx-hero-copy"><div class="sh-wide">' +
-      '<p class="lx-kicker">The label</p>' +
       '<h1 id="lx-h1" class="lx-lock"><span class="j">JESUS</span> <span class="h">is the healer.</span></h1>' +
       '<p class="lx-lede">Wear it. When somebody asks, pray for them.</p>' +
-      '<p class="lx-cta"><a class="btn lx-btn-light" href="' + esc(shopHref('for=men', '#shop-all')) + '" data-for="men">Shop men</a>' +
-      '<a class="btn lx-btn-light" href="' + esc(shopHref('for=women', '#shop-all')) + '" data-for="women">Shop women</a>' +
-      '<a class="btn lx-btn-ghost" href="' + esc(shopHref('for=kids', '#shop-all')) + '" data-for="kids">Shop kids</a></p>' +
+      '<p class="lx-cta"><a class="btn lx-btn-light" href="' + esc(shopHref('for=men', '#shop-all')) + '" data-for="men"><span>Shop </span>men</a>' +
+      '<a class="btn lx-btn-light" href="' + esc(shopHref('for=women', '#shop-all')) + '" data-for="women"><span>Shop </span>women</a>' +
+      '<a class="btn lx-btn-ghost" href="' + esc(shopHref('for=kids', '#shop-all')) + '" data-for="kids"><span>Shop </span>kids</a></p>' +
       '</div></div></section>';
   }
   // The opening is the film itself, with its effects, cut in three: nine people in the clothes, each for five seconds, in the shape of
@@ -591,7 +592,7 @@
   }
   function heroLive() {
     var hero = $('.lx-hero-pics'), stop = $('[data-hero-stop]'); if (!hero || STILL || !('IntersectionObserver' in window)) return;
-    var panels = $$('.lx-hero-pic', hero).filter(function (a) { return a.offsetWidth; }), one = panels.length === 1, seen = false, held = false, going = false;
+    var one = window.innerWidth < 760, panels = $$(one ? '.lx-hero-pic.mid' : '.lx-hero-pic', hero), seen = false, held = false, going = false;
     var P = panels.map(function (a, i) { return { a: a, n: one ? 1 : i, at: '', v: null, t: 0 }; });
     function tag(p) {
       var name = HERO_REEL[p.n][1 + Math.min(2, Math.floor(p.v.currentTime / 5))]; if (name === p.at) return; p.at = name;
@@ -613,7 +614,7 @@
     }
     stop.addEventListener('click', function () { held = !held; stop.textContent = held ? 'Play' : 'Pause'; set(); });
     document.addEventListener('visibilitychange', set);
-    var io = new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; if (!document.contains(hero)) { seen = false; io.disconnect(); } set(); }, { threshold: 0.2 });
+    var io = new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; if (!document.contains(hero)) { seen = false; io.disconnect(); } set(); }, { threshold: one ? 0.5 : 0.2 });
     var go = function () { setTimeout(function () { io.observe(hero); }, 500); };
     if (document.readyState === 'complete') go(); else window.addEventListener('load', go, { once: true });
   }
@@ -641,6 +642,11 @@
     ['premium-crew-jumper--greater-things-than-these', 'pink', 'bounce'],
     ['/wear', 'What the code opens']
   ];
+  // Sound: never by itself, one film at a time, and never from a film that cannot be seen. The same button everywhere.
+  var SPEAKER = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>';
+  function soundText(on) { return SPEAKER + (on ? '<path d="M16 10l4 4M20 10l-4 4"/></svg>Turn sound off' : '<path d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.7a7.5 7.5 0 0 1 0 10.6"/></svg>Play with sound'); }
+  document.addEventListener('volumechange', hush, true); document.addEventListener('play', hush, true);
+  function hush(e) { var v = e.target; if (v.tagName === 'VIDEO' && !v.muted && !v.paused) $$('video').forEach(function (o) { if (o !== v && !o.muted) { o.muted = true; o.dispatchEvent(new Event('hushed')); } }); }
   var NODATA = !!(navigator.connection && navigator.connection.saveData), songIO = null;
   function songGroup(x) { return GKEY[x[0]] || GROUPS.filter(function (g) { return g.piece.slug === x[0]; })[0] || null; }
   function sceneOf(g, c) {
@@ -656,9 +662,9 @@
   }
   function songFilm() {
     return '<section class="lx-song" aria-labelledby="song-h"><div class="sh-wide lx-song-in">' +
-      '<div class="lx-song-v"><video id="lx-song" controls controlslist="nodownload" playsinline muted loop preload="none" width="720" height="1280" poster="/song/somebody-told-me-v1.webp" src="/song/somebody-told-me-v1.mp4" aria-label="A gospel song in ninety seconds. People in eighteen places ask a question, such as: Who told you? The answer comes on the back of the clothes, on a card, or in a free prayer."></video></div>' +
+      '<div class="lx-song-v"><video id="lx-song" controls controlslist="nodownload" playsinline muted loop preload="none" width="720" height="1280" poster="/song/somebody-told-me-v1.webp" src="/song/somebody-told-me-v1.mp4" aria-label="A gospel song in ninety seconds. People in eighteen places ask a question, such as: Who told you? The answer comes on the back of the clothes, on a card, or in a free prayer."></video><button type="button" class="lx-song-big" aria-label="Play the song" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></button></div>' +
       '<div class="lx-song-t"><h2 id="song-h">Somebody told me</h2><p>A gospel song, ninety seconds long. They ask. Watch the back for the answer.</p>' +
-      '<p class="lx-song-go"><button type="button" class="btn" data-song>Play it with sound</button></p>' +
+      '<p class="lx-song-go"><button type="button" class="btn lx-sound" data-song>' + soundText(false) + '</button></p>' +
       '<a class="lx-song-now" href="#"><span>On screen now</span><b></b><i></i>' + ARROW + '</a>' +
       '<p class="lx-song-ai">The people, places and song are made with artificial intelligence. The clothes and their words are the ones in the shop.</p></div></div>' + tellHtml('song') + '</section>';
   }
@@ -668,12 +674,12 @@
     songIO = songIO || new IntersectionObserver(function (es) { es.forEach(function (e) {
       var f = e.target;
       if (e.isIntersecting) { if (!f.hasAttribute('data-held')) { var p = f.play(); if (p && p.catch) p.catch(function () { /* the browser waits for a press */ }); } }
-      else if (!f.paused && (f.muted || f.hasAttribute('data-scene'))) { f.setAttribute('data-auto', ''); f.pause(); }
+      else if (!f.paused) { f.setAttribute('data-auto', ''); f.pause(); f.muted = true; }
     }); }, { threshold: 0.35 });
     songIO.observe(v);
   }
   function song() {
-    var v = $('#lx-song'), a = $('.lx-song-now'), b = $('[data-song]'), at = -1; if (!v) return;
+    var v = $('#lx-song'), a = $('.lx-song-now'), b = $('[data-song]'), box = $('.lx-song'), phone = window.innerWidth < 760, at = -1; if (!v) return;
     function now() {
       var n = Math.min(SONG.length - 1, Math.floor(v.currentTime / 5)); if (n === at) return; at = n;
       var x = songNow(n); a.setAttribute('href', x.href); $('b', a).textContent = x.name; $('i', a).textContent = x.kind;
@@ -681,31 +687,42 @@
     now(); v.addEventListener('timeupdate', now); v.addEventListener('seeked', now);
     v.addEventListener('pause', function () { if (v.hasAttribute('data-auto')) v.removeAttribute('data-auto'); else if (!v.ended) v.setAttribute('data-held', ''); });
     v.addEventListener('play', function () { v.removeAttribute('data-held'); });
-    v.addEventListener('volumechange', function () { b.hidden = !v.muted; });
-    b.addEventListener('click', function () { count('Film: with sound'); v.loop = false; v.muted = false; v.currentTime = 0; v.play(); v.focus({ preventScroll: true }); });
-    v.addEventListener('ended', function () { b.hidden = false; b.textContent = 'Play it again'; });
-    playSeen(v);
+    function label() { b.innerHTML = soundText(!v.muted && !v.paused); }
+    ['volumechange', 'play', 'pause'].forEach(function (n) { v.addEventListener(n, label); });
+    function loud() {
+      if (!v.muted && !v.paused) { v.muted = true; return; }
+      count('Film: with sound'); box.classList.add('on'); v.controls = true; v.loop = false; v.muted = false; if (!phone || v.ended) v.currentTime = 0; v.play();
+      if (v.getBoundingClientRect().top < 0 || v.getBoundingClientRect().bottom > window.innerHeight + 80) v.scrollIntoView({ block: 'center', behavior: REDUCE ? 'auto' : 'smooth' });
+    }
+    b.addEventListener('click', loud);
+    // On a phone the song waits for a press: it is ninety seconds long, and it is somebody's own data.
+    if (phone) {
+      v.controls = false; var big = $('.lx-song-big', box); big.hidden = false; big.addEventListener('click', loud);
+      v.addEventListener('play', function () { big.hidden = true; });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { if (!es[es.length - 1].isIntersecting && !v.paused) { v.pause(); v.muted = true; } }).observe(v);
+    } else { box.classList.add('on'); playSeen(v); }
   }
   function sceneTile(name, i) {
     return '<figure class="lx-gf lx-scene" data-i="' + i + '"><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="/song/' + name + '-v1.webp" src="/song/' + name + '-v1.mp4" aria-label="A five second film of this piece, with a line from the song Somebody told me"></video>' +
-      '<div class="lx-scene-b"><button type="button" data-scene-play aria-label="Stop the film">Stop</button><button type="button" data-scene-sound aria-pressed="false">Sound on</button></div></figure>';
+      '<div class="lx-scene-b"><button type="button" data-scene-play aria-label="Stop the film">Stop</button><button type="button" class="lx-sound" data-scene-sound>' + soundText(false) + '</button></div></figure>';
   }
   function scene() {
     var v = $('video[data-scene]'); if (!v) return;
     var p = $('[data-scene-play]'), s = $('[data-scene-sound]');
-    function show() { p.textContent = v.paused ? 'Play' : 'Stop'; p.setAttribute('aria-label', (v.paused ? 'Play' : 'Stop') + ' the film'); s.textContent = v.muted ? 'Sound on' : 'Sound off'; }
+    function show() { p.textContent = v.paused ? 'Play' : 'Stop'; p.setAttribute('aria-label', (v.paused ? 'Play' : 'Stop') + ' the film'); s.innerHTML = soundText(!v.muted); }
     show(); ['play', 'pause', 'volumechange'].forEach(function (t) { v.addEventListener(t, show); });
     p.addEventListener('click', function () { if (v.paused) { v.removeAttribute('data-held'); v.play(); } else { v.setAttribute('data-held', ''); v.pause(); } });
     s.addEventListener('click', function () { v.muted = !v.muted; if (!v.muted) { v.removeAttribute('data-held'); v.currentTime = 0; v.play(); } });
     playSeen(v);
   }
 
-  function promise() {
-    return '<div class="lx-promise"><ul class="sh-wide">' +
-      '<li>' + ICONS.cross + '<span><b>One front.</b> JESUS is the healer, on every piece.</span></li>' +
-      '<li>' + ICONS.word + '<span><b>A line on the back.</b> Scripture word for word, or a line from the book.</span></li>' +
-      '<li>' + ICONS.code + '<span><b>A free prayer.</b> The code on the back opens it on a phone.</span></li>' +
-      '</ul></div>';
+  // for whoever did not come for clothes
+  function doors() {
+    return '<nav class="lx-doors" aria-label="Came for something else?"><ul class="sh-wide">' + [
+      ['/gifts-for-someone-who-is-sick', ICONS.box, 'A gift for someone sick'],
+      [BOOK + '/pray?utm_source=label&amp;utm_content=door', ICONS.cross, 'A free prayer, now'],
+      [BOOK + '/free-copy?utm_source=label&amp;utm_content=door', ICONS.word, 'The book, free to hear']
+    ].map(function (d) { return '<li><a href="' + d[0] + '">' + d[1] + '<span>' + d[2] + '</span></a></li>'; }).join('') + '</ul></nav>';
   }
   // What happens when you wear it: three finished scenes, one after the other, and the words light up in time
   var WORN = [
@@ -722,16 +739,16 @@
       '<ol class="lx-worn-steps">' + WORN.map(function (w, n) {
         return '<li><button type="button" data-worn="' + n + '"><b>' + w[1] + '</b><span>' + w[2] + '</span><i aria-hidden="true"></i></button></li>';
       }).join('') + '</ol>' +
-      '<div class="lx-worn-go"><button type="button" class="btn" data-worn-sound>Play it with sound</button><button type="button" class="lx-worn-stop" data-worn-stop>Stop</button><a href="' + BOOK + '/wear?utm_source=label&utm_content=worn">See what they see ' + ARROW + '</a></div>' +
+      '<div class="lx-worn-go"><button type="button" class="btn lx-sound" data-worn-sound></button><button type="button" class="lx-worn-stop" data-worn-stop>Stop</button><a href="' + BOOK + '/wear?utm_source=label&amp;utm_content=worn#wearing">What to say when they ask ' + ARROW + '</a></div>' +
       '<p class="lx-worn-ai">The people, places and music are made with artificial intelligence. The designs are the real ones.</p></div></section>';
   }
   function worn() {
     var box = $('.lx-worn'); if (!box) return;
     var vs = $$('video', box), bs = $$('[data-worn]', box), snd = $('[data-worn-sound]'), stop = $('[data-worn-stop]'), at = 0, held = REDUCE || NODATA || !('IntersectionObserver' in window), loud = false, seen = false;
-    function label() { stop.textContent = held ? 'Play' : 'Stop'; snd.textContent = loud ? 'Sound off' : 'Play it with sound'; }
+    function label() { stop.textContent = held ? 'Play' : 'Stop'; snd.innerHTML = soundText(loud); }
     function run() {
       var v = vs[at]; v.muted = !loud;
-      var p = v.play(); if (p && p.catch) p.catch(function () { /* the browser waits for a press */ });
+      var p = v.play(); if (p && p.catch) p.catch(function (e) { if (e && e.name === 'NotAllowedError') { held = true; label(); } }); // a phone saving its battery waits for a press
       vs[(at + 1) % vs.length].preload = 'auto';
     }
     // a press below the film brings the film back on the screen
@@ -747,12 +764,13 @@
       v.addEventListener('ended', function () { if (i === at) go((at + 1) % vs.length, !held && seen); });
       v.addEventListener('timeupdate', function () { if (i === at && v.duration) bs[i].style.setProperty('--t', v.currentTime / v.duration); });
       v.addEventListener('click', function () { held = false; go(i, true); label(); });
+      v.addEventListener('hushed', function () { loud = false; label(); });
     });
     bs.forEach(function (b, i) { b.addEventListener('click', function () { held = false; near(); go(i, true); label(); }); });
     stop.addEventListener('click', function () { held = !held; if (held) vs[at].pause(); else { near(); run(); } label(); });
     snd.addEventListener('click', function () { loud = !loud; if (loud) { count('Worn: with sound'); held = false; near(); go(0, true); } else vs[at].muted = true; label(); });
     go(0, false); label();
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; if (seen) { if (!held) run(); } else vs[at].pause(); }, { threshold: 0.4 }).observe($('.lx-worn-deck'));
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; if (seen) { if (!held) run(); } else { vs[at].pause(); if (loud) { loud = false; label(); } } }, { threshold: 0.4 }).observe($('.lx-worn-deck'));
     else seen = true;
   }
   function people() {
@@ -788,7 +806,7 @@
   function catalogue() {
     var lineOpts = '<option value="">Every line</option>' + LINES.map(function (l) { return '<option value="' + esc(l.key) + '">' + esc(l.words + (l.ref ? ' (' + l.ref + ')' : '')) + '</option>'; }).join('');
     return '<section class="lx-sec lx-catalogue" id="shop-all" aria-labelledby="all-h">' +
-      '<div class="sh-wide"><div class="lx-hd lx-hd-cat"><div><h2 id="all-h">Everything in the shop</h2><p class="lx-sub lx-count" aria-live="polite"></p><p class="lx-ai">The people and places are made with artificial intelligence. The designs are the real ones.</p></div>' +
+      '<div class="sh-wide"><div class="lx-hd lx-hd-cat"><div><h2 id="all-h">Everything in the shop</h2><p class="lx-sub lx-count" aria-live="polite"></p></div>' +
       '<div class="lx-sels">' + (LINES.length ? '<label class="lx-sel"><span class="vh">Line</span><select id="lx-line">' + lineOpts + '</select></label>' : '') +
       '<label class="lx-sel"><span class="vh">Sort</span><select id="lx-sort"><option value="">Featured</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option></select></label></div></div></div>' +
       '<div class="lx-bar"><div class="sh-wide lx-bar-in">' +
@@ -801,7 +819,7 @@
       '</div></div>' +
       '<div class="sh-wide"><p class="lx-active" hidden></p><ul class="lx-grid"></ul>' +
       '<p class="lx-none" hidden>Nothing matches all of those. <button type="button" class="lx-clear">Show everything</button></p>' +
-      '<p class="lx-more" hidden><button type="button" class="btn line" data-more>Show more</button></p></div></section>';
+      '<p class="lx-more" hidden><button type="button" class="btn line" data-more>Show more</button></p><p class="lx-ai">The people and places are made with artificial intelligence. The designs are the real ones.</p></div></section>';
   }
   // the quieter collection: the same front, the line small on the back, a small code low down
   function quietRail() {
@@ -814,18 +832,11 @@
       railHead('quiet-h', 'The quieter collection', 'The same front. The line is smaller on the back, with a small code low down. It opens the same free prayer.') +
       rail(list, 'The quieter collection') + '</div></section>';
   }
-  // The way from a piece of clothing to prayer, the book, the films, the app and a church. The words to say are the book's own.
-  function journey() {
-    var steps = [
-      ['Somebody asks', 'They read the front, or the line on your back, and ask you about it.', '', ''],
-      ['You offer to pray', '\u201cCan I pray for you? What would you like Jesus to do for you?\u201d', '/wear?utm_source=label&amp;utm_content=way#wearing', 'What to say, step by step'],
-      ['The code opens a prayer', 'They point a phone at your back. A free prayer opens, for them or for someone they love.', '/pray', 'See the prayer'],
-      ['They hear the whole book', 'The audiobook is free, read by the author. The films and the podcast are free too.', '/free-copy', 'Get the audiobook free'],
-      ['They are not alone', 'We point them to a church where the sick are prayed for. A free prayer app is being built.', '/app', 'See the app']
-    ];
-    return '<section class="lx-sec lx-way" aria-labelledby="way-h"><div class="sh-wide"><div class="lx-hd"><div><h2 id="way-h">What one hoodie can start</h2></div></div><ol class="lx-steps">' + steps.map(function (t, i) {
-      return '<li><span class="lx-step-n" aria-hidden="true">' + (i + 1) + '</span><h3>' + t[0] + '</h3><p>' + t[1] + '</p>' + (t[2] ? '<a class="lx-link" href="' + BOOK + t[2] + (t[2].indexOf('#') < 0 ? '?utm_source=label&amp;utm_content=way' : '') + '">' + t[3] + '</a>' : '') + '</li>';
-    }).join('') + '</ol></div></section>';
+  // the book the clothes came from, at the foot of the front page
+  function bookFoot() {
+    var from = '?utm_source=label&amp;utm_medium=front&amp;utm_content=foot';
+    return '<section class="lx-sec lx-on" aria-labelledby="book-h"><div class="sh-wide"><h2 id="book-h">The clothes came from a book.</h2><p>How to Pray for the Sick and Expect a Miracle, by Graham Marsland. It shows you what to do when somebody asks. You can hear all of it free.</p>' +
+      '<p class="lx-on-go"><a class="btn navy" href="' + BOOK + '/free-copy' + from + '">Hear the book free</a><a class="btn line" href="' + BOOK + '/buy/paperback' + from + '">Buy the paperback on Amazon</a></p></div></section>';
   }
   // The puzzles, and the things that were really there. In this order; anything new goes last.
   var PUZZLES = [/ninety-nine/i, /what does it say/i, /last piece/i, /every word of mark/i, /not by sight/i, /where jesus healed/i];
@@ -870,10 +881,13 @@
     return '<section class="sh-verse"><div class="wrap">' + EMBLEM + '<blockquote>Your word is a lamp to my feet and a light to my path.</blockquote><cite>Psalm 119:105</cite></div></section>';
   }
 
+  // The order of the front page (Graham, 23 December 2026: "Think about how the shop displays on mobile and what's the best sequence
+  // for everyone", "never confusing or hard", "without being distracting"). First the way into the clothes, then a door for whoever came
+  // for something else, four pieces, the story, everything, gifts, the song, the book. Nothing is said twice.
   function shopPage(box) {
     readFilters();
     box.innerHTML = (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') +
-      opening() + startHere() + getUp() + songFilm() + promise() + people() + wornFilm() + linesRail() + quietRail() + puzzlesRail() + thereRail() + catalogue() + journey() + sickGift() + giftsRail() + trust() + verse();
+      opening() + doors() + startHere() + people() + getUp() + linesRail() + wornFilm() + catalogue() + sickGift() + thereRail() + puzzlesRail() + giftsRail() + songFilm() + bookFoot() + trust() + verse();
     document.body.classList.add('lx');
     draw(true);
     wire(box);
@@ -1071,7 +1085,7 @@
     var media = $('.lx-pd-media'), inf = $('.lx-pd-info');
     media.innerHTML = gallery(ch); inf.innerHTML = info(ch);
     var cr = $('#lx-crumb'); if (cr) { cr.textContent = CAT_NAME[g.cat] || 'Shop'; cr.setAttribute('href', shopHref('cat=' + g.cat, '#shop-all')); }
-    var after = $('.lx-pd-after'); if (after) { after.innerHTML = sameLine(g) + moreLike(g) + leadsOn(); wire(after); }
+    var after = $('.lx-pd-after'); if (after) { after.innerHTML = sameLine(g) + moreLike(g) + leadsOn(g); wire(after); }
     shown(media); galWatch(); scene(); setPrice(); watchAdd();
     var sb = $('#sh-stick b'); if (sb) sb.textContent = title(g);
     try { history.replaceState(history.state, '', groupHref(g, ch.c && ch.c.key)); } catch (e) { /* sandbox */ }
@@ -1085,9 +1099,23 @@
     return '<section class="lx-sec" aria-labelledby="same-h"><div class="sh-wide">' + railHead('same-h', '\u201c' + g.words + '\u201d on other pieces', '') + rail(list, 'The same line on other pieces') + '</div></section>';
   }
   // from a piece of clothing to the prayer, the audiobook and the book
-  function leadsOn() {
-    return '<section class="lx-sec lx-on" aria-labelledby="on-h"><div class="sh-wide"><h2 id="on-h">The clothes came from a book.</h2><p>How to Pray for the Sick and Expect a Miracle, by Graham Marsland. You can hear all of it free. If someone you love is sick, there is a prayer for them now.</p>' +
-      '<p class="lx-on-go"><a class="btn navy" href="' + BOOK + '/free-copy?utm_source=label&amp;utm_content=piece-foot">Hear the book free</a><a class="btn line" href="' + BOOK + '/pray?utm_source=label&amp;utm_content=piece-foot">Pray the free prayer</a><a class="lx-link" href="' + BOOK + '/?utm_source=label&amp;utm_content=piece-foot#book">See the book</a></p></div></section>';
+  // Where the book opens each line on the clothes: [chapter, its title, how the sentence goes on]. Checked in the book's own text on
+  // 23 December 2026. A line that is not here is not in the book word for word, and keeps the general sentence. Do not add one unchecked.
+  // "Jesus is the healer" is the whole book's subject and not a line in it, so that piece says only how the book begins.
+  var CH = { 1: 'Chapter One, The God Who Heals', 2: 'Chapter Two, By His Stripes', 3: 'Chapter Three, Lay Hands on the Sick', 4: 'Chapter Four, He Sent His Word',
+    9: 'Chapter Nine, In the Name of Jesus Christ of Nazareth', 10: 'Chapter Ten, Moved with Compassion', 12: 'Chapter Twelve, What I Have Seen' };
+  var CHAPTER = { 'Jesus is the healer': 1, 'I am willing': 1, 'Jesus Christ is the same yesterday and today and forever': 1, 'God anointed Jesus of Nazareth': 1,
+    'It is finished': 2, 'By His stripes we are healed': 2, 'Greater things than these': 3, 'Heal the sick': 3,
+    'It is written': 4, 'I am watching over My word': 4, 'Taking Jesus at His word': 4, 'A word from Jesus was enough': 4,
+    'At the name of Jesus every knee should bow': 9, 'Moved with compassion': 10, 'I asked, and Jesus did what He said He would do': 12 };
+  // from a piece of clothing to the chapter behind its line, the audiobook, the printed book and the prayer
+  function leadsOn(g) {
+    var n = g.base && CHAPTER[g.words], from = '?utm_source=label&amp;utm_medium=piece&amp;utm_content=' + (n ? 'line-' + g.lineKey : 'piece-foot');
+    return '<section class="lx-sec lx-on" aria-labelledby="on-h"><div class="sh-wide"><h2 id="on-h">' + (n ? 'Somebody will read your back. Then what?' : 'The clothes came from a book.') + '</h2><p>' +
+      (n ? 'The book shows you what to do next. ' + (g.hero ? 'It begins with ' : '\u201c' + esc(g.words) + '\u201d is in ') + CH[n] + '. ' : '') +
+      'How to Pray for the Sick and Expect a Miracle, by Graham Marsland. You can hear all of it free.</p>' +
+      '<p class="lx-on-go"><a class="btn navy" href="' + BOOK + '/free-copy' + from + '">Hear the book free</a><a class="btn line" href="' + BOOK + '/buy/paperback' + from + '">Buy the paperback on Amazon</a></p>' +
+      '<p>If someone you love is sick, there is a prayer for them now. <a class="lx-link" href="' + BOOK + '/pray' + from + '">Pray the free prayer</a></p></div></section>';
   }
   function moreLike(g) {
     var list = GROUPS.filter(function (h) { return h.cat === g.cat && h.lineKey !== g.lineKey; });
@@ -1292,7 +1320,7 @@
       var im = $('.card-pic img', b); if (im && !REDUCE) im.style.viewTransitionName = 'pp-hero';
       return;
     }
-    if ((b = c('a[href^="' + BOOK + '"]'))) { if (/#book|\/(audiobook|free-copy|read)\b/.test(b.href)) count('To the book'); return; }
+    if ((b = c('a[href^="' + BOOK + '"]'))) { if (/#book|\/(audiobook|free-copy|read|buy|give)\b/.test(b.href)) count(/\/buy\/paperback/.test(b.href) ? 'To the book: paperback' : 'To the book'); return; }
     if (!ST) return;
     if (c('[data-guide]')) { var sg = $('#lx-sizes'); if (sg) { sg.open = true; sg.scrollIntoView({ block: 'center', behavior: REDUCE ? 'auto' : 'smooth' }); $('summary', sg).focus({ preventScroll: true }); } return; }
     if (c('[data-add]')) { addToBag(); return; }

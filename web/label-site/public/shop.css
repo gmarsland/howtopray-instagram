@@ -764,3 +764,61 @@ body.lx main { overflow-x: clip; }
   .lx-worn-bg::after { background: rgba(11, 21, 40, 0.66); }
 }
 @media (prefers-reduced-motion: reduce) { .lx-worn-deck video, .lx-worn-bg i { transition: none; } }
+
+/* The order on a phone, the doors, and sound (23 December 2026) */
+.lx-hero-pics + .lx-hero-copy .lx-lock { margin-top: 0; }
+.lx-doors { border-bottom: 1px solid var(--rule); background: var(--paper); }
+.lx-doors ul { list-style: none; margin-block: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lx-doors li + li { border-left: 1px solid var(--rule); }
+.lx-doors a { display: flex; align-items: center; justify-content: center; gap: 0.7rem; min-height: 4.2rem; padding: 0.7rem 0.6rem; color: var(--ink); font-weight: 700; line-height: 1.25; text-decoration: none; }
+.lx-doors a:hover span { text-decoration: underline; text-decoration-color: #d6b668; text-underline-offset: 0.25em; }
+.lx-doors svg { flex: none; width: 26px; height: 26px; color: var(--gold); }
+.lx-start-all { margin-top: 1.4rem; text-align: center; }
+.lx-catalogue .lx-more + .lx-ai { margin-top: 1.6rem; }
+.lx-sound { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; }
+.lx-sound svg { flex: none; width: 1.35em; height: 1.35em; }
+.lx-song-v { position: relative; }
+.lx-song-big { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: 88px; height: 88px; margin: -44px 0 0 -44px; padding: 0; border: 0; border-radius: 50%; background: #d6b668; color: #13233f; cursor: pointer; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45); }
+.lx-song-big[hidden] { display: none; }
+.lx-song-big svg { width: 48px; height: 48px; }
+@media (max-width: 759px) {
+  .lx-people { display: none; }
+  /* the first screen: a film, the name and the three ways in, on every phone, whatever its height */
+  .lx-hero-pics { width: 100%; padding-top: 10px; display: flex; justify-content: center; overflow: hidden; }
+  .lx-hero-pic, .lx-hero-pic.mid { --hh: clamp(210px, calc(100svh - var(--sh-hd) - 262px), 600px); display: block; flex: none; width: min(100vw, calc(var(--hh) * 0.75)); }
+  .lx-hero-pic:not(.mid) { margin-inline: 10px; opacity: 0.45; }
+  .lx-hero-pic.mid .lx-hero-frame { border-radius: 10px; }
+  .lx-hero-pic:not(.mid) .lx-hero-frame { border-radius: 10px; }
+  .lx-hero-pic.mid .lx-hero-tag, .lx-hero-tag { min-height: 3.3rem; padding: 0.5rem 0 0; text-align: center; }
+  .lx-hero-pic.mid .lx-hero-tag { width: calc(100vw - 32px); margin-left: 50%; transform: translateX(-50%); }
+  .lx-hero-tag b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 1.1rem; }
+  .lx-hero-tag i { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 0.98rem; }
+  .lx-hero-stop { bottom: auto; top: 20px; right: 12px; background: rgba(19, 35, 63, 0.8); }
+  .lx-hero-copy { padding-block: 0.4rem 1.1rem; }
+  .lx-lock .j { font-size: 2.7rem; }
+  .lx-lock .h { margin-top: 0.15rem; font-size: 1.4rem; }
+  .lx-lede { margin-top: 0.5rem; font-size: 1.05rem; line-height: 1.3; }
+  .lx-cta { flex-wrap: nowrap; gap: 0.5rem; margin-top: 0.8rem; }
+  .lx-cta .btn { flex: 1 1 0; min-height: 3.1rem; padding-inline: 0.2rem; }
+  .lx-cta .btn { font-size: 1rem; white-space: nowrap; }
+  .lx-doors ul { padding-inline: 0; }
+  .lx-doors a { flex-direction: column; gap: 0.35rem; min-height: 5.4rem; text-align: center; font-size: 1rem; }
+  .lx-rise { padding-block: 2.4rem 2.2rem; }
+  .lx-rise-pics { grid-auto-columns: 62vw; margin-top: 1.5rem; }
+  .lx-rise-ask { margin-top: 1.5rem; }
+  .lx-song:not(.on) .lx-song-now { display: none; }
+}
+@media (max-width: 359px) { .lx-cta .btn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .lx-cta .btn { text-transform: capitalize; } .lx-lede { font-size: 0.95rem; } }
+@media (max-width: 759px) and (max-height: 520px) { .lx-hero-pic, .lx-hero-pic.mid { --hh: 170px; } }
+/* on a computer the three ways in are on the first screen too */
+@media (min-width: 760px) {
+  .lx-hero-pics { width: min(100%, max(700px, calc((100vh - var(--sh-hd) - 250px) * 2.25))); }
+  .lx-hero-copy { padding-block: 0.6rem 1.8rem; }
+  .lx-hero-copy .sh-wide { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; gap: 0.7rem clamp(2rem, 6vw, 6rem); text-align: left; }
+  .lx-hero-copy .lx-lock { grid-row: 1 / 3; }
+  .lx-lock .j { font-size: clamp(3.4rem, 6vw, 5.4rem); }
+  .lx-lock .h { text-align: center; font-size: clamp(1.4rem, 2.4vw, 2.1rem); }
+  .lx-hero-copy .lx-lede { margin: 0; align-self: end; }
+  .lx-hero-copy .lx-cta { margin: 0; align-self: start; justify-content: flex-start; }
+}
+.lx-cta .btn { gap: 0.28em; }

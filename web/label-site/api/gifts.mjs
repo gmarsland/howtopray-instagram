@@ -19,7 +19,11 @@ export default async function handler(req, res) {
   try { s = await (await fetch(BOOK + '/api/shop?view=list', { signal: AbortSignal.timeout(8000) })).json(); } catch (e) { console.error('gifts: the list did not come:', e.message); }
   const pieces = (s && s.on && s.open !== false && s.pieces) || [];
   const here = GIFTS.map(([slug, name, why]) => ({ x: pieces.find((p) => p.slug === slug && (!p.until || Date.now() < Date.parse(p.until))), name, why })).filter((g) => g.x);
-  const cards = here.map(({ x, name, why }) => `<li><a href="/shop/${esc(x.slug)}"><img src="${BOOK}/_vercel/image?url=${encodeURIComponent(x.image)}&amp;w=640&amp;q=75" alt="${esc(x.alt || name)}" width="600" height="800" loading="lazy"><b>${esc(name)}</b></a><p>${esc(why)}</p><p class="gf-price">${x.from ? 'From ' : ''}US$${x.price % 1 ? x.price.toFixed(2) : x.price}</p></li>`).join('\n');
+  // the book is Amazon's to sell, so it is never in the bag: the link goes to the page that shows how to send one as a gift
+  const book = `<li><a href="${go('/give', 'book')}"><img src="${BOOK}/books/paperback.jpg" alt="The paperback, How to Pray for the Sick and Expect a Miracle" width="600" height="800" loading="lazy" style="object-fit:contain"><b>How to Pray for the Sick, the book</b></a><p>For the one who is praying. Fourteen short chapters, and healing Scriptures at the back to read aloud.</p><p class="gf-price">Sold by Amazon, in its own parcel</p></li>`;
+  const list = here.map(({ x, name, why }) => `<li><a href="/shop/${esc(x.slug)}"><img src="${BOOK}/_vercel/image?url=${encodeURIComponent(x.image)}&amp;w=640&amp;q=75" alt="${esc(x.alt || name)}" width="600" height="800" loading="lazy"><b>${esc(name)}</b></a><p>${esc(why)}</p><p class="gf-price">${x.from ? 'From ' : ''}US$${x.price % 1 ? x.price.toFixed(2) : x.price}</p></li>`);
+  list.splice(3, 0, book);
+  const cards = here.length ? list.join('\n') : '';
   res.statusCode = 200;
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
   res.setHeader('Cache-Control', here.length ? 'public, max-age=0, s-maxage=600, stale-while-revalidate=86400' : 'no-store');
@@ -34,7 +38,7 @@ export default async function handler(req, res) {
 <p>You can pray for them now, even if you have never done it. The words are ready for you.</p>
 <p class="gf-go"><a class="btn navy" href="${go('/pray', 'first')}">Pray the free prayer</a></p></section>
 <section aria-labelledby="gf-today"><h2 id="gf-today">If you are seeing them today</h2>
-<p>Each gift here is made after you order it, and then posted. That usually takes weeks, not days, and we cannot promise a day. If they are in hospital now, print a prayer card at home and take it with you. The cards are free.</p>
+<p>The gifts from our shop are made after you order, and then posted. That usually takes weeks, not days, and we cannot promise a day. If they are in hospital now, print a prayer card at home and take it with you. The cards are free.</p>
 <p class="gf-go"><a class="btn line" href="${go('/cards', 'today')}">Print a free prayer card</a></p></section>
 ${cards ? `<section aria-labelledby="gf-gifts"><h2 id="gf-gifts">Gifts to send</h2>\n<ul class="gf-list">\n${cards}\n</ul>\n<p class="sh-small">Prices are in US dollars. Postage and any tax are shown at checkout, before you pay. The people and places in many pictures are made with artificial intelligence. The designs are the real ones.</p></section>` : ''}
 <p class="gf-care">Nothing sold here is a promise of healing. Keep seeing your doctor.</p>
