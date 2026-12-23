@@ -29,9 +29,8 @@
   // colour: [file in /shop-people, m or w, where they are]. No photograph and no background is used for two pieces.
   // Pink is worn by women only and navy by men only. Each shows the front, which is the same on every piece of the label.
   var SHOTS = {"hoodie":[{"pink":["88d64ea6","w","with hot air balloons behind"],"navy":["9c3b80d0","m","on a rooftop by a water tower"],"cream":["96cb059e","m","on a chairlift in the snow"]},{"pink":["c12cc9c6","w","in front of a bright painting"],"navy":["9100c628","m","in an empty skate bowl"],"cream":["367ab0b9","m","in a red canyon"]},{"navy":["cbf3fb79","m","on a subway platform"],"cream":["4e2ece50","w","on a mint scooter in an old town"]},{"pink":["ccf4d7f0","w","beside a turquoise vintage car"],"navy":["/rise/court","m","standing up out of a wheelchair on a painted basketball court"],"cream":["8b8c1f8c","m","by a brick wall and fire escape"]},{"pink":["f0f7a8ed","w","under bunting in an old street"],"cream":["e687f219","m","in a lemon grove"]},{"pink":["12c6c106","w","in a recording studio"],"navy":["346c5d8d","m","in a red diner booth"],"cream":["ee986802","w","under red lanterns"]},{"navy":["178703f4","m","in a games arcade"],"cream":["0758b519","w","under an umbrella in the rain at night"]},{"pink":["6d2d9f4f","w","in an art studio"],"navy":["970b1b8c","m","walking across a salt flat at sunset"],"cream":["87765772","w","in a tiled courtyard"]},{"pink":["01e4e5ab","w","in a photo booth"],"cream":["3f8ebbf4","m","on a pink tennis court"]},{"pink":["ee5efd00","w","in a red barber chair"],"navy":["b6431c6a","m","in a field of tulips"]},{"navy":["eb478043","m","in a field of sunflowers"],"cream":["5fd9df5e","w","in a boxing gym"]},{"pink":["4992fb37","w","in a bakery full of macarons"],"navy":["eabcc0c2","m","at a carnival at dusk"]},{"pink":["/rise/jacaranda","w","stepping up out of a wheelchair under purple jacaranda trees"],"cream":["8e6796e6","m","in a greenhouse full of leaves"]},{"pink":["3e9623ae","w","at a pottery wheel"],"navy":["4f32d46f","m","at a car wash"]},{"navy":["d5251368","m","at a bowling alley"],"cream":["ab23baa3","w","on a snowy summit"]},{"pink":["44aa8c8a","w","on a jazz stage"],"cream":["aa80b8e4","m","at a climbing wall"]},{"navy":["51eeb198","m","at a yellow food truck"],"cream":["7e783cca","w","by a turquoise door and cactus"]}],"jumper":[{"pink":["8e201d52","w","by a carousel"],"navy":["c264e9dd","m","by a campfire"],"cream":["b0c61b55","m","beside a hot spring in the snow"]},{"pink":["13f3af7a","w","at a drive-in cinema"],"navy":["c6977045","m","by a red and white lighthouse"],"cream":["80ebc050","m","by a waterfall"]},{"navy":["7c211338","m","in a coffee roastery"],"cream":["28a2d607","w","on a rope bridge"]},{"pink":["b6890429","w","jumping on trampolines"],"navy":["2bb445e6","m","in a vineyard at harvest"],"cream":["/rise/rooftop","m","standing up out of a wheelchair on a rooftop, with a fist in the air"]},{"pink":["4ced1d00","w","at a mint and cream motel"],"cream":["8d300e69","m","at a picnic in the park"]},{"pink":["38e66038","w","at the cinema with popcorn"],"navy":["10ad7359","m","in a woodworker’s shop"],"cream":["3b397217","m","on a mint convertible at sunset"]},{"navy":["ad821dde","m","on a red running track"],"cream":["274b1ec0","w","on a city bridge at night"]},{"pink":["739e378d","w","in a red bumper car"],"navy":["e769281a","m","outside a corner fruit shop"],"cream":["3517f1be","w","in a bamboo forest"]},{"pink":["f679a012","w","on a theatre stage"],"cream":["b3114e91","m","on a rooftop garden"]},{"pink":["710839e9","w","on a sailing boat"],"navy":["d7996e91","m","in a motorcycle garage"],"cream":["e2045fda","w","in a glasshouse of water lilies"]},{"navy":["0ecfc6f6","m","in a flower shop"],"cream":["8021c2e9","w","in red desert dunes"]},{"pink":["8599ef05","w","at an airport window"],"navy":["43ed8ff3","m","on a football pitch under lights"],"cream":["9206fe77","w","in an apple orchard"]},{"pink":["efe1e214","w","in a grand train station"],"cream":["97f43a37","m","in a car park under violet light"]},{"pink":["3a9a2732","w","in a yellow kayak"],"navy":["69eb3811","m","on a BMX track"]},{"pink":["7c358d74","w","in an old train carriage"],"navy":["7fceae2d","m","beside a canal"]},{"pink":["fba104fd","w","on a ferry with gulls overhead"],"navy":["22c53bb5","m","at a surf shack"]},{"pink":["9ef2d19e","w","on a silver escalator"],"navy":["97caf57e","m","beside a camper van"]}],"tee":[{"navy":["3cb2f295","m","among giant balloons"]},{"cream":["815567a4","m","on a tiled staircase"]},{"navy":["0f9ed071","m","on a stack of televisions"],"cream":["ce8686b2","m","in an orange laundromat"]},{"navy":["6c768398","m","in falling gold confetti"]},{"navy":["daa20503","m","in a cobalt blue studio"],"cream":["46d5e3ba","m","in a lavender field"]},{"navy":["9cd3c790","m","in blue and violet light"]},{"navy":["6c2c052b","m","against giant paper flowers"]},{"cream":["95a48ea9","m","on a street of palm trees at sunset"]},{"navy":["3bbe5677","m","among soap bubbles"],"cream":["5750cbce","m","beside giant chess pieces"]},{"navy":["10302802","m","jumping in a mustard studio"]},{"navy":["dbeead3b","m","in a ball pit"],"cream":["dd5fb684","m","in a market of marigolds"]},{"navy":["6a1084c6","m","on a mosaic bench"]},{"navy":["7b1260b0","m","on a pink spiral staircase"]},{"cream":["ec3d5059","m","on mossy volcanic rock"]},{"navy":["90aa04e6","m","in a spice market"],"cream":["35056313","m","on hay bales in a barn"]},{"navy":["adcb34cb","m","against sunlit concrete"]},{"navy":["fca2d08d","m","by a white modern building"],"cream":["a43ca6f0","m","on a mini golf course"]}],"women":[{"pink":["/covers/cafe","w","at a table in a sunny lane"]},{"cream":["742a8215","w","in an old bookshop"]},{"pink":["4c2de765","w","on a yellow lifeguard tower"]},{"pink":["e8bddcd3","w","at a table tennis table in the park"]},{"cream":["b6d6015d","w","under the northern lights"]},{"pink":["68d8563f","w","in a dance studio"]},{"cream":["33610dc6","w","by a canal of painted houses"]},{"pink":["4503d4d5","w","at an outdoor gym"]},{"cream":["b689af5e","w","in a street of painted houses"]},{"pink":["07828f08","w","dancing in a tiled underpass"]},{"pink":["142d63d5","w","in a red photography darkroom"]},{"cream":["b92bc834","w","with a red tractor and wheat"]},{"pink":["04d70c0c","w","against a wall of roses"]},{"pink":["eefc1550","w","in a tailor’s shop"]},{"pink":["8761d141","w","in a vintage clothes shop"]},{"cream":["837b7edc","w","at a ranch fence with horses"]},{"pink":["d8d99ffb","w","under an arch of balloons"]}],"hero":{"womens-relaxed-t-shirt--jesus-is-the-healer":{"pink":["2b6d6fb1","w","at a roller rink"]}}};
-  // The opening: three people, and each one moves in their own picture. [the picture, what it shows, for whom, the piece's scene in SONG]
-  // Graham, 24 December 2026: "I want the image of the person on the cover photo, not another person."
-  var SHOT_HERO = [['/shop-people/178703f4.webp', 'A man laughing in the navy hoodie in a games arcade', 'men', 'arcade'], ['/shop-people/3e9623ae.webp', 'A woman laughing in the pink hoodie at a pottery wheel', 'women', 'pottery'], ['/covers/falls.webp', 'A man in the cream jumper by a waterfall', 'men', 'falls']];
+  // The opening itself is in lib/front.mjs. These are its three scenes in SONG, one for each person.
+  var HERO_SCENES = ['arcade', 'pottery', 'falls'];
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function slug(s) { return String(s).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
@@ -442,7 +441,7 @@
   function liveVideo(name) {
     var v = document.createElement('video');
     v.muted = true; v.defaultMuted = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('muted', ''); v.setAttribute('aria-hidden', 'true');
-    v.disablePictureInPicture = true; v.tabIndex = -1; v.preload = 'auto'; v.src = '/song/card/' + name + '-v1.mp4';
+    v.disablePictureInPicture = true; v.tabIndex = -1; v.preload = 'auto'; v.src = '/song/card/' + name + (window.innerWidth < 760 ? '-v1s.mp4' : '-v1.mp4'); // a phone gets a lighter film
     return v;
   }
   function start(v) { var p = v.play(); if (p && p.catch) p.catch(function () { /* the browser keeps the still picture */ }); }
@@ -565,7 +564,7 @@
   }
   function rail(list, label, o) {
     o = o || {}; var turns = dress(list, o.who);
-    return '<ul class="sh-rail lx-rail" aria-label="' + esc(label) + '">' + list.map(function (g, i) { return card(g, { colour: turns[i], sizes: '(min-width: 760px) 23vw, 62vw', who: o.who }); }).join('') + '</ul>';
+    return '<ul class="sh-rail lx-rail" aria-label="' + esc(label) + '">' + list.map(function (g, i) { return card(g, { colour: turns[i], sizes: '(min-width: 760px) 23vw, 50vw', who: o.who }); }).join('') + '</ul>';
   }
   function railHead(id, h, sub, link) {
     return '<div class="lx-hd"><div><h2 id="' + id + '">' + esc(h) + '</h2>' + (sub ? '<p class="lx-sub">' + esc(sub) + '</p>' : '') + '</div><div class="lx-hd-r">' + (link || '') +
@@ -624,7 +623,7 @@
     else if (F.who === 'women') list.sort(function (a, b) { return (a.order - (a.person === 'women' ? 2.5 : 0)) - (b.order - (b.person === 'women' ? 2.5 : 0)); });
     // what stands higher on the same page already waits until the end
     if (!F.sort && !F.line && !F.cat && !F.who) {
-      var up = START.map(function (x) { return x[0]; }).concat(RISE.map(function (x) { var h = GROUPS.filter(function (y) { return y.key.indexOf(x[1] + '--') === 0 && y.key.indexOf(x[0]) > 0; })[0]; return h ? h.key : ''; }), SHOT_HERO.map(function (x) { var w = wearing(x[3]); return w ? w.g.key : ''; }));
+      var up = START.map(function (x) { return x[0]; }).concat(RISE.map(function (x) { var h = GROUPS.filter(function (y) { return y.key.indexOf(x[1] + '--') === 0 && y.key.indexOf(x[0]) > 0; })[0]; return h ? h.key : ''; }), HERO_SCENES.map(function (x) { var w = wearing(x); return w ? w.g.key : ''; }));
       list = list.filter(function (g) { return up.indexOf(g.key) < 0; }).concat(list.filter(function (g) { return up.indexOf(g.key) >= 0; }));
     }
     if (F.sort === 'lo') list.sort(function (a, b) { return a.price - b.price || a.order - b.order; });
@@ -632,22 +631,13 @@
     return list;
   }
 
-  function opening() {
-    var pics3 = '<div class="lx-hero-pics">' + SHOT_HERO.map(function (p, i) {
-      var w = wearing(p[3]);
-      return '<a class="lx-hero-pic' + (i === 1 ? ' mid' : '') + '" href="' + esc(w ? groupHref(w.g, w.c) : shopHref('for=' + p[2], '#shop-all')) + '"' + (w ? '' : ' data-for="' + p[2] + '"') + ' data-scene="' + p[3] + '" tabindex="-1" aria-hidden="true">' +
-        '<span class="lx-hero-frame">' + img(p[0], p[1], { eager: true, sizes: '(min-width: 760px) 34vw, 100vw', w: 828 }) + '</span><span class="lx-hero-tag">' +
-        (w ? '<b>' + esc(title(w.g)) + '</b><i>' + esc(w.g.kind) + ' · ' + priceText(w.g) + '</i>' : '') + '</span></a>';
-    }).join('') + '<button type="button" class="lx-hero-stop" data-hero-stop hidden>Pause</button></div>';
-    return '<section class="lx-hero' + (pics3 ? '' : ' plain') + '" aria-labelledby="lx-h1">' + pics3 +
-      '<div class="lx-hero-copy"><div class="sh-wide">' +
-      '<h1 id="lx-h1" class="lx-lock"><span class="j">JESUS</span> <span class="h">is the healer.</span></h1>' +
-      '<p class="lx-lede">Wear it. When somebody asks, pray for them.</p>' +
-      '<p class="lx-cta"><a class="btn lx-btn-light" href="' + esc(shopHref('for=men', '#shop-all')) + '" data-for="men"><span>Shop </span>men</a>' +
-      '<a class="btn lx-btn-light" href="' + esc(shopHref('for=women', '#shop-all')) + '" data-for="women"><span>Shop </span>women</a>' +
-      '<a class="btn lx-btn-ghost" href="' + esc(shopHref('for=kids', '#shop-all')) + '" data-for="kids"><span>Shop </span>kids</a></p>' +
-      '<p class="lx-hero-say"><button type="button" class="lx-hero-song" data-hero-song>' + SPEAKER + '<path d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.7a7.5 7.5 0 0 1 0 10.6"/></svg>Play the song</button></p>' +
-      '</div></div></section>';
+  // the page came with its opening (lib/front.mjs): the prices are added, and a picture whose piece is gone leads to the whole shop
+  function heroTags() {
+    $$('.lx-hero-pic').forEach(function (a) {
+      var w = wearing(a.getAttribute('data-scene')), i = $('.lx-hero-tag i', a);
+      if (w) { a.setAttribute('href', groupHref(w.g, w.c)); i.textContent = w.g.kind + ' \u00b7 ' + priceText(w.g); }
+      else { a.setAttribute('href', shopHref('', '#shop-all')); i.parentNode.textContent = ''; }
+    });
   }
   // Each of the three pictures plays that same person's five seconds, again and again. Under it stand the name and the price of what is on it,
   // and the picture leads there. On a phone only the one in the middle moves.
@@ -875,7 +865,7 @@
   // a person who wears the line, behind its words
   function linePic(l) {
     var s = null; l.groups.some(function (g) { return (s = shotOf(g, lead(g, ''))); });
-    return s ? '<span class="lx-line-pic">' + img(s.src, '', { sizes: '(min-width: 760px) 17vw, 60vw' }) + '</span>' : '<span class="lx-line-e">' + EMBLEM + '</span>';
+    return s ? '<span class="lx-line-pic">' + img(s.src, '', { sizes: '(min-width: 760px) 17vw, 50vw' }) + '</span>' : '<span class="lx-line-e">' + EMBLEM + '</span>';
   }
   function linesRail() {
     if (LINES.length < 3) return '';
@@ -972,8 +962,9 @@
   // for something else, four pieces, the story, everything, gifts, the song, the book. Nothing is said twice.
   function shopPage(box) {
     readFilters();
-    box.innerHTML = (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') +
-      opening() + (FROM_FILM ? inTheFilm() + doors() : doors()) + startHere() + people() + getUp() + linesRail() + catalogue() + sickGift() + thereRail() + puzzlesRail() + giftsRail() + wornFilm() + songFilm() + bookFoot() + trust() + verse();
+    var hero = $('.lx-hero', box); while (hero.nextSibling) hero.nextSibling.remove();
+    heroTags();
+    hero.insertAdjacentHTML('afterend', (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') + (FROM_FILM ? inTheFilm() + doors() : doors()) + startHere() + people() + getUp() + linesRail() + catalogue() + sickGift() + thereRail() + puzzlesRail() + giftsRail() + wornFilm() + songFilm() + bookFoot() + trust() + verse());
     document.body.classList.add('lx');
     draw(true);
     wire(box);
@@ -1089,7 +1080,7 @@
     var film = sceneOf(ch.g, ch.c);
     var h = '<div class="lx-gal" role="group" aria-label="' + esc('Pictures of ' + title(ch.g)) + '">' + list.map(function (ph, i) {
       return (film && i === 1 ? sceneTile(film, 1) : '') + '<figure class="lx-gf" data-i="' + (film && i ? i + 1 : i) + '"><button type="button" class="g-z" data-z="' + i + '" aria-label="' + esc('See larger: picture ' + (i + 1) + ' of ' + all.length) + '">' +
-        img(ph.src, ph.alt || title(ch.g), { eager: i < 2, sizes: '(min-width: 960px) 28vw, 92vw', w: 828, style: i === 0 ? 'view-transition-name: pp-hero' : '' }) + '</button>' +
+        img(ph.src, ph.alt || title(ch.g), { eager: i < 2, sizes: '(min-width: 960px) 28vw, ' + (OWN.test(ph.src) ? '50vw' : '70vw'), w: 828, style: i === 0 ? 'view-transition-name: pp-hero' : '' }) + '</button>' +
         (ph.caption ? '<figcaption>' + esc(ph.caption) + '</figcaption>' : '') + '</figure>';
     }).join('') + (film && n === 1 ? sceneTile(film, 1) : '') + '</div>';
     if (n > 1 || film) h += '<p class="lx-gal-n" aria-hidden="true"><span id="lx-gi">1</span> / ' + (n + (film ? 1 : 0)) + '</p>';
@@ -1230,6 +1221,7 @@
     var ch = chosen(), g = ch.g;
     var media = $('.lx-pd-media'), inf = $('.lx-pd-info');
     media.innerHTML = gallery(ch); inf.innerHTML = info(ch);
+    var first = $('img', media); if (first) first.classList.remove('fd'); // it stands on the page already: no second fading in
     var cr = $('#lx-crumb'); if (cr) { cr.textContent = CAT_NAME[g.cat] || 'Shop'; cr.setAttribute('href', shopHref('cat=' + g.cat, '#shop-all')); }
     var after = $('.lx-pd-after'); if (after) { after.innerHTML = sameLine(g) + moreLike(g) + leadsOn(g); wire(after); }
     shown(media); galWatch(); scene(); setPrice(); watchAdd(); teamSum();
@@ -1428,12 +1420,7 @@
 
   // ---------- the header and footer on the shop's pages ----------
   function shopChrome() {
-    var top = $('header.top'), wrap = top && $('.wrap', top); if (!wrap || $('#sh-bagbtn')) return;
-    document.body.classList.add('shop-open');
-    var btn = document.createElement('button');
-    btn.type = 'button'; btn.id = 'sh-bagbtn'; btn.className = 'bagbtn'; btn.setAttribute('aria-haspopup', 'dialog');
-    btn.innerHTML = BAGICON + '<span aria-hidden="true">Bag</span><b id="sh-bagn" aria-hidden="true" hidden>0</b>';
-    wrap.appendChild(btn);
+    var top = $('header.top'), wrap = top && $('.wrap', top); var btn = $('#sh-bagbtn'); if (!wrap || !btn) return;
     // the header stays at the top while scrolling; on narrower screens only its first row stays, and the links scroll away
     var nav = $('nav[aria-label="Site"]', wrap), below = document.createElement('div');
     below.className = 'sh-below'; top.parentNode.insertBefore(below, top.nextSibling);
@@ -1538,6 +1525,8 @@
   if (!window.fetch) return;
   // on the shop's pages, the "opens soon" words wait for the answer, so an open shop does not flash them first
   var soon = $$('[data-shop-closed]'); soon.forEach(function (e) { e.style.visibility = 'hidden'; });
+  // no shop: the front page says so, and there is no bag
+  function closed() { if (S) return; var b = $('#sh-bagbtn'); if (b) b.remove(); if (ON_SHOP) { $$('[data-shop-closed]').forEach(function (e) { e.hidden = false; }); $$('[data-shop-open]').forEach(function (e) { e.hidden = true; }); } }
   function settle() { soon.forEach(function (e) { e.style.visibility = ''; }); }
   // the short list has two pictures for each colour; where the back is the third, it comes from /api/backs (never waited for longer than 0.4 seconds)
   var backs = ON_PIECE ? null : fetch('/api/backs?v=3').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
@@ -1556,10 +1545,11 @@
     });
     return Promise.race([backs, new Promise(function (ok) { setTimeout(ok, 400, {}); })]).then(put);
   }
-  fetch('/api/shop' + '?view=list' + (ON_PIECE ? '&full=' + encodeURIComponent(path.split('/')[2]) : '') + (ASK ? '&state=' + ASK : ''), { headers: { accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (s) { return ON_PIECE ? s : withBacks(s); }).then(function (s) {
+  // asked for in the head of the page already (lib/shell.mjs); asked again here only if that failed
+  Promise.resolve(window.lxList).then(function (s) { return s && s.products ? s : fetch('/api/shop' + '?view=list' + (ON_PIECE ? '&full=' + encodeURIComponent(path.split('/')[2]) : '') + (ASK ? '&state=' + ASK : ''), { headers: { accept: 'application/json' } }).then(function (r) { return r.json(); }); }).then(function (s) { return ON_PIECE ? s : withBacks(s); }).then(function (s) {
     settle();
     // nothing from the shop while the Fourthwall shop is closed: no link, no section, no buy button (/shop says it opens soon)
-    if (!s || !s.on || s.open === false || !s.products || !s.products.length) return;
+    if (!s || !s.on || s.open === false || !s.products || !s.products.length) { closed(); return; }
     setData(s);
     $$('[data-shop-closed]').forEach(function (e) { e.hidden = true; });
     $$('[data-shop-open]').forEach(function (e) { e.hidden = false; });
@@ -1571,5 +1561,5 @@
       else if (box.hasAttribute('data-piece-missing')) missing(box);
       else shopPage(box);
     }
-  }).catch(function (e) { settle(); if (window.console) console.error('shop', e); });
+  }).catch(function (e) { settle(); closed(); if (window.console) console.error('shop', e); });
 })();

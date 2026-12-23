@@ -8,7 +8,14 @@ const book = (path, place) => { const [p, h] = path.split('#'); return BOOK + p 
 const NAV = [['/pray', 'Free prayer', 'Prayer'], ['/cards', 'Prayer cards', 'Cards'], ['/films', 'The films', 'Films'], ['/#book', 'The book', 'Book'], ['/audiobook', 'The audiobook', 'Audiobook'], ['/podcast', 'The podcast', 'Podcast']];
 const FOOT = [['/pray', 'Free prayer'], ['/cards', 'Prayer cards'], ['/films', 'The films'], ['/#book', 'The book'], ['/audiobook', 'The audiobook'], ['/podcast', 'The podcast'], ['/40', 'Forty days of prayer'], ['/church', 'For churches'], ['/app', 'Help build the prayer app'], ['/privacy', 'Privacy']];
 
-export function page({ title, description, path, image, type = 'website', data, closedHidden, box, boxAttr = '', noindex, ogTitle, ogPath, ogImage, ogDescription, main, sale }) {
+// Runs before anything is drawn: the list of pieces is asked for at once, beside the script and not after it (shop-ui.js takes window.lxList),
+// and on a phone the links go behind the menu button from the first moment.
+const EARLY = `<script>document.documentElement.classList.add('has-menu');window.lxList=function(l){var p=l.pathname,m=/^\\/shop\\/([^/]+)$/.exec(p),a=/[?&]shop=(open|closed)\\b/.exec(l.search);return window.fetch?fetch('/api/shop?view=list'+(m?'&full='+encodeURIComponent(m[1]):'')+(a?'&state='+a[1]:''),{headers:{accept:'application/json'}}).then(function(r){return r.json()}).catch(function(){return null}):null}(location)</script>`;
+// the birthday of Jesus: one line above the header until Christmas Day has ended everywhere. It takes itself away. The opening makes room for it (--strip).
+const STRIP = `<script>if(Date.now()<Date.parse('2026-12-26T12:00:00Z')&&location.pathname!=='/christmas'){document.write('<div class="strip"><div class="wrap"><span>Whose birthday is it?</span> <a href="/christmas?utm_source=label&utm_medium=strip&utm_content=christmas">Sign His card</a></div></div>');(function(){var s=document.querySelector('.strip'),f=function(){document.documentElement.style.setProperty('--strip',s.offsetHeight+'px')};f();addEventListener('resize',f)})()}</script>`;
+const BAGICON = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>';
+
+export function page({ title, description, path, image, type = 'website', data, closedHidden, box, boxAttr = '', noindex, ogTitle, ogPath, ogImage, ogDescription, main, sale, styles }) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -32,20 +39,21 @@ ${sale ? `<meta property="product:brand" content="Jesus is the healer">
 ` : ''}<meta name="p:domain_verify" content="e746768ef6ece7ccaaf005ce6d56ff5d">
 <meta name="theme-color" content="#13233f">
 <link rel="preconnect" href="${BOOK}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,500;0,700;1,400;1,700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="/site.css">
+${EARLY}
+<link rel="preload" href="/fonts/gelasio-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+${styles ? `<style>${styles}</style>` : `<link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/shop.css">
-<link rel="stylesheet" href="/lp-feature.css">
+<link rel="stylesheet" href="/lp-feature.css">`}
 <script defer src="/ours.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 ${data ? '<script type="application/ld+json">' + JSON.stringify(data).replace(/</g, '\\u003c') + '</script>\n' : ''}</head>
-<body class="shop-pg">
+<body class="shop-pg shop-open${main ? '' : ' lx'}">
 <a class="skip" href="#main">Skip to the page</a>
+${STRIP}
 <header class="top"><div class="wrap">
   <a class="brand" href="/" aria-label="Jesus is the healer, home">${EMBLEM}<span>Jesus is the healer</span></a>
   <nav aria-label="Site"><a href="/"${path === '/' ? ' aria-current="page"' : ''}>Shop</a>${NAV.map(([p, w, t]) => `<a href="${book(p, 'menu')}"><span class="wide">${w}</span><span class="tight">${t}</span></a>`).join('')}</nav>
+  <button type="button" id="sh-bagbtn" class="bagbtn" aria-haspopup="dialog">${BAGICON}<span aria-hidden="true">Bag</span><b id="sh-bagn" aria-hidden="true" hidden>0</b></button>
 </div></header>
 <main id="main"${main ? ' data-shop-bag' : ''}>
 ${main || `<section class="band" data-shop-closed${closedHidden ? ' hidden' : ''}><div class="wrap stack-lg">

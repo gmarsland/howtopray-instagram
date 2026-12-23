@@ -870,3 +870,9 @@ body.lx main { overflow-x: clip; }
 .lx-card { display: flex; flex-direction: column; }
 .lx-card > .lx-p { margin-top: auto; }
 .lx-people { padding-bottom: clamp(2.4rem, 5vw, 4rem); }
+
+/* speed, 24 December 2026: until the pieces are here, the page keeps their room, so the foot of the page does not jump up and down */
+.lx-wait { min-height: 160vh; }
+@media (max-width: 759px) { .lx-hero-pic:not(.mid) .lx-hero-tag { visibility: hidden; } } /* on a low phone the three captions stood on top of each other */
+@media (max-width: 52rem) { html.has-menu header.top .wrap:not(:has(.menubtn)) .bagbtn { margin-right: calc(0.5rem + 44px); } } /* the room of the menu button, which comes a moment later */
+@media (max-width: 959px) { .pdp-media .g-f { width: 82%; } } /* as wide as the first picture of the gallery that takes its place */

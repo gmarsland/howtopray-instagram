@@ -11,6 +11,7 @@ const read = async (q) => {
   if (!r.ok) throw new Error('the list answered ' + r.status);
   return r.json();
 };
+// Kept for two minutes, then the kept list is given at once while a new one is fetched behind it: nobody waits the two seconds the book's website needs.
 export default async function handler(req, res) {
   const ask = new URL(req.url, SITE).searchParams, full = ask.get('full'), state = /^(open|closed)$/.test(ask.get('state') || '') ? ask.get('state') : '';
   const q = (o) => { const u = new URLSearchParams(o); if (state) u.set('state', state); return u.size ? '?' + u : ''; };
@@ -20,7 +21,7 @@ export default async function handler(req, res) {
     if (more.size) s.products = s.products.map((p) => more.get(p.id) || p);
     res.statusCode = 200;
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
-    res.setHeader('Cache-Control', state ? 'no-store' : 'public, max-age=0, s-maxage=120, stale-while-revalidate=600');
+    res.setHeader('Cache-Control', state ? 'no-store' : 'public, max-age=0, s-maxage=120, stale-while-revalidate=86400');
     res.end(JSON.stringify(withSets(withWords(withShades(s)))));
   } catch (e) {
     console.error('shop:', e.message);

@@ -53,12 +53,19 @@ export default async function handler(req, res) {
   res.statusCode = 200;
   res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=600, stale-while-revalidate=86400');
   const shown = own ? { h: g.words || g.kind, w: [g.words ? g.kind : '', g.ref].filter(Boolean).join(' \u00b7 '), image: g.colours[0]?.image || x.image, from: g.variants.some((v) => v.price > cheapest) } : { h: x.title, w: x.words, image: x.image, from: x.from };
+  // The first picture is the one the script will show (the piece, the colour, the person), so nobody sees one picture turn into another.
+  const want = g && (g.person === 'women' || /women/i.test(g.kind) ? ['pink', 'cream', 'white', 'navy'] : ['navy', 'cream', 'white', 'pink']);
+  const first = one || (g && pieceNamed(s, x, g.key, want.find((k) => g.colours.some((c) => c.key === k)) || ''));
+  const src = (first && first.image) || shown.image, mineOwn = src.startsWith(SITE + '/') ? src.slice(SITE.length) : '';
+  const opt = (w) => `${BOOK}/_vercel/image?url=${encodeURIComponent(src)}&amp;w=${w}&amp;q=75`;
+  const picture = mineOwn ? `src="${mineOwn.replace('.webp', '-s.webp')}" srcset="${mineOwn.replace('.webp', '-s.webp')} 600w, ${mineOwn} 1200w" sizes="(min-width: 960px) 28vw, 50vw"`
+    : `src="${opt(828)}" srcset="${[384, 640, 828, 1200].map((w) => opt(w) + ' ' + w + 'w').join(', ')}" sizes="(min-width: 960px) 28vw, 70vw"`;
   res.end(page({
     title: own ? nameOf(g) : SEARCH[x.slug] || named, ogTitle: named, path: g ? g.path : '/shop/' + x.slug, image: x.image,
     description: own ? `${nameOf(g)}. ${shown.from ? 'From ' : ''}US$${money(cheapest)}. ${g.base ? 'The code on the back opens a free prayer.' : 'Clothing and gifts that carry the message: Jesus is the healer.'}` : description,
     sale: { price: one ? one.price : cheapest, out: !!g && g.variants.length > 0 && g.variants.every((v) => v.out) }, type: 'product', closedHidden: true, ...share,
     boxAttr: ` data-piece="${esc(x.slug)}"`,
-    box: `<div class="sh-wide"><nav class="sh-crumbs" aria-label="Where you are"><a href="/">Shop</a></nav><div class="pdp"><div class="pdp-media"><div class="g"><figure class="g-f"><img src="${BOOK}/_vercel/image?url=${encodeURIComponent(shown.image)}&amp;w=640&amp;q=75" alt="${esc(own ? nameOf(g) : x.alt || x.title)}" width="900" height="1200"></figure></div></div><div class="pdp-info"><h1 class="pdp-t">${esc(shown.h)}</h1><p class="pdp-w">${esc(shown.w)}</p><p class="pdp-price">${shown.from ? 'From ' : ''}${own ? 'US$' + money(cheapest) : price}</p></div></div></div>`,
+    box: `<div class="sh-wide"><nav class="sh-crumbs" aria-label="Where you are"><a href="/">Shop</a></nav><div class="pdp"><div class="pdp-media"><div class="g"><figure class="g-f"><img ${picture} fetchpriority="high" alt="${esc(own ? nameOf(g) : x.alt || x.title)}" width="900" height="1200"></figure></div></div><div class="pdp-info"><h1 class="pdp-t">${esc(shown.h)}</h1><p class="pdp-w">${esc(shown.w)}</p><p class="pdp-price">${shown.from ? 'From ' : ''}${own ? 'US$' + money(cheapest) : price}</p></div></div></div>`,
     data: g && factsOf(g),
   }));
 }
