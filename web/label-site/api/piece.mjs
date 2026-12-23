@@ -40,6 +40,12 @@ export default async function handler(req, res) {
     return;
   }
   const words = x.words ? ': ' + x.words : '', price = 'US$' + (x.price % 1 ? x.price.toFixed(2) : x.price);
+  // A link that names a design of another piece (a women's T-shirt under /shop/t-shirt) goes on to that piece, with everything else it carries.
+  const other = ask('g') && groupsOf(s).find((g) => g.key === ask('g'));
+  if (other && other.piece && other.piece !== x) {
+    const rest = new URLSearchParams(asked); rest.delete('slug');
+    res.statusCode = 302; res.setHeader('Location', '/shop/' + encodeURIComponent(other.piece.slug) + '?' + rest); res.setHeader('Cache-Control', 'no-store'); res.end(); return;
+  }
   // The design this address opens on. One that is not the piece's first has its own title and its own place in searches.
   const mine = groupsOf(s).filter((g) => g.piece === x), g = mine.find((y) => y.key === ask('g')) || mine[0], own = g && !g.first;
   const cheapest = g && g.variants.length ? Math.min(...g.variants.map((v) => v.price)) : x.price;
