@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&family=Gelasio:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap">
-<link rel="stylesheet" href="/films/front-v2/front.css">
+<link rel="stylesheet" href="/films/front-v2/front.css?2">
 <link rel="preload" as="image" href="/films/front-v2/v/prayer.webp" fetchpriority="high">
 <link rel="preload" as="image" href="/films/front-v2/faces-s.webp" media="(max-width:860px)">
 <link rel="preload" as="image" href="/films/front-v2/faces.webp" media="(min-width:861px)">
@@ -61,17 +61,18 @@
 <!--LISTEN-->
 
 <section id="book">
-  <a class="tome" data-play href="/buy/paperback" aria-label="The book. Point at it, and it opens and plays.">
+  <div class="tomeside"><a class="tome" data-play href="/buy/paperback" aria-label="The book. Point at it, and it opens and plays.">
     <span class="page"><video data-src="/films/front-v2/v/bookfilm.mp4" data-from="4.6" muted playsinline loop preload="none"></video></span>
     <span class="cover"><img src="/films/front-v2/cover.webp" alt="How to Pray for the Sick and Expect a Miracle, by Graham Marsland" width="640" height="1024" loading="lazy"></span>
   </a>
+  <a class="btn navy now" href="/buy/paperback">Buy the paperback, {{PAPER}}</a></div>
   <div>
     <h2>One Monday morning, my phone buzzed.</h2>
     <p>It was my friend Brian. He had just seen his doctor about a knee that, little more than a week before, he could barely bend.</p>
     <blockquote><p>Apparently the cartilage was severed from the knee joint, but it appears to have reattached itself, which the doctor said can’t medically happen.</p></blockquote>
     <p>A week or so before that text, I had prayed for Brian in my car outside a train station. I did nothing clever. I felt nothing special. I simply asked Jesus for a miracle.</p>
     <p class="small">That is how the book begins. The whole story is in Chapter Twelve.</p>
-    <div class="row"><a class="btn navy" href="/buy/paperback">Buy the paperback, {{PAPER}}</a><a class="btn line" href="/buy/kindle">Kindle<span data-kindle-price>, {{KINDLE}}</span></a></div>
+    <div class="row"><a class="btn navy" href="/buy/paperback">Buy the paperback, {{PAPER}}</a><a class="btn line" href="/buy/kindle"><span>Kindle<span data-kindle-price>, {{KINDLE}}</span></span></a></div>
     <p>There is also a hardcover and an Heirloom edition. <a href="/home#book">See every edition</a>, or <a href="/give">send the book to somebody</a>.</p>
     <p class="small">Prices on Amazon.com. Your own Amazon store shows its own price.</p>
   </div>
@@ -123,7 +124,7 @@
 </footer>
 </div>
 </main>
-<script src="/films/front-v2/front.js"></script>
+<script src="/films/front-v2/front.js?2"></script>
 <script>
 // where this visitor came from, kept for the sign-up, as on every page
 (function () { try { var q = new URLSearchParams(location.search), s = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'ref'].map(function (k) { var v = q.get(k); return v && k.replace('utm_', '') + '=' + v.slice(0, 60); }).filter(Boolean).join('&');
@@ -134,6 +135,7 @@ if (Date.now() >= Date.parse('{{UNTIL}}')) document.querySelectorAll('[data-kind
 document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[href]'), m = a && a.pathname.match(/^\/buy\/([a-z]+)/);
   if (m && window.va) window.va('event', { name: 'Buy: ' + m[1] });
+  if (a && window.va && a.href.indexOf('790OirnWwm9Nc6jfLx2PYZ') > 0) window.va('event', { name: 'Buy: spotify' });
 }, true);
 </script>
 </body>

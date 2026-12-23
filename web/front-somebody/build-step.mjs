@@ -16,8 +16,8 @@ export default function build(get) {          // get(path): one file of web/fron
   const keep = [/<title>[^<]*<\/title>/g, /<meta name="description"[^>]*>/g, /<link rel="canonical"[^>]*>/g, /<meta property="og:title"[^>]*>/g, /<meta property="og:description"[^>]*>/g, /<meta property="og:url"[^>]*>/g, /<script type="application\/ld\+json">[\s\S]*?<\/script>/g, /<script defer src="\/_vercel\/insights\/script\.js"><\/script>/g].map((re) => one(head, re, re.source)[0]);
   const from = old.indexOf('<section class="getfree" id="listen-free"'), to = old.indexOf('</script>', from);
   if (from < 0 || to < 0) fail('the free audiobook was not found');
-  const listen = old.slice(from, to + 9).replace(/<img (?![^>]*loading=)/g, '<img loading="lazy" ');
-  for (const need of ['class="gf-form"', '/api/start', '/api/audiobook/tracks', 'class="gf-note"']) if (!listen.includes(need)) fail('the free audiobook has no ' + need);
+  const listen = old.slice(from, to + 9).replace(/<img (?![^>]*loading=)/g, '<img loading="lazy" ').replace('</form>', '</form>\n      <p class="gf-spot">Already use Spotify? <a href="https://open.spotify.com/show/790OirnWwm9Nc6jfLx2PYZ" rel="noopener">The audiobook is there too</a>.</p>');
+  for (const need of ['class="gf-form"', '/api/start', '/api/audiobook/tracks', 'class="gf-note"', 'class="gf-spot"']) if (!listen.includes(need)) fail('the free audiobook has no ' + need);
   const paper = one(old, /<h3>Paperback<\/h3><p class="offer-price"><b>([^<]+)<\/b>/g, 'paperback price')[1], kindle = one(old, /<span data-kindle-price><b>([^<]+)<\/b>/g, 'Kindle price')[1];
   const until = one(readFileSync('public/site.js', 'utf8'), /Date\.now\(\) < Date\.parse\('([^']+)'\)\) return;\s*document\.querySelectorAll\('\[data-kindle-price\]'\)/g, 'last day of the Kindle price')[1];
   if (!js.includes('Paperback ' + paper + '.')) fail('front.js shows another paperback price than ' + paper);
@@ -27,7 +27,7 @@ export default function build(get) {          // get(path): one file of web/fron
   let page = String(get('site.html'));
   page = swap(page, '<!--HEAD-->', '<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n' + keep.join('\n') + '\n<meta name="theme-color" content="#0d1a2e">');
   page = swap(page, '<!--LISTEN-->', listen); page = swap(page, '<!--FOLLOW-->', follow.join('\n  '));
-  page = swap(page, '{{PAPER}}', paper); page = swap(page, '{{KINDLE}}', kindle); page = swap(page, '{{UNTIL}}', until);
+  page = swap(page, '{{PAPER}}', paper, 2); page = swap(page, '{{KINDLE}}', kindle); page = swap(page, '{{UNTIL}}', until);
   if (/\{\{|<!--[A-Z]+-->/.test(page)) fail('a place was left empty');
 
   // 3. the old page, whole, at /home

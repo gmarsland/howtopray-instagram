@@ -45,7 +45,7 @@ nav{display:flex;gap:2px;font-weight:700}nav a{display:grid;place-items:center;m
 .acts{margin-top:auto;padding:0 var(--gut) max(22px,env(safe-area-inset-bottom));display:flex;gap:10px;transition:opacity .8s .4s}
 .acts .btn{flex:1 1 auto;padding-inline:14px;white-space:nowrap}
 .point{display:none}
-@media(max-width:480px){header nav a{padding:0 8px}[data-own] .brand{white-space:normal}[data-own] .brand span{max-width:6.4em}[data-own] header nav a[href='#book']{display:none}}@media(max-width:400px){nav a[href='#book']{display:none}}
+@media(max-width:480px){header{gap:6px}header nav{gap:0;font-size:17px}header nav a{padding:0 5.5px}[data-own] .brand{white-space:normal;gap:7px;font-size:14.5px}[data-own] .brand svg{width:25px}[data-own] .brand span{max-width:6.4em}header .toshop{padding:0 11px!important;margin-left:4px}}@media(max-width:365px){header nav a{padding:0 4px}header{padding-inline:14px}header .toshop{padding:0 9px!important}}@media(max-width:345px){header nav a[href='#book']{display:none}}
 #everyone{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .inside #hero{opacity:0}.inside #hint{visibility:hidden}.inside #hero *{pointer-events:none}
 .inside body{overflow:hidden}
@@ -88,6 +88,8 @@ blockquote{margin:26px 0;padding:0}blockquote p{position:relative;max-width:22em
 .cover{transform-origin:0 50%;transition:transform 1s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
 .cover img{width:100%;height:100%;object-fit:cover;display:block;border-radius:2px 5px 5px 2px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .cover::after{content:"";position:absolute;inset:0;transform:rotateY(180deg);backface-visibility:hidden;-webkit-backface-visibility:hidden;background:linear-gradient(90deg,#efe8d6,#fbf7ed)}
+.gf-spot{margin:14px 0 0;font-size:17px;color:#f5f0e4}.gf-spot a{color:#f7dc93}
+.now{display:none}@media(max-width:860px){.tome{width:min(54vw,400px)}#book .now{display:flex;width:fit-content;margin:34px auto 0}#book{gap:44px;padding-top:56px}}
 .tome.live .cover{transform:rotateY(-152deg)}
 
 /* the shop */
