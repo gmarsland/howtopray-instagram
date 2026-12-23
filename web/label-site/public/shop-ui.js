@@ -1238,14 +1238,22 @@
   // on the shop's pages, the "opens soon" words wait for the answer, so an open shop does not flash them first
   var soon = $$('[data-shop-closed]'); soon.forEach(function (e) { e.style.visibility = 'hidden'; });
   function settle() { soon.forEach(function (e) { e.style.visibility = ''; }); }
-  // the short list has two pictures for each colour; where the back is the third, it comes from /api/backs (never waited for longer than a second)
+  // the short list has two pictures for each colour; where the back is the third, it comes from /api/backs (never waited for longer than 0.4 seconds)
   var backs = ON_PIECE ? null : fetch('/api/backs').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
   function withBacks(s) {
     if (!s || !s.products) return s;
-    return Promise.race([backs, new Promise(function (ok) { setTimeout(ok, 1000, {}); })]).then(function (b) {
+    function put(b) {
       s.products.forEach(function (p) { var x = b[p.id]; if (x) (p.colours || []).forEach(function (c) { if (x[c.key] && c.photos && c.photos.length === 2) c.photos.push({ src: x[c.key], alt: p.name + ', the back', caption: '' }); }); });
       return s;
+    }
+    // when they come late, the cards already drawn take them up
+    backs.then(function (b) {
+      put(b);
+      $$('.lx-card[data-g^="premium-hoodie"] .card-dot[aria-pressed="true"]').forEach(function (d) {
+        if (d.getAttribute('data-dot') !== 'navy' && !$('.lx-inset', d.closest('.lx-card'))) dotPick(d);
+      });
     });
+    return Promise.race([backs, new Promise(function (ok) { setTimeout(ok, 400, {}); })]).then(put);
   }
   fetch('/api/shop' + (ON_PIECE ? (ASK ? '?state=' + ASK : '') : '?view=list' + (ASK ? '&state=' + ASK : '')), { headers: { accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (s) { return ON_PIECE ? s : withBacks(s); }).then(function (s) {
     settle();
