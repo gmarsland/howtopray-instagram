@@ -1866,24 +1866,22 @@
   "media": [
    {
     "type": "video",
-    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/bench.mp4",
-    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/06-bench.mp4",
     "buffer_asset": null,
     "cover_offset_ms": 1500,
-    "seconds": 5
+    "seconds": 5,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-06-bench.mp4"
    }
   ],
-  "caption": null,
+  "caption": "Who needs to hear it?\n\nThere is room on the bench for one more. Who would you ask to sit there?\n\nThe hoodie in this scene: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "youtube": {
    "title": "Who needs to hear it?",
-   "description": null,
+   "description": "There is room on the bench for one more. Who would you ask to sit there?\n\nThe hoodie in this scene: https://jesusisthehealer.shop/shop/hoodie?g=heavyweight-hoodie--jesus-is-the-healer&c=navy&utm_source=youtube&utm_medium=short&utm_content=somebody-bench\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
    "categoryId": "22",
    "isAiGenerated": true,
    "madeForKids": false
   },
-  "words_pending": true,
-  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 6 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
-  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 6; read again before booking",
+  "note": "Moving version. Graham said yes to making it public on 23 December 2026, 9.15 pm Sydney (project chat). Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "paper-simons-house",
@@ -1933,24 +1931,22 @@
   "media": [
    {
     "type": "video",
-    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/laundry.mp4",
-    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/01-laundry.mp4",
     "buffer_asset": null,
     "cover_offset_ms": 1500,
-    "seconds": 5
+    "seconds": 5,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-01-laundry.mp4"
    }
   ],
-  "caption": null,
+  "caption": "Who told you?\n\nYou are waiting for the washing. The person in front of you has their back to you. What would you want it to say?\n\nThe T-shirt in this scene: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "youtube": {
    "title": "Who told you?",
-   "description": null,
+   "description": "You are waiting for the washing. The person in front of you has their back to you. What would you want it to say?\n\nThe T-shirt in this scene: https://jesusisthehealer.shop/shop/t-shirt?g=heavyweight-t-shirt--it-is-finished&c=white&utm_source=youtube&utm_medium=short&utm_content=somebody-laundry\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
    "categoryId": "22",
    "isAiGenerated": true,
    "madeForKids": false
   },
-  "words_pending": true,
-  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 1 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
-  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 1; read again before booking",
+  "note": "Moving version. Graham said yes to making it public on 23 December 2026, 9.15 pm Sydney (project chat). Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "ad-book",
@@ -1991,24 +1987,22 @@
   "media": [
    {
     "type": "video",
-    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/disco.mp4",
-    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/04-disco.mp4",
     "buffer_asset": null,
     "cover_offset_ms": 1500,
-    "seconds": 5
+    "seconds": 5,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-04-disco.mp4"
    }
   ],
-  "caption": null,
+  "caption": "What did it say?\n\nFour words. There is room for all of them on one T-shirt, and you can read them from the other side of the rink.\n\nThe T-shirt in this scene: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "youtube": {
    "title": "What did it say?",
-   "description": null,
+   "description": "Four words. There is room for all of them on one T-shirt, and you can read them from the other side of the rink.\n\nThe T-shirt in this scene: https://jesusisthehealer.shop/shop/t-shirt?g=womens-relaxed-t-shirt--jesus-is-the-healer&c=pink&utm_source=youtube&utm_medium=short&utm_content=somebody-disco\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
    "categoryId": "22",
    "isAiGenerated": true,
    "madeForKids": false
   },
-  "words_pending": true,
-  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 4 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
-  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 4; read again before booking",
+  "note": "Moving version. Graham said yes to making it public on 23 December 2026, 9.15 pm Sydney (project chat). Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "episode-want-me-well",
@@ -2060,24 +2054,22 @@
   "media": [
    {
     "type": "video",
-    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/falls.mp4",
-    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/15-falls.mp4",
     "buffer_asset": null,
     "cover_offset_ms": 1500,
-    "seconds": 5
+    "seconds": 5,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-15-falls.mp4"
    }
   ],
-  "caption": null,
+  "caption": "Where will you wear it?\n\nIt goes with you to the shops, to the school gate and under a waterfall. The words on the back are what Jesus said to a man with leprosy.\n\nThe jumper in this scene: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "youtube": {
    "title": "Where will you wear it?",
-   "description": null,
+   "description": "It goes with you to the shops, to the school gate and under a waterfall. The words on the back are what Jesus said to a man with leprosy.\n\nThe jumper in this scene: https://jesusisthehealer.shop/shop/premium-crew-jumper?g=premium-crew-jumper--i-am-willing&c=white&utm_source=youtube&utm_medium=short&utm_content=somebody-falls\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
    "categoryId": "22",
    "isAiGenerated": true,
    "madeForKids": false
   },
-  "words_pending": true,
-  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 15 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
-  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 15; read again before booking",
+  "note": "Moving version. Graham said yes to making it public on 23 December 2026, 9.15 pm Sydney (project chat). Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "question-hardest",
@@ -2147,24 +2139,22 @@
   "media": [
    {
     "type": "video",
-    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/prayer.mp4",
-    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/11-prayer.mp4",
     "buffer_asset": null,
     "cover_offset_ms": 1500,
-    "seconds": 5
+    "seconds": 5,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-11-prayer.mp4"
    }
   ],
-  "caption": null,
+  "caption": "Can I pray for you?\n\nFive words you can say in the rain, to somebody you have never met. If you do not know what comes next, the prayer is free.\n\nThe free prayer: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "youtube": {
    "title": "Can I pray for you?",
-   "description": null,
+   "description": "Five words you can say in the rain, to somebody you have never met. If you do not know what comes next, the prayer is free.\n\nThe free prayer: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=somebody-prayer\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
    "categoryId": "22",
    "isAiGenerated": true,
    "madeForKids": false
   },
-  "words_pending": true,
-  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 11 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
-  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 11; read again before booking",
+  "note": "Moving version. Graham said yes to making it public on 23 December 2026, 9.15 pm Sydney (project chat). Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "paper-soldier",
@@ -2213,24 +2203,22 @@
   "media": [
    {
     "type": "video",
-    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/roses.mp4",
-    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/12-roses.mp4",
     "buffer_asset": null,
     "cover_offset_ms": 1500,
-    "seconds": 5
+    "seconds": 5,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-12-roses.mp4"
    }
   ],
-  "caption": null,
+  "caption": "Who came to see you?\n\nThink of the one who sat with you when you were sick. Send them this.\n\nThe T-shirt in this scene: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "youtube": {
    "title": "Who came to see you?",
-   "description": null,
+   "description": "Think of the one who sat with you when you were sick. Send them this.\n\nThe T-shirt in this scene: https://jesusisthehealer.shop/shop/women-s-relaxed-t-shirt?g=womens-relaxed-t-shirt--moved-with-compassion&c=pink&utm_source=youtube&utm_medium=short&utm_content=somebody-roses\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
    "categoryId": "22",
    "isAiGenerated": true,
    "madeForKids": false
   },
-  "words_pending": true,
-  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 12 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
-  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 12; read again before booking",
+  "note": "Moving version. Graham said yes to making it public on 23 December 2026, 9.15 pm Sydney (project chat). Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "episode-someone-i-love",
@@ -2306,42 +2294,33 @@
   "words_source": "plan/story-films/posts.json (project files): read again before booking"
  },
  {
-  "id": "reel-ephesians-3-20",
+  "id": "clothing-film-90",
   "kind": "reel",
   "day": "2027-01-18",
-  "slot": "morning",
-  "topic": "When it feels too big to ask for",
-  "layout": "dawn",
+  "series": "clothing",
+  "layout": "somebody-told-me",
+  "ai": true,
+  "verses": [],
+  "topic": "Somebody Told Me, the film",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-ephesians-3-20_dawn_1080x1920.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-ephesians-3-20_dawn_cover_1080x1920.jpg",
-    "cover_offset_ms": 10080,
-    "seconds": 13.58,
-    "alt": "When it feels too big to ask for. Graham Marsland reads: Now to Him who is able to do immeasurably more than all we ask or imagine, according to His power that is at work within us Ephesians 3:20. Jesus is the healer."
+    "cover_offset_ms": 1500,
+    "seconds": 90,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-told-me-90.mp4",
+    "buffer_asset": null
    }
   ],
-  "caption": "When it feels too big to ask for.\n\n“Now to Him who is able to do immeasurably more than all we ask or imagine, according to His power that is at work within us” (Ephesians 3:20)\n\nListen, then read it aloud yourself. It is what God has said.\n\nIf you lead a church, “This Sunday, in ten minutes” is free on the website, at /church/kit.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PraiseGod #HowToPray",
-  "series": "verse",
-  "verses": [
-   "Ephesians 3:20"
-  ],
-  "ai": false,
+  "caption": "Every square of this code is somebody\n\nSomebody told you about Jesus. Who will you tell?\n\nThe clothes: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "youtube": {
-   "title": "What if it feels too big to ask God for? | Ephesians 3:20 | Healing Scripture read aloud",
-   "description": "“Now to Him who is able to do immeasurably more than all we ask or imagine, according to His power that is at work within us” (Ephesians 3:20)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nIf you lead a church, “This Sunday, in ten minutes” is free on the website, at /church/kit.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "title": "Every square of this code is somebody",
+   "description": "Somebody told you about Jesus. Who will you tell?\n\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube&utm_medium=short&utm_content=somebody-film-90\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
    "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Film 1: I am willing (https://youtu.be/F94MlEUQmN4)"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
+   "isAiGenerated": true,
+   "madeForKids": false
   },
-  "note": "Made 23 December 2026 by Weekly videos. No Story goes with it (this week's orders).",
-  "title_test": "plan/posts/youtube-titles/titles.md in the project files"
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): its ending and hashtags. The title and first words were written by the daily task; read again before booking",
+  "note": "Moving version. Graham said yes to making it public on 23 December 2026, 9.15 pm Sydney (project chat). Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "paper-blind-man",
@@ -2529,42 +2508,33 @@
   "note": "Made 23 December 2026 by Weekly videos. No Story goes with it (this week's orders). Test: one phrase at a time, very large. Compare its average watch time with the other three Bible stories of this batch."
  },
  {
-  "id": "reel-romans-8-32",
+  "id": "clothing-film-30",
   "kind": "reel",
   "day": "2027-01-24",
-  "slot": "morning",
-  "topic": "Is God holding back?",
-  "layout": "arch",
+  "series": "clothing",
+  "layout": "somebody-told-me",
+  "ai": true,
+  "verses": [],
+  "topic": "Somebody Told Me, the film",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-romans-8-32_arch_1080x1920.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-romans-8-32_arch_cover_1080x1920.jpg",
-    "cover_offset_ms": 11090,
-    "seconds": 14.59,
-    "alt": "Is God holding back? Graham Marsland reads: He who did not spare His own Son but gave Him up for us all, how will He not also, along with Him, freely give us all things? Romans 8:32. Jesus is the healer."
+    "cover_offset_ms": 1500,
+    "seconds": 30,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-told-me-30.mp4",
+    "buffer_asset": null
    }
   ],
-  "caption": "Is God holding back?\n\n“He who did not spare His own Son but gave Him up for us all, how will He not also, along with Him, freely give us all things?” (Romans 8:32)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #TheCross #GodIsFaithful",
-  "series": "verse",
-  "verses": [
-   "Romans 8:32"
-  ],
-  "ai": false,
+  "caption": "Somebody told you. Who will you tell?\n\nThink of one person you know who is sick. Go and see them, and ask, \"Can I pray for you?\"\n\nThe clothes: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "youtube": {
-   "title": "When you wonder if God is holding back | Romans 8:32 | Healing Scripture read aloud",
-   "description": "“He who did not spare His own Son but gave Him up for us all, how will He not also, along with Him, freely give us all things?” (Romans 8:32)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "title": "Somebody told you. Who will you tell?",
+   "description": "Think of one person you know who is sick. Go and see them, and ask, \"Can I pray for you?\"\n\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube&utm_medium=short&utm_content=somebody-film-30\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
    "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
+   "isAiGenerated": true,
+   "madeForKids": false
   },
-  "note": "Made 23 December 2026 by Weekly videos. No Story goes with it (this week's orders).",
-  "title_test": "plan/posts/youtube-titles/titles.md in the project files"
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): its ending and hashtags. The title and first words were written by the daily task; read again before booking",
+  "note": "Moving version. Graham said yes to making it public on 23 December 2026, 9.15 pm Sydney (project chat). Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "story-reel-luke-17-14",
@@ -3018,6 +2988,44 @@
   "title_test": "plan/posts/youtube-titles/titles.md in the project files"
  },
  {
+  "id": "reel-ephesians-3-20",
+  "kind": "reel",
+  "day": "2027-02-08",
+  "slot": "morning",
+  "topic": "When it feels too big to ask for",
+  "layout": "dawn",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-ephesians-3-20_dawn_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-ephesians-3-20_dawn_cover_1080x1920.jpg",
+    "cover_offset_ms": 10080,
+    "seconds": 13.58,
+    "alt": "When it feels too big to ask for. Graham Marsland reads: Now to Him who is able to do immeasurably more than all we ask or imagine, according to His power that is at work within us Ephesians 3:20. Jesus is the healer."
+   }
+  ],
+  "caption": "When it feels too big to ask for.\n\n“Now to Him who is able to do immeasurably more than all we ask or imagine, according to His power that is at work within us” (Ephesians 3:20)\n\nListen, then read it aloud yourself. It is what God has said.\n\nIf you lead a church, “This Sunday, in ten minutes” is free on the website, at /church/kit.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PraiseGod #HowToPray",
+  "series": "verse",
+  "verses": [
+   "Ephesians 3:20"
+  ],
+  "ai": false,
+  "youtube": {
+   "title": "What if it feels too big to ask God for? | Ephesians 3:20 | Healing Scripture read aloud",
+   "description": "“Now to Him who is able to do immeasurably more than all we ask or imagine, according to His power that is at work within us” (Ephesians 3:20)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nIf you lead a church, “This Sunday, in ten minutes” is free on the website, at /church/kit.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false,
+   "related": {
+    "best": [
+     "Film 1: I am willing (https://youtu.be/F94MlEUQmN4)"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "note": "Made 23 December 2026 by Weekly videos. No Story goes with it (this week's orders). Moved from 2027-01-18 on 23 December 2026 for a clothing film.",
+  "title_test": "plan/posts/youtube-titles/titles.md in the project files"
+ },
+ {
   "id": "episode-lead-my-church",
   "kind": "carousel",
   "channels": [
@@ -3054,6 +3062,44 @@
   "caption": "How do I lead my church to pray for the sick?\n\nJesus did not send His followers out alone. He sent them two by two.\n\nOne thing to do this week: find one friend, and agree to look for one person to pray for.\n\nThere is a free kit for your church: a sermon outline, slides and six Sunday guides. HowToPrayForTheSickAndExpectAMiracle.com/church\n\nHear this question talked through, free, on the podcast at the link in my profile. Its two voices are made with artificial intelligence.\n\nJesus is the healer. Keep seeing your doctor.\n\n#HowToPrayForTheSick #PrayerForHealing #HealingPrayer #ChristianEncouragement #JesusHeals",
   "day": "2027-02-09",
   "words_source": "plan/episode-pictures/posts.json (project files)"
+ },
+ {
+  "id": "reel-romans-8-32",
+  "kind": "reel",
+  "day": "2027-02-10",
+  "slot": "morning",
+  "topic": "Is God holding back?",
+  "layout": "arch",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-romans-8-32_arch_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-romans-8-32_arch_cover_1080x1920.jpg",
+    "cover_offset_ms": 11090,
+    "seconds": 14.59,
+    "alt": "Is God holding back? Graham Marsland reads: He who did not spare His own Son but gave Him up for us all, how will He not also, along with Him, freely give us all things? Romans 8:32. Jesus is the healer."
+   }
+  ],
+  "caption": "Is God holding back?\n\n“He who did not spare His own Son but gave Him up for us all, how will He not also, along with Him, freely give us all things?” (Romans 8:32)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #TheCross #GodIsFaithful",
+  "series": "verse",
+  "verses": [
+   "Romans 8:32"
+  ],
+  "ai": false,
+  "youtube": {
+   "title": "When you wonder if God is holding back | Romans 8:32 | Healing Scripture read aloud",
+   "description": "“He who did not spare His own Son but gave Him up for us all, how will He not also, along with Him, freely give us all things?” (Romans 8:32)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false,
+   "related": {
+    "best": [
+     "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "note": "Made 23 December 2026 by Weekly videos. No Story goes with it (this week's orders). Moved from 2027-01-24 on 23 December 2026 for a clothing film.",
+  "title_test": "plan/posts/youtube-titles/titles.md in the project files"
  },
  {
   "id": "episode-still-the-same",
