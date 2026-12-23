@@ -35,8 +35,8 @@
   "comment": "Who told you? Write their name here.\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "03.jpg",
   "size": 4938337,
-  "et_day": "2027-01-05",
-  "melbourne": "Jan 6, 2027 4:00 AM"
+  "et_day": "2027-01-16",
+  "melbourne": "Jan 17, 2027 4:00 AM"
  },
  "04": {
   "title": "What did it say? | Women's Christian T-shirt: Jesus is the healer",
@@ -61,8 +61,8 @@
   "comment": "Which song do you always sing out loud?\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "05.jpg",
   "size": 4478916,
-  "et_day": "2027-01-09",
-  "melbourne": "Jan 10, 2027 4:00 AM"
+  "et_day": "2027-01-18",
+  "melbourne": "Jan 19, 2027 4:00 AM"
  },
  "06": {
   "title": "Who needs to hear it? | Christian hoodie: Jesus is the healer",
@@ -178,8 +178,8 @@
   "comment": "Who is the first person you would tell?\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "14.jpg",
   "size": 5409038,
-  "et_day": "2026-12-31",
-  "melbourne": "Jan 1, 2027 4:00 AM"
+  "et_day": "2027-01-15",
+  "melbourne": "Jan 16, 2027 4:00 AM"
  },
  "15": {
   "title": "Where will you wear it? | Christian jumper: I am willing",
@@ -191,8 +191,8 @@
   "comment": "Where will you wear yours?\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "15.jpg",
   "size": 4557678,
-  "et_day": "2026-12-27",
-  "melbourne": "Dec 28, 2026 4:00 AM"
+  "et_day": "2027-01-02",
+  "melbourne": "Jan 3, 2027 4:00 AM"
  },
  "16": {
   "title": "Who's coming with you? | Christian hoodie: Fix our eyes on Jesus",
@@ -204,8 +204,8 @@
   "comment": "Who is coming with you?\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "16.jpg",
   "size": 4853509,
-  "et_day": "2027-01-02",
-  "melbourne": "Jan 3, 2027 4:00 AM"
+  "et_day": "2027-01-14",
+  "melbourne": "Jan 15, 2027 4:00 AM"
  },
  "17": {
   "title": "Say it again! | Christian jumper: Greater things than these",
@@ -217,8 +217,8 @@
   "comment": "What do you never get tired of saying?\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "17.jpg",
   "size": 4249752,
-  "et_day": "2027-01-06",
-  "melbourne": "Jan 7, 2027 4:00 AM"
+  "et_day": "2027-01-17",
+  "melbourne": "Jan 18, 2027 4:00 AM"
  },
  "18": {
   "title": "One more time! | Everything in one code",
@@ -286,5 +286,109 @@
   "size": 52573892,
   "et_day": "2026-12-25",
   "melbourne": "Dec 26, 2026 4:00 AM"
+ },
+ "wear": {
+  "title": "What did you say? | What happens when you wear it",
+  "desc": "Think of the last back you stood behind. Now think of what yours could say. Send this to somebody who is braver on the back than out loud.\n\nTo open the shop, tap our name and then the first link.\n\nThe clothes: https://jesusisthehealer.shop\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #christiantshirts #prayforthesick #christianstreetwear",
+  "parts": [
+   "wear.mp4"
+  ],
+  "list": "Start here: Somebody Told Me",
+  "comment": "What would you want yours to say?\n\nThe shop is the first link on our channel. Tap our name.",
+  "cover": "wear.jpg",
+  "size": 40566537,
+  "et_day": "2026-12-27",
+  "melbourne": "Dec 28, 2026 4:00 AM"
+ },
+ "wearwide": {
+  "title": "What happens when you wear it | JESUS is the healer.",
+  "desc": "Think of the last back you stood behind. Now think of what yours could say. Send this to somebody who is braver on the back than out loud.\n\nSee the clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=video&utm_content=wear-film\n\nPause on the code and scan it with your phone. It opens a free prayer.\n\nGifts for someone who is sick: https://jesusisthehealer.shop/gifts-for-someone-who-is-sick?utm_source=youtube-shop&utm_medium=video&utm_content=wear-film\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #christiantshirts #prayforthesick #christianstreetwear",
+  "parts": [
+   "wearwide.mp4"
+  ],
+  "list": "Start here: Somebody Told Me",
+  "comment": "What would you want yours to say?\n\nThe clothes: https://jesusisthehealer.shop",
+  "cover": "wearwide.jpg",
+  "size": 31253920,
+  "et_day": "2026-12-27",
+  "melbourne": "Dec 28, 2026 4:00 AM"
+ },
+ "wear1": {
+  "title": "What did you say? | You can be shy and still say it",
+  "desc": "You can be shy and still say it.\n\nTo open the shop, tap our name and then the first link.\n\nThe clothes: https://jesusisthehealer.shop\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nSend this to the one who told you.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #christiantshirts #prayforthesick #christianstreetwear",
+  "parts": [
+   "wear1.mp4"
+  ],
+  "list": "Hoodies and jumpers",
+  "comment": "Would you find it easier to wear it than to say it?\n\nThe shop is the first link on our channel. Tap our name.",
+  "cover": "wear1.jpg",
+  "size": 5276633,
+  "et_day": "2026-12-31",
+  "melbourne": "Jan 1, 2027 4:00 AM"
+ },
+ "wear2": {
+  "title": "Who's behind you? | Christian clothing people can read",
+  "desc": "In the queue, on the escalator, at the school gate: somebody is always behind you.\n\nTo open the shop, tap our name and then the first link.\n\nThe clothes: https://jesusisthehealer.shop\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nSend this to the one who told you.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #christiantshirts #prayforthesick #christianstreetwear",
+  "parts": [
+   "wear2.mp4"
+  ],
+  "list": "Hoodies and jumpers",
+  "comment": "Where do you spend the most time standing in a queue?\n\nThe shop is the first link on our channel. Tap our name.",
+  "cover": "wear2.jpg",
+  "size": 4995819,
+  "et_day": "2027-01-09",
+  "melbourne": "Jan 10, 2027 4:00 AM"
+ },
+ "wear3": {
+  "title": "What does it say? | Christian jumper with a code to scan",
+  "desc": "There is one thing to read, and one thing to scan. The prayer that opens is free.\n\nTo open the shop, tap our name and then the first link.\n\nThe clothes: https://jesusisthehealer.shop\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nSend this to the one who told you.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #christiantshirts #prayforthesick #christianstreetwear",
+  "parts": [
+   "wear3.mp4"
+  ],
+  "list": "Hoodies and jumpers",
+  "comment": "Would you scan it?\n\nThe shop is the first link on our channel. Tap our name.",
+  "cover": "wear3.jpg",
+  "size": 5213465,
+  "et_day": "2027-01-05",
+  "melbourne": "Jan 6, 2027 4:00 AM"
+ },
+ "wear4": {
+  "title": "What does it do? | The code opens a free prayer",
+  "desc": "The code opens a prayer for you, or for somebody you love who is sick. No email, no cost.\n\nTo open the shop, tap our name and then the first link.\n\nThe clothes: https://jesusisthehealer.shop\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nSend this to someone who is sitting beside a bed.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #christiantshirts #prayforthesick #christianstreetwear",
+  "parts": [
+   "wear4.mp4"
+  ],
+  "list": "Learn to pray for someone who is sick",
+  "comment": "Who would you pray it for?\n\nThe shop is the first link on our channel. Tap our name.",
+  "cover": "wear4.jpg",
+  "size": 4345143,
+  "et_day": "2027-01-19",
+  "melbourne": "Jan 20, 2027 4:00 AM"
+ },
+ "wear5": {
+  "title": "What will you do? | When somebody reads your back",
+  "desc": "Somebody asks about your back. That is the moment to turn around.\n\nTo open the shop, tap our name and then the first link.\n\nThe clothes: https://jesusisthehealer.shop\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nSend this to the one who told you.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #christiantshirts #prayforthesick #christianstreetwear",
+  "parts": [
+   "wear5.mp4"
+  ],
+  "list": "Hoodies and jumpers",
+  "comment": "What would you say first?\n\nThe shop is the first link on our channel. Tap our name.",
+  "cover": "wear5.jpg",
+  "size": 6757804,
+  "et_day": "2027-01-20",
+  "melbourne": "Jan 21, 2027 4:00 AM"
+ },
+ "wear6": {
+  "title": "Can I pray for you? | Five words, and a free prayer",
+  "desc": "Five words. If you do not know what comes next, the prayer is free.\n\nTo open the shop, tap our name and then the first link.\n\nThe clothes: https://jesusisthehealer.shop\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nSend this to someone who is sitting beside a bed.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #christiantshirts #prayforthesick #christianstreetwear",
+  "parts": [
+   "wear6.mp4"
+  ],
+  "list": "Learn to pray for someone who is sick",
+  "comment": "Who asked you last?\n\nThe shop is the first link on our channel. Tap our name.",
+  "cover": "wear6.jpg",
+  "size": 7218222,
+  "et_day": "2027-01-06",
+  "melbourne": "Jan 7, 2027 4:00 AM"
  }
 }
