@@ -426,7 +426,7 @@
   var ASKS = { '12c6c106': 'listen', '0758b519': 'prayer', '5fd9df5e': 'podcast', '8599ef05': 'book' };
   // Graham, 24 December 2026: "I want the image of the person on the cover photo, not another person." So a card plays only the person and the place
   // on its own cover: SONG goes with SHOTS, and a cover filmed later stands here, by the name of its picture: /song/card/<name>-v1.mp4.
-  var FILMED = { '28a2d607': 'bridge', cafe: 'cafe', '51eeb198': 'truck', '3b397217': 'car' };
+  var FILMED = { '28a2d607': 'bridge', cafe: 'cafe', '51eeb198': 'truck', '3b397217': 'car', '9c3b80d0': 'tower', '68d8563f': 'studio', '10302802': 'jump', '3a9a2732': 'kayak' };
   var LIT = null, backT = 0, SLOW = /2g|3g/.test((navigator.connection && navigator.connection.effectiveType) || ''), STILL = REDUCE || SLOW || !!(navigator.connection && navigator.connection.saveData);
   function liveOf(g, c) {
     if (g.quiet || !g.wear) return ''; // the candle and the card were filmed in another room than their cover shows
