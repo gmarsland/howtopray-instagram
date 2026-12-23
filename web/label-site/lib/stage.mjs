@@ -12,12 +12,20 @@ const backAt = (p, c) => (c.photos.findIndex((f) => f.kind === 'back') + 1 || (c
 // The puzzles' first pictures all lay on the same cream cloth, and one coaster on grey. The same pictures again, each on a table of its own; the puzzle itself is untouched.
 const PUZZLES = { 'ninety-nine-and-one-the-lost-sheep-puzzle': 'sheep', 'what-does-it-say-the-puzzle-you-can-scan': 'code', 'the-last-piece-a-puzzle-for-a-hospital-table': 'last',
   'every-word-of-mark-1-000-piece-puzzle': 'mark', 'not-by-sight-the-almost-impossible-puzzle': 'sight', 'where-jesus-healed-a-map-in-pieces': 'map', 'cork-coaster-jesus-is-the-healer-with-a-free-prayer-code': 'coaster' };
+// The original pieces ("Jesus is the healer") show people in their first pictures, and the back, with its code, came sixth.
+// Nobody should have to look for it: where the list holds it, it is named here, and the shop puts it second.
+export function heroBack(p, c) {
+  if (!/-jesus-is-the-healer$/.test(p.slug) || !/^(heavyweight|womens|kids-t)/.test(p.slug) || !c.photos) return -1;
+  const i = /^heavyweight-crew/.test(p.slug) ? 0 : 5;
+  return c.photos.length > i ? i : -1;
+}
 export function withSets(s) {
   for (const p of (s && s.products) || []) for (const c of p.colours || []) {
     if (!c.photos) continue;
     if (PUZZLES[p.slug] && c.photos[0]) c.photos[0].dressed = '/sets/puzzle-' + PUZZLES[p.slug] + '.webp';
     if (/^crew-socks-/.test(p.slug) && c.photos.length === 2) c.photos.reverse(); // the socks on somebody's feet first, the sheet with the print after
-    const back = backAt(p, c);
+    const hb = heroBack(p, c); if (hb >= 0) c.photos[hb].kind = 'back';
+    const back = hb < 0 && /-jesus-is-the-healer$/.test(p.slug) && !/^heavyweight-crew/.test(p.slug) ? -1 : backAt(p, c);
     c.photos.forEach((f, i) => { const set = setOf(p.slug, c.key, i) || setOf(p.slug, c.key, i === back ? 'back' : f.kind === 'front' ? 'front' : ''); if (set) f.set = set; });
   }
   return s;

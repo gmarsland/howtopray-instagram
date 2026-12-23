@@ -25,7 +25,7 @@ export function named(s, x, g, c) {
   if (!mine.length) return null;
   const r = mine[0], lines = [...new Set(all.filter((y) => y.label && !y.quiet).map((y) => y.line))];
   const colour = mine.flatMap((y) => y.p.colours || []).find((k) => k.key === c);
-  const shot = r.label && !r.quiet && !r.kids && colour && (SHOTS[r.women ? 'women' : r.base][lines.indexOf(r.line)] || {})[c];
+  const shot = (SHOTS.hero[g] && SHOTS.hero[g][c]) || r.label && !r.quiet && !r.kids && colour && (SHOTS[r.women ? 'women' : r.base][lines.indexOf(r.line)] || {})[c];
   const prices = mine.flatMap((y) => (y.p.variants && y.p.variants.length ? y.p.variants.map((v) => v.p).filter((n) => n != null) : [y.p.price]));
   const price = prices.length ? Math.min(...prices) : r.p.price;
   return {
