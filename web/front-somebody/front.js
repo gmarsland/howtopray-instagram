@@ -89,7 +89,7 @@ const wall = $('#wall'), cv = $('#code'), g = cv.getContext('2d'), slots = [...d
 let W = 0, H = 0, D = 1, wide = false, M = 100;
 let topEnd = 200, actsTop = 700;
 const cam = { x: 18.5, y: 18.5, m: 8 }, HOME = { x: 18.5, y: 18.5 };
-let mode = 'intro', t0 = 0, awake = -1, awakeAt = 0, grow = 0, open = -1, tour = 0, pointer = null, light = { x: 0, y: 0, r: 1, k: 0 }, seen = true, fall = null, A = 0;
+let mode = 'intro', t0 = 0, awake = -1, awakeAt = 0, grow = 0, open = -1, want = -1, tour = 0, pointer = null, light = { x: 0, y: 0, r: 1, k: 0 }, seen = true, fall = null, A = 0;
 const focus = () => wide ? [W * .66, H * .52] : [W * .5, H * .53];
 function size() {
   const b = wall.getBoundingClientRect(); W = b.width; H = b.height; wide = W > 860; D = Math.min(devicePixelRatio || 1, W * H > 1.6e6 ? 1.25 : 2);
@@ -139,7 +139,7 @@ function tick(ms) {
   if (mode === 'intro') {                                    // the code, whole; then the camera falls in among the people
     t0 ||= now; const k = calm ? 1 : clamp((now - t0 - .35) / 1.9, 0, 1), e = io(k), m0 = Math.min(W, H) * .8 / N;
     cam.m = m0 * (M / m0) ** e; const q = 1 - e; draw(g, W, H, { ...HOME, m: cam.m }, lerp(fx, W / 2, q), lerp(fy, H / 2, q), { day: 1 - clamp(k * 1.7, 0, 1), living: clamp(k * 2 - 1, 0, 1) });
-    if (k > .5) root.classList.add('in'); if (k === 1 && ready) { mode = 'wall'; cam.m = M; root.classList.add('in'); tour = now + .1; }
+    if (k > .5) root.classList.add('in'); if (k === 1 && ready) { mode = 'wall'; cam.m = M; root.classList.add('in'); tour = now + .1; if (want >= 0) { const i = want; want = -1; enter(i); return; } }
   } else if (mode === 'wall') wallFrame(dt, fx, fy);
   else if (mode === 'opening') {
     const k = clamp((now - fall.t) / .85, 0, 1), e = io(k), p = PEOPLE[open], f = fall.from, mx = Math.max(W, H) * 1.15;
@@ -191,6 +191,7 @@ let awakeMine = false;
 /* ---------- inside one person */
 const say = $('#say');
 function enter(i) {
+  if (mode === 'intro') { want = i; return; }                 // pressed while the camera is still falling: open as soon as it lands
   if (mode !== 'wall') return; if (awake !== i) { wake(i, true); grow = 1; }
   const s = slots[A]; open = i; pointer = null; fall = { t: now || performance.now() / 1000, from: card(PEOPLE[i]), m: cam.m, x: cam.x, y: cam.y };
   root.classList.add('inside'); $('#hero').inert = $('#below').inert = true; if (scrollY) scrollTo({ top: 0 }); sing(i); speak(i); play(s); mode = 'opening'; kick();
