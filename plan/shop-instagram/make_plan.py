@@ -1,0 +1,50 @@
+"""The calendar and captions of the shop's own Instagram (JESUS is the healer). Writes plan.json beside this file.
+Films keep the US day that the clothing YouTube channel has for them, so one calendar serves the label.
+Usage: python3 plan/shop-instagram/make_plan.py META.json   (META: meta.json of the clothing YouTube channel)"""
+import json, pathlib, sys
+from datetime import datetime
+from zoneinfo import ZoneInfo
+here = pathlib.Path(__file__).parent; root = here.parent.parent
+meta = json.load(open(sys.argv[1])); ET = ZoneInfo("America/New_York")
+queue = json.load(open(root / "plan/queue.json")); queue = queue if isinstance(queue, list) else next(v for v in queue.values() if isinstance(v, list))
+END = ("Jesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\n"
+       "The people, places and song are made with AI. The clothes and their words are the ones in the shop.")
+STILL = END.replace("The people, places and song are", "The people and places are")
+TAGS = "#jesusisthehealer #christianclothing #christiantshirts #prayforthesick #christianstreetwear"
+SHOP = "See it at JesusIsTheHealer.shop. The link is in our profile."
+FREE = {"09": "The book is at HowToPrayForTheSickAndExpectAMiracle.com",
+        "10": "Hear it free at HowToPrayForTheSickAndExpectAMiracle.com/podcast",
+        "11": "Read it at HowToPrayForTheSickAndExpectAMiracle.com/pray",
+        "13": "Hear it free at HowToPrayForTheSickAndExpectAMiracle.com/audiobook"}
+RAW = "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/"
+def due(day, hour): return datetime.fromisoformat(f"{day}T{hour:02d}:00").replace(tzinfo=ET).isoformat()
+items = []
+for k, m in meta.items():
+    if k in ("wide", "xmas"): continue          # the wide film is the same film; the Christmas film is on the book's Instagram that day
+    paras = m["desc"].split("\n\n"); send = next((p for p in paras if p.startswith("Send this")), "Send this to the one who told you.")
+    q = m["title"].split(" | ")[0]
+    if k in ("90", "30"): q = "Who told you?"
+    if k == "12": send = ""                       # its first words already ask the reader to send it
+    items.append({"id": "film-" + k, "kind": "reel", "day": m["et_day"], "due": due(m["et_day"], 18), "ai": True, "cover_offset_ms": 1500,
+                  "source": {"90": "media/clothing/somebody-told-me-90.mp4", "30": "media/clothing/somebody-told-me-30.mp4"}.get(k, "media/clothing-youtube/somebody-told-me/" + k + ".mp4 on branch claude/project-thread-zpll3q"),
+                  "caption": "\n\n".join(filter(None, [q, paras[0], FREE.get(k, SHOP), send, END, TAGS]))})
+C = [("hoodie-jesus-is-the-healer", "2026-12-24", 20, "Who would you wear it for?", "The person in front of you may love somebody who is sick. The front says who Jesus is. The code on the back opens a free prayer.\n\nHeavyweight hoodie, navy, from US$79. Made when you order it. It runs small, so order one size up.", "Send this to the one who told you."),
+     ("t-shirt-jesus-is-the-healer-pink", "2026-12-28", 12, "Who will ask you about it?", "Four words on the front. If somebody asks, you can say, “May I pray for you?” The code on the back opens a free prayer you can read together.\n\nWomen’s T-shirt, pink, from US$45. Made when you order it.", "Send this to the friend you would have coffee with."),
+     ("t-shirt-it-is-finished", "2026-12-31", 12, "What did He say?", "“It is finished.” (From John 19:30) Three words from the cross, on the back of a white T-shirt.\n\nHeavyweight T-shirt, white, from US$49. Made when you order it.", "Send this to the one who told you."),
+     ("jumper-i-am-willing", "2027-01-04", 12, "Is He willing?", "A man with leprosy asked Him. Jesus reached out His hand, touched him, and said, “I am willing.” (From Mark 1:41) His answer is on the back.\n\nPremium crew jumper, white, from US$69. Made when you order it.", "Send this to someone who is sitting beside a bed.")]
+for i, d, h, q, t, s in C:
+    items.append({"id": "pictures-" + i, "kind": "carousel", "day": d, "due": due(d, h), "ai": True,
+                  "media": [RAW + f"media/shop-instagram/carousels/{i}_{n}.jpg" for n in (1, 2, 3)], "caption": "\n\n".join([q, t, SHOP, s, STILL, TAGS])})
+items.sort(key=lambda x: x["due"])
+# No film on the day the book's Instagram has the same one.
+book = {}
+NAMES = "laundry arcade balls disco pottery bench candle greeting book podcast prayer roses listen bumper falls stage bounce finale".split()
+for x in queue:
+    if "instagram" in x.get("channels", []) and x["id"].startswith("clothing-") and x.get("day"):
+        n = x["id"].removeprefix("clothing-"); k = n[5:] if n.startswith("film-") else f"{NAMES.index(n)+1:02d}"
+        book[k] = x["day"]
+clash = [x["id"] for x in items if x["id"].startswith("film-") and book.get(x["id"][5:]) == x["day"]]
+assert not clash, clash
+assert all(len(x["caption"]) <= 2200 and x["caption"].count("#") <= 5 for x in items)
+(here / "plan.json").write_text(json.dumps(items, indent=1, ensure_ascii=False) + "\n")
+for x in items: print(x["due"], x["id"], "| book:", book.get(x["id"][5:], "-"))
