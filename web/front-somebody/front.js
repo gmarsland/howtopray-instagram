@@ -5,14 +5,15 @@ const $ = s => document.querySelector(s), root = document.documentElement;
 const AT = new URL('.', document.currentScript.src).href, OWN = root.hasAttribute('data-own');   // where the pictures are; data-own: this is the website itself
 const BOOK = OWN ? '' : 'https://howtoprayforthesickandexpectamiracle.com', SHOP = 'https://jesusisthehealer.shop';
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
+let film = !calm; root.classList.toggle('film', film);         // the films carry their own words; without them the page writes the words itself
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const B = .625;                                             // one beat of the song, in seconds
 
 /* ---------- the people. q and a: [word, beat it is sung on]; a slash starts a new line */
 const PEOPLE = [
   ['prayer',  [['Can',0],['I',.5],['/pray',1],['for',1.25],['you?',1.5]], [['Yes,',0],['please',1],['do.',2]], 'You can pray it with them, word for word. It is free, and it asks for no email.', 'Open the prayer', BOOK+'/pray'],
-  ['bench',   [['Who',0],['needs',.5],['/to',1],['hear',1.25],['it?',1.75]], [['Somebody',0],['/I',1.5],['love.',2]], 'Say their name, and pray for them now. It takes less than a minute.', 'Pray for them by name', BOOK+'/hand'],
-  ['roses',   [['Who',0],['came',.5],['/to',1],['see',1.25],['you?',1.5]], [['Somebody',0],['/came!',2]], 'Send a prayer to somebody who is sick tonight. Choose the words, then send them by message.', 'Send a prayer', BOOK+'/send'],
+  ['bench',   [['Who',0],['needs',.5],['/to',1],['hear',1.25],['it?',1.75]], [['Somebody',0],['/I',1.5],['love.',2]], 'Jesus is the healer. The navy hoodie, with the code on the back. From US$79.', 'See the hoodie', SHOP+'/shop/hoodie?g=heavyweight-hoodie--jesus-is-the-healer&c=navy'],
+  ['roses',   [['Who',0],['came',.5],['/to',1],['see',1.25],['you?',1.5]], [['Somebody',0],['/came!',2]], 'Moved with compassion. The pink T-shirt, with the code on the back.', 'See the T-shirt', SHOP+'/shop/women-s-relaxed-t-shirt?g=womens-relaxed-t-shirt--moved-with-compassion&c=pink'],
   ['podcast', [['What',0],['if',.5],['I’m',.75],['/frightened?',1]], [['Go',0],['anyway.',1]], 'An episode for a parent whose child is sick. Thirteen minutes, and it ends with a prayer.', 'Listen to the episode', BOOK+'/podcast/how-do-i-pray-for-my-child-when-i-am-frightened'],
   ['book',    [['What',0],['do',.5],['/I',1],['say?',1.5]], [['It’s',0],['all',.5],['/in',1],['the',1.25],['book.',1.5]], 'Fourteen short chapters, and the words to pray. Paperback US$14.99.', 'Buy the paperback', BOOK+'/buy/paperback'],
   ['laundry', [['Who',0],['told',1],['/you?',1.5]], [['Somebody',0],['/told',1.5],['me!',2]], 'It is finished. The white T-shirt, with the code on the back. From US$49.', 'See the T-shirt', SHOP+'/shop/t-shirt?g=heavyweight-t-shirt--it-is-finished&c=white'],
@@ -21,7 +22,7 @@ const PEOPLE = [
   ['disco',   [['What',0],['did',.5],['/it',1],['say?',1.5]], [['Jesus',0],['/is',1],['the',1.25],['healer!',1.5]], 'The pink T-shirt, with the code on the back. From US$45.', 'See the T-shirt', SHOP+'/shop/t-shirt?g=womens-relaxed-t-shirt--jesus-is-the-healer&c=pink'],
   ['greeting',[['What',0],['do',.5],['I',.75],['/bring',1],['her?',1.5]], [['Bring',0],['her',.5],['/a',1],['prayer.',1.5]], 'Cards with God’s Word to stand on, and a prayer ready. Free to open on your phone.', 'Open the prayer cards', BOOK+'/cards'],
   ['falls',   [['Where',0],['will',.5],['you',.75],['/wear',1],['it?',1.5]], [['Everywhere',0],['/I',1.5],['go!',2]], 'I am willing. The white jumper, with the code on the back. From US$69.', 'See the jumper', SHOP+'/shop/premium-crew-jumper?g=premium-crew-jumper--i-am-willing&c=white'],
-  ['stage',   [['Who’s',0],['coming',.5],['/with',1],['you?',1.5]], [['Everybody!',0]], 'Bring your whole church. A sermon outline, slides and six Sunday guides, all free.', 'Open the church kit', BOOK+'/church'],
+  ['stage',   [['Who’s',0],['coming',.5],['/with',1],['you?',1.5]], [['Everybody!',0]], 'Let us fix our eyes on Jesus. The pink hoodie, with the code on the back.', 'See the hoodie', SHOP+'/shop/premium-hoodie?g=premium-hoodie--let-us-fix-our-eyes-on-jesus&c=pink'],
   ['arcade',  [['Where',0],['did',.5],['you',.75],['/read',1],['it?',1.5]], [['Right',0],['on',1],['/his',1.5],['back!',2]], 'The same yesterday and today and forever. The navy hoodie, with the code on the back.', 'See the hoodie', SHOP+'/shop/premium-hoodie?g=premium-hoodie--jesus-christ-is-the-same-yesterday-and-today-and-forever&c=navy'],
   ['pottery', [['Say',0],['it',.5],['/louder!',1]], [['Jesus',0],['/is',1],['the',1.25],['healer!',1.5]], 'At the name of Jesus every knee should bow. The pink hoodie, with the code on the back.', 'See the hoodie', SHOP+'/shop/premium-hoodie?g=premium-hoodie--at-the-name-of-jesus-every-knee-should-bow&c=pink'],
   ['balls',   [['Who',0],['told',1],['/him?',1.5]], [['Somebody',0],['/told',1.5],['him!',2]], 'Taking Jesus at His word. The navy T-shirt, with the code on the back.', 'See the T-shirt', SHOP+'/shop/t-shirt?g=heavyweight-t-shirt--taking-jesus-at-his-word&c=navy'],
@@ -105,15 +106,19 @@ function load(slot, i) {
   const paint = () => { if (slot.who !== i) return; const x = t.getContext('2d'); x.drawImage(p.img, 0, 0, 14, 24); a.width = 160; a.height = 270; const y = a.getContext('2d'); y.imageSmoothingQuality = 'high'; y.drawImage(t, 0, 0, 160, 270); };
   p.img.complete && p.img.naturalWidth ? paint() : p.img.addEventListener('load', paint, { once: true });
 }
-const play = slot => { if (!calm) slot.querySelector('video').play().catch(() => {}); };
+const play = slot => { if (!calm) slot.querySelector('video').play().catch(e => { if (e.name === 'NotAllowedError') { film = false; root.classList.remove('film'); } }); };   // a phone that saves its battery refuses to play: then the page writes the words
+for (const s of slots) s.querySelector('video').addEventListener('playing', e => { if (s !== slots[A]) return; const left = 8 * B - e.target.currentTime; if (mode === 'wall' && !awakeMine) tour = now + left; if (on) sing(s.who); });
 const pause = slot => slot.querySelector('video').pause();
+
+/* where a film stands when it fills the screen: whole, with the button beneath it on a phone and beside it on a computer */
+const box = () => { const h = wide ? H : Math.min(W * 16 / 9, H - ($('.then').offsetHeight || 170) + 6); return { w: h * 9 / 16, h }; };
 
 /* the picture inside a frame of any shape: it covers a small square, and stands whole on a wide screen */
 function frame(slot, x, y, w, h, full, round) {
-  const v = slot.querySelector('video'), cover = Math.max(w, h * 9 / 16), whole = wide ? h * 9 / 16 : w * 1.04, vw = lerp(cover, whole, full), vh = vw * 16 / 9;
+  const v = slot.querySelector('video'), cover = Math.max(w, h * 9 / 16), whole = film ? box().w : wide ? h * 9 / 16 : w * 1.04, vw = lerp(cover, whole, full), vh = vw * 16 / 9;
   slot.style.cssText = `display:block;width:${w}px;height:${h}px;transform:translate(${x}px,${y}px);border-radius:${round}px;z-index:${slot.z || 2}`;
-  v.style.cssText = `width:${vw}px;height:${vh}px;transform:translate(${lerp((w - vw) / 2, wide ? w * .32 - vw / 2 : (w - vw) / 2, full)}px,${lerp((h - vh) * .16, wide ? 0 : -vh * .085, full)}px)`;
-  slot.classList.toggle('whole', wide && full > .02); slot.style.setProperty('--full', full);
+  v.style.cssText = `width:${vw}px;height:${vh}px;transform:translate(${lerp((w - vw) / 2, wide ? w * .32 - vw / 2 : (w - vw) / 2, full)}px,${lerp((h - vh) * .16, wide || film ? 0 : -vh * .085, full)}px)`;
+  slot.classList.toggle('whole', full > .02 && (wide || whole < W - 2)); slot.style.setProperty('--full', full);
 }
 function words(el, list, gold) { el.innerHTML = ''; el.className = 'words' + (gold ? ' gold' : ''); for (const [w, b] of list) { if (w[0] === '/') el.append(document.createElement('br')); const s = document.createElement('span'); s.textContent = w.replace('/', ''); s.style.animationDelay = `${b * B + .05}s`; el.append(s, ' '); } }
 
@@ -123,12 +128,12 @@ function wake(i, mine) {
   if (i < 0) { awake = -1; hush(); hint.classList.remove('on'); return; }
   awake = i; awakeAt = now; grow = 0; load(s, i); s.z = 2; const v = s.querySelector('video'); try { v.currentTime = 0; } catch {} play(s);
   words($('#hq'), PEOPLE[i].q); words($('#ha'), PEOPLE[i].a.map(([w, b]) => [w, b + 4]), true); hint.classList.add('on');
-  if (mine) sing(i);
+  tour = now + 8 * B + 1.5; if (calm || !film) sing(i); else hush();
   if (!calm) load(slots[1 - A], (i + 1) % PEOPLE.length);
 }
 const at = p => { const [fx, fy] = focus(); return [fx + (p.c + .5 - cam.x) * cam.m, fy + (p.r + .5 - cam.y) * cam.m]; };
 function card(p) {
-  const top = wide ? 92 : topEnd, low = wide ? 150 : H - actsTop + W * .13 + 22, h = wide ? Math.min(H * .68, 600) : Math.min(H - top - low, W * 1.24), w = h * 9 / 16, [x, y] = at(p);   // the answer needs one line of room below the card
+  const top = wide ? 84 : topEnd, low = film ? (wide ? 28 : H - actsTop + 16) : wide ? 150 : H - actsTop + W * .13 + 22, h = wide ? Math.min(H - top - low, film ? 720 : 600) : Math.min(H - top - low, W * 1.5), w = h * 9 / 16, [x, y] = at(p);   // the answer needs one line of room below the card
   return [clamp(x - w / 2, 14, W - w - 14), clamp(y - h / 2, top, H - h - low), w, h];
 }
 
@@ -151,6 +156,7 @@ function tick(ms) {
   } else if (mode === 'falling') {                            // out of one person's code, and into the next square
     const k = clamp((now - fall.t) / 1.45, 0, 1), e = k * k * (3 - 2 * k), p = PEOPLE[fall.to], m0 = (wide ? H * .3 : W * .42) / N, mx = Math.max(W, H) * 1.02, m = m0 * (mx / m0) ** (e ** 1.25), old = slots[1 - A], nxt = slots[A];
     const sx = lerp(wide ? W * .32 : W / 2, W / 2, clamp(e * 2, 0, 1)), sy = lerp(H * .44, H / 2, clamp(e * 2, 0, 1)), home = clamp(e * 3, 0, 1);
+    if (k > .7 && !fall.begun) { fall.begun = true; speak(fall.to); play(nxt); if (!film) sing(fall.to); }
     g.clearRect(0, 0, W, H); g.globalAlpha = 1; cv.style.opacity = clamp(k * 9, 0, 1);
     draw(g, W, H, { x: lerp(18.5, p.c + .5, home), y: lerp(18.5, p.r + .5, home), m }, sx, sy, { over: true, day: 1 - clamp((e - .42) * 4.5, 0, 1), living: clamp(e * 3 - 1, 0, 1), colour: clamp(e * 2.4 - 1, 0, .8), hole: p });
     g.fillStyle = `rgba(13,26,46,${.28 * Math.sin(Math.PI * k)})`; g.fillRect(0, 0, W, H);
@@ -173,7 +179,7 @@ function wallFrame(dt, fx, fy) {
     light.k *= 1 - dt * 3;
     if (!calm && now > tour) {                               // nobody is touching it: one person after another, on the beat
       let i = awake; do i = (i + 1) % PEOPLE.length; while (wide && at(PEOPLE[i])[0] < W * .52);
-      awakeMine = false; wake(i); tour = now + (awakeAt === now ? 8 : 6) * B;
+      awakeMine = false; wake(i);
     }
   }
   light.r = M * 2.3;
@@ -207,9 +213,9 @@ function speak(i) {
 }
 function settle() { frame(slots[A], 0, 0, W, H, 1, 0); slots[A].z = 2; cv.style.opacity = ''; cv.style.zIndex = ''; mode = 'open'; if (!calm) load(slots[1 - A], (open + 1) % PEOPLE.length); $('#close').focus({ preventScroll: true }); }
 function next(step = 1) {
-  if (mode !== 'open') return; const to = (open + step + PEOPLE.length) % PEOPLE.length; A = 1 - A; const n = slots[A]; load(n, to); n.z = 4; slots[1 - A].z = 2; try { n.querySelector('video').currentTime = 0; } catch {} play(n); sing(to); speak(to);
-  if (calm) { slots[1 - A].style.cssText = ''; open = to; settle(); return; }
-  cv.style.zIndex = 3; cv.style.opacity = 0; fall = { t: performance.now() / 1000, to }; mode = 'falling'; kick();
+  if (mode !== 'open') return; const to = (open + step + PEOPLE.length) % PEOPLE.length; A = 1 - A; const n = slots[A]; load(n, to); n.z = 4; slots[1 - A].z = 2; try { n.querySelector('video').currentTime = 0; } catch {} say.classList.remove('on');
+  if (calm) { sing(to); speak(to); slots[1 - A].style.cssText = ''; open = to; settle(); return; }
+  cv.style.zIndex = 3; cv.style.opacity = 0; fall = { t: performance.now() / 1000, to, begun: false }; n.querySelector('video').pause(); mode = 'falling'; kick();
 }
 function leave() {
   if (mode !== 'open') return; hush(); say.hidden = true; root.classList.remove('inside'); $('#hero').inert = $('#below').inert = false; const p = PEOPLE[open]; for (const s of slots) { s.style.cssText = ''; pause(s); }
@@ -222,13 +228,13 @@ async function sing(i) {
   if (!on) return; hush(); const id = PEOPLE[i].id, mark = voice = {};
   songs[id] ||= fetch(`${AT}a/${id}.mp3`).then(r => r.arrayBuffer()).then(b => ac.decodeAudioData(b));
   const buf = await songs[id].catch(() => null); if (!buf || voice !== mark || !on) return;
-  const s = ac.createBufferSource(), v = ac.createGain(); s.buffer = buf; v.gain.value = .9; s.connect(v).connect(ac.destination); s.start(); mark.stop = () => { v.gain.setTargetAtTime(0, ac.currentTime, .05); s.stop(ac.currentTime + .3); };
+  const s = ac.createBufferSource(), v = ac.createGain(), at = film ? slots[A].querySelector('video').currentTime % 5 : 0; s.buffer = buf; if (film) { s.loop = true; s.loopEnd = 8 * B; } v.gain.value = .9; s.connect(v).connect(ac.destination); s.start(0, at); mark.stop = () => { v.gain.setTargetAtTime(0, ac.currentTime, .05); s.stop(ac.currentTime + .3); };
 }
 function hush() { voice?.stop?.(); voice = null; }
 for (const b of document.querySelectorAll('[data-sound]')) b.addEventListener('click', e => {
   e.stopPropagation(); on = !on; if (on) { count('Front: music on'); ac ||= new (window.AudioContext || window.webkitAudioContext)(); ac.resume(); }
   for (const x of document.querySelectorAll('[data-sound]')) { x.setAttribute('aria-pressed', on); x.querySelector('span').textContent = on ? 'Music on' : x.dataset.sound; }
-  const i = open >= 0 ? open : awake; if (on && i >= 0) { sing(i); if (open < 0) { words($('#hq'), PEOPLE[i].q); words($('#ha'), PEOPLE[i].a.map(([w, k]) => [w, k + 4]), true); tour = now + 8 * B; } else speak(i); } else hush();
+  const i = open >= 0 ? open : awake; if (on && i >= 0) { sing(i); if (film) return; if (open < 0) { words($('#hq'), PEOPLE[i].q); words($('#ha'), PEOPLE[i].a.map(([w, k]) => [w, k + 4]), true); tour = now + 8 * B; } else speak(i); } else hush();
 });
 
 /* ---------- hands and keys */
@@ -250,6 +256,8 @@ new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen) { kick();
 document.addEventListener('visibilitychange', () => { if (document.hidden) hush(); });
 new ResizeObserver(() => { size(); if (mode === 'open') frame(slots[A], 0, 0, W, H, 1, 0); }).observe(wall); size();
 if (calm) wake(0);
+
+for (const a of document.querySelectorAll('.toshop')) a.addEventListener('click', () => count('Front: straight to the shop'));
 
 /* ---------- further down: everything that moves, moves when you point at it, or when it reaches the middle of a phone */
 const live = [...document.querySelectorAll('[data-play]')]; let playing = null;

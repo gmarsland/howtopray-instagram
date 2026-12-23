@@ -37,7 +37,7 @@
 ],
 [
 "a/finale.mp3",
-"1cfed1ede0a64655797685020c8e4327d1a02de5"
+"02bc384e068b45c8bcb55bd64ac8403c67a442d7"
 ],
 [
 "a/greeting.mp3",
@@ -85,23 +85,23 @@
 ],
 [
 "front.css",
-"d8a8961d19b2135b1a5fb225be6bae8366d115d4"
+"c09beb44fb7324bf4574db016a11431c510977a9"
 ],
 [
 "front.js",
-"bfc466798d63bf048994cac115946803d766c948"
+"2abce7019e5fa2bd539d73e6635acfd26875d10c"
 ],
 [
 "share.jpg",
-"fd578e8add5778a45073b25e7482a6b345270f39"
+"1543af001177a77846bee701eb9160cdc2cf1458"
 ],
 [
 "site.html",
-"33e2d1963a29e7a6142c806c996d10abef1e494e"
+"f90d04650c4fb003fe8d257bb453ef9dca612403"
 ],
 [
 "v/arcade.mp4",
-"7aa494ccda3cc28d1e3c908f92c2854f6031ace9"
+"04b7e3ba66b7dd5c93365761add1ba48954c2267"
 ],
 [
 "v/arcade.webp",
@@ -109,7 +109,7 @@
 ],
 [
 "v/balls.mp4",
-"ee42fa30b92f316aee14971b2cde6bf3204db407"
+"aa04a76060dff931c95d0f66250f0f46f44366f5"
 ],
 [
 "v/balls.webp",
@@ -117,7 +117,7 @@
 ],
 [
 "v/bench.mp4",
-"b956b8c1a2e5dc66ed8602afa8522920b34c996a"
+"8b22180118661c4a1884a482ebbd711de3d564a5"
 ],
 [
 "v/bench.webp",
@@ -125,7 +125,7 @@
 ],
 [
 "v/book.mp4",
-"f4d8d9db178cc512635212d15cbb71cccf37d257"
+"8c65e357d3e6bddf1c247aa23ca886d11d57eb04"
 ],
 [
 "v/book.webp",
@@ -137,7 +137,7 @@
 ],
 [
 "v/bounce.mp4",
-"afb1721cf6224873ac8afdc8827fdc5f005dd5c6"
+"49b5e7243fef829e568d75ce57215f55b5312dd6"
 ],
 [
 "v/bounce.webp",
@@ -145,7 +145,7 @@
 ],
 [
 "v/bumper.mp4",
-"90be70c5fbaa49103c6a214d6246623c8b7306c3"
+"d295705cfa5af93c07ad0a1cce90f9e78a0d9e68"
 ],
 [
 "v/bumper.webp",
@@ -153,7 +153,7 @@
 ],
 [
 "v/candle.mp4",
-"610d4d0eceda90f511c795101234b6726562d017"
+"5ef68cfb40b7ba41dc108bd1c177e769907c0c5b"
 ],
 [
 "v/candle.webp",
@@ -161,7 +161,7 @@
 ],
 [
 "v/disco.mp4",
-"914a00b51a45dc3d2a02b199e5676602cea2bd87"
+"a83815b82c95957705a333e655902e0266eeb0b4"
 ],
 [
 "v/disco.webp",
@@ -169,7 +169,7 @@
 ],
 [
 "v/falls.mp4",
-"ff5ac53164624abacb38eecb4ff955eb39a9f024"
+"ab3eb49c3fac1f29530f3bf952253ca5a52305ee"
 ],
 [
 "v/falls.webp",
@@ -177,7 +177,7 @@
 ],
 [
 "v/finale.mp4",
-"b47b5502368d427e05b9a4fa620cb8cdd48aff35"
+"371ba32eceebef7bc7a667749970e38f1c0ea154"
 ],
 [
 "v/finale.webp",
@@ -185,7 +185,7 @@
 ],
 [
 "v/greeting.mp4",
-"a3c4876715957b7e5415dd3b9e04bcf4a7155e30"
+"efe3a14b0c3b24ec760b56742ba514e4cb0c3326"
 ],
 [
 "v/greeting.webp",
@@ -193,7 +193,7 @@
 ],
 [
 "v/laundry.mp4",
-"d7a3f6c957b3fc518241227079bb04e4b5048ae1"
+"c15c2da1f90fa70458bea270b2ce8e7676326516"
 ],
 [
 "v/laundry.webp",
@@ -201,7 +201,7 @@
 ],
 [
 "v/listen.mp4",
-"e4073841b532a26672de026577a4f66201d6df19"
+"75762ba3e374943ef3776332ce87d83c2c2cf52b"
 ],
 [
 "v/listen.webp",
@@ -209,7 +209,7 @@
 ],
 [
 "v/podcast.mp4",
-"4ab77a87f11a09e3a24d2290483c72cacd3457c3"
+"0bfaf860d11eef2cceca52db5dfc0f1eacd9e62e"
 ],
 [
 "v/podcast.webp",
@@ -217,7 +217,7 @@
 ],
 [
 "v/pottery.mp4",
-"65fa9f294ed69f85cb086c22afd583e896a362e2"
+"b21c84e52ac2639b4f95a21ec731bad53f0471f5"
 ],
 [
 "v/pottery.webp",
@@ -225,7 +225,7 @@
 ],
 [
 "v/prayer.mp4",
-"801c9d91b0e40c7618e95c87435445f75aad0f09"
+"38da9d50944436d9111704f684aa8baaea20817f"
 ],
 [
 "v/prayer.webp",
@@ -233,7 +233,7 @@
 ],
 [
 "v/roses.mp4",
-"adc4d736dfe156b74c538977b438055493676557"
+"1ff9454c17f731e613d91ff2602ca73eaa14bd68"
 ],
 [
 "v/roses.webp",
@@ -241,7 +241,7 @@
 ],
 [
 "v/stage.mp4",
-"f127522030ece1772169977bd3f81fa92134118a"
+"cdd687ae66cc67b5c148d2d5ce8944bb145d6979"
 ],
 [
 "v/stage.webp",
