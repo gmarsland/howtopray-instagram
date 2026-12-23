@@ -8,7 +8,7 @@ const book = (path, place) => { const [p, h] = path.split('#'); return BOOK + p 
 const NAV = [['/pray', 'Free prayer', 'Prayer'], ['/cards', 'Prayer cards', 'Cards'], ['/films', 'The films', 'Films'], ['/#book', 'The book', 'Book'], ['/audiobook', 'The audiobook', 'Audiobook'], ['/podcast', 'The podcast', 'Podcast']];
 const FOOT = [['/pray', 'Free prayer'], ['/cards', 'Prayer cards'], ['/films', 'The films'], ['/#book', 'The book'], ['/audiobook', 'The audiobook'], ['/podcast', 'The podcast'], ['/40', 'Forty days of prayer'], ['/church', 'For churches'], ['/app', 'Help build the prayer app'], ['/privacy', 'Privacy']];
 
-export function page({ title, description, path, image, type = 'website', data, closedHidden, box, boxAttr = '', noindex, ogTitle, main }) {
+export function page({ title, description, path, image, type = 'website', data, closedHidden, box, boxAttr = '', noindex, ogTitle, ogPath, ogImage, ogDescription, main }) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,10 +20,10 @@ export function page({ title, description, path, image, type = 'website', data, 
 ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${SITE}${esc(path)}">`}
 <meta property="og:site_name" content="Jesus is the healer">
 <meta property="og:title" content="${esc(ogTitle || title)}">
-<meta property="og:description" content="${esc(description)}">
-<meta property="og:url" content="${SITE}${esc(path)}">
+<meta property="og:description" content="${esc(ogDescription || description)}">
+<meta property="og:url" content="${SITE}${esc(ogPath || path)}">
 <meta property="og:type" content="${type}">
-<meta property="og:image" content="${esc(image || SITE + '/og.jpg')}">
+<meta property="og:image" content="${esc(ogImage || image || SITE + '/og.jpg')}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13233f">
 <link rel="preconnect" href="${BOOK}">

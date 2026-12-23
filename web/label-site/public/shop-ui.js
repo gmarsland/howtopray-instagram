@@ -28,7 +28,7 @@
   // interesting", "make people want to buy this". One photograph for each kind of piece, line (in the shop's order) and
   // colour: [file in /shop-people, m or w, where they are]. No photograph and no background is used for two pieces.
   // Pink is worn by women only and navy by men only. Each shows the front, which is the same on every piece of the label.
-  var SHOTS = {"hoodie":[{"pink":["88d64ea6","w","with hot air balloons behind"],"navy":["9c3b80d0","m","on a rooftop by a water tower"],"white":["96cb059e","m","on a chairlift in the snow"]},{"pink":["c12cc9c6","w","in front of a bright painting"],"navy":["9100c628","m","in an empty skate bowl"],"white":["367ab0b9","m","in a red canyon"]},{"navy":["cbf3fb79","m","on a subway platform"],"white":["4e2ece50","w","on a mint scooter in an old town"]},{"pink":["ccf4d7f0","w","beside a turquoise vintage car"],"navy":["45931e7d","m","in a record shop"],"white":["8b8c1f8c","m","by a brick wall and fire escape"]},{"pink":["f0f7a8ed","w","under bunting in an old street"],"white":["e687f219","m","in a lemon grove"]},{"pink":["12c6c106","w","in a recording studio"],"navy":["346c5d8d","m","in a red diner booth"],"white":["ee986802","w","under red lanterns"]},{"navy":["178703f4","m","in a games arcade"],"white":["0758b519","w","under an umbrella in the rain at night"]},{"pink":["6d2d9f4f","w","in an art studio"],"navy":["970b1b8c","m","walking across a salt flat at sunset"],"white":["87765772","w","in a tiled courtyard"]},{"pink":["01e4e5ab","w","in a photo booth"],"white":["3f8ebbf4","m","on a pink tennis court"]},{"pink":["ee5efd00","w","in a red barber chair"],"navy":["b6431c6a","m","in a field of tulips"]},{"navy":["eb478043","m","in a field of sunflowers"],"white":["5fd9df5e","w","in a boxing gym"]},{"pink":["4992fb37","w","in a bakery full of macarons"],"navy":["eabcc0c2","m","at a carnival at dusk"]},{"pink":["0545947c","w","with an ice cream"],"white":["8e6796e6","m","in a greenhouse full of leaves"]},{"pink":["3e9623ae","w","at a pottery wheel"],"navy":["4f32d46f","m","at a car wash"]},{"navy":["d5251368","m","at a bowling alley"],"white":["ab23baa3","w","on a snowy summit"]},{"pink":["44aa8c8a","w","on a jazz stage"],"white":["aa80b8e4","m","at a climbing wall"]},{"navy":["51eeb198","m","at a yellow food truck"],"white":["7e783cca","w","by a turquoise door and cactus"]}],"jumper":[{"pink":["8e201d52","w","by a carousel"],"navy":["c264e9dd","m","by a campfire"],"white":["b0c61b55","m","beside a hot spring in the snow"]},{"pink":["13f3af7a","w","at a drive-in cinema"],"navy":["c6977045","m","by a red and white lighthouse"],"white":["80ebc050","m","by a waterfall"]},{"navy":["7c211338","m","in a coffee roastery"],"white":["e2045fda","w","in a glasshouse of water lilies"]},{"pink":["b6890429","w","jumping on trampolines"],"navy":["2bb445e6","m","in a vineyard at harvest"],"white":["823b1cb9","m","in a strawberry field"]},{"pink":["4ced1d00","w","at a mint and cream motel"],"white":["8d300e69","m","at a picnic in the park"]},{"pink":["38e66038","w","at the cinema with popcorn"],"navy":["10ad7359","m","in a woodworker’s shop"],"white":["3b397217","m","on a mint convertible at sunset"]},{"navy":["ad821dde","m","on a red running track"],"white":["274b1ec0","w","on a city bridge at night"]},{"pink":["739e378d","w","in a red bumper car"],"navy":["e769281a","m","outside a corner fruit shop"],"white":["3517f1be","w","in a bamboo forest"]},{"pink":["f679a012","w","on a theatre stage"],"white":["b3114e91","m","on a rooftop garden"]},{"pink":["710839e9","w","on a sailing boat"],"navy":["d7996e91","m","in a motorcycle garage"],"white":["28a2d607","w","on a rope bridge"]},{"navy":["0ecfc6f6","m","in a flower shop"],"white":["8021c2e9","w","in red desert dunes"]},{"pink":["8599ef05","w","at an airport window"],"navy":["43ed8ff3","m","on a football pitch under lights"],"white":["9206fe77","w","in an apple orchard"]},{"pink":["efe1e214","w","in a grand train station"],"white":["97f43a37","m","in a car park under violet light"]},{"pink":["3a9a2732","w","in a yellow kayak"],"navy":["69eb3811","m","on a BMX track"]},{"pink":["7c358d74","w","in an old train carriage"],"navy":["7fceae2d","m","beside a canal"]},{"pink":["fba104fd","w","on a ferry with gulls overhead"],"navy":["22c53bb5","m","at a surf shack"]},{"pink":["9ef2d19e","w","on a silver escalator"],"navy":["97caf57e","m","beside a camper van"]}],"tee":[{"navy":["3cb2f295","m","among giant balloons"]},{"white":["815567a4","m","on a tiled staircase"]},{"navy":["0f9ed071","m","on a stack of televisions"],"white":["a43ca6f0","m","on a mini golf course"]},{"navy":["6c768398","m","in falling gold confetti"]},{"navy":["daa20503","m","in a cobalt blue studio"],"white":["46d5e3ba","m","in a lavender field"]},{"navy":["9cd3c790","m","in blue and violet light"]},{"navy":["6c2c052b","m","against giant paper flowers"]},{"white":["95a48ea9","m","on a street of palm trees at sunset"]},{"navy":["3bbe5677","m","among soap bubbles"],"white":["5750cbce","m","beside giant chess pieces"]},{"navy":["10302802","m","jumping in a mustard studio"]},{"navy":["dbeead3b","m","in a ball pit"],"white":["dd5fb684","m","in a market of marigolds"]},{"navy":["6a1084c6","m","on a mosaic bench"]},{"navy":["7b1260b0","m","on a pink spiral staircase"]},{"white":["ec3d5059","m","on mossy volcanic rock"]},{"navy":["90aa04e6","m","in a spice market"],"white":["35056313","m","on hay bales in a barn"]},{"navy":["adcb34cb","m","against sunlit concrete"]},{"navy":["fca2d08d","m","by a white modern building"],"white":["ce8686b2","m","in an orange laundromat"]}],"women":[{"pink":["2b6d6fb1","w","at a roller rink"]},{"white":["742a8215","w","in an old bookshop"]},{"pink":["4c2de765","w","on a yellow lifeguard tower"]},{"pink":["e8bddcd3","w","at a table tennis table in the park"]},{"white":["b6d6015d","w","under the northern lights"]},{"pink":["68d8563f","w","in a dance studio"]},{"white":["33610dc6","w","by a canal of painted houses"]},{"pink":["4503d4d5","w","at an outdoor gym"]},{"white":["b689af5e","w","in a street of painted houses"]},{"pink":["07828f08","w","dancing in a tiled underpass"]},{"pink":["142d63d5","w","in a red photography darkroom"]},{"white":["b92bc834","w","with a red tractor and wheat"]},{"pink":["04d70c0c","w","against a wall of roses"]},{"pink":["eefc1550","w","in a tailor’s shop"]},{"pink":["8761d141","w","in a vintage clothes shop"]},{"white":["837b7edc","w","at a ranch fence with horses"]},{"pink":["d8d99ffb","w","under an arch of balloons"]}]};
+  var SHOTS = {"hoodie":[{"pink":["88d64ea6","w","with hot air balloons behind"],"navy":["9c3b80d0","m","on a rooftop by a water tower"],"white":["96cb059e","m","on a chairlift in the snow"]},{"pink":["c12cc9c6","w","in front of a bright painting"],"navy":["9100c628","m","in an empty skate bowl"],"white":["367ab0b9","m","in a red canyon"]},{"navy":["cbf3fb79","m","on a subway platform"],"white":["4e2ece50","w","on a mint scooter in an old town"]},{"pink":["ccf4d7f0","w","beside a turquoise vintage car"],"navy":["/rise/court","m","standing up out of a wheelchair on a painted basketball court"],"white":["8b8c1f8c","m","by a brick wall and fire escape"]},{"pink":["f0f7a8ed","w","under bunting in an old street"],"white":["e687f219","m","in a lemon grove"]},{"pink":["12c6c106","w","in a recording studio"],"navy":["346c5d8d","m","in a red diner booth"],"white":["ee986802","w","under red lanterns"]},{"navy":["178703f4","m","in a games arcade"],"white":["0758b519","w","under an umbrella in the rain at night"]},{"pink":["6d2d9f4f","w","in an art studio"],"navy":["970b1b8c","m","walking across a salt flat at sunset"],"white":["87765772","w","in a tiled courtyard"]},{"pink":["01e4e5ab","w","in a photo booth"],"white":["3f8ebbf4","m","on a pink tennis court"]},{"pink":["ee5efd00","w","in a red barber chair"],"navy":["b6431c6a","m","in a field of tulips"]},{"navy":["eb478043","m","in a field of sunflowers"],"white":["5fd9df5e","w","in a boxing gym"]},{"pink":["4992fb37","w","in a bakery full of macarons"],"navy":["eabcc0c2","m","at a carnival at dusk"]},{"pink":["/rise/jacaranda","w","stepping up out of a wheelchair under purple jacaranda trees"],"white":["8e6796e6","m","in a greenhouse full of leaves"]},{"pink":["3e9623ae","w","at a pottery wheel"],"navy":["4f32d46f","m","at a car wash"]},{"navy":["d5251368","m","at a bowling alley"],"white":["ab23baa3","w","on a snowy summit"]},{"pink":["44aa8c8a","w","on a jazz stage"],"white":["aa80b8e4","m","at a climbing wall"]},{"navy":["51eeb198","m","at a yellow food truck"],"white":["7e783cca","w","by a turquoise door and cactus"]}],"jumper":[{"pink":["8e201d52","w","by a carousel"],"navy":["c264e9dd","m","by a campfire"],"white":["b0c61b55","m","beside a hot spring in the snow"]},{"pink":["13f3af7a","w","at a drive-in cinema"],"navy":["c6977045","m","by a red and white lighthouse"],"white":["80ebc050","m","by a waterfall"]},{"navy":["7c211338","m","in a coffee roastery"],"white":["e2045fda","w","in a glasshouse of water lilies"]},{"pink":["b6890429","w","jumping on trampolines"],"navy":["2bb445e6","m","in a vineyard at harvest"],"white":["/rise/rooftop","m","standing up out of a wheelchair on a rooftop, with a fist in the air"]},{"pink":["4ced1d00","w","at a mint and cream motel"],"white":["8d300e69","m","at a picnic in the park"]},{"pink":["38e66038","w","at the cinema with popcorn"],"navy":["10ad7359","m","in a woodworker’s shop"],"white":["3b397217","m","on a mint convertible at sunset"]},{"navy":["ad821dde","m","on a red running track"],"white":["274b1ec0","w","on a city bridge at night"]},{"pink":["739e378d","w","in a red bumper car"],"navy":["e769281a","m","outside a corner fruit shop"],"white":["3517f1be","w","in a bamboo forest"]},{"pink":["f679a012","w","on a theatre stage"],"white":["b3114e91","m","on a rooftop garden"]},{"pink":["710839e9","w","on a sailing boat"],"navy":["d7996e91","m","in a motorcycle garage"],"white":["28a2d607","w","on a rope bridge"]},{"navy":["0ecfc6f6","m","in a flower shop"],"white":["8021c2e9","w","in red desert dunes"]},{"pink":["8599ef05","w","at an airport window"],"navy":["43ed8ff3","m","on a football pitch under lights"],"white":["9206fe77","w","in an apple orchard"]},{"pink":["efe1e214","w","in a grand train station"],"white":["97f43a37","m","in a car park under violet light"]},{"pink":["3a9a2732","w","in a yellow kayak"],"navy":["69eb3811","m","on a BMX track"]},{"pink":["7c358d74","w","in an old train carriage"],"navy":["7fceae2d","m","beside a canal"]},{"pink":["fba104fd","w","on a ferry with gulls overhead"],"navy":["22c53bb5","m","at a surf shack"]},{"pink":["9ef2d19e","w","on a silver escalator"],"navy":["97caf57e","m","beside a camper van"]}],"tee":[{"navy":["3cb2f295","m","among giant balloons"]},{"white":["815567a4","m","on a tiled staircase"]},{"navy":["0f9ed071","m","on a stack of televisions"],"white":["a43ca6f0","m","on a mini golf course"]},{"navy":["6c768398","m","in falling gold confetti"]},{"navy":["daa20503","m","in a cobalt blue studio"],"white":["46d5e3ba","m","in a lavender field"]},{"navy":["9cd3c790","m","in blue and violet light"]},{"navy":["6c2c052b","m","against giant paper flowers"]},{"white":["95a48ea9","m","on a street of palm trees at sunset"]},{"navy":["3bbe5677","m","among soap bubbles"],"white":["5750cbce","m","beside giant chess pieces"]},{"navy":["10302802","m","jumping in a mustard studio"]},{"navy":["dbeead3b","m","in a ball pit"],"white":["dd5fb684","m","in a market of marigolds"]},{"navy":["6a1084c6","m","on a mosaic bench"]},{"navy":["7b1260b0","m","on a pink spiral staircase"]},{"white":["ec3d5059","m","on mossy volcanic rock"]},{"navy":["90aa04e6","m","in a spice market"],"white":["35056313","m","on hay bales in a barn"]},{"navy":["adcb34cb","m","against sunlit concrete"]},{"navy":["fca2d08d","m","by a white modern building"],"white":["ce8686b2","m","in an orange laundromat"]}],"women":[{"pink":["2b6d6fb1","w","at a roller rink"]},{"white":["742a8215","w","in an old bookshop"]},{"pink":["4c2de765","w","on a yellow lifeguard tower"]},{"pink":["e8bddcd3","w","at a table tennis table in the park"]},{"white":["b6d6015d","w","under the northern lights"]},{"pink":["68d8563f","w","in a dance studio"]},{"white":["33610dc6","w","by a canal of painted houses"]},{"pink":["4503d4d5","w","at an outdoor gym"]},{"white":["b689af5e","w","in a street of painted houses"]},{"pink":["07828f08","w","dancing in a tiled underpass"]},{"pink":["142d63d5","w","in a red photography darkroom"]},{"white":["b92bc834","w","with a red tractor and wheat"]},{"pink":["04d70c0c","w","against a wall of roses"]},{"pink":["eefc1550","w","in a tailor’s shop"]},{"pink":["8761d141","w","in a vintage clothes shop"]},{"white":["837b7edc","w","at a ranch fence with horses"]},{"pink":["d8d99ffb","w","under an arch of balloons"]}]};
   var SHOT_HERO = [['75b34337', 'A man in the navy hoodie beside a pool with a pink flamingo', 'men'], ['f678c2f5', 'A woman laughing in the pink hoodie against an orange wall', 'women'], ['cb78c868', 'A man smiling in the white hoodie above blue domes and the sea', 'men']];
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -40,7 +40,7 @@
 
   // Pictures through Vercel's image service, at the size the screen needs; the original address if that fails.
   var HOSTS = /^https:\/\/(imgproxy\.fourthwall\.(dev|com)|cdn\.fourthwall\.com)\//;
-  var OWN = /^\/shop-people\/[0-9a-f]{8}\.webp$/;
+  var OWN = /^\/(shop-people\/[0-9a-f]{8}|rise\/[a-z]+)\.webp$/;
   function opt(src, w) { return OWN.test(src) ? (w > 640 ? src : src.replace('.webp', '-s.webp')) : HOSTS.test(src) ? BOOK + '/_vercel/image?url=' + encodeURIComponent(src) + '&w=' + w + '&q=75' : src; }
   function srcset(src) { return OWN.test(src) ? src.replace('.webp', '-s.webp') + ' 600w, ' + src + ' 1200w' : HOSTS.test(src) ? [384, 640, 828, 1200].map(function (w) { return opt(src, w) + ' ' + w + 'w'; }).join(', ') : ''; }
   function img(src, alt, o) {
@@ -121,6 +121,45 @@
     var list = START.filter(function (x) { return GKEY[x[0]]; }); if (list.length < 3) return '';
     return '<section class="lx-sec lx-start" id="start" aria-labelledby="start-h"><div class="sh-wide"><div class="lx-hd"><div><h2 id="start-h">Start with one of these</h2><p class="lx-sub">JESUS is the healer on the front. A line and a free prayer on the back.</p></div></div>' +
       '<ul class="lx-start-grid">' + list.map(function (x) { return card(GKEY[x[0]], { colour: x[1], why: x[2], sizes: '(min-width: 760px) 23vw, 46vw' }); }).join('') + '</ul><p class="lx-ai">The people and places are made with artificial intelligence. The designs are the real ones.</p></div></section>';
+  }
+
+  // ---------- getting up ----------
+  // Graham, 23 December 2026: "Show some photos of people stepping up out of a wheelchair rather than staying in a wheelchair."
+  // The people are not real, so no word here says that one of them was healed. The verse is what Jesus said, and the question is for the reader.
+  var RISE = [['greater', 'premium-hoodie', 'navy'], ['compassion', 'premium-hoodie', 'pink'], ['greater', 'premium-crew-jumper', 'white']];
+  function getUp() {
+    var list = RISE.map(function (x) {
+      var g = GROUPS.filter(function (h) { return h.key.indexOf(x[1] + '--') === 0 && h.key.indexOf(x[0]) > 0; })[0], c = g && g.colours.filter(function (k) { return k.key === x[2]; })[0], s = g && shotOf(g, c);
+      return s ? { g: g, c: c, s: s } : null;
+    }).filter(Boolean);
+    if (list.length < 3) return '';
+    return '<section class="lx-rise" aria-labelledby="rise-h"><div class="lx-rise-w"><blockquote><h2 id="rise-h">\u201cI tell you, get up, pick up your mat, and go home.\u201d</h2><cite>Jesus, to a man carried in on a mat \u00b7 Mark 2:11</cite></blockquote>' +
+      '<ul class="lx-rise-pics">' + list.map(function (x) {
+        return '<li><a href="' + esc(groupHref(x.g, x.c.key)) + '" data-piece-link><span class="card-pic lx-rise-pic">' + img(x.s.src, x.s.alt, { sizes: '(min-width: 760px) 32vw, 84vw', w: 1200 }) + '</span><b>' + esc(title(x.g)) + '</b><i>' + esc(x.g.kind) + ' \u00b7 ' + priceText(x.g) + '</i></a></li>';
+      }).join('') + '</ul>' +
+      '<div class="lx-rise-ask"><p><b>Four people carried him there.</b> Who would you carry?</p><a class="btn lx-btn-gold" href="' + BOOK + '/pray?utm_source=label&amp;utm_content=rise">Pray for them now, free</a>' +
+      '<p class="lx-ai">The people and places are made with artificial intelligence, and show nobody\u2019s real healing. The designs are the real ones.</p></div></div></section>';
+  }
+  // ---------- passing it on ----------
+  // The song's other half: whoever was told tells somebody. One press opens the phone's own way of sending; elsewhere the link is copied.
+  function tellHtml(where) {
+    return '<div class="lx-tell"><h2>Tell somebody</h2><p>Did a name come to mind? Send them the song, or a free prayer.</p>' +
+      '<p class="lx-tell-go"><button type="button" class="btn lx-btn-gold" data-tell="song" data-at="' + where + '">Send the song</button><button type="button" class="btn lx-btn-ghost" data-tell="prayer" data-at="' + where + '">Send the free prayer</button></p><p class="lx-tell-said" role="status"></p></div>';
+  }
+  var TELL = {
+    song: ['Somebody told me', 'Somebody told me. Now I am telling you.', location.origin + '/?utm_source=share&utm_medium=friend&utm_content=song#song-h'],
+    prayer: ['A free prayer', 'I thought of you. Here is a short, free prayer.', BOOK + '/pray?utm_source=share&utm_medium=friend&utm_content=tell']
+  };
+  function tell(b) {
+    var k = b.getAttribute('data-tell'), x = TELL[k] || [title(ST.g), 'I saw this and thought of you.', location.href.split('#')[0]], said = $('.lx-tell-said', b.closest('.lx-tell')) || $('.lx-tell-said');
+    function say(m) { if (said) said.textContent = m; }
+    function copy() {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(x[1] + ' ' + x[2]).then(function () { say('The link is copied. Paste it into a message.'); }, function () { say('Copy this link: ' + x[2]); });
+      else say('Copy this link: ' + x[2]);
+    }
+    count('Tell somebody: ' + (TELL[k] ? k : 'piece'));
+    if (navigator.share) navigator.share({ title: x[0], text: x[1], url: x[2] }).catch(function (e) { if (!e || e.name !== 'AbortError') copy(); });
+    else copy();
   }
 
   // ---------- the data ----------
@@ -223,7 +262,7 @@
     if (!g.label || g.quiet || g.person === 'kids' || !c) return null;
     var set = SHOTS[g.person === 'women' ? 'women' : g.base], n = LINEN[g.lineKey], x = set && n != null && set[n] && set[n][c.key];
     if (!x) return null;
-    return { src: '/shop-people/' + x[0] + '.webp', who: x[1], alt: (x[1] === 'w' ? 'A woman' : 'A man') + ' in the ' + c.label.toLowerCase() + ' ' + (g.base === 'tee' ? 'T-shirt' : g.base) + ' ' + x[2] + ', the front', caption: '', shot: true };
+    return { src: (x[0].charAt(0) === '/' ? x[0] : '/shop-people/' + x[0]) + '.webp', who: x[1], alt: (x[1] === 'w' ? 'A woman' : 'A man') + ' in the ' + c.label.toLowerCase() + ' ' + (g.base === 'tee' ? 'T-shirt' : g.base) + ' ' + x[2] + ', the front', caption: '', shot: true };
   }
   // the colours of a piece that have a photograph of the right person; when no person is chosen the colours take turns
   function shotColours(g, who) {
@@ -462,7 +501,7 @@
   // ---------- /shop ----------
   var SAMPLE_NOTE = '<p class="shop-sample"><strong>Test version only.</strong> These are your products in Fourthwall, shown so you can see the layout. The live site shows the shop only when the Fourthwall shop is open.</p>';
   var F = { who: '', cat: '', line: '', sort: '', n: 24 };
-  var STEP = 24;
+  var STEP = window.innerWidth < 760 ? 12 : 24; // a phone shows two cards side by side: twelve are already six rows
   function readFilters() {
     var sp = new URLSearchParams(location.search);
     F.who = ['men', 'women', 'kids'].indexOf(sp.get('for')) >= 0 ? sp.get('for') : '';
@@ -602,7 +641,7 @@
       '<div class="lx-song-t"><h2 id="song-h">Somebody told me</h2><p>A gospel song, ninety seconds long. They ask. Watch the back for the answer.</p>' +
       '<p class="lx-song-go"><button type="button" class="btn" data-song>Play it with sound</button></p>' +
       '<a class="lx-song-now" href="#"><span>On screen now</span><b></b><i></i>' + ARROW + '</a>' +
-      '<p class="lx-song-ai">The people, places and song are made with artificial intelligence. The clothes and their words are the ones in the shop.</p></div></div></section>';
+      '<p class="lx-song-ai">The people, places and song are made with artificial intelligence. The clothes and their words are the ones in the shop.</p></div></div>' + tellHtml('song') + '</section>';
   }
   // a film plays without sound while it can be seen, and stops when it cannot; not for a person who asked for less motion or less data
   function playSeen(v) {
@@ -656,8 +695,8 @@
   }
   function people() {
     var tiles = [
-      ['men', 'Men', photo('Heavyweight T-Shirt: Jesus is the healer', 'navy', 0), 'A man wearing the navy T-shirt'],
-      ['women', 'Women', photo("Women's Relaxed T-Shirt in White or Pink: Jesus is the healer", 'pink', 1), "A woman wearing the pink women's T-shirt"],
+      ['men', 'Men', { src: '/shop-people/10302802.webp' }, 'A man jumping in the navy T-shirt'],
+      ['women', 'Women', { src: '/shop-people/f678c2f5.webp' }, 'A woman laughing in the pink hoodie'],
       ['kids', 'Kids', photo("Kids' T-Shirt: Jesus is the healer", 'navy', 0), "The navy kids' T-shirt laid out with shorts and shoes"]
     ].filter(function (t) { return t[2]; });
     if (tiles.length < 3) return '';
@@ -669,13 +708,18 @@
           img(t[2].src, t[3], { sizes: '(min-width: 760px) 32vw, 88vw' }) + '</span><span class="lx-tile-t"><b>' + t[1] + '</b><span>' + count(t[0]) + ' pieces ' + ARROW + '</span></span></a></li>';
       }).join('') + '</ul></div></section>';
   }
+  // a person who wears the line, behind its words
+  function linePic(l) {
+    var s = null; l.groups.some(function (g) { return (s = shotOf(g, lead(g, ''))); });
+    return s ? '<span class="lx-line-pic">' + img(s.src, '', { sizes: '(min-width: 760px) 17vw, 60vw' }) + '</span>' : '<span class="lx-line-e">' + EMBLEM + '</span>';
+  }
   function linesRail() {
     if (LINES.length < 3) return '';
     return '<section class="lx-sec lx-lines" aria-labelledby="lines-h"><div class="sh-wide">' +
       railHead('lines-h', 'Choose your line', LINES.length + ' lines for the back. Each one comes on a hoodie, a crew jumper, a T-shirt and a women\u2019s T-shirt.') +
       '<ul class="sh-rail lx-rail lx-linerail" aria-label="The lines">' + LINES.map(function (l) {
         return '<li><button type="button" class="lx-line" data-line="' + esc(l.key) + '" aria-label="' + esc('Show ' + l.words + (l.ref ? ', ' + l.ref : '')) + '">' +
-          '<span class="lx-line-e">' + EMBLEM + '</span><span class="lx-line-w">' + esc(l.words) + '</span>' +
+          linePic(l) + '<span class="lx-line-w">' + esc(l.words) + '</span>' +
           (l.ref ? '<span class="lx-line-r">' + esc(l.ref) + '</span>' : '') + '<span class="lx-line-n">' + l.groups.length + ' pieces ' + ARROW + '</span></button></li>';
       }).join('') + '</ul></div></section>';
   }
@@ -707,16 +751,6 @@
     return '<section class="lx-sec lx-quiet" id="quieter" aria-labelledby="quiet-h"><div class="sh-wide">' +
       railHead('quiet-h', 'The quieter collection', 'The same front. The line is smaller on the back, with a small code low down. It opens the same free prayer.') +
       rail(list, 'The quieter collection') + '</div></section>';
-  }
-  function backStory() {
-    var b = photo('Heavyweight Hoodie: Jesus is the healer', 'navy', 5);
-    if (!b) return '';
-    return '<section class="lx-sec lx-back" aria-labelledby="back-h"><div class="sh-wide lx-back-in">' +
-      '<div class="lx-back-pic">' + img(b.src, 'The back of the navy hoodie: the line, and the large code above the web address', { sizes: '(min-width: 900px) 44vw, 92vw' }) + '</div>' +
-      '<div class="lx-back-copy"><p class="lx-kicker">On the back</p><h2 id="back-h">A line of Scripture, and a prayer in the code.</h2>' +
-      '<p>Each piece of the label carries a line on the back, and a large code that opens a prayer. Anyone who points a phone at it is taken to a short, free prayer for the sick.</p>' +
-      '<p>People will ask what it says. That is the point.</p>' +
-      '<p class="lx-back-go"><a class="btn line" href="' + BOOK + '/wear?utm_source=label&amp;utm_content=back">See where the code leads</a></p></div></div></section>';
   }
   // The way from a piece of clothing to prayer, the book, the films, the app and a church. The words to say are the book's own.
   function journey() {
@@ -777,7 +811,7 @@
   function shopPage(box) {
     readFilters();
     box.innerHTML = (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') +
-      opening() + startHere() + songFilm() + promise() + people() + linesRail() + quietRail() + puzzlesRail() + thereRail() + catalogue() + backStory() + backFilm() + journey() + sickGift() + giftsRail() + trust() + verse();
+      opening() + startHere() + getUp() + songFilm() + promise() + people() + linesRail() + quietRail() + puzzlesRail() + thereRail() + catalogue() + backFilm() + journey() + sickGift() + giftsRail() + trust() + verse();
     document.body.classList.add('lx');
     draw(true);
     wire(box);
@@ -788,6 +822,7 @@
     try { back = JSON.parse(sessionStorage.getItem('lx-back') || 'null'); } catch (e) { back = null; }
     var nav = performance && performance.getEntriesByType ? (performance.getEntriesByType('navigation')[0] || {}).type : '';
     if (back && nav === 'back_forward') { if (back.n > F.n) { F.n = back.n; draw(); } window.scrollTo(0, back.y || 0); }
+    else if (location.hash === '#song-h') { var sh = $('.lx-song'); if (sh) sh.scrollIntoView(); }
     else if (location.hash === '#shop-all' || F.who || F.cat || F.line) { var a = document.getElementById('shop-all'); if (a) a.scrollIntoView(); }
   }
   // the catalogue: the filters, the count, the cards
@@ -924,7 +959,8 @@
     h += '<div class="pdp-buy"><button class="btn navy" id="sh-add" type="button" data-add>Add to bag<span></span></button></div>';
     h += '<ul class="lx-facts"><li>' + ICONS.made + (p._file ? 'Files to print, sent by email when you order' : 'Made for you when you order' + madeIn(g)) + '</li>' +
       (p._file ? '' : '<li>' + ICONS.box + '<span>' + (postOf(g) ? 'Postage about US$' + postOf(g)[0] + ' in the United States, US$' + postOf(g)[1] + ' to the United Kingdom, US$' + postOf(g)[3] + ' to Australia' : 'Postage is shown at checkout, before you pay') + '</span></li>') +
-      '<li>' + ICONS.lock + 'Secure checkout by Fourthwall, in US dollars</li></ul>';
+      '<li>' + ICONS.lock + 'Secure checkout by Fourthwall, in US dollars</li></ul>' +
+      '<div class="lx-tell one"><button type="button" class="btn line" data-tell="piece">Tell somebody about this one</button><p class="lx-tell-said" role="status"></p></div>';
     // Graham's own words as the founder (23 December 2026), on the piece that he bought. Never shown as a customer's review.
     if (g.key === 'heavyweight-hoodie--jesus-is-the-healer' && ch.c && ch.c.key === 'navy') h += '<blockquote class="lx-founder"><p>\u201cI ordered one and it fit and it\u2019s good.\u201d</p><cite>Graham Marsland, who wrote the book and began this label</cite></blockquote>';
     h += '<div class="lx-acc">';
@@ -1178,6 +1214,7 @@
     if (c('[data-checkout]')) { checkout(); return; }
     if (c('.lb-pv')) { lbGo(-1); return; }
     if (c('.lb-nx')) { lbGo(1); return; }
+    if ((b = c('[data-tell]'))) { tell(b); return; }
     if (ON_SHOP && $('.lx-grid')) {
       if ((b = c('[data-for]'))) { ev.preventDefault(); F.cat = ''; F.line = ''; setF('who', b.getAttribute('data-for'), true); return; }
       if ((b = c('[data-who]'))) { setF('who', b.getAttribute('data-who')); return; }

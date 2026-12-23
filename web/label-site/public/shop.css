@@ -657,3 +657,69 @@ body.lx main { overflow-x: clip; }
 .lx-hero-stop { top: auto; bottom: 0; right: 14px; background: none; box-shadow: inset 0 0 0 1px rgba(214, 182, 104, 0.6); }
 .lx-hero-pic:last-of-type .lx-hero-tag { padding-right: 104px; }
 @media (max-width: 759px) { .lx-hero-pic.mid .lx-hero-tag { padding-right: 100px; min-height: 4.7rem; } }
+
+/* ---------- 23 December 2026, late: getting up, telling somebody, and a phone's first look ---------- */
+.lx-btn-gold { background: #d6b668; color: #13233f; border-color: #d6b668; }
+.lx-btn-gold:hover { background: #e6cb85; color: #13233f; }
+.lx-rise { background: #13233f; color: #f5f0e4; padding-block: clamp(3rem, 8vw, 7rem) clamp(2.6rem, 6vw, 5rem); overflow: hidden; overflow: clip; }
+.lx-rise-w { width: min(100%, 100rem); margin-inline: auto; }
+.lx-rise blockquote { margin: 0 auto; padding-inline: 16px; max-width: 62rem; text-align: center; }
+.lx-rise h2 { margin: 0; color: #f5f0e4; font: italic 700 clamp(2.3rem, 5.6vw, 5rem)/1.08 var(--serif); text-wrap: balance; }
+.lx-rise cite { display: block; margin-top: 1.1rem; font: 700 1rem/1.4 var(--sans); letter-spacing: 0.04em; color: #f0dca4; }
+.lx-rise-pics { list-style: none; margin: clamp(2rem, 4vw, 3.4rem) 0 0; padding: 0 clamp(16px, 3vw, 48px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.6vw, 28px); }
+.lx-rise-pics a { display: block; color: inherit; text-decoration: none; }
+.lx-rise-pic { position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 6px; background: #1a2b49; }
+.lx-rise-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.lx-rise-pics b { display: block; margin-top: 0.9rem; font: 700 clamp(1.25rem, 1.8vw, 1.6rem)/1.2 var(--serif); }
+.lx-rise-pics i { display: block; margin-top: 0.2rem; font-style: normal; font-size: 1.05rem; color: #f0dca4; }
+.lx-rise-pics a:hover b { text-decoration: underline; text-decoration-color: #d6b668; text-underline-offset: 0.2em; }
+.lx-rise-ask { margin-top: clamp(2rem, 4vw, 3.2rem); padding-inline: 16px; text-align: center; }
+.lx-rise-ask p { margin: 0 auto 1.1rem; font: 400 clamp(1.45rem, 2.4vw, 2rem)/1.3 var(--serif); }
+.lx-rise-ask .lx-ai { margin: 1.4rem auto 0; max-width: 36rem; font: 400 0.95rem/1.45 var(--sans); color: #c9cfdb; }
+@media (max-width: 759px) {
+  .lx-rise-pics { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 82vw; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
+  .lx-rise-pics::-webkit-scrollbar { display: none; }
+  .lx-rise-pics li { scroll-snap-align: start; }
+}
+/* the pictures get up as the page is scrolled: each one rises into its place, one after another */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) and (min-width: 760px) {
+    .lx-rise-pics li { animation: lx-up linear both; animation-timeline: view(); animation-range: entry 0% cover 38%; }
+    .lx-rise-pics li:nth-child(2) { animation-range: entry 0% cover 46%; }
+    .lx-rise-pics li:nth-child(3) { animation-range: entry 0% cover 54%; }
+    .lx-rise-pic img { animation: lx-stand linear both; animation-timeline: view(); animation-range: entry 0% cover 60%; }
+  }
+}
+@keyframes lx-up { from { transform: translateY(38%) rotate(-1.5deg); } to { transform: none; } }
+@keyframes lx-stand { from { transform: translateY(9%) scale(1.2); } to { transform: none; } }
+
+.lx-song + *, .lx-rise + .lx-song { margin-top: 0; }
+.lx-tell { margin: clamp(2.2rem, 5vw, 4rem) auto 0; padding: clamp(1.8rem, 4vw, 3rem) 16px 0; max-width: 44rem; border-top: 1px solid rgba(214, 182, 104, 0.45); text-align: center; }
+.lx-tell h2 { margin: 0; color: #f5f0e4; font-size: clamp(2.1rem, 4.6vw, 3.6rem); line-height: 1.05; }
+.lx-tell > p { margin: 0.7rem 0 0; font-size: 1.15rem; }
+.lx-tell-go { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; margin-top: 1.2rem !important; }
+.lx-tell .lx-tell-said { min-height: 1.5em; margin-top: 0.7rem; font-size: 1rem; }
+.lx-tell.one { margin: 1.2rem 0 0; padding: 0; border: 0; max-width: none; text-align: left; }
+.lx-tell.one .btn { width: 100%; }
+.lx-tell.one .lx-tell-said { min-height: 0; color: var(--muted); }
+@media (max-width: 520px) { .lx-tell-go .btn { flex: 1 1 100%; } }
+
+/* the lines: the words over a person who wears them */
+.lx-line { overflow: hidden; isolation: isolate; }
+.lx-line-pic { position: absolute; inset: 0; z-index: -1; }
+.lx-line-pic img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+.lx-line-pic::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(12, 23, 43, 0.94) 0%, rgba(12, 23, 43, 0.8) 42%, rgba(12, 23, 43, 0.08) 78%); }
+.lx-line:has(.lx-line-pic) { aspect-ratio: 3 / 4.4; justify-content: flex-end; padding-bottom: 2.9rem; }
+.lx-line:has(.lx-line-pic) .lx-line-w { font-size: clamp(1.4rem, 1.8vw, 1.75rem); }
+.lx-line:has(.lx-line-pic) .lx-line-n { opacity: 1; color: #f5f0e4; }
+@media (max-width: 700px) { .lx-linerail { grid-auto-columns: 58vw; } }
+
+/* a phone: the film's piece is named in full, and the colours stay inside their own card */
+@media (max-width: 759px) {
+  .lx-hero-tag b { white-space: normal; text-overflow: clip; }
+  .lx-hero-pic.mid .lx-hero-tag { min-height: 5.6rem; }
+  .lx-p { gap: 0.2rem; }
+  .card-dots { margin-right: -4px; }
+  .card-dot { width: 24px; }
+  .lx-tiles { gap: 10px; }
+}

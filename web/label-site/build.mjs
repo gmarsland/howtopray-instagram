@@ -3,6 +3,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { page, BOOK } from './lib/shell.mjs';
+import { shotsOf } from './lib/shots.build.mjs';
 
 async function get(path, type) {
   for (let n = 1; ; n++) {
@@ -14,6 +15,7 @@ async function get(path, type) {
   }
 }
 const js = await readFile('public/shop-ui.js', 'utf8');
+if (await readFile('lib/shots.mjs', 'utf8') !== shotsOf(js)) throw new Error('lib/shots.mjs is old: run node lib/shots.build.mjs');
 const ids = [...new Set([...js.matchAll(/\["([0-9a-f]{8})","[mw]",/g), ...js.matchAll(/\['([0-9a-f]{8})', '/g)].map((m) => m[1]))];
 if (ids.length < 100) throw new Error('only ' + ids.length + ' photographs named in shop-ui.js');
 await mkdir('public/shop-people', { recursive: true });
