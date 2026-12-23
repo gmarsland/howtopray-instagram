@@ -1,6 +1,7 @@
 // /gifts-for-someone-who-is-sick: for a person who knows someone sick and is looking for a gift.
 // The free prayer comes first. A gift that is not on sale leaves the page by itself. No line may say or hint that a thing heals.
 import { page, esc, SITE, BOOK } from '../lib/shell.mjs';
+import { listOf } from '../lib/groups.mjs';
 
 const PATH = '/gifts-for-someone-who-is-sick';
 const GIFTS = [
@@ -16,7 +17,7 @@ const go = (path, place) => `${BOOK}${path}?utm_source=label&amp;utm_medium=gift
 
 export default async function handler(req, res) {
   let s = null;
-  try { s = await (await fetch(BOOK + '/api/shop?view=list', { signal: AbortSignal.timeout(8000) })).json(); } catch (e) { console.error('gifts: the list did not come:', e.message); }
+  try { s = await listOf(); } catch (e) { console.error('gifts: the list did not come:', e.message); }
   const pieces = (s && s.on && s.open !== false && s.pieces) || [];
   const here = GIFTS.map(([slug, name, why]) => ({ x: pieces.find((p) => p.slug === slug && (!p.until || Date.now() < Date.parse(p.until))), name, why })).filter((g) => g.x);
   // the book is Amazon's to sell, so it is never in the bag: the link goes to the page that shows how to send one as a gift

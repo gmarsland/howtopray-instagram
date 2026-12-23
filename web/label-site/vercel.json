@@ -8,7 +8,6 @@
     { "source": "/(wear|pray|cards|films|audiobook|podcast|app|free-copy|privacy|church|40)", "destination": "https://howtoprayforthesickandexpectamiracle.com/$1", "permanent": false }
   ],
   "rewrites": [
-    { "source": "/api/shop", "destination": "https://howtoprayforthesickandexpectamiracle.com/api/shop" },
     { "source": "/gifts-for-someone-who-is-sick", "destination": "/api/gifts" },
     { "source": "/somebody-told-me", "destination": "/somebody-told-me.html" },
     { "source": "/christmas", "destination": "/christmas.html" },

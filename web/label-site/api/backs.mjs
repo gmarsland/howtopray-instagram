@@ -1,10 +1,11 @@
 // /api/backs: the picture of the back for the pieces whose back is not among the two pictures in the short list
-// (/api/shop?view=list): the white and pink Premium Hoodies, where Fourthwall puts it third. { "<product id>": { "white": "<address>" } }
+// (/api/shop?view=list): the cream and pink Premium Hoodies, where Fourthwall puts it third. { "<product id>": { "cream": "<address>" } }
 import { BOOK } from '../lib/shell.mjs';
+import { withShades } from '../lib/shades.mjs';
 export default async function handler(req, res) {
   const out = {};
   try {
-    const s = await (await fetch(BOOK + '/api/shop', { signal: AbortSignal.timeout(8000) })).json();
+    const s = withShades(await (await fetch(BOOK + '/api/shop', { signal: AbortSignal.timeout(8000) })).json());
     for (const p of s.products || []) {
       if (!/^premium hoodie\b/i.test(p.name)) continue;
       for (const c of p.colours || []) if (c.key !== 'navy' && c.photos && c.photos[2]) (out[p.id] = out[p.id] || {})[c.key] = c.photos[2].src;
