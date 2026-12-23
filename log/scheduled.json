@@ -961,7 +961,7 @@
   "slot": "16:00 Eastern",
   "due_at": "2026-12-23T16:00:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f"
  },
  {
   "queue_id": "clothing-laundry",
@@ -971,7 +971,7 @@
   "slot": "16:00 Eastern",
   "due_at": "2026-12-24T16:00:00-05:00",
   "status": "draft",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7"
  },
  {
   "queue_id": "clothing-prayer",
@@ -981,7 +981,7 @@
   "slot": "12:00 Eastern",
   "due_at": "2026-12-29T12:00:00-05:00",
   "status": "draft",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a29526338327b30dae; words equal to the queue; draft since 23 Dec 23:58 Melbourne (Christmas film), planned for 29 December 12:00 Eastern"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a29526338327b30dae; words equal to the queue; draft since 23 Dec 23:58 Melbourne (Christmas film), planned for 29 December 12:00 Eastern; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9367ed4166699229c7e"
  },
  {
   "queue_id": "clothing-bench-short",
@@ -991,7 +991,7 @@
   "slot": "09:05 Eastern",
   "due_at": "2027-01-11T08:15:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue; moved 23 Dec 23:58 Melbourne from 24 December 09:05 Eastern for the Christmas film"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue; moved 23 Dec 23:58 Melbourne from 24 December 09:05 Eastern for the Christmas film; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93563eb98980ef48d5d"
  },
  {
   "queue_id": "ad-shop",
@@ -1021,7 +1021,7 @@
   "slot": "08:00 Eastern",
   "due_at": "2026-12-26T08:00:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a446c136d10037d793; words equal to the queue"
+  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a446c136d10037d793; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9345c537528cc4f0246"
  },
  {
   "queue_id": "clothing-disco-short",
@@ -1031,7 +1031,7 @@
   "slot": "09:35 Eastern",
   "due_at": "2026-12-26T09:35:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue"
+  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f"
  },
  {
   "queue_id": "christmas-52-prayers",
