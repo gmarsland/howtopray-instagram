@@ -961,7 +961,7 @@
   "slot": "16:00 Eastern",
   "due_at": "2026-12-23T16:00:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
  },
  {
   "queue_id": "clothing-laundry",
@@ -971,7 +971,7 @@
   "slot": "16:00 Eastern",
   "due_at": "2026-12-24T16:00:00-05:00",
   "status": "draft",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
  },
  {
   "queue_id": "clothing-prayer",
@@ -981,7 +981,7 @@
   "slot": "12:00 Eastern",
   "due_at": "2026-12-29T12:00:00-05:00",
   "status": "draft",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a29526338327b30dae; words equal to the queue; draft since 23 Dec 23:58 Melbourne (Christmas film), planned for 29 December 12:00 Eastern; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9367ed4166699229c7e"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a29526338327b30dae; words equal to the queue; draft since 23 Dec 23:58 Melbourne (Christmas film), planned for 29 December 12:00 Eastern; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9367ed4166699229c7e; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
  },
  {
   "queue_id": "clothing-bench-short",
@@ -991,7 +991,7 @@
   "slot": "09:05 Eastern",
   "due_at": "2027-01-11T08:15:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue; moved 23 Dec 23:58 Melbourne from 24 December 09:05 Eastern for the Christmas film; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93563eb98980ef48d5d"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue; moved 23 Dec 23:58 Melbourne from 24 December 09:05 Eastern for the Christmas film; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93563eb98980ef48d5d; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
  },
  {
   "queue_id": "ad-shop",
@@ -1021,7 +1021,7 @@
   "slot": "08:00 Eastern",
   "due_at": "2026-12-26T08:00:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a446c136d10037d793; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9345c537528cc4f0246"
+  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a446c136d10037d793; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9345c537528cc4f0246; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
  },
  {
   "queue_id": "clothing-disco-short",
@@ -1030,8 +1030,8 @@
   "kind": "short",
   "slot": "09:35 Eastern",
   "due_at": "2026-12-26T09:35:00-05:00",
-  "status": "scheduled",
-  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f"
+  "status": "draft",
+  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; to draft, 26 December given to wear-film-short"
  },
  {
   "queue_id": "christmas-52-prayers",
@@ -1041,7 +1041,7 @@
   "slot": "09:00 Eastern",
   "due_at": "2026-12-24T09:00:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 23:35 Melbourne; the page /christmas was open (200) just before; words equal to the queue"
+  "note": "booked 23 Dec 23:35 Melbourne; the page /christmas was open (200) just before; words equal to the queue; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
  },
  {
   "queue_id": "christmas-card",
@@ -1051,7 +1051,7 @@
   "slot": "17:00 Eastern",
   "due_at": "2026-12-24T17:00:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 23:35 Melbourne; the page /christmas was open (200) just before; words equal to the queue"
+  "note": "booked 23 Dec 23:35 Melbourne; the page /christmas was open (200) just before; words equal to the queue; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
  },
  {
   "queue_id": "christmas-film-short",
@@ -1061,7 +1061,7 @@
   "slot": "morning",
   "due_at": "2026-12-24T09:05:00-05:00",
   "status": "scheduled",
-  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread)"
+  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
  },
  {
   "queue_id": "christmas-film",
@@ -1071,6 +1071,26 @@
   "slot": "morning",
   "due_at": "2026-12-25T07:00:00-05:00",
   "status": "scheduled",
-  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); thumbnailOffset 4200"
+  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); thumbnailOffset 4200; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
+ },
+ {
+  "queue_id": "wear-film-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2bcc813d29d26256e52f77",
+  "kind": "short",
+  "slot": "09:35 Eastern",
+  "due_at": "2026-12-26T09:35:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 00:28 Melbourne after Graham's yes; isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; words equal to the queue; swap the video when the version with the shop's button comes"
+ },
+ {
+  "queue_id": "wear-film",
+  "channel": "instagram",
+  "buffer_post_id": "6b2bcc810425e4b2e9324c8a",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-27T12:00:00-05:00",
+  "status": "draft",
+  "note": "draft 24 Dec 00:28 Melbourne, because Instagram has ten waiting; schedule it for its time as soon as a place opens (daily run of 24 December); isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; swap the video when the version with the shop's button comes"
  }
 ]
