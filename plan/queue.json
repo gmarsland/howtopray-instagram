@@ -5955,5 +5955,67 @@
    "youtube"
   ],
   "slot": "evening"
+ },
+ {
+  "id": "on-spotify",
+  "kind": "reel",
+  "day": "2026-12-31",
+  "slot": "noon",
+  "series": "audiobook",
+  "layout": "person-listening",
+  "topic": "Who can pray for the sick?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/on-spotify_who-can-pray.mp4",
+    "type": "video",
+    "buffer_asset": "6b2be72665fde7a3937a670d",
+    "cover_offset_ms": 3000,
+    "seconds": 10.6
+   }
+  ],
+  "caption": "Do you already listen on Spotify? My audiobook is there.\n\n“This book is for ordinary believers. You do not need to be a pastor, an evangelist or a Bible college graduate.”\n\nOpen Spotify and search for How to Pray for the Sick and Expect a Miracle. Choose the audiobook. I read it to you myself.\n\nSend this to a friend who listens in the car.\n\nJesus is the healer. Keep seeing your doctor. The voice is mine, from the audiobook. The person and place are made with AI.\n\n#Spotify #ChristianAudiobook #HowToPrayForTheSick #HealingPrayer #JesusHeals",
+  "ai": true,
+  "channels": [
+   "instagram"
+  ],
+  "repaired": true,
+  "note": "For people who already use Spotify. Say \"on Spotify\"; never \"free\" or \"included\". Booked in Buffer 24 December 2026."
+ },
+ {
+  "id": "on-spotify-short",
+  "kind": "short",
+  "day": "2027-01-01",
+  "slot": "evening",
+  "series": "audiobook",
+  "layout": "person-listening",
+  "topic": "Who can pray for the sick?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/on-spotify_who-can-pray.mp4",
+    "type": "video",
+    "buffer_asset": "6b2be72665fde7a3937a670d",
+    "cover_offset_ms": 3000,
+    "seconds": 10.6
+   }
+  ],
+  "ai": true,
+  "channels": [
+   "youtube"
+  ],
+  "repaired": true,
+  "note": "For people who already use Spotify. Say \"on Spotify\"; never \"free\" or \"included\". Booked in Buffer 24 December 2026.",
+  "youtube": {
+   "title": "Who can pray for the sick? | The audiobook, on Spotify",
+   "description": "The audiobook is on Spotify: https://open.spotify.com/show/790OirnWwm9Nc6jfLx2PYZ\nA link cannot be pressed in a Short, so open Spotify and search for How to Pray for the Sick and Expect a Miracle. Choose the audiobook.\n\n“This book is for ordinary believers. You do not need to be a pastor, an evangelist or a Bible college graduate.”\n\nSend this to a friend who listens in the car.\n\nRead by the author, Graham Marsland. The person and place are made with AI.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#Spotify #ChristianAudiobook #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false,
+   "related": {
+    "best": [
+     "https://youtu.be/3oUM_6GyFCk"
+    ],
+    "until_then": "https://youtu.be/3oUM_6GyFCk"
+   }
+  }
  }
 ]

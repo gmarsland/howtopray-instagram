@@ -796,10 +796,10 @@
   "channel": "instagram",
   "buffer_post_id": "6b2871cc69ca630ae25fc0c6",
   "kind": "reel",
-  "slot": "morning",
-  "due_at": "2026-12-24T08:00:00-05:00",
-  "status": "draft",
-  "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02); to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue"
+  "slot": "08:00 Eastern",
+  "due_at": "2026-12-27T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02); to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue Repaired video, new words, AI mark; draft given its date."
  },
  {
   "queue_id": "stand-12-short",
@@ -1092,8 +1092,8 @@
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2026-12-27T12:00:00-05:00",
-  "status": "draft",
-  "note": "draft 24 Dec 00:28 Melbourne, because Instagram has ten waiting; schedule it for its time as soon as a place opens (daily run of 24 December); isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21373a2d20aa6ce1e26"
+  "status": "scheduled",
+  "note": "draft 24 Dec 00:28 Melbourne, because Instagram has ten waiting; schedule it for its time as soon as a place opens (daily run of 24 December); isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21373a2d20aa6ce1e26 Draft given its date."
  },
  {
   "queue_id": "christmas-prayer",
@@ -1224,5 +1224,35 @@
   "due_at": "2027-01-05T12:05:00-05:00",
   "status": "scheduled",
   "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "on-spotify",
+  "channel": "instagram",
+  "buffer_post_id": "6b2be73acec113a4e07a235f",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-31T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 02:25 Melbourne and read back."
+ },
+ {
+  "queue_id": "on-spotify-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be73a39adc6cc9b6e5794",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2027-01-01T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 02:25 Melbourne and read back."
+ },
+ {
+  "queue_id": "3-john-1-2",
+  "channel": "instagram",
+  "buffer_post_id": "6b2be741d9afd5c7c45acafd",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2026-12-28T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 02:25 Melbourne and read back."
  }
 ]
