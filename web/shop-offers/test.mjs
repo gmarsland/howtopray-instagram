@@ -16,11 +16,14 @@ let visitor=1;const post=(b,h={})=>api.POST(new Request(O+'/api/offers',{method:
 // the brake: other sites are refused, and so is a visitor's fourth ask in an hour, the 21st from everyone, and any ask that cannot be counted
 const {blobs}=await import('@vercel/blob');
 for(const origin of['https://example.com','null',''])assert.equal((await post({email:'s@e.com'},{origin})).status,403);
-assert.equal((await post({email:'s@e.com'},{'x-real-ip':''})).status,429);assert.equal(mail.length,0);assert.equal(blobs.size,0,'a refused ask is not kept');
+assert.equal((await post({email:'s@e.com'},{'x-real-ip':''})).status,503);assert.equal(mail.length,0);assert.equal(blobs.size,0,'a refused ask is not kept');
 visitor=9;const burst=await Promise.all(Array.from({length:12},(_,i)=>post({email:`b${i}@e.com`})));assert.ok(burst.filter(x=>x.status===200).length<=3,'asks at once');
 assert.equal((await post({email:'more@e.com'})).status,429);blobs.clear();mail.length=0;
 for(let i=0;i<20;i++){visitor=20+Math.floor(i/2);assert.equal((await post({email:`h${i}@e.com`})).status,200)}
 visitor=99;assert.equal((await post({email:'full@e.com'})).status,429,'the hour is full');assert.equal(mail.length,20);blobs.clear();mail.length=0;visitor=1;
+const {refused}=await import('./lib/brake.js');const ask=(origin,ip='1.1.1.1')=>refused(new Request(O+'/api/subscribe',{method:'POST',headers:{...(origin?{origin}:{}),...(ip?{'x-real-ip':ip}:{})}}),'book');
+assert.equal(await ask('https://example.com'),true);for(const ok of[O,'https://jesusisthehealer.shop','null','',])assert.equal(await ask(ok),false);assert.equal(await ask(O,''),false,'unsure lets a reader through');
+for(let i=0;i<16;i++)assert.equal(await ask(O),false);assert.equal(await ask(O),true,'the 21st');assert.equal(await ask(O,'2.2.2.2'),false);blobs.clear();
 const cron=async(q='')=>(await send.GET(new Request(O+'/api/offers-send'+q,{headers:{'user-agent':'vercel-cron/1.0'}}))).json();
 let r=await post({email:'New@Example.com'});assert.equal((await r.json()).ok,true);assert.equal(r.headers.get('access-control-allow-origin'),'https://jesusisthehealer.shop');
 await post({email:'new@example.com'});assert.equal(mail.length,1,'asked once');assert.equal(C.size,0,'nothing kept');

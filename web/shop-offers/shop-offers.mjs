@@ -8,8 +8,16 @@ const swap = (file, find, put) => {
 };
 swap('api/subscribe.js', "const properties = { offer: gift ? 'free-copy' : 'free-chapter' };", "const properties = { offer: gift ? 'free-copy' : 'free-chapter', joined_for: 'book' };");
 swap('api/forty.js', "offer: freeCopyOn() ? 'free-copy' : 'free-chapter', source }", "offer: freeCopyOn() ? 'free-copy' : 'free-chapter', source, joined_for: 'book' }");
+// the two older forms get the brake too: another website, or a flood from one visitor, sends nothing
+const brake = (file, form) => {
+  const t = readFileSync(file, 'utf8'), start = 'export async function POST(request) {\n';
+  if (t.split(start).length !== 2) { console.error('Shop offers: no single start in ' + file); process.exit(1); }
+  writeFileSync(file, "import { refused } from '../lib/brake.js';\n" + t.replace(start, () => `${start}  if (await refused(request, '${form}')) return json({ ok: false, message: 'That did not go through. Please try again later.' }, 429);\n`));
+};
+brake('api/subscribe.js', 'book');
+brake('api/forty.js', 'forty');
 const line = 'so that the emails arrive in your morning.</li>';
-swap('public/privacy.html', line, line + '\n    <li>If you ask to hear when the shop has an offer: your email address, until you stop those emails. It goes on the list only after you press the button in the first one. To keep robots from using that form, we also keep a code made from your internet address. It changes every day, and it cannot be turned back into your address.</li>');
+swap('public/privacy.html', line, line + '\n    <li>If you ask to hear when the shop has an offer: your email address, until you stop those emails. It goes on the list only after you press the button in the first one.</li>\n    <li>When you send one of our sign-up forms: a code made from your internet address, so that robots cannot use the form to write to strangers. It changes every day, and it cannot be turned back into your address.</li>');
 const { offerEmail, askEmail } = await import('../lib/offers.js');
 const m = offerEmail({ id: 'try', name: 'Buy two. The third is free.', words: 'Any three.', picture: '/lp/hands.jpg', closes: '2027-01-01T13:58Z' }, { stop: 'https://example.com/stop', origin: 'https://example.com' });
 if (!m.text.includes('12.58 am on Saturday in Melbourne') || !m.html.includes('https://example.com/stop') || !askEmail({ yes: 'https://example.com/yes' }).text.includes('https://example.com/yes')) { console.error('Shop offers: the emails are not as expected'); process.exit(1); }
