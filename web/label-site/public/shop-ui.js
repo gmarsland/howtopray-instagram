@@ -267,9 +267,10 @@
   function pics(g, c, who) {
     if (g.quiet) { var qp = quietPhotos(g, c); return { a: qp[0], b: qp[1] || null }; }
     var ph = realPhotos(g, c), a = 0, b = 1, o = CARD_LEAD[g.key], sh = shotOf(g, c);
+    var noBack = g.kind === 'Premium Hoodie' && c && c.key !== 'navy' && ph.length < 3; // its back has not come: never show the front as the back
     if (g.label && c && backAt(g, c, ph)) { a = backAt(g, c, ph); b = 0; }
     if (o && c && c.key === o[0] && ph.length > o[1]) { a = o[1]; b = a + 1 < ph.length ? a + 1 : 0; }
-    if (sh && !(who === 'women' && sh.who !== 'w') && !(who === 'men' && sh.who !== 'm')) return { a: sh, b: ph[a] || ph[0], back: ph[a] || ph[0] };
+    if (sh && !(who === 'women' && sh.who !== 'w') && !(who === 'men' && sh.who !== 'm')) return noBack ? { a: sh, b: ph[1] || null } : { a: sh, b: ph[a] || ph[0], back: ph[a] || ph[0] };
     return { a: ph[a] || ph[0], b: ph.length > 1 ? ph[b] : null };
   }
   function title(g) { return g.label || g.hero ? g.words : g.kind; }
@@ -1237,7 +1238,16 @@
   // on the shop's pages, the "opens soon" words wait for the answer, so an open shop does not flash them first
   var soon = $$('[data-shop-closed]'); soon.forEach(function (e) { e.style.visibility = 'hidden'; });
   function settle() { soon.forEach(function (e) { e.style.visibility = ''; }); }
-  fetch('/api/shop' + (ON_PIECE ? (ASK ? '?state=' + ASK : '') : '?view=list' + (ASK ? '&state=' + ASK : '')), { headers: { accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (s) {
+  // the short list has two pictures for each colour; where the back is the third, it comes from /api/backs (never waited for longer than a second)
+  var backs = ON_PIECE ? null : fetch('/api/backs').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
+  function withBacks(s) {
+    if (!s || !s.products) return s;
+    return Promise.race([backs, new Promise(function (ok) { setTimeout(ok, 1000, {}); })]).then(function (b) {
+      s.products.forEach(function (p) { var x = b[p.id]; if (x) (p.colours || []).forEach(function (c) { if (x[c.key] && c.photos && c.photos.length === 2) c.photos.push({ src: x[c.key], alt: p.name + ', the back', caption: '' }); }); });
+      return s;
+    });
+  }
+  fetch('/api/shop' + (ON_PIECE ? (ASK ? '?state=' + ASK : '') : '?view=list' + (ASK ? '&state=' + ASK : '')), { headers: { accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (s) { return ON_PIECE ? s : withBacks(s); }).then(function (s) {
     settle();
     // nothing from the shop while the Fourthwall shop is closed: no link, no section, no buy button (/shop says it opens soon)
     if (!s || !s.on || s.open === false || !s.products || !s.products.length) return;
