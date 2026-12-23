@@ -1413,7 +1413,7 @@
  {
   "id": "clothing-bench-short",
   "kind": "short",
-  "day": "2026-12-24",
+  "day": "2027-01-11",
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -1436,7 +1436,7 @@
    "madeForKids": false
   },
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 6; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day.",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day. Moved from 24 December for the Christmas film.",
   "channels": [
    "youtube"
   ]
@@ -1537,12 +1537,13 @@
   },
   "text_source": "the recording's word-timing file, checked against the reading (the book's own text for Chapter Thirteen is not on the website)",
   "repaired": true,
-  "note": "Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/."
+  "note": "Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/.",
+  "time_eastern": "12:00"
  },
  {
   "id": "clothing-prayer",
   "kind": "reel",
-  "day": "2026-12-25",
+  "day": "2026-12-29",
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -1559,10 +1560,14 @@
   ],
   "caption": "Can I pray for you?\n\nFive words you can say in the rain, to somebody you have never met. If you do not know what comes next, the prayer is free.\n\nSomebody came to mind. Send them this, and ask.\n\nThe free prayer: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 11; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. Moved from 25 December for the Christmas film; give the draft its date.",
   "channels": [
    "instagram"
-  ]
+  ],
+  "time_eastern": "12:00",
+  "buffer_draft": {
+   "instagram": "6b2ba835f246ed45ed12a6d7"
+  }
  },
  {
   "id": "story-matthew-10-8-1226",
@@ -5221,5 +5226,63 @@
    "youtube"
   ],
   "repaired": true
+ },
+ {
+  "id": "christmas-film-short",
+  "kind": "short",
+  "day": "2026-12-24",
+  "channels": [
+   "youtube"
+  ],
+  "youtube": {
+   "title": "Whose birthday is it? Happy birthday, Jesus!",
+   "description": "Whose birthday is it?\n\nAn angel told the shepherds: “Do not be afraid!” (From Luke 2:10) And they told everybody.\n\nWhat can you give Him? Pray for somebody who is sick tonight.\n\nSing it with us, then sign His card: https://jesusisthehealer.shop/christmas?utm_source=youtube&utm_medium=short&utm_campaign=christmas&utm_content=birthday-film\n\nSend this to the one who told you about Him.\n\nMade with artificial intelligence. The people and the voices are not real. The birthday is.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HappyBirthdayJesus #ChristmasSong #JesusIsTheHealer",
+   "categoryId": "22",
+   "isAiGenerated": true
+  },
+  "series": "christmas",
+  "layout": "birthday-film",
+  "ai": true,
+  "verses": [
+   "From Luke 2:10"
+  ],
+  "topic": "Whose birthday is it?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/whose-birthday-is-it-35s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2bc55f63eb98980ef486d8",
+    "cover_offset_ms": 4200,
+    "seconds": 35
+   }
+  ],
+  "note": "Graham, 23 December 2026, 11.54 pm Sydney, on a decision card: \"Yes, put it out\". From /mnt/project-files/shop-reels/christmas/."
+ },
+ {
+  "id": "christmas-film",
+  "kind": "reel",
+  "day": "2026-12-25",
+  "channels": [
+   "instagram"
+  ],
+  "time_eastern": "07:00",
+  "caption": "Whose birthday is it?\n\nAn angel told the shepherds: “Do not be afraid!” (From Luke 2:10) And they told everybody.\n\nWhat can you give Him? Pray for somebody who is sick today.\n\nSing it with us, then sign His card: JesusIsTheHealer.shop/christmas\n\nSend this to the one who told you about Him.\n\nMade with artificial intelligence. The people and the voices are not real. The birthday is.\n\nJesus is the healer. Keep seeing your doctor.\n\n#HappyBirthdayJesus #ChristmasDay #ChristianChristmas #JesusIsTheHealer #PrayForTheSick",
+  "series": "christmas",
+  "layout": "birthday-film",
+  "ai": true,
+  "verses": [
+   "From Luke 2:10"
+  ],
+  "topic": "Whose birthday is it?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/whose-birthday-is-it-35s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2bc55f63eb98980ef486d8",
+    "cover_offset_ms": 4200,
+    "seconds": 35
+   }
+  ],
+  "note": "Graham, 23 December 2026, 11.54 pm Sydney, on a decision card: \"Yes, put it out\". From /mnt/project-files/shop-reels/christmas/."
  }
 ]

@@ -825,9 +825,9 @@
   "buffer_post_id": "6b29aa5fde49ca2bc5fe201c",
   "kind": "reel",
   "slot": "morning",
-  "due_at": "2026-12-25T08:00:00-05:00",
+  "due_at": "2026-12-25T12:00:00-05:00",
   "status": "scheduled",
-  "note": "daily task 22 Dec 09:35 Melbourne; Reel, isAiGenerated false, thumbnailOffset 90133; Matthew 17:20 (on screen: The disciples. “Because you have so little faith,” He told them. Matthew 17:20.) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/17-20.htm (“Because you have so little faith,” He answered. ...; the quoted words match exactly; “He told them” is Graham's own reading, outside the quotation marks); cover and a sheet of frames looked at (arch layout): never blame the sick, no promise, nothing against treatment (“Never suggest they stop their treatment to prove their faith.”); video committed on main, 1080 x 1920, H.264 and AAC, 93.63 s, uploaded to Buffer as asset 6b29aa522c2725a38c571fd0; goes with story-book-is-it-my-fault (6b2871cd544619e1604b4f03) and its Short 6b29aa66de49ca2bc5fe21c1, same day; caption equal to the queue; one of the videos Graham was asked to look at before it goes out (claude/status-instagram-2026-12-02.md; no answer found); repaired 23 Dec 23:48 Melbourne: the 19 second \"Never blame the sick\" (6b2bc3067ed41666992291fd) and new caption, isAiGenerated true, thumbnailOffset 500, read back"
+  "note": "daily task 22 Dec 09:35 Melbourne; Reel, isAiGenerated false, thumbnailOffset 90133; Matthew 17:20 (on screen: The disciples. “Because you have so little faith,” He told them. Matthew 17:20.) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/17-20.htm (“Because you have so little faith,” He answered. ...; the quoted words match exactly; “He told them” is Graham's own reading, outside the quotation marks); cover and a sheet of frames looked at (arch layout): never blame the sick, no promise, nothing against treatment (“Never suggest they stop their treatment to prove their faith.”); video committed on main, 1080 x 1920, H.264 and AAC, 93.63 s, uploaded to Buffer as asset 6b29aa522c2725a38c571fd0; goes with story-book-is-it-my-fault (6b2871cd544619e1604b4f03) and its Short 6b29aa66de49ca2bc5fe21c1, same day; caption equal to the queue; one of the videos Graham was asked to look at before it goes out (claude/status-instagram-2026-12-02.md; no answer found); repaired 23 Dec 23:48 Melbourne: the 19 second \"Never blame the sick\" (6b2bc3067ed41666992291fd) and new caption, isAiGenerated true, thumbnailOffset 500, read back; moved to 17:00 UTC for the Christmas film"
  },
  {
   "queue_id": "book-is-it-my-fault",
@@ -979,9 +979,9 @@
   "buffer_post_id": "6b2ba835f246ed45ed12a6d7",
   "kind": "reel",
   "slot": "12:00 Eastern",
-  "due_at": "2026-12-25T12:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a29526338327b30dae; words equal to the queue"
+  "due_at": "2026-12-29T12:00:00-05:00",
+  "status": "draft",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a29526338327b30dae; words equal to the queue; draft since 23 Dec 23:58 Melbourne (Christmas film), planned for 29 December 12:00 Eastern"
  },
  {
   "queue_id": "clothing-bench-short",
@@ -989,9 +989,9 @@
   "buffer_post_id": "6b2ba83697ccd0c07eed183f",
   "kind": "short",
   "slot": "09:05 Eastern",
-  "due_at": "2026-12-24T09:05:00-05:00",
+  "due_at": "2027-01-11T08:15:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue; moved 23 Dec 23:58 Melbourne from 24 December 09:05 Eastern for the Christmas film"
  },
  {
   "queue_id": "ad-shop",
@@ -1052,5 +1052,25 @@
   "due_at": "2026-12-24T17:00:00-05:00",
   "status": "scheduled",
   "note": "booked 23 Dec 23:35 Melbourne; the page /christmas was open (200) just before; words equal to the queue"
+ },
+ {
+  "queue_id": "christmas-film-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2bc578cdc497646c7cee53",
+  "kind": "short",
+  "slot": "morning",
+  "due_at": "2026-12-24T09:05:00-05:00",
+  "status": "scheduled",
+  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread)"
+ },
+ {
+  "queue_id": "christmas-film",
+  "channel": "instagram",
+  "buffer_post_id": "6b2bc578eabbcce40bd3fa1e",
+  "kind": "reel",
+  "slot": "morning",
+  "due_at": "2026-12-25T07:00:00-05:00",
+  "status": "scheduled",
+  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); thumbnailOffset 4200"
  }
 ]
