@@ -6,14 +6,14 @@ import { SITE } from './shell.mjs';
 const plain = (s) => String(s || '').replace(/[’‘]/g, "'");
 const slug = (s) => String(s).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-function read(p) {
+export function read(p) {
   const name = plain(p.name), i = name.indexOf(': ');
   const first = (i > 0 ? name.slice(0, i) : plain(p.title || name)).replace(/ in (White or Pink|Navy|White|Pink)$/, '');
   const quiet = /, quiet$/i.test(first), kind = first.replace(/, quiet$/i, '');
   const line = i > 0 ? name.slice(i + 2) : plain(p.sub || ''), m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(line), words = m ? m[1] : line;
   const base = /t-shirt/i.test(kind) ? 'tee' : /hoodie/i.test(kind) ? 'hoodie' : /crew|jumper|sweatshirt/i.test(kind) ? 'jumper' : '';
   const hero = !!base && /^jesus is the healer$/i.test(words);
-  return { p, kind, words, quiet, base, line: slug(words), women: /women/i.test(kind), kids: /kids/i.test(kind),
+  return { p, kind, words, ref: m ? m[2] : '', quiet, base, hero, wear: !!base || /cap|beanie|socks/i.test(kind), line: slug(words), women: /women/i.test(kind), kids: /kids/i.test(kind),
     label: !!base && !hero && /premium|relaxed|heavyweight t-shirt|kids/i.test(kind), key: slug(kind) + (quiet ? '-quiet' : '') + '--' + (slug(words) || 'x') };
 }
 

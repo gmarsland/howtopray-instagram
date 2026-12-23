@@ -1094,8 +1094,9 @@
       g = g || gs[0];
     }
     if (!g) { missing(box); return; }
-    ST = { g: g, colour: sp.get('c') || '', size: '', all: false };
+    ST = { g: g, colour: sp.get('c') || '', size: sp.get('s') || '', all: false }; // a size in the address comes from a product list (/products.xml)
     if (!g.colours.some(function (c) { return c.key === ST.colour; })) { var c0 = lead(g, g.person === 'women' ? 'women' : ''); ST.colour = c0 ? c0.key : ''; }
+    if (ST.size) { var ch0 = chosen(); if (sizesOf(ch0.p, ch0.c).indexOf(ST.size) < 0) ST.size = ''; }
     box.innerHTML = '<div class="sh-wide">' + (S.sample ? SAMPLE_NOTE : '') +
       '<nav class="sh-crumbs" aria-label="Where you are"><a href="' + esc(shopHref()) + '">Shop</a><span aria-hidden="true">/</span><a id="lx-crumb" href="#"></a></nav>' +
       '<div class="lx-pd"><div class="lx-pd-media"></div><div class="lx-pd-info"></div></div></div><div class="lx-pd-after"></div>';
