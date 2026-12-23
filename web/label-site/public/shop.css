@@ -722,15 +722,11 @@ body.lx main { overflow-x: clip; }
 /* What happens when you wear it (23 December 2026) */
 .lx-worn { position: relative; overflow: hidden; isolation: isolate; background: #0b1528; color: #f5f0e4; padding-block: clamp(2.4rem, 5vw, 4.5rem); }
 .lx-worn-bg, .lx-worn-bg i { position: absolute; inset: 0; z-index: -1; }
-.lx-worn-bg i { inset: -12%; background-size: cover; background-position: center 30%; filter: blur(46px) saturate(1.5); opacity: 0; transition: opacity 0.9s; }
+.lx-worn-bg i { inset: -12%; background-size: cover; background-position: center 30%; filter: blur(46px) saturate(1.5); opacity: 0.8; }
 .lx-worn-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11, 21, 40, 0.9), rgba(11, 21, 40, 0.62) 55%, rgba(11, 21, 40, 0.3)); }
-.lx-worn[data-at='0'] .lx-worn-bg i:nth-child(1), .lx-worn[data-at='1'] .lx-worn-bg i:nth-child(2), .lx-worn[data-at='2'] .lx-worn-bg i:nth-child(3) { opacity: 1; }
 .lx-worn h2 { color: #d6b668; font-size: clamp(1.5rem, 2.6vw, 2.1rem); line-height: 1.15; }
-.lx-worn-deck { position: relative; aspect-ratio: 9 / 16; height: min(48rem, 78svh); }
-.lx-worn-deck video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; background: #0b1528; cursor: pointer; transition: transform 0.7s var(--sh-ease), opacity 0.7s, filter 0.7s; }
-.lx-worn-deck [data-place='0'] { z-index: 3; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55); }
-.lx-worn-deck [data-place='1'] { z-index: 2; transform: translateX(24%) rotate(5deg) scale(0.88); filter: brightness(0.55); }
-.lx-worn-deck [data-place='2'] { z-index: 1; transform: translateX(-24%) rotate(-5deg) scale(0.88); filter: brightness(0.4); }
+.lx-worn-deck { position: relative; aspect-ratio: 9 / 16; }
+.lx-worn-deck video { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; background: #0b1528; cursor: pointer; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55); }
 .lx-worn-steps { list-style: none; margin: 0; padding: 0; }
 .lx-worn-steps button { position: relative; display: block; width: 100%; padding: 0.9rem 0 1.1rem; border: 0; background: none; color: #f5f0e4; text-align: left; font: inherit; cursor: pointer; }
 .lx-worn-steps b { display: block; font-family: var(--serif); font-size: clamp(2.1rem, 5.2vw, 5rem); line-height: 1; letter-spacing: -0.02em; opacity: 0.45; transition: opacity 0.4s, color 0.4s; }
@@ -745,25 +741,23 @@ body.lx main { overflow-x: clip; }
 .lx-worn-stop, .lx-worn-go a { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.9rem; padding: 0; border: 0; background: none; color: #f5f0e4; font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 0.25em; cursor: pointer; }
 .lx-worn :focus-visible { outline: 3px solid #f0d896; outline-offset: 4px; }
 .lx-worn-ai { font-size: 0.95rem; color: #d5dae4; }
-@media (min-width: 860px) {
-  .lx-worn-in { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 1fr auto auto auto 1fr; gap: 1.3rem clamp(5rem, 11vw, 11rem); }
-  .lx-worn-in > * { grid-column: 1; }
-  .lx-worn h2 { align-self: end; }
-  .lx-worn-in > .lx-worn-deck { grid-column: 2; grid-row: 1 / -1; margin-right: clamp(3.5rem, 8vw, 9rem); }
-}
+/* on a computer the wide film leads, as large as the screen allows, and the three steps stand under it */
+.lx-worn-in { --film: min(100%, max(38rem, calc((100svh - var(--sh-hd) - 13rem) * 16 / 9))); }
+.lx-worn-in.wide { display: grid; justify-content: center; grid-template-columns: var(--film); gap: 1.2rem; }
+.lx-worn-in.wide .lx-worn-deck { aspect-ratio: 16 / 9; }
+.lx-worn-in.wide .lx-worn-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2rem; }
+.lx-worn-in.wide .lx-worn-steps b { font-size: clamp(1.4rem, 2.1vw, 2.1rem); }
+.lx-worn-in.wide .lx-worn-steps span { font-size: 1.08rem; }
 @media (max-width: 859px) {
   .lx-worn-in { display: grid; }
   .lx-worn-in { gap: 0.9rem; scroll-margin-top: calc(var(--sh-hd) + 0.8rem); }
-  .lx-worn-deck { height: min(54svh, 36rem); margin-inline: auto; }
-  .lx-worn-deck [data-place='1'] { transform: translateX(14%) rotate(4deg) scale(0.9); }
-  .lx-worn-deck [data-place='2'] { transform: translateX(-14%) rotate(-4deg) scale(0.9); }
+  .lx-worn-deck { height: min(64svh, 40rem); margin-inline: auto; }
   .lx-worn-steps button { padding: 0.55rem 0 0.7rem; }
   .lx-worn-steps button:not([aria-current]) span { display: none; }
   .lx-worn-steps span { margin-top: 0.3rem; font-size: 1.1rem; }
   .lx-worn-go .btn { width: 100%; }
   .lx-worn-bg::after { background: rgba(11, 21, 40, 0.66); }
 }
-@media (prefers-reduced-motion: reduce) { .lx-worn-deck video, .lx-worn-bg i { transition: none; } }
 
 /* The order on a phone, the doors, and sound (23 December 2026) */
 .lx-hero-pics + .lx-hero-copy .lx-lock { margin-top: 0; }

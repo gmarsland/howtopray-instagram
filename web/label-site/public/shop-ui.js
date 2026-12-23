@@ -744,53 +744,49 @@
       [BOOK + '/free-copy?utm_source=label&amp;utm_content=door', ICONS.word, 'The book, free to hear']
     ].map(function (d) { return '<li><a href="' + d[0] + '">' + d[1] + '<span>' + d[2] + '</span></a></li>'; }).join('') + '</ul></nav>';
   }
-  // What happens when you wear it: three finished scenes, one after the other, and the words light up in time
-  var WORN = [
-    ['arcade', 'They read your back.', 'In a queue. On a train. You do not say a word.', 'A man laughs in an arcade. Words on the screen: Where did you read it? Right on his back!'],
-    ['disco', 'They scan the code.', 'One look with a phone, and a free prayer opens.', 'A woman on roller skates. Words on the screen: What did it say? Jesus is the healer!'],
-    ['prayer', 'You turn around.', '\u201cCan I pray for you?\u201d', 'A woman under an umbrella in the rain. Words on the screen: Can I pray for you? Yes, please do.']
+  // What happens when you wear it: one film of 33 seconds with its own song (/mnt/project-files/shop-reels/wear/ in the project's files).
+  // Tall on a phone, wide on a computer. The words beside it light up in time; a press on one goes to its place in the film.
+  var WORN = [ // [the second it begins, the words, the line under them]
+    [0, 'They read your back.', 'In a queue. On a train. You do not say a word.'],
+    [10, 'They scan the code.', 'One look with a phone, and a free prayer opens.'],
+    [20, 'You turn around.', '\u201cCan I pray for you?\u201d']
   ];
   function wornFilm() {
-    return '<section class="lx-worn" data-at="0" aria-labelledby="film-h"><div class="lx-worn-bg" aria-hidden="true">' + WORN.map(function (w) { return '<i style="background-image:url(/song/' + w[0] + '-v1.webp)"></i>'; }).join('') + '</div>' +
-      '<div class="sh-wide lx-worn-in"><h2 id="film-h">What happens when you wear it</h2>' +
-      '<div class="lx-worn-deck">' + WORN.map(function (w) {
-        return '<video playsinline muted preload="none" width="720" height="1280" poster="/song/' + w[0] + '-v1.webp" src="/song/' + w[0] + '-v1.mp4" aria-label="' + esc(w[3]) + '"></video>';
-      }).join('') + '</div>' +
+    var wide = !window.matchMedia || matchMedia('(min-width: 860px)').matches, f = '/song/wear-' + (wide ? 'wide' : 'tall') + '-v1';
+    return '<section class="lx-worn" aria-labelledby="film-h"><div class="lx-worn-bg" aria-hidden="true"><i style="background-image:url(' + f + '.webp)"></i></div>' +
+      '<div class="sh-wide lx-worn-in' + (wide ? ' wide' : '') + '"><h2 id="film-h">What happens when you wear it</h2>' +
+      '<div class="lx-worn-deck"><video playsinline muted loop preload="none" width="' + (wide ? 1600 : 720) + '" height="' + (wide ? 900 : 1280) + '" poster="' + f + '.webp" src="' + f + '.mp4" aria-label="A film of 33 seconds with a song. What did you say? I did not say a word. Somebody reads the back of the clothes, scans the code, and a prayer opens. Then the one who wears it turns around and asks: Can I pray for you?"></video></div>' +
       '<ol class="lx-worn-steps">' + WORN.map(function (w, n) {
         return '<li><button type="button" data-worn="' + n + '"><b>' + w[1] + '</b><span>' + w[2] + '</span><i aria-hidden="true"></i></button></li>';
       }).join('') + '</ol>' +
       '<div class="lx-worn-go"><button type="button" class="btn lx-sound" data-worn-sound></button><button type="button" class="lx-worn-stop" data-worn-stop>Stop</button><a href="' + BOOK + '/wear?utm_source=label&amp;utm_content=worn#wearing">What to say when they ask ' + ARROW + '</a></div>' +
-      '<p class="lx-worn-ai">The people, places and music are made with artificial intelligence. The designs are the real ones.</p></div></section>';
+      '<p class="lx-worn-ai">The people, places and song are made with artificial intelligence. The clothes and their words are the ones in the shop.</p></div></section>';
   }
   function worn() {
     var box = $('.lx-worn'); if (!box) return;
-    var vs = $$('video', box), bs = $$('[data-worn]', box), snd = $('[data-worn-sound]'), stop = $('[data-worn-stop]'), at = 0, held = REDUCE || NODATA || !('IntersectionObserver' in window), loud = false, seen = false;
+    var v = $('video', box), bs = $$('[data-worn]', box), snd = $('[data-worn-sound]'), stop = $('[data-worn-stop]'), at = -1, held = REDUCE || NODATA || !('IntersectionObserver' in window), loud = false, seen = false;
     function label() { stop.textContent = held ? 'Play' : 'Stop'; snd.innerHTML = soundText(loud); }
     function run() {
-      var v = vs[at]; v.muted = !loud;
+      v.muted = !loud; v.loop = !loud; // with sound it plays once, then goes on without
       var p = v.play(); if (p && p.catch) p.catch(function (e) { if (e && e.name === 'NotAllowedError') { held = true; label(); } }); // a phone saving its battery waits for a press
-      vs[(at + 1) % vs.length].preload = 'auto';
     }
     // a press below the film brings the film back on the screen
     function near() { if (!seen) $('.lx-worn-in').scrollIntoView({ block: 'start', behavior: REDUCE ? 'auto' : 'smooth' }); }
-    function go(n, play) {
-      vs[at].pause(); at = n; box.setAttribute('data-at', n);
-      vs.forEach(function (v, i) { v.setAttribute('data-place', (i - n + vs.length) % vs.length); if (i === n) v.removeAttribute('aria-hidden'); else v.setAttribute('aria-hidden', 'true'); });
-      bs.forEach(function (b, i) { if (i === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); b.style.setProperty('--t', 0); });
-      if (vs[n].readyState) vs[n].currentTime = 0;
-      if (play) run();
+    function from(t) { if (v.readyState) v.currentTime = t; else if (t) v.addEventListener('loadedmetadata', function () { v.currentTime = t; }, { once: true }); }
+    function light() {
+      var t = v.currentTime, n = WORN.length - 1; while (n && WORN[n][0] > t) n--;
+      if (n !== at) { at = n; bs.forEach(function (b, i) { if (i === n) b.setAttribute('aria-current', 'step'); else { b.removeAttribute('aria-current'); b.style.setProperty('--t', 0); } }); }
+      var end = n + 1 < WORN.length ? WORN[n + 1][0] : v.duration || 33; bs[n].style.setProperty('--t', Math.min(1, (t - WORN[n][0]) / (end - WORN[n][0])));
     }
-    vs.forEach(function (v, i) {
-      v.addEventListener('ended', function () { if (i === at) go((at + 1) % vs.length, !held && seen); });
-      v.addEventListener('timeupdate', function () { if (i === at && v.duration) bs[i].style.setProperty('--t', v.currentTime / v.duration); });
-      v.addEventListener('click', function () { held = false; go(i, true); label(); });
-      v.addEventListener('hushed', function () { loud = false; label(); });
-    });
-    bs.forEach(function (b, i) { b.addEventListener('click', function () { held = false; near(); go(i, true); label(); }); });
-    stop.addEventListener('click', function () { held = !held; if (held) vs[at].pause(); else { near(); run(); } label(); });
-    snd.addEventListener('click', function () { loud = !loud; if (loud) { count('Worn: with sound'); held = false; near(); go(0, true); } else vs[at].muted = true; label(); });
-    go(0, false); label();
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; if (seen) { if (!held) run(); } else { vs[at].pause(); if (loud) { loud = false; label(); } } }, { threshold: 0.4 }).observe($('.lx-worn-deck'));
+    ['timeupdate', 'seeked'].forEach(function (e) { v.addEventListener(e, light); });
+    v.addEventListener('ended', function () { loud = false; label(); from(0); if (seen && !held) run(); });
+    v.addEventListener('click', function () { held = !held; if (held) v.pause(); else run(); label(); });
+    v.addEventListener('hushed', function () { loud = false; v.loop = true; label(); });
+    bs.forEach(function (b, i) { b.addEventListener('click', function () { held = false; near(); from(WORN[i][0]); run(); label(); }); });
+    stop.addEventListener('click', function () { held = !held; if (held) v.pause(); else { near(); run(); } label(); });
+    snd.addEventListener('click', function () { loud = !loud; if (loud) { count('Worn: with sound'); held = false; near(); from(0); run(); } else { v.muted = true; v.loop = true; } label(); });
+    light(); label();
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; if (seen) { if (!held) run(); } else { v.pause(); if (loud) { loud = false; label(); } } }, { threshold: 0.4 }).observe($('.lx-worn-deck'));
     else seen = true;
   }
   function people() {
