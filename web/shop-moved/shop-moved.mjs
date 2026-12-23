@@ -19,7 +19,9 @@ let links = 0;
 const files = [...walk('public'), ...walk('lib'), ...walk('api')].filter((f) => /\.(html|js|txt|json|ics)$/.test(f) && !KEEP.has(f));
 for (const f of files) {
   const t = readFileSync(f, 'utf8'); if (!t.includes('/shop')) continue;
-  const [s, n] = move(t);
+  // in the emails of the forty days the site's name is added in front: take that away too
+  const [s, n] = move(t.replace(/\b(?:origin|SITE) \+ '\/shop'/g, "'/shop'"));
+  if (/(?:origin|SITE|\}) ?\+? ?'?https:\/\/jesusisthehealer/.test(s)) stop(f + ': the site name is still in front of the new address');
   if (n) { writeFileSync(f, s); links += n; console.log('Shop moved: ' + n + ' in ' + f); }
   for (const m of s.matchAll(/.{0,60}\/shop(?![-\w]).{0,40}/g)) if (!m[0].includes(NEW) && !/\/api\/shop/.test(m[0])) console.log('Shop moved: LEFT in ' + f + ': ' + m[0].replace(/\s+/g, ' '));
 }
@@ -44,14 +46,14 @@ if (s0.split('if (tokenSet()) {').length !== 2) stop(S + ' is not as expected');
 writeFileSync(S, s0.replace('if (tokenSet()) {', 'if (false) { // the shop has its own website and sitemap'));
 
 // the emails to new readers
-const { giftDailyEmail } = await import('../lib/gift.js?moved');
+const { giftDailyEmail } = await import('../lib/gift-base.js?moved');
 const un = 'https://example.com/api/unsubscribe?e=reader%40example.com&t=abc';
 const opts = { origin: 'https://example.com', email: 'reader@example.com', to: 'reader@example.com', name: 'Reader', firstName: 'Reader', unsubscribe: un, unsubscribeUrl: un, unsub: un, unsubUrl: un, link: un };
 let inMail = 0;
 for (let d = 1; d <= 31; d++) {
   const m = giftDailyEmail(d, opts); if (!m) continue;
   const all = m.html + m.text;
-  if (/miracle\.com\/shop|example\.com(\/shop|https)|"\/shop|\(\/shop/.test(all)) stop('the email of day ' + d + ' still has the old address');
+  if (/miracle\.com\/shop|example\.com(\/shop|https)|"\/shop|\(\/shop/.test(all)) { const i = all.search(/miracle\.com\/shop|example\.com(\/shop|https)|"\/shop|\(\/shop/); stop('the email of day ' + d + ' has a wrong address: ' + all.slice(Math.max(0, i - 60), i + 120)); }
   const at = m.text.indexOf(NEW); if (at >= 0) { inMail++; console.log('Shop moved: email of day ' + d + ': ' + m.text.slice(Math.max(0, at - 90), at + 90).replace(/\s+/g, ' ')); }
 }
 if (!inMail) stop('no email names the new address');
