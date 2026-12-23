@@ -1030,6 +1030,42 @@
     if ((ch.g.ai && !ch.g.quiet) || shotOf(ch.g, ch.c)) h += '<p class="sh-small g-ai">Some pictures show the real design in a scene made with artificial intelligence.</p>';
     return h;
   }
+  // one design in many sizes, for a team or a family: a number beside each size, and one press puts them all in the bag. Closed until it is asked for.
+  function teamList(g, p, c, sz, fits) {
+    if (!g.base || sz.length < 2 || p._file) return '';
+    var what = [fits.length > 1 ? fitName(g, fits) : '', c && g.colours.length > 1 ? c.label : ''].filter(Boolean).join(', ');
+    return '<details class="lx-team"' + (ST.teamOpen ? ' open' : '') + '><summary>Ordering for a team or a family?</summary><div><p>Say how many of each size' + (what ? ' in <b>' + esc(what) + '</b>' : '') + '. Then put them all in the bag at once.</p><ul>' +
+      sz.map(function (s) {
+        var v = varsOf(p, c).filter(function (k) { return k.s === s; })[0], n = ST.team[s] || 0;
+        return '<li><b>' + esc(s) + '</b><span>' + (v && v.out ? 'Sold out' : money(v && v.p != null ? v.p : p.price)) + '</span>' + (v && v.out ? '' :
+          '<div class="bag-q"><button type="button" data-tq="-1" data-s="' + esc(s) + '" aria-label="' + esc('One fewer, size ' + s) + '"' + (n ? '' : ' disabled') + '>\u2212</button><i role="status" aria-label="' + esc('Size ' + s + ': ' + n) + '">' + n + '</i>' +
+          '<button type="button" data-tq="1" data-s="' + esc(s) + '" aria-label="' + esc('One more, size ' + s) + '"' + (n >= 20 ? ' disabled' : '') + '>+</button></div>') + '</li>';
+      }).join('') + '</ul><button type="button" class="btn navy" data-team-add></button>' +
+      (fits.length > 1 || g.colours.length > 1 ? '<p class="sh-small">For another ' + [fits.length > 1 ? 'fit' : '', g.colours.length > 1 ? 'colour' : ''].filter(Boolean).join(' or ') + ', put these in the bag first. Then choose it above and do the same.</p>' : '') + '</div></details>';
+  }
+  // the sizes with a number beside them, that can be bought now
+  function teamPicks() {
+    var ch = chosen(); if (!ch.g.base) return [];
+    return sizesOf(ch.p, ch.c).map(function (s) { return { s: s, n: ST.team[s] || 0, v: varsOf(ch.p, ch.c).filter(function (k) { return k.s === s; })[0] }; })
+      .filter(function (t) { return t.n && t.v && !t.v.out; });
+  }
+  function teamSum() {
+    var d = $('.lx-team'); if (!d) return;
+    var ch = chosen(), n = 0, sum = 0; teamPicks().forEach(function (t) { n += t.n; sum += t.n * (t.v.p != null ? t.v.p : ch.p.price); });
+    var b = $('[data-team-add]', d); b.disabled = !n; b.textContent = n ? 'Put ' + n + ' in the bag  \u00b7  ' + money(sum) : 'Put them in the bag';
+    $$('[data-tq]', d).forEach(function (q) {
+      var k = ST.team[q.getAttribute('data-s')] || 0, up = q.getAttribute('data-tq') === '1';
+      q.disabled = up ? k >= 20 : !k;
+      if (up) { var i = q.previousSibling; i.textContent = k; i.setAttribute('aria-label', 'Size ' + q.getAttribute('data-s') + ': ' + k); }
+    });
+    var bar = $('#sh-stick'); if (bar) bar.classList.toggle('off', d.open); // one button for one job: the bar at the foot adds one piece
+  }
+  function teamAdd() {
+    var picks = teamPicks(); if (!picks.length) return;
+    picks.forEach(function (t) { putIn(t.v, t.s, t.n); });
+    ST.team = {}; ST.teamOpen = false; var d = $('.lx-team'); if (d) d.open = false;
+    count('Team: added'); inBag();
+  }
   function info(ch) {
     var g = ch.g, p = ch.p, w = p.words || {}, look = p.look || {}, sz = sizesOf(p, ch.c), fits = fitsOf(g), lines = linesOf(g), h = '';
     h += '<p class="lx-pd-kind">' + esc(g.label || g.hero ? g.kind : (CAT_NAME[g.cat] || '')) + (g.hero && g.base ? ' <span class="lx-badge in">The original</span>' : '') + '</p>';
@@ -1059,7 +1095,7 @@
     }).join('') + '</div>' + (g.base ? '<p class="sh-small opt-note">' + (g.person === 'all' ? 'Unisex sizing. ' : '') + (chartOf(g) === FLEECE ? 'Runs small: order one size up. ' : '') + (chartOf(g) ? '<button type="button" class="lx-guide" data-guide>Size guide</button>' : '') + '</p>' : '') + '</div>';
     if (look.note && sz.length < 2) h += '<p class="sh-small opt-note">' + esc(look.note) + '</p>';
     h += '<p class="sh-err" id="sh-err" role="alert"></p>';
-    h += '<div class="pdp-buy"><button class="btn navy" id="sh-add" type="button" data-add>Add to bag<span></span></button></div>';
+    h += '<div class="pdp-buy"><button class="btn navy" id="sh-add" type="button" data-add>Add to bag<span></span></button></div>' + teamList(g, p, ch.c, sz, fits);
     h += '<ul class="lx-facts"><li>' + ICONS.made + (p._file ? 'Files to print, sent by email when you order' : '<span>Made for you when you order' + madeIn(g) + (postOf(g) ? ', ' + arrives() : '') + '</span>') + '</li>' +
       (p._file ? '' : '<li>' + ICONS.box + '<span>' + (postOf(g) ? postLine(postOf(g)) : 'Postage is shown at checkout, before you pay') + '</span></li>' +
         '<li>' + ICONS.back + '<span>Faulty or damaged? Tell us within 30 days, and it is replaced or refunded.' + (sz.length > 1 ? ' Wrong size chosen? You can change it for a short time after you order.' : '') + '</span></li>') +
@@ -1094,7 +1130,7 @@
       g = g || gs[0];
     }
     if (!g) { missing(box); return; }
-    ST = { g: g, colour: sp.get('c') || '', size: sp.get('s') || '', all: false }; // a size in the address comes from a product list (/products.xml)
+    ST = { g: g, colour: sp.get('c') || '', size: sp.get('s') || '', all: false, team: {}, teamOpen: false }; // a size in the address comes from a product list (/products.xml)
     if (!g.colours.some(function (c) { return c.key === ST.colour; })) { var c0 = lead(g, g.person === 'women' ? 'women' : ''); ST.colour = c0 ? c0.key : ''; }
     if (ST.size) { var ch0 = chosen(); if (sizesOf(ch0.p, ch0.c).indexOf(ST.size) < 0) ST.size = ''; }
     box.innerHTML = '<div class="sh-wide">' + (S.sample ? SAMPLE_NOTE : '') +
@@ -1116,7 +1152,7 @@
     media.innerHTML = gallery(ch); inf.innerHTML = info(ch);
     var cr = $('#lx-crumb'); if (cr) { cr.textContent = CAT_NAME[g.cat] || 'Shop'; cr.setAttribute('href', shopHref('cat=' + g.cat, '#shop-all')); }
     var after = $('.lx-pd-after'); if (after) { after.innerHTML = sameLine(g) + moreLike(g) + leadsOn(g); wire(after); }
-    shown(media); galWatch(); scene(); setPrice(); watchAdd();
+    shown(media); galWatch(); scene(); setPrice(); watchAdd(); teamSum();
     var sb = $('#sh-stick b'); if (sb) sb.textContent = title(g);
     try { history.replaceState(history.state, '', groupHref(g, ch.c && ch.c.key)); } catch (e) { /* sandbox */ }
     document.title = title(g) + (g.label || g.hero ? ' · ' + g.kind : '') + (title(g) === 'Jesus is the healer' ? '' : ' · Jesus is the healer');
@@ -1162,8 +1198,27 @@
     var bp = $('#sh-stick-p'); if (bp) bp.textContent = pr.t;
   }
   function say(msg) { var e = $('#sh-err'); if (e) e.textContent = msg; }
+  function putIn(v, size, n) {
+    var ch = chosen(), g = ch.g, p = ch.p, c = ch.c, o = [];
+    if (g.label || g.hero) o.push(g.words);
+    if (g.quiet) o.push('Small code');
+    var fits = fitsOf(g); if (fits.length > 1) o.push(fitName(g, fits));
+    if (c && g.colours.length > 1) o.push(c.label);
+    if (size) o.push(size);
+    var pp = pics(g, c), ph = pp.back || pp.a;
+    var key = v ? v.id : g.key + '|' + o.join('|');
+    var line = BAG.filter(function (l) { return l.k === key; })[0];
+    if (line) line.q = Math.min(20, line.q + n);
+    else BAG.push({ k: key, v: v ? v.id : '', slug: g.piece.slug, g: g.key, t: g.label || g.hero ? g.kind : title(g), o: o.join(', ') || g.words || '', p: v && v.p != null ? v.p : p.price, im: ph ? ph.src : p.image, q: n });
+  }
+  function inBag() {
+    var g = ST.g;
+    count('Bag: ' + g.piece.slug + (g.label ? ', ' + g.lineKey : ''));
+    say(''); saveBag(); drawBag(); openBag(); teamSum();
+  }
   function addToBag() {
     var ch = chosen(), g = ch.g, p = ch.p, c = ch.c, sz = sizesOf(p, c);
+    if (sz.length > 1 && !ST.size && teamPicks().length) { teamAdd(); return; }
     if (sz.length > 1 && !ST.size) {
       say(isPhone(g) ? 'Please choose your phone first.' : 'Please choose a size first.');
       var s = $('.sizes'); if (s) { s.scrollIntoView({ block: 'center', behavior: REDUCE ? 'auto' : 'smooth' }); var f = $('select, .pill', s); if (f) f.focus({ preventScroll: true }); }
@@ -1171,19 +1226,7 @@
     }
     var v = variantOf(p, c);
     if (v && v.out) { say('That size is sold out at the moment. Please choose another.'); return; }
-    var o = [];
-    if (g.label || g.hero) o.push(g.words);
-    if (g.quiet) o.push('Small code');
-    var fits = fitsOf(g); if (fits.length > 1) o.push(fitName(g, fits));
-    if (c && g.colours.length > 1) o.push(c.label);
-    if (sz.length > 1) o.push(ST.size);
-    var pp = pics(g, c), ph = pp.back || pp.a;
-    var key = v ? v.id : g.key + '|' + o.join('|');
-    var line = BAG.filter(function (l) { return l.k === key; })[0];
-    if (line) line.q = Math.min(20, line.q + 1);
-    else BAG.push({ k: key, v: v ? v.id : '', slug: g.piece.slug, g: g.key, t: g.label || g.hero ? g.kind : title(g), o: o.join(', ') || g.words || '', p: v && v.p != null ? v.p : p.price, im: ph ? ph.src : p.image, q: 1 });
-    count('Bag: ' + g.piece.slug + (g.label ? ', ' + g.lineKey : ''));
-    say(''); saveBag(); drawBag(); openBag();
+    putIn(v, sz.length > 1 ? ST.size : '', 1); inBag();
   }
   // the counter under a phone's row of pictures follows the swipe
   var galIO = null;
@@ -1199,7 +1242,7 @@
     var bar = $('#sh-stick');
     if (!bar) { bar = document.createElement('div'); bar.id = 'sh-stick'; bar.className = 'sh-stick'; document.body.appendChild(bar); document.body.classList.add('has-stick'); }
     bar.innerHTML = '<div><b>' + esc(title(ST.g)) + '</b><span id="sh-stick-p"></span></div><button class="btn navy" type="button" data-add>Add to bag</button>';
-    setPrice(); watchAdd();
+    setPrice(); watchAdd(); teamSum();
   }
   function watchAdd() {
     var add = $('#sh-add'), bar = $('#sh-stick'); if (!add || !bar || !('IntersectionObserver' in window)) return;
@@ -1259,7 +1302,7 @@
   // what a stranger wants to know before the pay page, in three short lines
   function bagFacts() {
     var posts = BAG.map(function (l) { var t = GKEY[l.g] && postOf(GKEY[l.g]); return t ? (HERE >= 0 ? t[HERE] : Math.min.apply(null, t)) : 0; }), most = Math.max.apply(null, posts);
-    return '<ul class="lx-facts bag-facts"><li>' + ICONS.box + '<span>' + (most ? 'Postage begins at about US$' + most + (HERE >= 0 ? ' to ' + POST_TO[HERE] : '') + '. You see it, and any tax, before you pay.' : 'You see the postage and any tax before you pay.') + '</span></li>' +
+    return '<ul class="lx-facts bag-facts"><li>' + ICONS.box + '<span>' + (most ? 'Postage begins at about US$' + most + (HERE >= 0 ? ' to ' + POST_TO[HERE] : '') + (bagCount() > 1 ? ' for one piece, and more pieces add to it' : '') + '. You see it, and any tax, before you pay.' : 'You see the postage and any tax before you pay.') + '</span></li>' +
       (most ? '<li>' + ICONS.made + '<span>Clothes: made in about 2 to 5 working days, ' + arrives() + '.</span></li>' : '') +
       '<li>' + ICONS.back + '<span>Faulty or damaged? Tell us within 30 days, and it is replaced or refunded.</span></li></ul>';
   }
@@ -1361,6 +1404,8 @@
     if (!ST) return;
     if (c('[data-guide]')) { var sg = $('#lx-sizes'); if (sg) { sg.open = true; sg.scrollIntoView({ block: 'center', behavior: REDUCE ? 'auto' : 'smooth' }); $('summary', sg).focus({ preventScroll: true }); } return; }
     if (c('[data-add]')) { addToBag(); return; }
+    if ((b = c('[data-tq]'))) { var ts = b.getAttribute('data-s'); ST.team[ts] = Math.max(0, Math.min(20, (ST.team[ts] || 0) + +b.getAttribute('data-tq'))); teamSum(); return; }
+    if (c('[data-team-add]')) { teamAdd(); return; }
     if ((b = c('[data-z]'))) { lightbox(+b.getAttribute('data-z')); return; }
     if (c('[data-gmore]')) { ST.all = true; drawPiece('.g-z[data-z="6"]'); return; }
     if ((b = c('[data-fit]'))) { var h = GKEY[b.getAttribute('data-fit')]; if (h && h !== ST.g) switchGroup(h, '[data-fit="' + h.key + '"]'); return; }
@@ -1383,6 +1428,10 @@
     if (t.id === 'lx-pl' && ST) { var h = GKEY[t.value]; if (h) switchGroup(h, '#lx-pl'); return; }
     if (t.id === 'sh-phone' && ST) { ST.size = t.value; say(''); setPrice(); }
   });
+  document.addEventListener('toggle', function (ev) {
+    if (!ST || !ev.target.classList || !ev.target.classList.contains('lx-team')) return;
+    ST.teamOpen = ev.target.open; if (ST.teamOpen) once('Team: opened'); teamSum();
+  }, true);
   // the back way from a piece page to the shop: its first picture shrinks back into its card (where the browser keeps the page)
   window.addEventListener('pageswap', function (e) {
     if (!ON_PIECE || REDUCE || !e.activation || !e.activation.entry) return;
