@@ -1000,8 +1000,8 @@
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2026-12-26T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "shop film, booked 23 Dec 22:10 Melbourne; isAiGenerated true; asset 6b2b6e5bbd43c3e6cdf82b57; words equal to the queue and to post-words.md"
+  "status": "draft",
+  "note": "shop film, booked 23 Dec 22:10 Melbourne; isAiGenerated true; asset 6b2b6e5bbd43c3e6cdf82b57; words equal to the queue and to post-words.md; moved to draft 22:51 the same evening: Graham wants it much cooler; do not book this version"
  },
  {
   "queue_id": "ad-shop",
@@ -1010,7 +1010,27 @@
   "kind": "short",
   "slot": "09:35 Eastern",
   "due_at": "2026-12-26T09:35:00-05:00",
+  "status": "draft",
+  "note": "shop film, booked 23 Dec 22:10 Melbourne; isAiGenerated true; asset 6b2b6e5bbd43c3e6cdf82b57; words equal to the queue and to post-words.md; moved to draft 22:51 the same evening: Graham wants it much cooler; do not book this version"
+ },
+ {
+  "queue_id": "clothing-roses",
+  "channel": "instagram",
+  "buffer_post_id": "6b2bb5bcc75a63e3dcea7cc8",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2026-12-26T08:00:00-05:00",
   "status": "scheduled",
-  "note": "shop film, booked 23 Dec 22:10 Melbourne; isAiGenerated true; asset 6b2b6e5bbd43c3e6cdf82b57; words equal to the queue and to post-words.md"
+  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a446c136d10037d793; words equal to the queue"
+ },
+ {
+  "queue_id": "clothing-disco-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2bb5bc94b4108ea443d5df",
+  "kind": "short",
+  "slot": "09:35 Eastern",
+  "due_at": "2026-12-26T09:35:00-05:00",
+  "status": "scheduled",
+  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue"
  }
 ]

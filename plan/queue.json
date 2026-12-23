@@ -1590,7 +1590,6 @@
  {
   "id": "ad-shop",
   "kind": "reel",
-  "day": "2026-12-26",
   "series": "advertisement",
   "layout": "shop-advertisement",
   "ai": true,
@@ -1614,7 +1613,69 @@
    "madeForKids": false
   },
   "words_source": "plan/shop-advertisement/post-words.md (project files): read again before booking",
-  "note": "Moved from 15 January to 26 December on 23 December 2026 (the clothing leads: plan/growth-plan.md). Shop address now JesusIsTheHealer.shop. The film was remade with the new address the same day and its last picture checked. Never use the first file, 6b2aad213acf0e4fb4cc4e8e: it ends on the old address."
+  "note": "Moved from 15 January to 26 December on 23 December 2026 (the clothing leads: plan/growth-plan.md). Shop address now JesusIsTheHealer.shop. The film was remade with the new address the same day and its last picture checked. Never use the first file, 6b2aad213acf0e4fb4cc4e8e: it ends on the old address.",
+  "held": true,
+  "held_note": "Graham, 23 December 2026, on this drawn film: \"this needs to be much cooler\". Never book this version (asset 6b2b6e5bbd43c3e6cdf82b57). The clothing thread is remaking it; it gets a day when the new file is here.",
+  "buffer_draft": {
+   "instagram": "6b2bac2717fd51e0afd52f2a",
+   "youtube": "6b2bac27d2c51bc3825ef0cb"
+  }
+ },
+ {
+  "id": "clothing-roses",
+  "kind": "reel",
+  "day": "2026-12-26",
+  "series": "clothing",
+  "layout": "somebody-told-me",
+  "ai": true,
+  "verses": [],
+  "topic": "Women's T-shirt, pink: Moved with compassion",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ba0a446c136d10037d793",
+    "cover_offset_ms": 1500,
+    "seconds": 5,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-12-roses.mp4"
+   }
+  ],
+  "caption": "Who came to see you?\n\nThink of the one who sat with you when you were sick. Send them this.\n\nThe T-shirt in this scene: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 12; read again before booking",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. Moved from 30 to 26 December in place of the drawn shop film.",
+  "channels": [
+   "instagram"
+  ]
+ },
+ {
+  "id": "clothing-disco-short",
+  "kind": "short",
+  "day": "2026-12-26",
+  "series": "clothing",
+  "layout": "somebody-told-me",
+  "ai": true,
+  "verses": [],
+  "topic": "Women's T-shirt, pink: Jesus is the healer",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ba0a07564093f1fb3f315",
+    "cover_offset_ms": 1500,
+    "seconds": 5,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-04-disco.mp4"
+   }
+  ],
+  "youtube": {
+   "title": "What did it say?",
+   "description": "Four words. There is room for all of them on one T-shirt, and you can read them from the other side of the rink.\n\nThe T-shirt in this scene: https://jesusisthehealer.shop/shop/t-shirt?g=womens-relaxed-t-shirt--jesus-is-the-healer&c=pink&utm_source=youtube&utm_medium=short&utm_content=somebody-disco\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 4; read again before booking",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day. Moved from 4 January to 26 December in place of the drawn shop film.",
+  "channels": [
+   "youtube"
+  ]
  },
  {
   "id": "film-clip-i-am-willing-a",
@@ -1844,32 +1905,6 @@
   "channels": [
    "instagram"
   ]
- },
- {
-  "id": "clothing-roses",
-  "kind": "reel",
-  "day": "2026-12-30",
-  "series": "clothing",
-  "layout": "somebody-told-me",
-  "ai": true,
-  "verses": [],
-  "topic": "Women's T-shirt, pink: Moved with compassion",
-  "media": [
-   {
-    "type": "video",
-    "buffer_asset": "6b2ba0a446c136d10037d793",
-    "cover_offset_ms": 1500,
-    "seconds": 5,
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-12-roses.mp4"
-   }
-  ],
-  "caption": "Who came to see you?\n\nThink of the one who sat with you when you were sick. Send them this.\n\nThe T-shirt in this scene: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
-  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 12; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
-  "channels": [
-   "instagram"
-  ],
-  "slot": "12:00 Eastern (second post of the day)"
  },
  {
   "id": "stand-12-short",
@@ -2144,32 +2179,32 @@
   ]
  },
  {
-  "id": "clothing-disco-short",
+  "id": "clothing-bumper-short",
   "kind": "short",
   "day": "2027-01-04",
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
   "verses": [],
-  "topic": "Women's T-shirt, pink: Jesus is the healer",
+  "topic": "Premium jumper, pink: Heal the sick",
   "media": [
    {
     "type": "video",
-    "buffer_asset": "6b2ba0a07564093f1fb3f315",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-14-bumper.mp4",
+    "buffer_asset": null,
     "cover_offset_ms": 1500,
-    "seconds": 5,
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-04-disco.mp4"
+    "seconds": 5
    }
   ],
   "youtube": {
-   "title": "What did it say?",
-   "description": "Four words. There is room for all of them on one T-shirt, and you can read them from the other side of the rink.\n\nThe T-shirt in this scene: https://jesusisthehealer.shop/shop/t-shirt?g=womens-relaxed-t-shirt--jesus-is-the-healer&c=pink&utm_source=youtube&utm_medium=short&utm_content=somebody-disco\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+   "title": "Who you gonna tell?",
+   "description": "Think of one person who needs to hear it today. Then think of a second.\n\nThe jumper in this scene: https://jesusisthehealer.shop/shop/premium-crew-jumper?g=premium-crew-jumper--heal-the-sick&c=pink&utm_source=youtube&utm_medium=short&utm_content=somebody-bumper\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
    "categoryId": "22",
    "isAiGenerated": true,
    "madeForKids": false
   },
-  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 4; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day.",
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files), scene 14; read again before booking",
+  "note": "No day yet. Next in line for a free Short.",
   "channels": [
    "youtube"
   ]
@@ -4903,39 +4938,6 @@
   ],
   "held": true,
   "held_note": "New on 23 December 2026 (round the clock desk). Ready to post. For an empty day from 29 January 2027, or sooner in place of a weaker still. When Instagram has published it, its tall picture may go to Pinterest: plan/posts/verse-pins/words.md in the project files."
- },
- {
-  "id": "clothing-bumper-short",
-  "kind": "short",
-  "day": null,
-  "series": "clothing",
-  "layout": "somebody-told-me",
-  "ai": true,
-  "verses": [],
-  "topic": "Premium jumper, pink: Heal the sick",
-  "media": [
-   {
-    "type": "video",
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-14-bumper.mp4",
-    "buffer_asset": null,
-    "cover_offset_ms": 1500,
-    "seconds": 5
-   }
-  ],
-  "youtube": {
-   "title": "Who you gonna tell?",
-   "description": "Think of one person who needs to hear it today. Then think of a second.\n\nThe jumper in this scene: https://jesusisthehealer.shop/shop/premium-crew-jumper?g=premium-crew-jumper--heal-the-sick&c=pink&utm_source=youtube&utm_medium=short&utm_content=somebody-bumper\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
-   "categoryId": "22",
-   "isAiGenerated": true,
-   "madeForKids": false
-  },
-  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files), scene 14; read again before booking",
-  "note": "No day yet. Next in line for a free Short.",
-  "channels": [
-   "youtube"
-  ],
-  "held": true,
-  "held_note": "Next in line for a free Short day."
  },
  {
   "id": "clothing-stage-short",
