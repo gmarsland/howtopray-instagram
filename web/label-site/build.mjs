@@ -1,0 +1,26 @@
+// The build of jesusisthehealer.shop. It writes the front page, and copies the photographs of people and the short film
+// from the book's website, where they were first published. It stops when a picture is missing, so the live site stays as it is.
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { page, BOOK } from './lib/shell.mjs';
+
+async function get(path, type) {
+  for (let n = 1; ; n++) {
+    try {
+      const r = await fetch(BOOK + path, { signal: AbortSignal.timeout(60000) });
+      if (!r.ok || !(r.headers.get('content-type') || '').startsWith(type)) throw new Error(path + ': answer ' + r.status + ' ' + r.headers.get('content-type'));
+      return Buffer.from(await r.arrayBuffer());
+    } catch (e) { if (n === 4) throw e; }
+  }
+}
+const js = await readFile('public/shop-ui.js', 'utf8');
+const ids = [...new Set([...js.matchAll(/\["([0-9a-f]{8})","[mw]",/g), ...js.matchAll(/\['([0-9a-f]{8})', '/g)].map((m) => m[1]))];
+if (ids.length < 100) throw new Error('only ' + ids.length + ' photographs named in shop-ui.js');
+await mkdir('public/shop-people', { recursive: true });
+await mkdir('public/films', { recursive: true });
+const jobs = [...ids.flatMap((id) => [[`/shop-people/${id}.webp`, 'image/webp'], [`/shop-people/${id}-s.webp`, 'image/webp']]), ['/films/back-v1.webp', 'image/webp'], ['/films/back-v1.mp4', 'video/mp4']];
+let at = 0;
+await Promise.all(Array.from({ length: 8 }, async () => { while (at < jobs.length) { const [p, t] = jobs[at++]; await writeFile('public' + p, await get(p, t)); } }));
+await writeFile('public/index.html', page({ title: 'Jesus is the healer: clothing and gifts', description: 'Clothing and gifts that carry the message Jesus is the healer, from the book How to Pray for the Sick and Expect a Miracle.', path: '/',
+  data: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Jesus is the healer', url: 'https://jesusisthehealer.shop/' } }));
+await writeFile('public/404.html', page({ title: 'Page not found · Jesus is the healer', description: 'This page is not here.', path: '/404', noindex: true }).replace(/<p class="lede">.*?<\/p>/, '<h1>This page is not here.</h1><p class="lede">The whole shop is one step away.</p><p><a class="btn navy" href="/">See the shop</a></p>').replace(/<script src="\/shop-ui\.js" defer><\/script>\n/, ''));
+console.log('label-site: ' + jobs.length + ' files copied, 2 pages written');

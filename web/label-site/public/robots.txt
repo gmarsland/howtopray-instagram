@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jesusisthehealer.shop/sitemap.xml
