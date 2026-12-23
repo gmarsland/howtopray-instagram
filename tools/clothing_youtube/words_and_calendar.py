@@ -3,6 +3,13 @@ from datetime import date,timedelta
 M='/mnt/project-files/shop-reels/somebody-told-me/moving/'
 R='/home/user/howtopray-instagram/';O=R+'media/clothing-youtube/somebody-told-me/'
 END="Jesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop."
+# One ask on every film (plan/strategy.md). Scene 12 already asks in its first line.
+def ask(meta):
+    for k,v in meta.items():
+        if k=='12': continue
+        a='Send this to someone who is sitting beside a bed.' if k in ('07','08','09','10') else 'Send this to the one who told you.'
+        v['desc']=v['desc'].replace(END,a+'\n\n'+END)
+    return meta
 TAGS="#jesusisthehealer #christianclothing #christiantshirts #prayforthesick #christianstreetwear"
 NAME={'01':('Christian T-shirt: It is finished','The T-shirt','tees','Who told you about Jesus? A friend, a parent, a stranger?'),
 '02':('Christian hoodie: the same yesterday, today and forever','The hoodie','hoodies','What is the best thing you have read on the back of somebody\'s shirt?'),
@@ -79,6 +86,6 @@ while left:
     if n: left.remove(n);cal.append((d.isoformat(),n))
     if not(first and len(cal)<2): d+=timedelta(1);first=False
 for d,n in cal: meta[n]['et_day']=d;meta[n]['melbourne']=(date.fromisoformat(d)+timedelta(1)).strftime('%b %-d, %Y')+' 4:00 AM'
-json.dump(meta,open(O+'meta.json','w'),indent=1,ensure_ascii=False)
+json.dump(ask(meta),open(O+'meta.json','w'),indent=1,ensure_ascii=False)
 for d,n in cal: print(d,n,meta[n]['title'],'|',meta[n]['list'],len(meta[n]['title']))
 print(busy);print(meta['06']['desc'])
