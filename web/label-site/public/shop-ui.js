@@ -28,7 +28,7 @@
   // interesting", "make people want to buy this". One photograph for each kind of piece, line (in the shop's order) and
   // colour: [file in /shop-people, m or w, where they are]. No photograph and no background is used for two pieces.
   // Pink is worn by women only and navy by men only. Each shows the front, which is the same on every piece of the label.
-  var SHOTS = {"hoodie":[{"pink":["88d64ea6","w","with hot air balloons behind"],"navy":["178703f4","m","in a games arcade"],"white":["96cb059e","m","on a chairlift in the snow"]},{"pink":["c12cc9c6","w","in front of a bright painting"],"navy":["9100c628","m","in an empty skate bowl"],"white":["367ab0b9","m","in a red canyon"]},{"navy":["cbf3fb79","m","on a subway platform"],"white":["4e2ece50","w","on a mint scooter in an old town"]},{"pink":["3e9623ae","w","at a pottery wheel"],"navy":["45931e7d","m","in a record shop"],"white":["8b8c1f8c","m","by a brick wall and fire escape"]},{"pink":["44aa8c8a","w","on a jazz stage"],"white":["e687f219","m","in a lemon grove"]},{"pink":["12c6c106","w","in a recording studio"],"navy":["346c5d8d","m","in a red diner booth"],"white":["ee986802","w","under red lanterns"]},{"navy":["9c3b80d0","m","on a rooftop by a water tower"],"white":["0758b519","w","under an umbrella in the rain at night"]},{"pink":["6d2d9f4f","w","in an art studio"],"navy":["970b1b8c","m","walking across a salt flat at sunset"],"white":["87765772","w","in a tiled courtyard"]},{"pink":["01e4e5ab","w","in a photo booth"],"white":["3f8ebbf4","m","on a pink tennis court"]},{"pink":["ee5efd00","w","in a red barber chair"],"navy":["b6431c6a","m","in a field of tulips"]},{"navy":["eb478043","m","in a field of sunflowers"],"white":["5fd9df5e","w","in a boxing gym"]},{"pink":["4992fb37","w","in a bakery full of macarons"],"navy":["eabcc0c2","m","at a carnival at dusk"]},{"pink":["0545947c","w","with an ice cream"],"white":["8e6796e6","m","in a greenhouse full of leaves"]},{"pink":["ccf4d7f0","w","beside a turquoise vintage car"],"navy":["4f32d46f","m","at a car wash"]},{"navy":["d5251368","m","at a bowling alley"],"white":["ab23baa3","w","on a snowy summit"]},{"pink":["f0f7a8ed","w","under bunting in an old street"],"white":["aa80b8e4","m","at a climbing wall"]},{"navy":["51eeb198","m","at a yellow food truck"],"white":["7e783cca","w","by a turquoise door and cactus"]}],"jumper":[{"pink":["8e201d52","w","by a carousel"],"navy":["c264e9dd","m","by a campfire"],"white":["b0c61b55","m","beside a hot spring in the snow"]},{"pink":["b6890429","w","jumping on trampolines"],"navy":["c6977045","m","by a red and white lighthouse"],"white":["80ebc050","m","by a waterfall"]},{"navy":["7c211338","m","in a coffee roastery"],"white":["e2045fda","w","in a glasshouse of water lilies"]},{"pink":["13f3af7a","w","at a drive-in cinema"],"navy":["2bb445e6","m","in a vineyard at harvest"],"white":["823b1cb9","m","in a strawberry field"]},{"pink":["739e378d","w","in a red bumper car"],"white":["8d300e69","m","at a picnic in the park"]},{"pink":["38e66038","w","at the cinema with popcorn"],"navy":["10ad7359","m","in a woodworker\u2019s shop"],"white":["3b397217","m","on a mint convertible at sunset"]},{"navy":["ad821dde","m","on a red running track"],"white":["274b1ec0","w","on a city bridge at night"]},{"pink":["4ced1d00","w","at a mint and cream motel"],"navy":["e769281a","m","outside a corner fruit shop"],"white":["3517f1be","w","in a bamboo forest"]},{"pink":["f679a012","w","on a theatre stage"],"white":["b3114e91","m","on a rooftop garden"]},{"pink":["710839e9","w","on a sailing boat"],"navy":["d7996e91","m","in a motorcycle garage"],"white":["28a2d607","w","on a rope bridge"]},{"navy":["0ecfc6f6","m","in a flower shop"],"white":["8021c2e9","w","in red desert dunes"]},{"pink":["8599ef05","w","at an airport window"],"navy":["43ed8ff3","m","on a football pitch under lights"],"white":["9206fe77","w","in an apple orchard"]},{"pink":["efe1e214","w","in a grand train station"],"white":["97f43a37","m","in a car park under violet light"]},{"pink":["3a9a2732","w","in a yellow kayak"],"navy":["69eb3811","m","on a BMX track"]},{"pink":["7c358d74","w","in an old train carriage"],"navy":["7fceae2d","m","beside a canal"]},{"pink":["fba104fd","w","on a ferry with gulls overhead"],"navy":["22c53bb5","m","at a surf shack"]},{"pink":["9ef2d19e","w","on a silver escalator"],"navy":["97caf57e","m","beside a camper van"]}],"tee":[{"navy":["3cb2f295","m","among giant balloons"]},{"white":["815567a4","m","on a tiled staircase"]},{"navy":["0f9ed071","m","on a stack of televisions"],"white":["a43ca6f0","m","on a mini golf course"]},{"navy":["6c768398","m","in falling gold confetti"]},{"navy":["daa20503","m","in a cobalt blue studio"],"white":["46d5e3ba","m","in a lavender field"]},{"navy":["9cd3c790","m","in blue and violet light"]},{"navy":["6c2c052b","m","against giant paper flowers"]},{"white":["95a48ea9","m","on a street of palm trees at sunset"]},{"navy":["3bbe5677","m","among soap bubbles"],"white":["5750cbce","m","beside giant chess pieces"]},{"navy":["10302802","m","jumping in a mustard studio"]},{"navy":["dbeead3b","m","in a ball pit"],"white":["dd5fb684","m","in a market of marigolds"]},{"navy":["6a1084c6","m","on a mosaic bench"]},{"navy":["7b1260b0","m","on a pink spiral staircase"]},{"white":["ec3d5059","m","on mossy volcanic rock"]},{"navy":["90aa04e6","m","in a spice market"],"white":["35056313","m","on hay bales in a barn"]},{"navy":["adcb34cb","m","against sunlit concrete"]},{"navy":["fca2d08d","m","by a white modern building"],"white":["ce8686b2","m","in an orange laundromat"]}],"women":[{"pink":["2b6d6fb1","w","at a roller rink"]},{"white":["742a8215","w","in an old bookshop"]},{"pink":["4c2de765","w","on a yellow lifeguard tower"]},{"pink":["e8bddcd3","w","at a table tennis table in the park"]},{"white":["b6d6015d","w","under the northern lights"]},{"pink":["68d8563f","w","in a dance studio"]},{"white":["33610dc6","w","by a canal of painted houses"]},{"pink":["4503d4d5","w","at an outdoor gym"]},{"white":["b689af5e","w","in a street of painted houses"]},{"pink":["07828f08","w","dancing in a tiled underpass"]},{"pink":["04d70c0c","w","against a wall of roses"]},{"white":["b92bc834","w","with a red tractor and wheat"]},{"pink":["142d63d5","w","in a red photography darkroom"]},{"pink":["eefc1550","w","in a tailor\u2019s shop"]},{"pink":["8761d141","w","in a vintage clothes shop"]},{"white":["837b7edc","w","at a ranch fence with horses"]},{"pink":["d8d99ffb","w","under an arch of balloons"]}]};
+  var SHOTS = {"hoodie":[{"pink":["88d64ea6","w","with hot air balloons behind"],"navy":["9c3b80d0","m","on a rooftop by a water tower"],"white":["96cb059e","m","on a chairlift in the snow"]},{"pink":["c12cc9c6","w","in front of a bright painting"],"navy":["9100c628","m","in an empty skate bowl"],"white":["367ab0b9","m","in a red canyon"]},{"navy":["cbf3fb79","m","on a subway platform"],"white":["4e2ece50","w","on a mint scooter in an old town"]},{"pink":["ccf4d7f0","w","beside a turquoise vintage car"],"navy":["45931e7d","m","in a record shop"],"white":["8b8c1f8c","m","by a brick wall and fire escape"]},{"pink":["f0f7a8ed","w","under bunting in an old street"],"white":["e687f219","m","in a lemon grove"]},{"pink":["12c6c106","w","in a recording studio"],"navy":["346c5d8d","m","in a red diner booth"],"white":["ee986802","w","under red lanterns"]},{"navy":["178703f4","m","in a games arcade"],"white":["0758b519","w","under an umbrella in the rain at night"]},{"pink":["6d2d9f4f","w","in an art studio"],"navy":["970b1b8c","m","walking across a salt flat at sunset"],"white":["87765772","w","in a tiled courtyard"]},{"pink":["01e4e5ab","w","in a photo booth"],"white":["3f8ebbf4","m","on a pink tennis court"]},{"pink":["ee5efd00","w","in a red barber chair"],"navy":["b6431c6a","m","in a field of tulips"]},{"navy":["eb478043","m","in a field of sunflowers"],"white":["5fd9df5e","w","in a boxing gym"]},{"pink":["4992fb37","w","in a bakery full of macarons"],"navy":["eabcc0c2","m","at a carnival at dusk"]},{"pink":["0545947c","w","with an ice cream"],"white":["8e6796e6","m","in a greenhouse full of leaves"]},{"pink":["3e9623ae","w","at a pottery wheel"],"navy":["4f32d46f","m","at a car wash"]},{"navy":["d5251368","m","at a bowling alley"],"white":["ab23baa3","w","on a snowy summit"]},{"pink":["44aa8c8a","w","on a jazz stage"],"white":["aa80b8e4","m","at a climbing wall"]},{"navy":["51eeb198","m","at a yellow food truck"],"white":["7e783cca","w","by a turquoise door and cactus"]}],"jumper":[{"pink":["8e201d52","w","by a carousel"],"navy":["c264e9dd","m","by a campfire"],"white":["b0c61b55","m","beside a hot spring in the snow"]},{"pink":["13f3af7a","w","at a drive-in cinema"],"navy":["c6977045","m","by a red and white lighthouse"],"white":["80ebc050","m","by a waterfall"]},{"navy":["7c211338","m","in a coffee roastery"],"white":["e2045fda","w","in a glasshouse of water lilies"]},{"pink":["b6890429","w","jumping on trampolines"],"navy":["2bb445e6","m","in a vineyard at harvest"],"white":["823b1cb9","m","in a strawberry field"]},{"pink":["4ced1d00","w","at a mint and cream motel"],"white":["8d300e69","m","at a picnic in the park"]},{"pink":["38e66038","w","at the cinema with popcorn"],"navy":["10ad7359","m","in a woodworker’s shop"],"white":["3b397217","m","on a mint convertible at sunset"]},{"navy":["ad821dde","m","on a red running track"],"white":["274b1ec0","w","on a city bridge at night"]},{"pink":["739e378d","w","in a red bumper car"],"navy":["e769281a","m","outside a corner fruit shop"],"white":["3517f1be","w","in a bamboo forest"]},{"pink":["f679a012","w","on a theatre stage"],"white":["b3114e91","m","on a rooftop garden"]},{"pink":["710839e9","w","on a sailing boat"],"navy":["d7996e91","m","in a motorcycle garage"],"white":["28a2d607","w","on a rope bridge"]},{"navy":["0ecfc6f6","m","in a flower shop"],"white":["8021c2e9","w","in red desert dunes"]},{"pink":["8599ef05","w","at an airport window"],"navy":["43ed8ff3","m","on a football pitch under lights"],"white":["9206fe77","w","in an apple orchard"]},{"pink":["efe1e214","w","in a grand train station"],"white":["97f43a37","m","in a car park under violet light"]},{"pink":["3a9a2732","w","in a yellow kayak"],"navy":["69eb3811","m","on a BMX track"]},{"pink":["7c358d74","w","in an old train carriage"],"navy":["7fceae2d","m","beside a canal"]},{"pink":["fba104fd","w","on a ferry with gulls overhead"],"navy":["22c53bb5","m","at a surf shack"]},{"pink":["9ef2d19e","w","on a silver escalator"],"navy":["97caf57e","m","beside a camper van"]}],"tee":[{"navy":["3cb2f295","m","among giant balloons"]},{"white":["815567a4","m","on a tiled staircase"]},{"navy":["0f9ed071","m","on a stack of televisions"],"white":["a43ca6f0","m","on a mini golf course"]},{"navy":["6c768398","m","in falling gold confetti"]},{"navy":["daa20503","m","in a cobalt blue studio"],"white":["46d5e3ba","m","in a lavender field"]},{"navy":["9cd3c790","m","in blue and violet light"]},{"navy":["6c2c052b","m","against giant paper flowers"]},{"white":["95a48ea9","m","on a street of palm trees at sunset"]},{"navy":["3bbe5677","m","among soap bubbles"],"white":["5750cbce","m","beside giant chess pieces"]},{"navy":["10302802","m","jumping in a mustard studio"]},{"navy":["dbeead3b","m","in a ball pit"],"white":["dd5fb684","m","in a market of marigolds"]},{"navy":["6a1084c6","m","on a mosaic bench"]},{"navy":["7b1260b0","m","on a pink spiral staircase"]},{"white":["ec3d5059","m","on mossy volcanic rock"]},{"navy":["90aa04e6","m","in a spice market"],"white":["35056313","m","on hay bales in a barn"]},{"navy":["adcb34cb","m","against sunlit concrete"]},{"navy":["fca2d08d","m","by a white modern building"],"white":["ce8686b2","m","in an orange laundromat"]}],"women":[{"pink":["2b6d6fb1","w","at a roller rink"]},{"white":["742a8215","w","in an old bookshop"]},{"pink":["4c2de765","w","on a yellow lifeguard tower"]},{"pink":["e8bddcd3","w","at a table tennis table in the park"]},{"white":["b6d6015d","w","under the northern lights"]},{"pink":["68d8563f","w","in a dance studio"]},{"white":["33610dc6","w","by a canal of painted houses"]},{"pink":["4503d4d5","w","at an outdoor gym"]},{"white":["b689af5e","w","in a street of painted houses"]},{"pink":["07828f08","w","dancing in a tiled underpass"]},{"pink":["142d63d5","w","in a red photography darkroom"]},{"white":["b92bc834","w","with a red tractor and wheat"]},{"pink":["04d70c0c","w","against a wall of roses"]},{"pink":["eefc1550","w","in a tailor’s shop"]},{"pink":["8761d141","w","in a vintage clothes shop"]},{"white":["837b7edc","w","at a ranch fence with horses"]},{"pink":["d8d99ffb","w","under an arch of balloons"]}]};
   var SHOT_HERO = [['75b34337', 'A man in the navy hoodie beside a pool with a pink flamingo', 'men'], ['f678c2f5', 'A woman laughing in the pink hoodie against an orange wall', 'women'], ['cb78c868', 'A man smiling in the white hoodie above blue domes and the sea', 'men']];
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -328,40 +328,46 @@
   // in the world". A piece whose person was filmed plays that film: on a computer when the pointer rests on it, on a phone when it
   // comes into view, one card at a time. A piece with no film turns round and shows its back. Nothing moves by itself for a
   // person who asked for less movement or less data.
-  // The films: /song/live/<name>-v1.mp4, five seconds, no sound and no words. [the photograph of the same person: the film]
-  var LIVE_SHOT = { '178703f4': 'arcade', '3e9623ae': 'pottery', '44aa8c8a': 'stage', '12c6c106': 'listen', '0758b519': 'prayer', '5fd9df5e': 'podcast',
-    'b6890429': 'bounce', '80ebc050': 'falls', '739e378d': 'bumper', '8599ef05': 'book', '10302802': 'finale', 'dbeead3b': 'balls', 'ce8686b2': 'laundry', '2b6d6fb1': 'disco', '04d70c0c': 'roses' };
-  // pieces that lead with another picture than the person in their film
-  var LIVE_PIECE = { 'heavyweight-hoodie--jesus-is-the-healer|navy': 'bench', 'heavyweight-t-shirt--it-is-finished|white': 'laundry', 'womens-relaxed-t-shirt--jesus-is-the-healer|pink': 'disco' };
-  var LIT = null, SLOW = /2g|3g/.test((navigator.connection && navigator.connection.effectiveType) || ''), STILL = REDUCE || SLOW || !!(navigator.connection && navigator.connection.saveData);
+  // Graham, 9.48 pm: "Make it also the videos with effects, super cool". So each film is the scene from "Somebody told me", cut to
+  // the shape of a card: the question, the person, the piece turning to its own back, and the fall through the code. A scene plays
+  // only on the piece whose back it shows (SONG). The people of the other scenes play on the piece in their photograph: the film
+  // asks its question, then the card itself turns to the back of that piece. Files: /song/card/<name>-v1.mp4 and <name>-ask-v1.mp4.
+  var ASKS = { '12c6c106': 'listen', '0758b519': 'prayer', '5fd9df5e': 'podcast', '8599ef05': 'book', 'ce8686b2': 'laundry', '2b6d6fb1': 'disco' };
+  var LIT = null, backT = 0, SLOW = /2g|3g/.test((navigator.connection && navigator.connection.effectiveType) || ''), STILL = REDUCE || SLOW || !!(navigator.connection && navigator.connection.saveData);
   function liveOf(g, c) {
     if (g.quiet) return '';
-    var n = LIVE_PIECE[g.key + '|' + (c ? c.key : '')]; if (n) return n;
-    if (g.piece.slug === 'greeting-card') return 'greeting';
-    var sh = shotOf(g, c), id = sh && /([0-9a-f]{8})\.webp$/.exec(sh.src); return (id && LIVE_SHOT[id[1]]) || '';
+    for (var i = 0; i < SONG.length; i++) if (SONG[i][2] && songGroup(SONG[i]) === g && (!SONG[i][1] || (c && c.key === SONG[i][1]))) return SONG[i][2];
+    var sh = shotOf(g, c), id = sh && /([0-9a-f]{8})\.webp$/.exec(sh.src); return id && ASKS[id[1]] ? ASKS[id[1]] + '-ask' : '';
   }
   function picAttrs(g, c, pp) {
-    var live = STILL ? '' : liveOf(g, c), two = !live && pp.b && pp.b.src !== pp.a.src ? pp.b.src : '';
-    return [['data-live', live], ['data-second', two], ['data-turn', two && pp.back && !REDUCE ? '1' : '']];
+    var live = STILL ? '' : liveOf(g, c), ask = /-ask$/.test(live) && !!pp.back, two = ask ? pp.back.src : !live && pp.b && pp.b.src !== pp.a.src ? pp.b.src : '';
+    return [['data-live', live], ['data-second', two], ['data-ask', ask ? '1' : ''], ['data-turn', !live && two && pp.back && !REDUCE ? '1' : '']];
   }
   function liveVideo(name) {
     var v = document.createElement('video');
     v.muted = true; v.defaultMuted = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('muted', ''); v.setAttribute('aria-hidden', 'true');
-    v.disablePictureInPicture = true; v.tabIndex = -1; v.preload = 'auto'; v.src = '/song/live/' + name + '-v1.mp4';
+    v.disablePictureInPicture = true; v.tabIndex = -1; v.preload = 'auto'; v.src = '/song/card/' + name + '-v1.mp4';
     return v;
   }
   function start(v) { var p = v.play(); if (p && p.catch) p.catch(function () { /* the browser keeps the still picture */ }); }
   function light(box) {
     var name = box.getAttribute('data-live'); if (!name || LIT === box) return;
     unlight(); LIT = box;
-    var v = liveVideo(name); v.className = 'card-live'; v.loop = FINE;
+    var v = liveVideo(name), li = box.closest('.lx-card'), ask = box.hasAttribute('data-ask'); v.className = 'card-live'; v.loop = FINE && !ask;
+    if (ask) loadSecond(box);
     v.addEventListener('playing', function () { v.classList.add('on'); });
-    if (!FINE) v.addEventListener('ended', function () { if (LIT === box) nextLive(box); });
-    $('img', box).insertAdjacentElement('afterend', v); box.closest('.lx-card').classList.add('lit'); start(v);
+    v.addEventListener('ended', function () {
+      if (LIT !== box) return;
+      if (!ask) { nextLive(box); return; }
+      li.classList.add('shown'); // the question is asked: the card turns to its back, then back to the person
+      backT = setTimeout(function () { if (LIT !== box) return; li.classList.remove('shown'); if (FINE) start(v); else nextLive(box); }, 2600);
+    });
+    $('img', box).insertAdjacentElement('afterend', v); li.classList.add('lit'); start(v);
   }
   function unlight() {
     if (!LIT) return; var box = LIT; LIT = null;
-    var li = box.closest('.lx-card'); if (li) li.classList.remove('lit');
+    clearTimeout(backT);
+    var li = box.closest('.lx-card'); if (li) { li.classList.remove('lit'); li.classList.remove('shown'); }
     $$('.card-live', box).forEach(function (v) { v.classList.remove('on'); setTimeout(function () { v.pause(); v.removeAttribute('src'); v.load(); v.remove(); }, 450); });
   }
   if (FINE && !STILL) {
@@ -492,7 +498,11 @@
     var list = GROUPS.filter(matches);
     // Featured: neighbours differ in line, kind and colour, so the shop does not read as the same words four times over.
     // For women, the women's T-shirt comes before the unisex one.
-    if (!F.sort && !F.line) { var at = {}; list.forEach(function (g) { at[g.key] = mixed(g); }); list.sort(function (a, b) { return at[a.key] - at[b.key]; }); }
+    if (!F.sort && !F.line) { var at = {}; list.forEach(function (g) { at[g.key] = mixed(g); }); list.sort(function (a, b) { return at[a.key] - at[b.key]; });
+      // every third card is one with a film, for as long as there are films
+      var films = list.filter(function (g) { return g.label && liveOf(g, lead(g, F.who)); }), rest = list.filter(function (g) { return films.indexOf(g) < 0; });
+      list = []; while (films.length || rest.length) { if (films.length) list.push(films.shift()); list = list.concat(rest.splice(0, films.length ? 2 : rest.length)); }
+    }
     else if (F.who === 'women') list.sort(function (a, b) { return (a.order - (a.person === 'women' ? 2.5 : 0)) - (b.order - (b.person === 'women' ? 2.5 : 0)); });
     if (F.sort === 'lo') list.sort(function (a, b) { return a.price - b.price || a.order - b.order; });
     if (F.sort === 'hi') list.sort(function (a, b) { return b.price - a.price || a.order - b.order; });
@@ -502,7 +512,7 @@
   function opening() {
     var pics3 = '<div class="lx-hero-pics">' + SHOT_HERO.map(function (p, i) {
       return '<a class="lx-hero-pic' + (i === 1 ? ' mid' : '') + '" href="' + esc(shopHref('for=' + p[2], '#shop-all')) + '" data-for="' + p[2] + '" tabindex="-1" aria-hidden="true">' +
-        img('/shop-people/' + p[0] + '.webp', p[1], { eager: true, sizes: '(min-width: 760px) 34vw, 100vw', w: 828 }) + '<span class="lx-hero-tag" hidden></span></a>';
+        '<span class="lx-hero-frame">' + img('/shop-people/' + p[0] + '.webp', p[1], { eager: true, sizes: '(min-width: 760px) 34vw, 100vw', w: 828 }) + '</span><span class="lx-hero-tag"></span></a>';
     }).join('') + '<button type="button" class="lx-hero-stop" data-hero-stop hidden>Pause</button></div>';
     return '<section class="lx-hero' + (pics3 ? '' : ' plain') + '" aria-labelledby="lx-h1">' + pics3 +
       '<div class="lx-hero-copy"><div class="sh-wide">' +
@@ -514,37 +524,34 @@
       '<a class="btn lx-btn-ghost" href="' + esc(shopHref('for=kids', '#shop-all')) + '" data-for="kids">Shop kids</a></p>' +
       '</div></div></section>';
   }
-  // The opening moves: a new person every few seconds, each with the name and the price of what they wear, and the picture leads there.
-  var HERO_LIVE = [['balls', 'laundry', 'arcade'], ['disco', 'pottery', 'bounce'], ['podcast', 'falls', 'prayer']], HERO_PHONE = ['disco', 'laundry', 'bounce', 'arcade', 'pottery'];
+  // The opening is the film itself, with its effects, cut in three: nine people in the clothes, each for five seconds, in the shape of
+  // a card. Under each picture stand the name and the price of what is on it, and the picture leads there. A phone shows the three in turn.
+  var HERO_REEL = [['a', 'laundry', 'arcade', 'balls'], ['b', 'disco', 'pottery', 'bench'], ['c', 'falls', 'stage', 'bounce']];
   function wearing(name) {
-    for (var i = 0; i < GROUPS.length; i++) for (var j = 0; j < GROUPS[i].colours.length; j++) if (GROUPS[i].base && liveOf(GROUPS[i], GROUPS[i].colours[j]) === name) return { g: GROUPS[i], c: GROUPS[i].colours[j] };
-    return null;
+    var x = SONG.filter(function (y) { return y[2] === name; })[0], g = x && songGroup(x); if (!g) return null;
+    return { g: g, c: x[1] };
   }
   function heroLive() {
     var hero = $('.lx-hero-pics'), stop = $('[data-hero-stop]'); if (!hero || STILL || !('IntersectionObserver' in window)) return;
-    var panels = $$('.lx-hero-pic', hero).filter(function (a) { return a.offsetWidth; }), one = panels.length === 1, hold = one ? 2600 : 5000, seen = false, held = false, going = false;
-    var P = panels.map(function (a, i) { return { a: a, list: one ? HERO_PHONE : HERO_LIVE[i], i: 0, v: null, t: 0, wait: i * hold / 3 }; });
-    function next(p) {
-      if (!going || p.busy) return; p.busy = true;
-      var name = p.list[p.i++ % p.list.length], v = liveVideo(name), old = p.v; v.loop = true;
-      v.addEventListener('playing', function () {
-        if (p.v === v) return; p.v = v; p.busy = false; v.classList.add('on');
-        var w = wearing(name), tag = $('.lx-hero-tag', p.a);
-        if (w) { p.a.setAttribute('href', groupHref(w.g, w.c.key)); p.a.removeAttribute('data-for'); tag.innerHTML = '<b>' + esc(title(w.g)) + '</b><i>' + esc(w.g.kind) + ' · ' + priceText(w.g) + '</i>'; }
-        tag.hidden = !w; stop.hidden = false;
-        if (old) setTimeout(function () { old.pause(); old.removeAttribute('src'); old.load(); old.remove(); }, 60);
-        if (going) p.t = setTimeout(function () { next(p); }, hold); else v.pause();
-      });
-      v.addEventListener('error', function () { p.busy = false; v.remove(); });
-      p.a.insertBefore(v, $('.lx-hero-tag', p.a)); start(v);
+    var panels = $$('.lx-hero-pic', hero).filter(function (a) { return a.offsetWidth; }), one = panels.length === 1, seen = false, held = false, going = false;
+    var P = panels.map(function (a, i) { return { a: a, n: one ? 1 : i, at: '', v: null, t: 0 }; });
+    function tag(p) {
+      var name = HERO_REEL[p.n][1 + Math.min(2, Math.floor(p.v.currentTime / 5))]; if (name === p.at) return; p.at = name;
+      var w = wearing(name); if (!w) return;
+      p.a.setAttribute('href', groupHref(w.g, w.c)); p.a.removeAttribute('data-for');
+      $('.lx-hero-tag', p.a).innerHTML = '<b>' + esc(title(w.g)) + '</b><i>' + esc(w.g.kind) + ' · ' + priceText(w.g) + '</i>';
+    }
+    function play(p) {
+      if (!going) return; if (p.v) { start(p.v); return; }
+      var v = p.v = liveVideo('reel-' + HERO_REEL[p.n][0]); v.loop = !one;
+      v.addEventListener('playing', function () { v.classList.add('on'); stop.hidden = false; tag(p); $$('video', p.a).forEach(function (o) { if (o !== v) o.remove(); }); });
+      v.addEventListener('timeupdate', function () { if (p.v === v) tag(p); });
+      v.addEventListener('ended', function () { p.n = (p.n + 1) % 3; p.v = null; play(p); });
+      $('.lx-hero-frame', p.a).appendChild(v); start(v);
     }
     function set() {
       var on = seen && !held && !document.hidden; if (on === going) return; going = on;
-      P.forEach(function (p) {
-        clearTimeout(p.t);
-        if (!on) { if (p.v) p.v.pause(); return; }
-        if (p.v) start(p.v); p.t = setTimeout(function () { next(p); }, p.v ? hold : p.wait);
-      });
+      P.forEach(function (p, i) { clearTimeout(p.t); if (!on) { if (p.v) p.v.pause(); } else if (p.v) start(p.v); else p.t = setTimeout(function () { play(p); }, i * 1700); }); // not all three on the same moment of the film
     }
     stop.addEventListener('click', function () { held = !held; stop.textContent = held ? 'Play' : 'Pause'; set(); });
     document.addEventListener('visibilitychange', set);
