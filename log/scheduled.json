@@ -765,9 +765,9 @@
   "buffer_post_id": "6b272185c7a6e541bdfc90e2",
   "kind": "reel",
   "slot": "morning",
-  "due_at": "2026-12-23T08:00:00-05:00",
+  "due_at": "2026-12-23T09:15:00-05:00",
   "status": "scheduled",
-  "note": "daily task 20 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 3910; From Matthew 8:17 (caption and on screen: “He took up our infirmities and carried our diseases.”) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/8-17.htm and on biblestudytools.com/matthew/8-17-compare.html (both “took up”, exact match; the biblehub page title and its interlinear context read “took on”, not the Standard line); cover and a sheet of frames looked at (dawn layout); video committed on main, 1080 x 1920, H.264 and AAC, 7.41 s, uploaded to Buffer as asset 6b27217f4068b6b35bd35128; goes with story-matthew-8-17-1223 (6b25cea347b676a5063c3936) and its Short 6b27218c8853afb10bf7bada, same day; caption equal to the queue"
+  "note": "daily task 20 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 3910; From Matthew 8:17 (caption and on screen: “He took up our infirmities and carried our diseases.”) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/8-17.htm and on biblestudytools.com/matthew/8-17-compare.html (both “took up”, exact match; the biblehub page title and its interlinear context read “took on”, not the Standard line); cover and a sheet of frames looked at (dawn layout); video committed on main, 1080 x 1920, H.264 and AAC, 7.41 s, uploaded to Buffer as asset 6b27217f4068b6b35bd35128; goes with story-matthew-8-17-1223 (6b25cea347b676a5063c3936) and its Short 6b27218c8853afb10bf7bada, same day; caption equal to the queue; repaired 23 Dec 23:48 Melbourne: new video 6b2bc30517d8044be0c901c2, new caption, isAiGenerated true, due 14:15 UTC, read back"
  },
  {
   "queue_id": "matthew-8-17-short",
@@ -827,7 +827,7 @@
   "slot": "morning",
   "due_at": "2026-12-25T08:00:00-05:00",
   "status": "scheduled",
-  "note": "daily task 22 Dec 09:35 Melbourne; Reel, isAiGenerated false, thumbnailOffset 90133; Matthew 17:20 (on screen: The disciples. “Because you have so little faith,” He told them. Matthew 17:20.) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/17-20.htm (“Because you have so little faith,” He answered. ...; the quoted words match exactly; “He told them” is Graham's own reading, outside the quotation marks); cover and a sheet of frames looked at (arch layout): never blame the sick, no promise, nothing against treatment (“Never suggest they stop their treatment to prove their faith.”); video committed on main, 1080 x 1920, H.264 and AAC, 93.63 s, uploaded to Buffer as asset 6b29aa522c2725a38c571fd0; goes with story-book-is-it-my-fault (6b2871cd544619e1604b4f03) and its Short 6b29aa66de49ca2bc5fe21c1, same day; caption equal to the queue; one of the videos Graham was asked to look at before it goes out (claude/status-instagram-2026-12-02.md; no answer found)"
+  "note": "daily task 22 Dec 09:35 Melbourne; Reel, isAiGenerated false, thumbnailOffset 90133; Matthew 17:20 (on screen: The disciples. “Because you have so little faith,” He told them. Matthew 17:20.) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/17-20.htm (“Because you have so little faith,” He answered. ...; the quoted words match exactly; “He told them” is Graham's own reading, outside the quotation marks); cover and a sheet of frames looked at (arch layout): never blame the sick, no promise, nothing against treatment (“Never suggest they stop their treatment to prove their faith.”); video committed on main, 1080 x 1920, H.264 and AAC, 93.63 s, uploaded to Buffer as asset 6b29aa522c2725a38c571fd0; goes with story-book-is-it-my-fault (6b2871cd544619e1604b4f03) and its Short 6b29aa66de49ca2bc5fe21c1, same day; caption equal to the queue; one of the videos Graham was asked to look at before it goes out (claude/status-instagram-2026-12-02.md; no answer found); repaired 23 Dec 23:48 Melbourne: the 19 second \"Never blame the sick\" (6b2bc3067ed41666992291fd) and new caption, isAiGenerated true, thumbnailOffset 500, read back"
  },
  {
   "queue_id": "book-is-it-my-fault",
@@ -837,7 +837,7 @@
   "slot": "morning",
   "due_at": "2026-12-25T09:20:00-05:00",
   "status": "scheduled",
-  "note": "daily task 22 Dec 09:35 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b29aa5fde49ca2bc5fe201c, same day; 09:20 Eastern = 24 h 15 min after the stand-12 Short (09:05 Eastern on 24 Dec); asset 6b29aa522c2725a38c571fd0; description and title equal to the queue"
+  "note": "daily task 22 Dec 09:35 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b29aa5fde49ca2bc5fe201c, same day; 09:20 Eastern = 24 h 15 min after the stand-12 Short (09:05 Eastern on 24 Dec); asset 6b29aa522c2725a38c571fd0; description and title equal to the queue; repaired 23 Dec 23:48 Melbourne: the same 19 second video, new title and description, isAiGenerated true, read back"
  },
  {
   "queue_id": "story-matthew-10-8-1226",

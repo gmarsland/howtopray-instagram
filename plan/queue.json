@@ -1287,28 +1287,29 @@
   "id": "matthew-8-17",
   "kind": "reel",
   "slot": "morning",
-  "topic": "What He carried for you",
-  "layout": "dawn",
+  "topic": "Is somebody you love sick?",
+  "layout": "person",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-8-17_dawn_1080x1920.mp4",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/matthew-8-17_is-somebody-you-love-sick.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-8-17_dawn_cover_1080x1920.jpg",
-    "cover_offset_ms": 3910,
-    "seconds": 7.41,
-    "alt": "What He carried for you. Graham Marsland reads From Matthew 8:17: He took up our infirmities and carried our diseases. Jesus is the healer."
+    "buffer_asset": "6b2bc30517d8044be0c901c2",
+    "cover_offset_ms": 300,
+    "seconds": 6.67
    }
   ],
-  "caption": "What He carried for you.\n\n“He took up our infirmities and carried our diseases.” (From Matthew 8:17)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #JesusHeals #ByHisStripes",
+  "caption": "Is somebody you love sick?\n\n“He took up our infirmities and carried our diseases.” (From Matthew 8:17)\n\nSend this to someone who is sitting beside a bed.\n\nJesus is the healer. Keep seeing your doctor. The voice is Graham Marsland, reading his own audiobook. The person and place are made with AI.\n\n#PrayerForHealing #PrayForTheSick #HealingScripture #BibleVerse #JesusHeals",
   "series": "verse",
-  "ai": false,
+  "ai": true,
   "day": "2026-12-23",
   "verses": [
    "From Matthew 8:17"
   ],
   "channels": [
    "instagram"
-  ]
+  ],
+  "repaired": true,
+  "note": "Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/."
  },
  {
   "id": "clothing-bench",
@@ -1507,27 +1508,25 @@
   "kind": "reel",
   "day": "2026-12-25",
   "series": "book",
-  "layout": "arch",
-  "ai": false,
-  "verses": [
-   "Matthew 17:20"
-  ],
+  "layout": "person",
+  "ai": true,
+  "verses": [],
   "topic": "Is it my fault I am still sick?",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-is-it-my-fault_arch_1080x1920.mp4",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/never-blame-the-sick-19s.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/book-is-it-my-fault_arch_cover_1080x1920.jpg",
-    "cover_offset_ms": 90133,
-    "seconds": 93.63
+    "buffer_asset": "6b2bc3067ed41666992291fd",
+    "cover_offset_ms": 500,
+    "seconds": 19.27
    }
   ],
-  "caption": "Is it my fault I am still sick?\n\nA passage from my book, How to Pray for the Sick and Expect a Miracle, read by me (Chapter Thirteen: When You Do Not See It Yet).\n\n“Never blame the sick. This is one of the most important things I will say in this whole book.”\n\nIf you are still sick, you are not to blame. There is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #FromTheBook #JesusHeals #PrayerForHealing #ChristianEncouragement",
+  "caption": "Is it my fault I am still sick?\n\n“Never blame the sick. There is not a single place in the Gospels where someone came to Jesus for healing, and He sent them away, telling them their faith was too small to be healed. Not one.”\n\nSend it to someone who needs to hear it.\n\nFrom my book, How to Pray for the Sick and Expect a Miracle, read by me (Chapter Thirteen). Jesus is the healer. Keep seeing your doctor. The pictures are made with AI.\n\n#HowToPrayForTheSick #JesusHeals #PrayerForHealing #PrayForTheSick #ChristianEncouragement",
   "youtube": {
-   "title": "Is it my fault I am still sick? | From the book, read by the author",
-   "description": "“Never blame the sick. This is one of the most important things I will say in this whole book.”\n\nA passage from How to Pray for the Sick and Expect a Miracle (Chapter Thirteen: When You Do Not See It Yet), read by Graham Marsland from the audiobook.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#FromTheBook #JesusHeals #PrayerForHealing",
+   "title": "Is it my fault I am still sick?",
+   "description": "“Never blame the sick. There is not a single place in the Gospels where someone came to Jesus for healing, and He sent them away, telling them their faith was too small to be healed. Not one.”\n\nSend it to someone who needs to hear it.\n\nFrom How to Pray for the Sick and Expect a Miracle (Chapter Thirteen: When You Do Not See It Yet), read by Graham Marsland from the audiobook. The pictures are made with AI.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#JesusHeals #PrayerForHealing #PrayForTheSick",
    "categoryId": "22",
-   "isAiGenerated": false,
+   "isAiGenerated": true,
    "related": {
     "best": [
      "Film 6: He saw me",
@@ -1536,7 +1535,9 @@
     "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
    }
   },
-  "text_source": "the recording's word-timing file, checked against the reading (the book's own text for Chapter Thirteen is not on the website)"
+  "text_source": "the recording's word-timing file, checked against the reading (the book's own text for Chapter Thirteen is not on the website)",
+  "repaired": true,
+  "note": "Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/."
  },
  {
   "id": "clothing-prayer",
@@ -1736,29 +1737,30 @@
   "kind": "reel",
   "day": "2026-12-27",
   "series": "stand",
-  "layout": "paper",
-  "ai": false,
+  "layout": "person",
+  "ai": true,
   "verses": [
    "Acts 4:20"
   ],
-  "topic": "What I Have Seen",
+  "topic": "Who told you?",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-12_paper_1080x1920.mp4",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/acts-4-20_who-told-you.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-12_paper_cover_1080x1920.jpg",
-    "cover_offset_ms": 17133,
-    "seconds": 20.63
+    "buffer_asset": "6b2bc48b17d8044be0c90448",
+    "cover_offset_ms": 300,
+    "seconds": 7.08
    }
   ],
-  "caption": "What I Have Seen.\n\nI did not heal anyone. I asked, and Jesus did what He said He would do. All the glory is His.\n\n“For we cannot stop speaking about what we have seen and heard.” (Acts 4:20)\n\nFrom Chapter Twelve of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #PraiseGod",
+  "caption": "Who told you?\n\n“For we cannot stop speaking about what we have seen and heard.” (Acts 4:20)\n\nSend this to the one who told you about Jesus.\n\nJesus is the healer. Keep seeing your doctor. The voice is Graham Marsland, reading his own audiobook. The person and place are made with AI.\n\n#PrayerForHealing #PrayForTheSick #HealingScripture #BibleVerse #JesusHeals",
   "channels": [
    "instagram"
   ],
   "buffer_draft": {
    "instagram": "6b2871cc69ca630ae25fc0c6"
   },
-  "note": " Moved on 23 December 2026, 23:35 Melbourne, to make room for the Christmas posts of 24 December."
+  "note": "Moved on 23 December 2026, 23:35 Melbourne, to make room for the Christmas posts of 24 December. Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/. The Buffer draft holds the old video and words: give it this video, these words and the AI mark, then its date.",
+  "repaired": true
  },
  {
   "id": "malachi-4-2",
@@ -1773,11 +1775,12 @@
   ],
   "caption": "When you are waiting for the morning.\n\n“But for you who fear My name, the sun of righteousness will rise with healing in its wings.” (From Malachi 4:2)\n\nRead it aloud. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #Hope #GodHeals",
   "layout": "dawn",
-  "day": "2026-12-28",
+  "day": "2027-01-31",
   "series": "still",
   "verses": [
    "From Malachi 4:2"
-  ]
+  ],
+  "note": "Moved on 23 December 2026: a still picture reaches 2 to 4 people, so a video of a person has its day (Instagram repair)."
  },
  {
   "id": "clothing-falls",
@@ -1869,29 +1872,29 @@
   "id": "numbers-23-19",
   "kind": "reel",
   "slot": "morning",
-  "topic": "When you need to know He keeps His word",
-  "layout": "classic",
+  "topic": "Does God keep His word?",
+  "layout": "person",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-numbers-23-19_classic_1080x1920.mp4",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/numbers-23-19_does-god-keep-his-word.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-numbers-23-19_classic_cover_1080x1920.jpg",
-    "cover_offset_ms": 6109,
-    "seconds": 9.61,
-    "alt": "When you need to know He keeps His word. Graham Marsland reads From Numbers 23:19: God is not a man, that He should lie, or a son of man, that He should change His mind. Jesus is the healer."
+    "buffer_asset": "6b2bc48903aaf7f64b886ddc",
+    "cover_offset_ms": 300,
+    "seconds": 8.97
    }
   ],
-  "caption": "When you need to know He keeps His word.\n\n“God is not a man, that He should lie, or a son of man, that He should change His mind.” (From Numbers 23:19)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #GodIsFaithful #GodsPromises",
+  "caption": "Does God keep His word?\n\n“God is not a man, that He should lie, or a son of man, that He should change His mind.” (From Numbers 23:19)\n\nSend this to someone who is sitting beside a bed.\n\nJesus is the healer. Keep seeing your doctor. The voice is Graham Marsland, reading his own audiobook. The person and place are made with AI.\n\n#PrayerForHealing #PrayForTheSick #HealingScripture #BibleVerse #JesusHeals",
   "series": "verse",
-  "ai": false,
+  "ai": true,
   "day": "2026-12-30",
   "verses": [
    "From Numbers 23:19"
   ],
-  "title_test": "plan/posts/youtube-titles/titles.md in the project files",
   "channels": [
    "instagram"
-  ]
+  ],
+  "repaired": true,
+  "note": "Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/."
  },
  {
   "id": "stand-12-short",
@@ -2163,11 +2166,12 @@
   ],
   "caption": "When you need to be near Him.\n\n“The entire crowd was trying to touch Him, because power was coming from Him and healing them all.” (Luke 6:19)\n\nRead it aloud. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #JesusHeals #PowerOfGod",
   "layout": "split",
-  "day": "2027-01-03",
+  "day": "2027-01-20",
   "series": "still",
   "verses": [
    "Luke 6:19"
-  ]
+  ],
+  "note": "Moved on 23 December 2026: a still picture reaches 2 to 4 people, so a video of a person has its day (Instagram repair)."
  },
  {
   "id": "clothing-film-30",
@@ -2941,40 +2945,30 @@
  {
   "id": "reel-1-john-5-14-15",
   "kind": "reel",
-  "day": "2027-01-20",
+  "day": "2027-01-03",
   "slot": "morning",
   "topic": "Does God hear me when I pray?",
-  "layout": "paper",
+  "layout": "person",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-1-john-5-14-15_paper_1080x1920.mp4",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/1-john-5-14_does-god-hear-me.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-1-john-5-14-15_paper_cover_1080x1920.jpg",
-    "cover_offset_ms": 13830,
-    "seconds": 17.33,
-    "alt": "Does God hear me when I pray? Graham Marsland reads: And this is the confidence that we have before Him: If we ask anything according to His will, He hears us. And if we know that He hears us in whatever we ask, we know that we already possess what we have asked of Him. 1 John 5:14–15. Jesus is the healer."
+    "buffer_asset": "6b2bc48d5c537528cc4efa4f",
+    "cover_offset_ms": 300,
+    "seconds": 10.37
    }
   ],
-  "caption": "Does God hear me when I pray?\n\n“And this is the confidence that we have before Him: If we ask anything according to His will, He hears us. And if we know that He hears us in whatever we ask, we know that we already possess what we have asked of Him.” (1 John 5:14–15)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #HowToPray #GodIsFaithful",
+  "caption": "Does God hear me when I pray?\n\n“And this is the confidence that we have before Him: If we ask anything according to His will, He hears us.” (1 John 5:14)\n\nSend this to someone who is sitting beside a bed.\n\nJesus is the healer. Keep seeing your doctor. The voice is Graham Marsland, reading his own audiobook. The person and place are made with AI.\n\n#PrayerForHealing #PrayForTheSick #HealingScripture #BibleVerse #JesusHeals",
   "series": "verse",
   "verses": [
-   "1 John 5:14–15"
+   "1 John 5:14"
   ],
-  "ai": false,
-  "youtube": {
-   "title": "When you wonder if God hears you | 1 John 5:14–15 | Healing Scripture read aloud",
-   "description": "“And this is the confidence that we have before Him: If we ask anything according to His will, He hears us. And if we know that He hears us in whatever we ask, we know that we already possess what we have asked of Him.” (1 John 5:14–15)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
-   "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
-  },
-  "note": "Made 23 December 2026 by Weekly videos. No Story goes with it (this week's orders).",
-  "title_test": "plan/posts/youtube-titles/titles.md in the project files"
+  "ai": true,
+  "note": "Made 23 December 2026 by Weekly videos. No Story goes with it (this week's orders). Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/.",
+  "channels": [
+   "instagram"
+  ],
+  "repaired": true
  },
  {
   "id": "story-reel-matthew-14-30-31",
@@ -3056,28 +3050,27 @@
   "kind": "short",
   "slot": "morning",
   "topic": "When you need to know He keeps His word",
-  "layout": "classic",
+  "layout": "person",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-numbers-23-19_classic_1080x1920.mp4",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/numbers-23-19_does-god-keep-his-word.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-numbers-23-19_classic_cover_1080x1920.jpg",
-    "cover_offset_ms": 6109,
-    "seconds": 9.61,
-    "alt": "When you need to know He keeps His word. Graham Marsland reads From Numbers 23:19: God is not a man, that He should lie, or a son of man, that He should change His mind. Jesus is the healer."
+    "buffer_asset": "6b2bc48903aaf7f64b886ddc",
+    "cover_offset_ms": 300,
+    "seconds": 8.97
    }
   ],
   "series": "verse",
-  "ai": false,
+  "ai": true,
   "day": "2027-01-22",
   "verses": [
    "From Numbers 23:19"
   ],
   "youtube": {
    "title": "Does God keep His promises? | Numbers 23:19 | Healing Scripture read aloud",
-   "description": "“God is not a man, that He should lie, or a son of man, that He should change His mind.” (From Numbers 23:19)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "description": "“God is not a man, that He should lie, or a son of man, that He should change His mind.” (From Numbers 23:19)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nThe person and place are made with AI.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
-   "isAiGenerated": false,
+   "isAiGenerated": true,
    "related": {
     "best": [
      "Full length: Is Jesus Still the Same Today?",
@@ -3090,7 +3083,8 @@
   "channels": [
    "youtube"
   ],
-  "note": "Its Reel kept its day; the Short gave way to the clothing clips on 23 December 2026."
+  "note": "Its Reel kept its day; the Short gave way to the clothing clips on 23 December 2026. Repaired video since 23 December 2026.",
+  "repaired": true
  },
  {
   "id": "story-reel-mark-8-23-25",
@@ -3340,24 +3334,23 @@
   "kind": "short",
   "slot": "morning",
   "topic": "What He carried for you",
-  "layout": "dawn",
+  "layout": "person",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-8-17_dawn_1080x1920.mp4",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/matthew-8-17_is-somebody-you-love-sick.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-8-17_dawn_cover_1080x1920.jpg",
-    "cover_offset_ms": 3910,
-    "seconds": 7.41,
-    "alt": "What He carried for you. Graham Marsland reads From Matthew 8:17: He took up our infirmities and carried our diseases. Jesus is the healer."
+    "buffer_asset": "6b2bc30517d8044be0c901c2",
+    "cover_offset_ms": 300,
+    "seconds": 6.67
    }
   ],
   "series": "verse",
-  "ai": false,
+  "ai": true,
   "youtube": {
    "title": "What He carried for you | Matthew 8:17 | Healing Scripture read aloud",
-   "description": "“He took up our infirmities and carried our diseases.” (From Matthew 8:17)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "description": "“He took up our infirmities and carried our diseases.” (From Matthew 8:17)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nThe person and place are made with AI.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
    "categoryId": "22",
-   "isAiGenerated": false,
+   "isAiGenerated": true,
    "related": {
     "best": [
      "Film 5: Carried",
@@ -3373,8 +3366,9 @@
   "channels": [
    "youtube"
   ],
-  "note": "Its Reel kept its day; the Short gave way to the clothing clips on 23 December 2026. In Buffer as draft 6b27218c8853afb10bf7bada: give the draft its date rather than make a second post.",
-  "buffer_draft": "6b27218c8853afb10bf7bada"
+  "note": "Its Reel kept its day; the Short gave way to the clothing clips on 23 December 2026. In Buffer as draft 6b27218c8853afb10bf7bada: give the draft its date rather than make a second post. Repaired video since 23 December 2026.",
+  "buffer_draft": "6b27218c8853afb10bf7bada",
+  "repaired": true
  },
  {
   "id": "matthew-10-8",
@@ -3454,39 +3448,29 @@
   "id": "3-john-1-2",
   "kind": "reel",
   "slot": "morning",
-  "topic": "When you pray for a friend",
-  "layout": "arch",
+  "topic": "Is a friend of yours sick?",
+  "layout": "person",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-3-john-1-2_arch_1080x1920.mp4",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/3-john-1-2_is-a-friend-of-yours-sick.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-3-john-1-2_arch_cover_1080x1920.jpg",
-    "cover_offset_ms": 11240,
-    "seconds": 14.74,
-    "alt": "When you pray for a friend. Graham Marsland reads 3 John 1:2: Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers. Jesus is the healer."
+    "buffer_asset": "6b2bc48c63eb98980ef4855d",
+    "cover_offset_ms": 300,
+    "seconds": 11.04
    }
   ],
-  "caption": "When you pray for a friend.\n\n“Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers.” (3 John 1:2)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PrayingForYou #Friendship",
+  "caption": "Is a friend of yours sick?\n\n“Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers.” (3 John 1:2)\n\nSend this to your friend tonight.\n\nJesus is the healer. Keep seeing your doctor. The voice is Graham Marsland, reading his own audiobook. The picture is made with AI.\n\n#PrayerForHealing #PrayForTheSick #HealingScripture #BibleVerse #JesusHeals",
   "series": "verse",
-  "ai": false,
-  "youtube": {
-   "title": "When you pray for a friend | 3 John 1:2 | Healing Scripture read aloud",
-   "description": "“Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers.” (3 John 1:2)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
-   "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Full length: Does God Want Me Well?",
-     "Film 6: He saw me"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
-  },
-  "day": "2027-01-31",
+  "ai": true,
+  "day": "2026-12-28",
   "verses": [
    "3 John 1:2"
   ],
-  "note": "Moved from 2027-01-05 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md)."
+  "note": "Moved from 2027-01-05 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md). Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/.",
+  "channels": [
+   "instagram"
+  ],
+  "repaired": true
  },
  {
   "id": "stand-13",
@@ -5157,5 +5141,85 @@
   ],
   "held": true,
   "held_note": "Next in line for a free Short day."
+ },
+ {
+  "id": "3-john-1-2-short",
+  "kind": "short",
+  "slot": "morning",
+  "topic": "When you pray for a friend",
+  "layout": "person",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/3-john-1-2_is-a-friend-of-yours-sick.mp4",
+    "type": "video",
+    "buffer_asset": "6b2bc48c63eb98980ef4855d",
+    "cover_offset_ms": 300,
+    "seconds": 11.04
+   }
+  ],
+  "series": "verse",
+  "ai": true,
+  "youtube": {
+   "title": "When you pray for a friend | 3 John 1:2 | Healing Scripture read aloud",
+   "description": "“Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers.” (3 John 1:2)\n\nSend this to someone who is sitting beside a bed.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nThe picture is made with AI.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "related": {
+    "best": [
+     "Full length: Does God Want Me Well?",
+     "Film 6: He saw me"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "day": "2027-01-31",
+  "verses": [
+   "3 John 1:2"
+  ],
+  "note": "Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/. The Short keeps the day it had.",
+  "channels": [
+   "youtube"
+  ],
+  "repaired": true
+ },
+ {
+  "id": "reel-1-john-5-14-15-short",
+  "kind": "short",
+  "day": "2027-01-20",
+  "slot": "morning",
+  "topic": "Does God hear me when I pray?",
+  "layout": "person",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/1-john-5-14_does-god-hear-me.mp4",
+    "type": "video",
+    "buffer_asset": "6b2bc48d5c537528cc4efa4f",
+    "cover_offset_ms": 300,
+    "seconds": 10.37
+   }
+  ],
+  "series": "verse",
+  "verses": [
+   "1 John 5:14"
+  ],
+  "ai": true,
+  "youtube": {
+   "title": "When you wonder if God hears you | 1 John 5:14 | Healing Scripture read aloud",
+   "description": "“And this is the confidence that we have before Him: If we ask anything according to His will, He hears us.” (1 John 5:14)\n\nSend this to someone who is sitting beside a bed.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nThe person and place are made with AI.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "related": {
+    "best": [
+     "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "note": "Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/. The Short keeps the day it had.",
+  "title_test": "plan/posts/youtube-titles/titles.md in the project files",
+  "channels": [
+   "youtube"
+  ],
+  "repaired": true
  }
 ]
