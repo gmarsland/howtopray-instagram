@@ -72,6 +72,55 @@
     word: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z"/><path d="M12 6v13.5"/></svg>'
   };
 
+  // ---------- what is counted ----------
+  // Vercel Web Analytics, in the way the book's website counts its buttons. Never a name, an email or a size.
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  function count(name) { try { window.va('event', { name: name }); } catch (e) { /* the shop works without it */ } }
+
+  // ---------- postage, delivery and sizes ----------
+  // Read from Fourthwall's catalogue on 23 December 2026, for the first piece in an order, in US dollars, rounded.
+  // [United States, United Kingdom, Canada, Australia, Germany]. Fourthwall works out the exact figure at checkout.
+  var POST_TO = ['the United States', 'the United Kingdom', 'Canada', 'Australia', 'Germany'];
+  var POST = { hoodie: [8, 7, 9, 13, 7], jumper: [8, 7, 9, 13, 7], tee: [4, 4, 7, 8, 5], 'kids-hoodie': [8, 7, 10, 13, 7], 'kids-tee': [5, 5, 7, 8, 5] };
+  function postOf(g) { return g.kind === 'Knitted Jumper' || !g.base ? null : POST[(g.person === 'kids' ? 'kids-' : '') + g.base] || null; }
+  // The makers' own size charts, in inches: [size, length, width across the chest]. A kind that is not here has no chart.
+  var FLEECE = [['S', 27, 20], ['M', 28, 21], ['L', 29, 23], ['XL', 30, 25], ['2XL', 31, 26.5], ['3XL', 32, 28]];
+  var SIZES = {
+    'Heavyweight Hoodie': FLEECE, 'Premium Hoodie': FLEECE, 'Premium Crew Jumper': FLEECE,
+    'Heavyweight T-Shirt': [['S', 26.625, 18.25], ['M', 28, 20.25], ['L', 29.375, 22], ['XL', 30.75, 24], ['2XL', 31.625, 26], ['3XL', 32.5, 27.75], ['4XL', 33.5, 29.75]],
+    "Women's Relaxed T-Shirt": [['S', 25.25, 18.5], ['M', 26, 20], ['L', 26.75, 22], ['XL', 27.5, 24], ['2XL', 28.25, 26], ['3XL', 29, 28]],
+    "Kids' Hoodie": [['XS', 19.75, 16], ['S', 21.25, 17], ['M', 22.5, 18], ['L', 24, 19], ['XL', 25.5, 20]]
+  };
+  function chartOf(g) { return g.kind === "Kids' T-Shirt" && g.label ? [['S', 20.875, 15.25], ['M', 22.125, 16.25], ['L', 23.375, 17.25], ['XL', 24.375, 18.25]] : SIZES[g.kind] || null; }
+  function sizeTable(g) {
+    var t = chartOf(g); if (!t) return '';
+    var cell = function (n) { return '<td>' + Math.round(n * 2.54) + ' cm<span>' + Math.round(n * 10) / 10 + ' in</span></td>'; };
+    return '<details id="lx-sizes"><summary>Size guide</summary><div><p>' + (t === FLEECE ? 'This one runs small. Order one size up from your usual size.' : 'Lay a ' + (g.base === 'tee' ? 'T-shirt' : g.base) + ' that fits well on a table, and measure it the same way.') + '</p>' +
+      '<table class="lx-size"><thead><tr><th scope="col">Size</th><th scope="col">Length</th><th scope="col">Width, laid flat</th></tr></thead><tbody>' +
+      t.map(function (x) { return '<tr><th scope="row">' + x[0] + '</th>' + cell(x[1]) + cell(x[2]) + '</tr>'; }).join('') + '</tbody></table>' +
+      '<p class="sh-small">Length is from the collar to the hem. Width is across the chest, under the arms. A piece can differ by up to 5 cm (2 in).</p></div></details>';
+  }
+  function postTable(g) {
+    var t = postOf(g);
+    return t ? '<table class="lx-size"><thead><tr><th scope="col">Sent to</th><th scope="col">Postage</th></tr></thead><tbody>' + t.map(function (n, i) { return '<tr><th scope="row">' + POST_TO[i].replace(/^the /, 'The ') + '</th><td>about US$' + n + '</td></tr>'; }).join('') + '</tbody></table>' +
+      '<p>That is for one piece. A second piece in the same order usually adds less.</p>' : '';
+  }
+
+  // ---------- the pieces to begin with ----------
+  // Graham, 23 December 2026: "how about we focus on the clothing brand". A stranger needs one clear first thing to want.
+  // [the group, the colour its card opens on, one line that says why]
+  var START = [
+    ['heavyweight-hoodie--jesus-is-the-healer', 'navy', 'Where the label began.'],
+    ['womens-relaxed-t-shirt--jesus-is-the-healer', 'pink', 'The light one, for every day.'],
+    ['heavyweight-t-shirt--it-is-finished', 'white', 'What Jesus said on the cross.'],
+    ['premium-crew-jumper--i-am-willing', 'white', 'What Jesus said to the man with leprosy.']
+  ];
+  function startHere() {
+    var list = START.filter(function (x) { return GKEY[x[0]]; }); if (list.length < 3) return '';
+    return '<section class="lx-sec lx-start" id="start" aria-labelledby="start-h"><div class="sh-wide"><div class="lx-hd"><div><h2 id="start-h">Start with one of these</h2><p class="lx-sub">JESUS is the healer on the front. A line and a free prayer on the back.</p></div></div>' +
+      '<ul class="lx-start-grid">' + list.map(function (x) { return card(GKEY[x[0]], { colour: x[1], why: x[2], sizes: '(min-width: 760px) 23vw, 46vw' }); }).join('') + '</ul></div></section>';
+  }
+
   // ---------- the data ----------
   // Every product from Fourthwall becomes part of a "group": one kind of piece with one line on it, in every colour it
   // comes in (the original navy hoodie and the white or pink hoodie are one group). A card shows one group.
@@ -234,7 +283,7 @@
   function inset(pp) { return pp.back ? '<span class="lx-inset" aria-hidden="true">' + img(pp.back.src, '', { sizes: '(min-width: 760px) 8vw, 17vw', w: 384 }) + '</span>' : ''; }
   function card(g, o) {
     o = o || {};
-    var c = lead(g, o.who), pp = pics(g, c, o.who), dots = g.colours.filter(function (k) { return /^#/.test(k.hex || ''); });
+    var c = (o.colour && g.colours.filter(function (k) { return k.key === o.colour; })[0]) || lead(g, o.who), pp = pics(g, c, o.who), dots = g.colours.filter(function (k) { return /^#/.test(k.hex || ''); });
     var badge = g.hero && g.base ? '<span class="lx-badge">The original</span>' : g.quiet ? '<span class="lx-badge">Quieter</span>' : '';
     var dotHtml = dots.length > 1 ? '<span class="card-dots" role="group" aria-label="Colours">' + dots.map(function (k) {
       return '<button type="button" class="card-dot" data-dot="' + esc(k.key) + '" aria-label="' + esc(k.label) + '" title="' + esc(k.label) + '" aria-pressed="' + (c && k.key === c.key) + '" style="--c:' + esc(k.hex) + '"><i></i></button>';
@@ -245,7 +294,7 @@
       '<span class="card-pic lx-pic"' + (pp.b && pp.b.src !== pp.a.src ? ' data-second="' + esc(pp.b.src) + '"' : '') + '>' +
       img(pp.a.src, alt, { sizes: o.sizes || '(min-width: 1180px) 22vw, (min-width: 760px) 30vw, 46vw', eager: o.eager }) + inset(pp) + badge + '</span>' +
       '<span class="lx-t">' + esc(title(g)) + '</span>' +
-      '<span class="lx-m">' + esc(meta(g, o.who)) + '</span></a>' +
+      '<span class="lx-m">' + esc(meta(g, o.who)) + '</span>' + (o.why ? '<span class="lx-why">' + esc(o.why) + '</span>' : '') + '</a>' +
       '<div class="lx-p"><span>' + priceText(g) + '</span>' + dotHtml + '</div></li>';
   }
   // a colour dot changes the card's picture, and the piece page opens on that colour
@@ -391,7 +440,7 @@
       '<li>' + ICONS.code + '<span><b>A free prayer.</b> The code on the back opens it on a phone.</span></li>' +
       '</ul></div>' +
       '<section class="lx-sec lx-film" aria-labelledby="film-h"><div class="sh-wide">' +
-      '<div class="lx-film-in"><video controls playsinline preload="none" width="1280" height="720" poster="/films/back-v1.webp" src="/films/back-v1.mp4" aria-label="A short film. A woman in a coffee queue scans the code on the back of a hoodie, a free prayer opens, and the man turns around and asks: Can I pray for you?"></video>' +
+      '<div class="lx-film-in"><video controls playsinline preload="none" width="1280" height="720" poster="/films/back-v1.webp" src="/films/back-v2.mp4" aria-label="A short film. A woman in a coffee queue scans the code on the back of a hoodie, a free prayer opens, and the man turns around and asks: Can I pray for you?"></video>' +
       '<div class="lx-film-t"><h2 id="film-h">What happens when you wear it</h2><p>Someone reads your back. They scan the code, and a free prayer opens, for them or for someone they love. Then you turn around.</p><p class="lx-ai">26 seconds, with music. Drawings and music made with AI. The designs are the real ones.</p></div></div></div></section>';
   }
   function people() {
@@ -503,8 +552,8 @@
     return '<section class="lx-trust" aria-label="How the shop works"><ul class="sh-wide">' +
       '<li>' + ICONS.made + '<span><b>Made for you</b>Each piece is made when you order it.</span></li>' +
       '<li>' + ICONS.lock + '<span><b>Secure checkout</b>By our shop partner, Fourthwall.</span></li>' +
-      '<li>' + ICONS.globe + '<span><b>Prices in US dollars</b>The checkout shows your own currency.</span></li>' +
-      '<li>' + ICONS.box + '<span><b>Posted to you</b>Shipping and taxes are worked out at checkout.</span></li>' +
+      '<li>' + ICONS.globe + '<span><b>Prices in US dollars</b>Your bank changes it to your own money.</span></li>' +
+      '<li>' + ICONS.box + '<span><b>Posted to you</b>Postage and any tax are shown at checkout, before you pay.</span></li>' +
       '</ul><div class="sh-wide"><p class="sh-small">Nothing sold here is a promise of healing. Please keep seeing your doctor. The people and places in many pictures are made with artificial intelligence. The designs are the real ones.</p></div></section>';
   }
   function verse() {
@@ -514,7 +563,7 @@
   function shopPage(box) {
     readFilters();
     box.innerHTML = (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') +
-      opening() + promise() + people() + linesRail() + quietRail() + puzzlesRail() + thereRail() + catalogue() + backStory() + journey() + giftsRail() + trust() + verse();
+      opening() + startHere() + promise() + people() + linesRail() + quietRail() + puzzlesRail() + thereRail() + catalogue() + backStory() + journey() + giftsRail() + trust() + verse();
     document.body.classList.add('lx');
     draw(true);
     wire(box);
@@ -653,19 +702,26 @@
     else if (sz.length > 1) h += '<div class="opt sizes"><p class="opt-l" id="ol-s"><b>Size</b><span id="sh-size">' + esc(ST.size) + '</span></p><div class="seg" role="group" aria-labelledby="ol-s">' + sz.map(function (s) {
       var gone = varsOf(p, ch.c).some(function (v) { return v.s === s && v.out; });
       return '<button type="button" class="pill" data-size="' + esc(s) + '" aria-pressed="' + (s === ST.size) + '"' + (gone ? ' data-out="1"' : '') + '>' + esc(s) + (gone ? '<span class="vh"> (sold out)</span>' : '') + '</button>';
-    }).join('') + '</div>' + (g.person === 'all' && g.base ? '<p class="sh-small opt-note">Unisex sizing.</p>' : '') + '</div>';
+    }).join('') + '</div>' + (g.base ? '<p class="sh-small opt-note">' + (g.person === 'all' ? 'Unisex sizing. ' : '') + (chartOf(g) === FLEECE ? 'Runs small: order one size up. ' : '') + (chartOf(g) ? '<button type="button" class="lx-guide" data-guide>Size guide</button>' : '') + '</p>' : '') + '</div>';
     if (look.note && sz.length < 2) h += '<p class="sh-small opt-note">' + esc(look.note) + '</p>';
     h += '<p class="sh-err" id="sh-err" role="alert"></p>';
     h += '<div class="pdp-buy"><button class="btn navy" id="sh-add" type="button" data-add>Add to bag<span></span></button></div>';
-    h += '<ul class="lx-facts"><li>' + ICONS.made + (p._file ? 'Files to print, sent by email when you order' : 'Made when you order it') + '</li><li>' + ICONS.lock + 'Secure checkout by Fourthwall</li><li>' + ICONS.globe + 'Prices in US dollars</li></ul>';
+    h += '<ul class="lx-facts"><li>' + ICONS.made + (p._file ? 'Files to print, sent by email when you order' : 'Made for you when you order, in about 2 to 5 working days') + '</li>' +
+      (p._file ? '' : '<li>' + ICONS.box + '<span>' + (postOf(g) ? 'Postage about US$' + postOf(g)[0] + ' in the United States, US$' + postOf(g)[1] + ' to the United Kingdom, US$' + postOf(g)[3] + ' to Australia' : 'Postage is shown at checkout, before you pay') + '</span></li>') +
+      '<li>' + ICONS.lock + 'Secure checkout by Fourthwall, in US dollars</li></ul>';
+    // Graham's own words as the founder (23 December 2026), on the piece that he bought. Never shown as a customer's review.
+    if (g.key === 'heavyweight-hoodie--jesus-is-the-healer' && ch.c && ch.c.key === 'navy') h += '<blockquote class="lx-founder"><p>\u201cI ordered one and it fit and it\u2019s good.\u201d</p><cite>Graham Marsland, who wrote the book and began this label</cite></blockquote>';
     h += '<div class="lx-acc">';
     if (w.gospel || (w.more && w.more.length)) h += '<details open><summary>' + (p._file ? 'About it' : 'The words on it') + '</summary><div>' + (w.gospel ? '<p class="lead">' + esc(w.gospel) + '</p>' : '') +
       (w.more || []).map(function (m) { return '<p>' + esc(m) + '</p>'; }).join('') + '</div></details>';
+    h += sizeTable(g);
     if (w.receive) h += '<details><summary>What you receive</summary><div><p>' + esc(w.receive) + '</p></div></details>';
     if (g.label) h += '<details><summary>The code on the back</summary><div><p>' + (g.quiet ? 'The line sits small on the back, and lower down is a small code, two inches across.' : 'Under the line on the back is a large code.') + ' Anyone who points a phone at it is taken to a short, free prayer for the sick, at howtoprayforthesickandexpectamiracle.com.</p></div></details>';
     if (g.label || g.hero) h += '<details><summary>When someone asks about it</summary><div><p>Ask them, \u201cCan I pray for you?\u201d Then ask, \u201cWhat would you like Jesus to do for you?\u201d You do not need to be a pastor. <a href="' + BOOK + '/wear?utm_source=label&amp;utm_content=piece#wearing">What to say, step by step</a></p></div></details>';
-    if (p._file) h += '<details><summary>Paid for and sent by email</summary><div><p>This is a download. Nothing is sent in the post. Our shop partner Fourthwall takes the payment and emails the files to you. Any tax is worked out at checkout, and the checkout shows your own currency.</p></div></details>';
-    else h += '<details><summary>Made, paid for and posted</summary><div><p>Each piece is made when you order it, by our shop partner Fourthwall, who takes the payment and posts your order to you. Shipping and taxes are worked out at checkout, and the checkout shows your own currency.</p></div></details>';
+    if (p._file) h += '<details><summary>Paid for and sent by email</summary><div><p>This is a download. Nothing is sent in the post. Our shop partner Fourthwall takes the payment and emails the files to you. Any tax is worked out at checkout. The checkout is in US dollars, and your bank changes it to your own money.</p></div></details>';
+    else h += '<details><summary>Postage and delivery</summary><div>' + postTable(g) + '<p>Making it takes about 2 to 5 working days. After that, delivery takes about 3 to 7 working days inside the United States, and about 2 to 4 weeks to other countries.</p>' +
+      '<p>The checkout shows the exact postage and any tax before you pay. Some countries charge import duty, which the buyer pays. The checkout is in US dollars, and your bank changes it to your own money. Our shop partner, Fourthwall, takes the payment and posts your order to you.</p></div></details>' +
+      '<details><summary>If something is wrong</summary><div><p>If the print is faulty or the piece is damaged, tell us within 30 days of receiving it, with a clear photograph. Fourthwall replaces it or refunds it.</p><p>Each piece is made for you, so it cannot be sent back because of its size' + (chartOf(g) ? '. Please look at the size guide first' : '') + '. Your rights under the law where you live stay the same.</p><p><a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/pages/returns-faq">The full returns page</a></p></div></details>';
     h += '</div>';
     h += '<p class="sh-small lx-fine">' + (p.scripture ? 'Scripture from the Berean Standard Bible. ' : '') + 'Nothing sold here is a promise of healing.</p>';
     return h;
@@ -699,7 +755,7 @@
     var media = $('.lx-pd-media'), inf = $('.lx-pd-info');
     media.innerHTML = gallery(ch); inf.innerHTML = info(ch);
     var cr = $('#lx-crumb'); if (cr) { cr.textContent = CAT_NAME[g.cat] || 'Shop'; cr.setAttribute('href', shopHref('cat=' + g.cat, '#shop-all')); }
-    var after = $('.lx-pd-after'); if (after) { after.innerHTML = sameLine(g) + moreLike(g); wire(after); }
+    var after = $('.lx-pd-after'); if (after) { after.innerHTML = sameLine(g) + moreLike(g) + leadsOn(); wire(after); }
     shown(media); galWatch(); setPrice(); watchAdd();
     var sb = $('#sh-stick b'); if (sb) sb.textContent = title(g);
     try { history.replaceState(history.state, '', groupHref(g, ch.c && ch.c.key)); } catch (e) { /* sandbox */ }
@@ -711,6 +767,11 @@
     var list = GROUPS.filter(function (h) { return h !== g && h.lineKey === g.lineKey && h.base; });
     if (!list.length) return '';
     return '<section class="lx-sec" aria-labelledby="same-h"><div class="sh-wide">' + railHead('same-h', '\u201c' + g.words + '\u201d on other pieces', '') + rail(list, 'The same line on other pieces') + '</div></section>';
+  }
+  // from a piece of clothing to the prayer, the audiobook and the book
+  function leadsOn() {
+    return '<section class="lx-sec lx-on" aria-labelledby="on-h"><div class="sh-wide"><h2 id="on-h">The clothes came from a book.</h2><p>How to Pray for the Sick and Expect a Miracle, by Graham Marsland. You can hear all of it free. If someone you love is sick, there is a prayer for them now.</p>' +
+      '<p class="lx-on-go"><a class="btn navy" href="' + BOOK + '/free-copy?utm_source=label&amp;utm_content=piece-foot">Hear the book free</a><a class="btn line" href="' + BOOK + '/pray?utm_source=label&amp;utm_content=piece-foot">Pray the free prayer</a><a class="lx-link" href="' + BOOK + '/?utm_source=label&amp;utm_content=piece-foot#book">See the book</a></p></div></section>';
   }
   function moreLike(g) {
     var list = GROUPS.filter(function (h) { return h.cat === g.cat && h.lineKey !== g.lineKey; });
@@ -747,6 +808,7 @@
     var line = BAG.filter(function (l) { return l.k === key; })[0];
     if (line) line.q = Math.min(20, line.q + 1);
     else BAG.push({ k: key, v: v ? v.id : '', slug: g.piece.slug, g: g.key, t: g.label || g.hero ? g.kind : title(g), o: o.join(', ') || g.words || '', p: v && v.p != null ? v.p : p.price, im: ph ? ph.src : p.image, q: 1 });
+    count('Bag: ' + g.piece.slug + (g.label ? ', ' + g.lineKey : ''));
     say(''); saveBag(); drawBag(); openBag();
   }
   // the counter under a phone's row of pictures follows the swipe
@@ -831,7 +893,7 @@
         '<button type="button" data-q="1" data-i="' + i + '" aria-label="' + esc('One more: ' + l.t) + '"' + (l.q >= 20 ? ' disabled' : '') + '>+</button>' +
         '<button type="button" class="bag-rm" data-rm="' + i + '">Remove<span class="vh"> ' + esc(l.t) + '</span></button></div></div><em>' + money(l.p * l.q) + '</em></div>';
     }).join('') : '<div class="bag-empty">' + EMBLEM + '<p>Your bag is empty.</p><button type="button" class="btn line" data-close>Keep looking</button></div>';
-    $('.bag-ft', BAGD).innerHTML = BAG.length ? '<p class="bag-sub"><span>Subtotal</span><b>' + money(sum) + '</b></p>' + (window.lpBag ? lpBag(BAG, S) : '') + '<p class="sh-small">Shipping and taxes are worked out at checkout.</p>' +
+    $('.bag-ft', BAGD).innerHTML = BAG.length ? '<p class="bag-sub"><span>Subtotal</span><b>' + money(sum) + '</b></p>' + (window.lpBag ? lpBag(BAG, S) : '') + '<p class="sh-small">Postage and any tax are added at checkout, and shown before you pay.' + (BAG.some(function (l) { return GKEY[l.g] && postOf(GKEY[l.g]); }) ? ' Postage begins at about US$' + Math.max.apply(null, BAG.map(function (l) { var t = GKEY[l.g] && postOf(GKEY[l.g]); return t ? Math.min.apply(null, t) : 0; })) + '.' : '') + '</p>' +
       '<button type="button" class="btn navy" data-checkout>Check out</button><button type="button" class="btn line" data-close>Keep shopping</button><p class="sh-small bag-note" role="status"></p>' +
       '<p class="sh-small bag-trust">' + ICONS.lock + 'Secure checkout by Fourthwall</p>' : '';
   }
@@ -855,6 +917,7 @@
     var note = BAGD && $('.bag-note', BAGD);
     var ok = BAG.length && BAG.every(function (l) { return UUID.test(l.v); }) && S && /^https:\/\//.test(S.shopUrl || '');
     if (!ok) { if (note) note.textContent = 'This test version shows sample products, so the checkout cannot open from here.'; return; }
+    count('Check out');
     // Fourthwall's checkout link: variant ids and quantities only; no key, nothing about the buyer
     location.href = S.shopUrl.replace(/\/+$/, '') + '/cart/checkout?products=' + BAG.map(function (l) { return l.v + ':' + l.q; }).join(',') + (window.lpCoupon ? lpCoupon(BAG, S) : '');
   }
@@ -878,7 +941,7 @@
     var care = $('footer .care');
     if (care && !$('footer .shop-lines')) {
       var d = document.createElement('div'); d.className = 'shop-lines';
-      d.innerHTML = '<p class="care">Nothing sold here is a promise of healing.</p><p class="care">Prices are in US dollars; the checkout shows your own currency. Each piece is made when you order it. Our shop partner, Fourthwall, takes the payment and posts your order to you.</p>';
+      d.innerHTML = '<p class="care">Nothing sold here is a promise of healing.</p><p class="care">Prices and the checkout are in US dollars. Each piece is made when you order it. Our shop partner, Fourthwall, takes the payment and posts your order to you.</p>';
       care.parentNode.insertBefore(d, care.nextSibling);
     }
     drawBag();
@@ -912,7 +975,9 @@
       var im = $('.card-pic img', b); if (im && !REDUCE) im.style.viewTransitionName = 'pp-hero';
       return;
     }
+    if ((b = c('a[href^="' + BOOK + '"]'))) { if (/#book|\/(audiobook|free-copy|read)\b/.test(b.href)) count('To the book'); return; }
     if (!ST) return;
+    if (c('[data-guide]')) { var sg = $('#lx-sizes'); if (sg) { sg.open = true; sg.scrollIntoView({ block: 'center', behavior: REDUCE ? 'auto' : 'smooth' }); $('summary', sg).focus({ preventScroll: true }); } return; }
     if (c('[data-add]')) { addToBag(); return; }
     if ((b = c('[data-z]'))) { lightbox(+b.getAttribute('data-z')); return; }
     if (c('[data-gmore]')) { ST.all = true; drawPiece('.g-z[data-z="6"]'); return; }

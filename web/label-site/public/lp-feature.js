@@ -34,7 +34,7 @@
   function link(p) { return '/shop/' + encodeURIComponent(p.slug); }
   function price(p) { return (p.from ? 'From ' : '') + usd(p.price); }
   function draw() {
-    var old = document.getElementById('lp-place'), hero = document.querySelector('.lx-hero');
+    var old = document.getElementById('lp-place'), hero = document.querySelector(O && O.open ? '.lx-hero' : '.lx-start') || document.querySelector('.lx-hero'); // an offer comes first; a weekly piece follows the pieces to begin with
     if (!hero || !O) { if (old) old.remove(); return; }
     var f = O.open ? O : O.feature, one = !O.open && f ? pieceOf(f.id) : null, some = O.open ? O.pieces.map(pieceOf).filter(Boolean) : [];
     if (!f || (O.open ? !some.length : !one)) { if (old) old.remove(); return; }
@@ -47,7 +47,7 @@
         return '<li><a href="' + esc(link(p)) + '"><span>' + esc(p.title + (p.words && p.words !== 'Jesus is the healer' ? ': ' + p.words : '')) + '</span><b>' + esc(price(p)) + '</b></a></li>'; }).join('') + '</ul>' +
         '<p class="lp-small">Put three or more in your bag. The saving comes off at checkout: 34 percent off these pieces, which is never less than the cheapest one free. Postage is extra. When it closes, it closes.</p><p class="lp-go">' + share + '</p>'
         : '<p class="lp-go"><a class="btn navy" href="' + esc(link(one)) + '">See it, ' + esc(price(one).replace('From', 'from')) + '</a>' + share + '</p>') + '</div></div>';
-    if (old) old.replaceWith(s); else hero.insertAdjacentElement('afterend', s);
+    if (old) old.remove(); hero.insertAdjacentElement('afterend', s);
     s.querySelector('.lp-share').addEventListener('click', function () {
       var say = s.querySelector('.lp-said'), url = location.origin + (O.open ? '/' : link(one)) + '?utm_source=share&utm_medium=friend&utm_content=' + (O.open ? 'offer-' + O.id : 'feature');
       var text = f.share + (O.open ? ' ' + closing() : '');
