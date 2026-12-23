@@ -4,6 +4,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { page, BOOK } from './lib/shell.mjs';
 import { shotsOf } from './lib/shots.build.mjs';
+import { toldPage, christmasPage } from './lib/told.mjs';
 
 async function get(path, type) {
   for (let n = 1; ; n++) {
@@ -29,5 +30,7 @@ if (createHash('sha1').update(film).digest('hex') !== '1a69dedda192c549c02df4567
 await writeFile('public/films/back-v2.mp4', film);
 await writeFile('public/index.html', page({ title: 'Christian Clothing and Gifts: Jesus Is the Healer', ogTitle: 'Jesus is the healer: clothing and gifts', description: 'Clothing and gifts that carry the message Jesus is the healer, from the book How to Pray for the Sick and Expect a Miracle.', path: '/',
   data: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Jesus is the healer', url: 'https://jesusisthehealer.shop/' } }));
+await writeFile('public/somebody-told-me.html', toldPage());
+await writeFile('public/christmas.html', christmasPage());
 await writeFile('public/404.html', page({ title: 'Page not found · Jesus is the healer', description: 'This page is not here.', path: '/404', noindex: true }).replace(/<p class="lede">.*?<\/p>/, '<h1>This page is not here.</h1><p class="lede">The whole shop is one step away.</p><p><a class="btn navy" href="/">See the shop</a></p>').replace(/<script src="\/shop-ui\.js" defer><\/script>\n/, ''));
-console.log('label-site: ' + jobs.length + ' files copied, 2 pages written');
+console.log('label-site: ' + jobs.length + ' files copied, 4 pages written');

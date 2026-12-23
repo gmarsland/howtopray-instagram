@@ -21,6 +21,14 @@
     });
   });
 
+  // the birthday of Jesus: one line above the header until Christmas Day has ended everywhere. It takes itself away.
+  if (Date.now() < Date.parse('2026-12-26T12:00:00Z') && location.pathname !== '/christmas') {
+    var bday = document.createElement('div');
+    bday.className = 'strip';
+    bday.innerHTML = '<div class="wrap"><span>Whose birthday is it?</span> <a href="/christmas?utm_source=label&utm_medium=strip&utm_content=christmas">Sign His card</a></div>';
+    document.querySelector('header.top').before(bday);
+  }
+
   var m = document.querySelector('meta[name=theme-color]');
   if (m && window.matchMedia) {
     var dark = window.matchMedia('(prefers-color-scheme: dark)');

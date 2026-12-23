@@ -10,6 +10,8 @@
   "rewrites": [
     { "source": "/api/shop", "destination": "https://howtoprayforthesickandexpectamiracle.com/api/shop" },
     { "source": "/gifts-for-someone-who-is-sick", "destination": "/api/gifts" },
+    { "source": "/somebody-told-me", "destination": "/somebody-told-me.html" },
+    { "source": "/christmas", "destination": "/christmas.html" },
     { "source": "/shop/:slug", "destination": "/api/piece?slug=:slug" },
     { "source": "/sitemap.xml", "destination": "/api/sitemap" }
   ],
