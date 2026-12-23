@@ -653,3 +653,7 @@ body.lx main { overflow-x: clip; }
 .lx-pic[data-ask]::after { content: none; }
 .lx-lk:hover .lx-pic[data-ask]:not(.x) > img:not(.card-two) { transform: none; }
 .lx-card.shown .lx-lk .lx-pic[data-ask]:has(.card-two.ready) > img:not(.card-two) { transform: rotateY(180deg); }
+/* the opening's Pause stands beside the last name and price, clear of the words in the films */
+.lx-hero-stop { top: auto; bottom: 0; right: 14px; background: none; box-shadow: inset 0 0 0 1px rgba(214, 182, 104, 0.6); }
+.lx-hero-pic:last-of-type .lx-hero-tag { padding-right: 104px; }
+@media (max-width: 759px) { .lx-hero-pic.mid .lx-hero-tag { padding-right: 104px; } }
