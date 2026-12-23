@@ -5,15 +5,19 @@ Usage: python3 tools/person_verse.py ITEM.json OUT.mp4 FONTS_DIR
 ITEM: {"voice": file with his reading, "picture": a moving clip without words, "question": text,
 "phrases": [[start, end, "words"], ...] seconds in the voice file, in reading order, "end": [ask, small line],
 "gap": seconds of silence kept between phrases (default 0.12),
-"top": where the question begins, in pixels (default 1090); keep it below the words on the shirt}
+"top": where the question begins, in pixels (default 1090); keep it below the words on the shirt,
+"lift": true to bring the picture up a little, when the print on the shirt sits low,
+"shade": "top" when the words stand over the upper half of the picture (default is the lower half)}
 His voice is never changed. Listen for a stray word before the verse: two old Reels began with one."""
 import json, pathlib, subprocess, sys, tempfile
 W, H, FPS, LEAD, HOLD, END = 1080, 1920, 30, 0.15, 0.7, 2.7
 it = json.load(open(sys.argv[1])); out = sys.argv[2]; F = pathlib.Path(sys.argv[3]).resolve()
 work = pathlib.Path(tempfile.mkdtemp()); gap = it.get("gap", 0.12); top = it.get("top", 1090)
+up = it.get("shade") == "top"
+shade = "top:0;height:1000px;background:linear-gradient(#0b1424e6,#0b1424d9 62%,#0b142400)" if up else "top:960px;bottom:0;background:linear-gradient(#0b142400,#0b1424d9 38%,#0b1424e6)"
 css = f"""@font-face{{font-family:G;font-weight:700;src:url(file://{F}/Gelasio-Bold.ttf)}}@font-face{{font-family:G;font-style:italic;src:url(file://{F}/Gelasio-Italic.ttf)}}
 *{{margin:0;box-sizing:border-box}}body{{width:{W}px;height:{H}px;color:#f5f0e4;text-align:center;font-family:G,Georgia,serif}}
-.s{{position:absolute;left:0;right:0;top:960px;bottom:0;background:linear-gradient(#0b142400,#0b1424d9 38%,#0b1424e6)}}
+.s{{position:absolute;left:0;right:0;{shade}}}
 .q{{position:absolute;left:70px;right:70px;top:{top}px;font-weight:700;font-size:96px;line-height:1.08;text-wrap:balance;text-shadow:0 3px 22px #0b1424}}
 .p{{position:absolute;left:70px;right:70px;top:{top+245}px;font-style:italic;font-size:78px;line-height:1.14;color:#f7dc93;text-wrap:balance;text-shadow:0 3px 22px #0b1424}}
 .e{{position:absolute;inset:0;background:#13233f;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:52px;padding:0 100px 160px}}.e b{{font-size:92px;line-height:1.12;text-wrap:balance}}.e p{{font-size:44px;line-height:1.4;color:#d6b668;font-style:italic;text-wrap:balance}}svg{{width:150px}}"""
@@ -30,7 +34,8 @@ d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=dur
 slow = max(1.0, (person + 0.35) / (d - 0.05))
 cmd = ["ffmpeg", "-y", "-v", "error", "-i", it["picture"], "-i", it["voice"]]
 for i in range(len(cards)): cmd += ["-loop", "1", "-t", str(total + 1), "-i", str(work / f"{i}.png")]
-fc = [f"[0:v]setpts={slow:.4f}*(PTS-STARTPTS),fps={FPS},scale={W}:{H}:flags=lanczos,setsar=1,tpad=stop_mode=clone:stop_duration={END+1}[v0]"]
+lift = f",scale=1166:2074:flags=lanczos,crop={W}:{H}:43:154" if it.get("lift") else ""
+fc = [f"[0:v]setpts={slow:.4f}*(PTS-STARTPTS),fps={FPS},scale={W}:{H}:flags=lanczos{lift},setsar=1,tpad=stop_mode=clone:stop_duration={END+1}[v0]"]
 for i in range(n):
     a = 0 if i == 0 else starts[i] - 0.04; b = total if i == n - 1 else starts[i + 1] - 0.04
     fc.append(f"[v{i}][{i+2}:v]overlay=enable='gte(t,{a:.3f})*lt(t,{b:.3f})'[v{i+1}]")

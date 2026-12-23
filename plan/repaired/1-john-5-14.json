@@ -1,0 +1,39 @@
+{
+ "voice": "media/reels/reel-1-john-5-14-15_paper_1080x1920.mp4",
+ "picture": "/mnt/project-files/shop-reels/somebody-told-me/moving/clean/long/pottery.mp4",
+ "question": "Does God hear me<br>when I pray?",
+ "gap": 0,
+ "top": 1262,
+ "phrases": [
+  [
+   0.34,
+   1.68,
+   "“And this is<br>the confidence"
+  ],
+  [
+   1.68,
+   3.2,
+   "that we have<br>before Him:"
+  ],
+  [
+   3.2,
+   4.6,
+   "If we ask anything"
+  ],
+  [
+   4.6,
+   6.15,
+   "according to<br>His will,"
+  ],
+  [
+   6.15,
+   7.16,
+   "He hears us.”"
+  ]
+ ],
+ "end": [
+  "Send this to someone who is sitting beside a bed.",
+  "1 John 5:14, read by Graham Marsland. Jesus is the healer. Keep seeing your doctor. The person is made with AI."
+ ],
+ "lift": true
+}
