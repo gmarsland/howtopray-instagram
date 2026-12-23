@@ -600,14 +600,14 @@
   "note": "daily task 14 Dec 11:17 Melbourne; Reel, isAiGenerated false, thumbnailOffset 18040; Romans 10:11 checked word for word against biblehub.com/p/bsb/romans/10.shtml (labelled Berean Study Bible (BSB); exact match); cover looked at; video committed on main, 1080 x 1920, H.264 and AAC, 21.54 s, asset 6b1f37d075ca88f1d01cf52d; its Short is 6b1f380cbee0e9daae1110e8, same day; Buffer shows it sent at 13:09:29 UTC on 17 Dec (08:09 Eastern)"
  },
  {
-  "queue_id": "stand-08",
+  "queue_id": "stand-08-short",
   "channel": "youtube",
   "buffer_post_id": "6b1f380cbee0e9daae1110e8",
   "kind": "reel",
   "slot": "morning",
   "due_at": "2027-01-09T13:05:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f3802cc218f1d97d8c25c, same day; asset 6b1f37d075ca88f1d01cf52d; FAILED at 08:00 Eastern 17 Dec: Buffer error \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" (Buffer updatedAt unchanged since 14 Dec). Not retried (daily task 18 Dec 11:22 Melbourne): its only slot, 08:00 Eastern 17 Dec, had passed; another time would not be a README slot; 18 Dec already has its own Short (book-what-is-jesus-like), and at most one Short a day; left in Buffer as it is; Graham told; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-17T08:00:00-05:00 (error) to keep 24 h 15 min between Shorts; the one retry after the 17 Dec failure, on a still day; FAILED 22 Dec 13:35 UTC because Buffer had lost its YouTube permission (reconnected 14:02 UTC), not the daily limit; rebooked by another thread for 13:05 Eastern on 9 Jan 2027; its old error text still shows, status is scheduled; do not rebook"
+  "status": "draft",
+  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f3802cc218f1d97d8c25c, same day; asset 6b1f37d075ca88f1d01cf52d; FAILED at 08:00 Eastern 17 Dec: Buffer error \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" (Buffer updatedAt unchanged since 14 Dec). Not retried (daily task 18 Dec 11:22 Melbourne): its only slot, 08:00 Eastern 17 Dec, had passed; another time would not be a README slot; 18 Dec already has its own Short (book-what-is-jesus-like), and at most one Short a day; left in Buffer as it is; Graham told; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-17T08:00:00-05:00 (error) to keep 24 h 15 min between Shorts; the one retry after the 17 Dec failure, on a still day; FAILED 22 Dec 13:35 UTC because Buffer had lost its YouTube permission (reconnected 14:02 UTC), not the daily limit; rebooked by another thread for 13:05 Eastern on 9 Jan 2027; its old error text still shows, status is scheduled; do not rebook; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); draft, planned for 16 Jan"
  },
  {
   "queue_id": "story-book-what-is-jesus-like",
@@ -756,8 +756,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-23T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 19 Dec 11:21 Melbourne; From Matthew 8:17 (“He took up our infirmities and carried our diseases.”) checked word for word against the Berean Standard Bible line on biblehub.com/matthew/8-17.htm and biblestudytools.com/bsb/matthew/8-17.html (both “took up”, exact match; the older Berean Study Bible line on biblehub.com/parallel/matthew/8-17.htm and the page titles say “took on”, which is not the Standard text); picture looked at (highlight layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b25ce98cf44dece5f731e23; its Reel and Short (matthew-8-17, 23 Dec, dawn layout) are next to book"
+  "status": "draft",
+  "note": "daily task 19 Dec 11:21 Melbourne; From Matthew 8:17 (“He took up our infirmities and carried our diseases.”) checked word for word against the Berean Standard Bible line on biblehub.com/matthew/8-17.htm and biblestudytools.com/bsb/matthew/8-17.html (both “took up”, exact match; the older Berean Study Bible line on biblehub.com/parallel/matthew/8-17.htm and the page titles say “took on”, which is not the Standard text); picture looked at (highlight layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b25ce98cf44dece5f731e23; its Reel and Short (matthew-8-17, 23 Dec, dawn layout) are next to book; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); Story, draft, no new day: Stories reach nobody"
  },
  {
   "queue_id": "matthew-8-17",
@@ -770,14 +770,14 @@
   "note": "daily task 20 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 3910; From Matthew 8:17 (caption and on screen: “He took up our infirmities and carried our diseases.”) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/8-17.htm and on biblestudytools.com/matthew/8-17-compare.html (both “took up”, exact match; the biblehub page title and its interlinear context read “took on”, not the Standard line); cover and a sheet of frames looked at (dawn layout); video committed on main, 1080 x 1920, H.264 and AAC, 7.41 s, uploaded to Buffer as asset 6b27217f4068b6b35bd35128; goes with story-matthew-8-17-1223 (6b25cea347b676a5063c3936) and its Short 6b27218c8853afb10bf7bada, same day; caption equal to the queue"
  },
  {
-  "queue_id": "matthew-8-17",
+  "queue_id": "matthew-8-17-short",
   "channel": "youtube",
   "buffer_post_id": "6b27218c8853afb10bf7bada",
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-23T08:50:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-23T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts"
+  "status": "draft",
+  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-23T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); draft, planned for 28 Jan"
  },
  {
   "queue_id": "story-stand-12",
@@ -786,8 +786,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-24T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 20 Dec 11:21 Melbourne; the picture shows the Chapter Twelve statement only, no verse text (Acts 4:20 is in its Reel, stand-12, to be checked when that is booked); picture looked at (arch layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b272180437a3cfb8ff85375; alt text equal to the queue; its Reel and Short (stand-12, 24 Dec, paper layout) are next to book"
+  "status": "draft",
+  "note": "daily task 20 Dec 11:21 Melbourne; the picture shows the Chapter Twelve statement only, no verse text (Acts 4:20 is in its Reel, stand-12, to be checked when that is booked); picture looked at (arch layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b272180437a3cfb8ff85375; alt text equal to the queue; its Reel and Short (stand-12, 24 Dec, paper layout) are next to book; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); Story, draft, no new day: Stories reach nobody"
  },
  {
   "queue_id": "stand-12",
@@ -800,14 +800,14 @@
   "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02)"
  },
  {
-  "queue_id": "stand-12",
+  "queue_id": "stand-12-short",
   "channel": "youtube",
   "buffer_post_id": "6b2871cc1ade8fa540d3cb23",
   "kind": "reel",
   "slot": "morning",
-  "due_at": "2026-12-24T09:05:00-05:00",
+  "due_at": "2026-12-30T10:35:00-05:00",
   "status": "scheduled",
-  "note": "daily task 21 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b2871cc69ca630ae25fc0c6, same day; asset 6b2871bfcbd811272168ae4d; description and title equal to the queue; may fail with the daily posting limit if the 23 Dec Short goes out (see learning.md, 21 Dec); growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-24T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts"
+  "note": "daily task 21 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b2871cc69ca630ae25fc0c6, same day; asset 6b2871bfcbd811272168ae4d; description and title equal to the queue; may fail with the daily posting limit if the 23 Dec Short goes out (see learning.md, 21 Dec); growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-24T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\") from 24 Dec 09:05 Eastern"
  },
  {
   "queue_id": "story-book-is-it-my-fault",
@@ -816,8 +816,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-25T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 21 Dec 11:21 Melbourne; the picture shows two sentences from Chapter Thirteen, no verse text (Matthew 17:20 is in its Reel, to be checked when that is booked); picture looked at (split layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b2871c0543423896f216aea; alt text equal to the queue; its Reel and Short (book-is-it-my-fault, 25 Dec, arch layout) are next to book"
+  "status": "draft",
+  "note": "daily task 21 Dec 11:21 Melbourne; the picture shows two sentences from Chapter Thirteen, no verse text (Matthew 17:20 is in its Reel, to be checked when that is booked); picture looked at (split layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b2871c0543423896f216aea; alt text equal to the queue; its Reel and Short (book-is-it-my-fault, 25 Dec, arch layout) are next to book; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); Story, draft, no new day: Stories reach nobody"
  },
  {
   "queue_id": "book-is-it-my-fault",
@@ -846,8 +846,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-26T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 22 Dec 09:35 Melbourne; Matthew 10:8 checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/10-8.htm (“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.”, exact match with the picture and alt text); picture looked at (modern layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b29aa54ef79ff36acfc5ac0; alt text equal to the queue; its Reel and Short (matthew-10-8, 26 Dec, headline layout) are next to book"
+  "status": "draft",
+  "note": "daily task 22 Dec 09:35 Melbourne; Matthew 10:8 checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/10-8.htm (“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.”, exact match with the picture and alt text); picture looked at (modern layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b29aa54ef79ff36acfc5ac0; alt text equal to the queue; its Reel and Short (matthew-10-8, 26 Dec, headline layout) are next to book; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); Story, draft, no new day: Stories reach nobody"
  },
  {
   "queue_id": "film-clip-i-am-willing-a",
@@ -928,5 +928,65 @@
   "due_at": "2026-12-26T18:00:00-05:00",
   "status": "scheduled",
   "note": "the weekly book post, five pictures, booked by another thread on 22 Dec; an extra post that day; do not delete; recorded by daily task 23 Dec 11:21 Melbourne"
+ },
+ {
+  "queue_id": "clothing-bench",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ba80a97ccd0c07eed08b7",
+  "kind": "reel",
+  "slot": "06:00 Eastern",
+  "due_at": "2026-12-23T06:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue"
+ },
+ {
+  "queue_id": "clothing-film-90-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2ba80ab205fc5c2e3a2043",
+  "kind": "short",
+  "slot": "06:00 Eastern",
+  "due_at": "2026-12-23T06:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a59526338327b30db5; words equal to the queue"
+ },
+ {
+  "queue_id": "clothing-disco",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ba83517fd51e0afd2f6ca",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2026-12-23T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue"
+ },
+ {
+  "queue_id": "clothing-laundry",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ba835bb9e79a598ea10f4",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2026-12-24T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue"
+ },
+ {
+  "queue_id": "clothing-prayer",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ba835f246ed45ed12a6d7",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-25T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a29526338327b30dae; words equal to the queue"
+ },
+ {
+  "queue_id": "clothing-bench-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2ba83697ccd0c07eed183f",
+  "kind": "short",
+  "slot": "09:05 Eastern",
+  "due_at": "2026-12-24T09:05:00-05:00",
+  "status": "scheduled",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue"
  }
 ]
