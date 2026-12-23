@@ -566,8 +566,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-16T08:00:00-05:00",
-  "status": "error",
-  "note": "daily task 14 Dec 11:17 Melbourne; Galatians 6:9 checked word for word against biblestudytools.com/bsb/galatians/6-9.html (BSB; exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37cd485fe0072f212194; goes with galatians-6-9; FAILED at 08:00 Eastern 16 Dec: Buffer error \"An unknown error has occurred. Please retry the post again, and get in touch if this persists.\" Not retried (daily task 17 Dec 11:21 Melbourne): its only slot (08:00 Eastern 16 Dec) had passed, another time would not be a README slot, and 17 Dec already has its own Story; left in Buffer as it is; Graham told"
+  "status": "draft",
+  "note": "daily task 14 Dec 11:17 Melbourne; Galatians 6:9 checked word for word against biblestudytools.com/bsb/galatians/6-9.html (BSB; exact match); picture looked at; link /pray?utm_source=instagram&utm_medium=story; asset 6b1f37cd485fe0072f212194; goes with galatians-6-9; FAILED at 08:00 Eastern 16 Dec: Buffer error \"An unknown error has occurred. Please retry the post again, and get in touch if this persists.\" Not retried (daily task 17 Dec 11:21 Melbourne): its only slot (08:00 Eastern 16 Dec) had passed, another time would not be a README slot, and 17 Dec already has its own Story; left in Buffer as it is; Graham told; moved to a draft by another thread on 22 Dec; not to be rebooked (no new Stories)"
  },
  {
   "queue_id": "galatians-6-9",
@@ -605,9 +605,9 @@
   "buffer_post_id": "6b1f380cbee0e9daae1110e8",
   "kind": "reel",
   "slot": "morning",
-  "due_at": "2026-12-22T08:35:00-05:00",
+  "due_at": "2027-01-09T13:05:00-05:00",
   "status": "scheduled",
-  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f3802cc218f1d97d8c25c, same day; asset 6b1f37d075ca88f1d01cf52d; FAILED at 08:00 Eastern 17 Dec: Buffer error \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" (Buffer updatedAt unchanged since 14 Dec). Not retried (daily task 18 Dec 11:22 Melbourne): its only slot, 08:00 Eastern 17 Dec, had passed; another time would not be a README slot; 18 Dec already has its own Short (book-what-is-jesus-like), and at most one Short a day; left in Buffer as it is; Graham told; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-17T08:00:00-05:00 (error) to keep 24 h 15 min between Shorts; the one retry after the 17 Dec failure, on a still day"
+  "note": "daily task 14 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22; booked with its Reel 6b1f3802cc218f1d97d8c25c, same day; asset 6b1f37d075ca88f1d01cf52d; FAILED at 08:00 Eastern 17 Dec: Buffer error \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" (Buffer updatedAt unchanged since 14 Dec). Not retried (daily task 18 Dec 11:22 Melbourne): its only slot, 08:00 Eastern 17 Dec, had passed; another time would not be a README slot; 18 Dec already has its own Short (book-what-is-jesus-like), and at most one Short a day; left in Buffer as it is; Graham told; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-17T08:00:00-05:00 (error) to keep 24 h 15 min between Shorts; the one retry after the 17 Dec failure, on a still day; FAILED 22 Dec 13:35 UTC because Buffer had lost its YouTube permission (reconnected 14:02 UTC), not the daily limit; rebooked by another thread for 13:05 Eastern on 9 Jan 2027; its old error text still shows, status is scheduled; do not rebook"
  },
  {
   "queue_id": "story-book-what-is-jesus-like",
@@ -665,9 +665,9 @@
   "buffer_post_id": "6b21d92d912e91d3ba46292a",
   "kind": "reel",
   "slot": "morning",
-  "due_at": "2026-12-19T08:00:00-05:00",
-  "status": "error",
-  "note": "daily task 16 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b21d9268abd92cf22b58513, same day; asset 6b21d91d18bd5a2ca3bfb443; description and title equal to the queue; ERROR in Buffer at its due time, 13:00 UTC on 19 Dec, exactly: \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" Not retried (its only slot, 08:00 Eastern on 19 Dec, has passed; 20 Dec has its own Short; at most one Short a day); left in Buffer as it is (daily task 20 Dec 11:21 Melbourne)"
+  "due_at": "2026-12-28T10:05:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 16 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b21d9268abd92cf22b58513, same day; asset 6b21d91d18bd5a2ca3bfb443; description and title equal to the queue; ERROR in Buffer at its due time, 13:00 UTC on 19 Dec, exactly: \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" Not retried (its only slot, 08:00 Eastern on 19 Dec, has passed; 20 Dec has its own Short; at most one Short a day); left in Buffer as it is (daily task 20 Dec 11:21 Melbourne); rebooked by another thread on 22 Dec for 10:05 Eastern on 28 Dec, its one retry; its old error text still shows, status is scheduled; do not rebook"
  },
  {
   "queue_id": "story-stand-09",
@@ -736,8 +736,8 @@
   "kind": "story",
   "slot": "morning",
   "due_at": "2026-12-22T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 18 Dec 11:22 Melbourne; Psalm 147:3 checked word for word against the Berean Standard Bible line on biblehub.com/psalms/147-3.htm (“He heals the brokenhearted and binds up their wounds.”, exact match); picture looked at (paper layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b247d39eecd35674980dbcb; its still (psalm-147-3, 22 Dec, headline layout) is next to book; a still, so no Short that day"
+  "status": "sent",
+  "note": "daily task 18 Dec 11:22 Melbourne; Psalm 147:3 checked word for word against the Berean Standard Bible line on biblehub.com/psalms/147-3.htm (“He heals the brokenhearted and binds up their wounds.”, exact match); picture looked at (paper layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, uploaded to Buffer as asset 6b247d39eecd35674980dbcb; its still (psalm-147-3, 22 Dec, headline layout) is next to book; a still, so no Short that day; sent 13:08:47 UTC on 22 Dec (daily task 23 Dec 11:21 Melbourne)"
  },
  {
   "queue_id": "psalm-147-3",
@@ -746,8 +746,8 @@
   "kind": "verse",
   "slot": "morning",
   "due_at": "2026-12-22T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 19 Dec 11:21 Melbourne; still (headline layout), no Short (a still day); Psalm 147:3 checked again word for word against the Berean Standard Bible line on biblehub.com/psalms/147-3.htm (“He heals the brokenhearted and binds up their wounds.”, exact match); picture looked at; picture committed on main, 1080 x 1350, uploaded to Buffer as asset 6b25ce9872b33eb6d6a0a067; goes with story-psalm-147-3-1222 (6b247d4ac0c7ba1de1666cfc), same day; caption and alt text equal to the queue"
+  "status": "sent",
+  "note": "daily task 19 Dec 11:21 Melbourne; still (headline layout), no Short (a still day); Psalm 147:3 checked again word for word against the Berean Standard Bible line on biblehub.com/psalms/147-3.htm (“He heals the brokenhearted and binds up their wounds.”, exact match); picture looked at; picture committed on main, 1080 x 1350, uploaded to Buffer as asset 6b25ce9872b33eb6d6a0a067; goes with story-psalm-147-3-1222 (6b247d4ac0c7ba1de1666cfc), same day; caption and alt text equal to the queue; sent 13:08:21 UTC on 22 Dec (daily task 23 Dec 11:21 Melbourne)"
  },
  {
   "queue_id": "story-matthew-8-17-1223",
@@ -908,5 +908,25 @@
   "status": "scheduled",
   "channel": "instagram",
   "note": "booked in the chat 23 Dec 00:10 Melbourne at Graham's word (Reels too for I am willing and Daughter); whole film 2, Buffer asset 6b2a6c1a05a31d0ef9dbe1dd (1080 x 1920, 55.5 s), cover at 1 s, isAiGenerated true; Mark 5:34 checked word for word against the Berean Standard Bible line on biblehub.com/mark/5-34.htm; second feed post that day (with the book-does-god-still-heal-today Reel and its Story: three)"
+ },
+ {
+  "queue_id": "outside-film-call-him",
+  "channel": "instagram",
+  "buffer_post_id": "6b29c39557f52dcb11e6c095",
+  "kind": "reel",
+  "slot": "outside the queue",
+  "due_at": "2026-12-21T19:26:55-05:00",
+  "status": "sent",
+  "note": "film 4 Call him, sent through Buffer outside this task at 00:26:55 UTC on 22 Dec; recorded by daily task 23 Dec 11:21 Melbourne"
+ },
+ {
+  "queue_id": "outside-book-post-1226",
+  "channel": "instagram",
+  "buffer_post_id": "6b2a8e028c3a8296d3b575fc",
+  "kind": "carousel",
+  "slot": "18:00 Eastern",
+  "due_at": "2026-12-26T18:00:00-05:00",
+  "status": "scheduled",
+  "note": "the weekly book post, five pictures, booked by another thread on 22 Dec; an extra post that day; do not delete; recorded by daily task 23 Dec 11:21 Melbourne"
  }
 ]
