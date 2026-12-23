@@ -834,3 +834,10 @@ body.lx main { overflow-x: clip; }
 .lx-team .btn:disabled { opacity: 0.5; cursor: default; }
 .lx-team .sh-small { margin-top: 0.7rem; }
 .sh-stick.off { display: none; }
+
+/* the shop's button that is drawn in every film: this link lies exactly over it (shop-ui.js, filmShop) */
+.lx-film-shop { position: absolute; z-index: 2; left: 19%; top: 79%; width: 62%; height: 6%; border-radius: 999px; }
+.lx-worn-in.wide .lx-film-shop { left: 3%; top: 83%; width: 32.2%; height: 9%; }
+.lx-film-shop:hover { box-shadow: 0 0 0 3px #f0d896; }
+.lx-film-shop:focus-visible { outline: 3px solid #f0d896; outline-offset: 3px; }
+.lx-film-shop::after { content: ''; position: absolute; inset: -0.6rem 0; }

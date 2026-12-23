@@ -680,9 +680,11 @@
     var a = x[0].split('#');
     return { href: BOOK + a[0] + '?utm_source=label&utm_content=song' + (a[1] ? '#' + a[1] : ''), name: x[1], kind: '' };
   }
+  // Every film shows one steady button with the shop's address. Here it really is one: this link lies over it and goes to the clothes.
+  function filmShop() { return '<a class="lx-film-shop" href="#shop-all" data-film-shop><span class="vh">See the whole shop</span></a>'; }
   function songFilm() {
     return '<section class="lx-song" aria-labelledby="song-h"><div class="sh-wide lx-song-in">' +
-      '<div class="lx-song-v"><video id="lx-song" controls controlslist="nodownload" playsinline muted loop preload="none" width="720" height="1280" poster="/song/somebody-told-me-v1.webp" src="/song/somebody-told-me-v1.mp4" aria-label="A gospel song in ninety seconds. People in eighteen places ask a question, such as: Who told you? The answer comes on the back of the clothes, on a card, or in a free prayer."></video><button type="button" class="lx-song-big" aria-label="Play the song" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></button></div>' +
+      '<div class="lx-song-v"><video id="lx-song" controls controlslist="nodownload" playsinline muted loop preload="none" width="720" height="1280" poster="/song/somebody-told-me-v2.webp" src="/song/somebody-told-me-v2.mp4" aria-label="A gospel song in ninety seconds. People in eighteen places ask a question, such as: Who told you? The answer comes on the back of the clothes, on a card, or in a free prayer."></video>' + filmShop() + '<button type="button" class="lx-song-big" aria-label="Play the song" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></button></div>' +
       '<div class="lx-song-t"><h2 id="song-h">Somebody told me</h2><p>A gospel song, ninety seconds long. They ask. Watch the back for the answer.</p>' +
       '<p class="lx-song-go"><button type="button" class="btn lx-sound" data-song>' + soundText(false) + '</button></p>' +
       '<a class="lx-song-now" href="#"><span>On screen now</span><b></b><i></i>' + ARROW + '</a>' +
@@ -752,10 +754,10 @@
     [20, 'You turn around.', '\u201cCan I pray for you?\u201d']
   ];
   function wornFilm() {
-    var wide = !window.matchMedia || matchMedia('(min-width: 860px)').matches, f = '/song/wear-' + (wide ? 'wide' : 'tall') + '-v1';
+    var wide = !window.matchMedia || matchMedia('(min-width: 860px)').matches, f = '/song/wear-' + (wide ? 'wide' : 'tall') + '-v2';
     return '<section class="lx-worn" aria-labelledby="film-h"><div class="lx-worn-bg" aria-hidden="true"><i style="background-image:url(' + f + '.webp)"></i></div>' +
       '<div class="sh-wide lx-worn-in' + (wide ? ' wide' : '') + '"><h2 id="film-h">What happens when you wear it</h2>' +
-      '<div class="lx-worn-deck"><video playsinline muted loop preload="none" width="' + (wide ? 1600 : 720) + '" height="' + (wide ? 900 : 1280) + '" poster="' + f + '.webp" src="' + f + '.mp4" aria-label="A film of 33 seconds with a song. What did you say? I did not say a word. Somebody reads the back of the clothes, scans the code, and a prayer opens. Then the one who wears it turns around and asks: Can I pray for you?"></video></div>' +
+      '<div class="lx-worn-deck"><video playsinline muted loop preload="none" width="' + (wide ? 1600 : 720) + '" height="' + (wide ? 900 : 1280) + '" poster="' + f + '.webp" src="' + f + '.mp4" aria-label="A film of 33 seconds with a song. What did you say? I did not say a word. Somebody reads the back of the clothes, scans the code, and a prayer opens. Then the one who wears it turns around and asks: Can I pray for you?"></video>' + filmShop() + '</div>' +
       '<ol class="lx-worn-steps">' + WORN.map(function (w, n) {
         return '<li><button type="button" data-worn="' + n + '"><b>' + w[1] + '</b><span>' + w[2] + '</span><i aria-hidden="true"></i></button></li>';
       }).join('') + '</ol>' +
@@ -1373,6 +1375,7 @@
     if ((b = c('[data-close]'))) { closeD(b.closest('dialog')); return; }
     if (t === BAGD || t === LB) { closeD(t); return; }
     if (c('#sh-bagbtn')) { openBag(); return; }
+    if (c('[data-film-shop]')) { count('Film: to the shop'); return; }
     if ((b = c('.card-dot'))) { dotPick(b); return; }
     if ((b = c('[data-rail]'))) { var r = $('.sh-rail', b.closest('section')); if (r) r.scrollBy({ left: +b.getAttribute('data-rail') * r.clientWidth * 0.8, behavior: REDUCE ? 'auto' : 'smooth' }); return; }
     if ((b = c('[data-q]'))) { var l = BAG[+b.getAttribute('data-i')]; if (l) { l.q = Math.min(20, l.q + +b.getAttribute('data-q')); if (l.q < 1) BAG.splice(+b.getAttribute('data-i'), 1); saveBag(); drawBag(); } return; }
