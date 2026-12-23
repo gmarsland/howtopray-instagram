@@ -1410,56 +1410,6 @@
   ]
  },
  {
-  "id": "stand-12",
-  "kind": "reel",
-  "day": "2026-12-24",
-  "series": "stand",
-  "layout": "paper",
-  "ai": false,
-  "verses": [
-   "Acts 4:20"
-  ],
-  "topic": "What I Have Seen",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-12_paper_1080x1920.mp4",
-    "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-12_paper_cover_1080x1920.jpg",
-    "cover_offset_ms": 17133,
-    "seconds": 20.63
-   }
-  ],
-  "caption": "What I Have Seen.\n\nI did not heal anyone. I asked, and Jesus did what He said He would do. All the glory is His.\n\n“For we cannot stop speaking about what we have seen and heard.” (Acts 4:20)\n\nFrom Chapter Twelve of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #PraiseGod",
-  "channels": [
-   "instagram"
-  ]
- },
- {
-  "id": "clothing-laundry",
-  "kind": "reel",
-  "day": "2026-12-24",
-  "series": "clothing",
-  "layout": "somebody-told-me",
-  "ai": true,
-  "verses": [],
-  "topic": "T-shirt, white: It is finished",
-  "media": [
-   {
-    "type": "video",
-    "buffer_asset": "6b2ba09e46c136d10037d78d",
-    "cover_offset_ms": 1500,
-    "seconds": 5,
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-01-laundry.mp4"
-   }
-  ],
-  "caption": "Who told you?\n\nYou are waiting for the washing. The person in front of you has their back to you. What would you want it to say?\n\nSend this to the one who told you about Jesus. Then tell somebody you are praying for.\n\nThe T-shirt in this scene: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
-  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 1; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
-  "channels": [
-   "instagram"
-  ]
- },
- {
   "id": "clothing-bench-short",
   "kind": "short",
   "day": "2026-12-24",
@@ -1489,6 +1439,50 @@
   "channels": [
    "youtube"
   ]
+ },
+ {
+  "id": "christmas-52-prayers",
+  "kind": "still",
+  "day": "2026-12-24",
+  "slot": "09:00 Eastern",
+  "channels": [
+   "instagram"
+  ],
+  "series": "christmas",
+  "layout": "christmas",
+  "verses": [],
+  "media": [
+   {
+    "type": "image",
+    "buffer_asset": "6b2bbf0d771c994adc32ae2d",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/21be31f/media/christmas/christmas-52-prayers.jpg",
+    "alt": "52 prayers for the sick. Print them at home, tonight. Five prayer cards, each with a Bible verse and a gap for a name."
+   }
+  ],
+  "caption": "Somebody at your table is not well this year. Or somebody is missing from it.\n\nYou can still give them something tonight. 52 prayers for the sick, to print at home. Each one has a Bible verse, and a gap where their name goes. Put one inside their Christmas card.\n\nUS$7, and the files come by email, so there is no parcel to wait for: JesusIsTheHealer.shop/christmas\n\nSend this to someone who is sitting beside a bed this Christmas.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor. The prayers were drafted with the help of artificial intelligence.\n\n#PrayForTheSick #HealingPrayer #ChristianChristmas #JesusIsTheHealer #ChristmasEve",
+  "note": "Asked by \"Grow followers and book sales\" on 23 December 2026 from Graham's words \"it's christmas in 2 days, can we do a christmas one for jesus birthday\", \"i want sales!!! Need to acknowledge jesus not santa claus\". Plan: plan/christmas/README.md (project files). "
+ },
+ {
+  "id": "christmas-card",
+  "kind": "still",
+  "day": "2026-12-24",
+  "slot": "17:00 Eastern",
+  "channels": [
+   "instagram"
+  ],
+  "series": "christmas",
+  "layout": "christmas",
+  "verses": [],
+  "media": [
+   {
+    "type": "image",
+    "buffer_asset": "6b2bbf0c8ba4d975703129a3",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/21be31f/media/christmas/christmas-card-to-sign.jpg",
+    "alt": "Happy birthday, Jesus. A gold star made of small squares on navy, and a line for your name. Sign His card: jesusisthehealer.shop/christmas"
+   }
+  ],
+  "caption": "Whose birthday is it?\n\nWe made Him a card. There is room on it for your name.\n\nWrite your name below, and it is signed. Or put your whole family on your own card, and send it to somebody who should be on it too: JesusIsTheHealer.shop/christmas\n\nHappy birthday, Jesus.\n\nJesus is the healer. Keep seeing your doctor.\n\n#HappyBirthdayJesus #JesusIsTheHealer #ChristmasEve #ChristianChristmas #Jesus",
+  "note": "Asked by \"Grow followers and book sales\" on 23 December 2026 from Graham's words \"it's christmas in 2 days, can we do a christmas one for jesus birthday\", \"i want sales!!! Need to acknowledge jesus not santa claus\". Plan: plan/christmas/README.md (project files). \"Keep seeing your doctor.\" added, as in every caption."
  },
  {
   "id": "story-book-is-it-my-fault",
@@ -1712,42 +1706,6 @@
   }
  },
  {
-  "id": "stand-10",
-  "kind": "reel",
-  "day": "2026-12-27",
-  "series": "stand",
-  "layout": "split",
-  "ai": false,
-  "verses": [
-   "Matthew 14:14"
-  ],
-  "topic": "Moved with Compassion",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-10_split_1080x1920.mp4",
-    "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-10_split_cover_1080x1920.jpg",
-    "cover_offset_ms": 20970,
-    "seconds": 24.47
-   }
-  ],
-  "caption": "Moved with Compassion.\n\nCompassion moved Jesus to heal. If you want His power, ask Him first for His heart.\n\n“When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.” (Matthew 14:14)\n\nFrom Chapter Ten of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #Compassion",
-  "youtube_replaced": {
-   "title": "Stand on this: Moved with Compassion | Chapter Ten | Read by the author",
-   "description": "Compassion moved Jesus to heal. If you want His power, ask Him first for His heart.\n\n“When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.” (Matthew 14:14)\n\nFrom Chapter Ten of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
-   "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Film 1: I am willing (https://youtu.be/F94MlEUQmN4)",
-     "Full length: Is Jesus Still the Same Today?"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
-  },
-  "youtube_replaced_note": "No Short for this item: on its day the Short is film-clip-i-am-willing-a (Graham, 22 December 2026: film clips go out sooner, in place of planned Shorts). Its Reel still goes out on Instagram as planned."
- },
- {
   "id": "clothing-film-90",
   "kind": "reel",
   "day": "2026-12-27",
@@ -1772,6 +1730,35 @@
    "instagram"
   ],
   "slot": "12:00 Eastern (second post of the day)"
+ },
+ {
+  "id": "stand-12",
+  "kind": "reel",
+  "day": "2026-12-27",
+  "series": "stand",
+  "layout": "paper",
+  "ai": false,
+  "verses": [
+   "Acts 4:20"
+  ],
+  "topic": "What I Have Seen",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-12_paper_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-12_paper_cover_1080x1920.jpg",
+    "cover_offset_ms": 17133,
+    "seconds": 20.63
+   }
+  ],
+  "caption": "What I Have Seen.\n\nI did not heal anyone. I asked, and Jesus did what He said He would do. All the glory is His.\n\n“For we cannot stop speaking about what we have seen and heard.” (Acts 4:20)\n\nFrom Chapter Twelve of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #PraiseGod",
+  "channels": [
+   "instagram"
+  ],
+  "buffer_draft": {
+   "instagram": "6b2871cc69ca630ae25fc0c6"
+  },
+  "note": " Moved on 23 December 2026, 23:35 Melbourne, to make room for the Christmas posts of 24 December."
  },
  {
   "id": "malachi-4-2",
@@ -1943,6 +1930,35 @@
    "youtube"
   ],
   "note": "Its Reel kept its day; the Short gave way to the clothing clips on 23 December 2026."
+ },
+ {
+  "id": "clothing-laundry",
+  "kind": "reel",
+  "day": "2026-12-30",
+  "series": "clothing",
+  "layout": "somebody-told-me",
+  "ai": true,
+  "verses": [],
+  "topic": "T-shirt, white: It is finished",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ba09e46c136d10037d78d",
+    "cover_offset_ms": 1500,
+    "seconds": 5,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/somebody-01-laundry.mp4"
+   }
+  ],
+  "caption": "Who told you?\n\nYou are waiting for the washing. The person in front of you has their back to you. What would you want it to say?\n\nSend this to the one who told you about Jesus. Then tell somebody you are praying for.\n\nThe T-shirt in this scene: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 1; read again before booking",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. Moved on 23 December 2026, 23:35 Melbourne, to make room for the Christmas posts of 24 December.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "12:00 Eastern (second post of the day)",
+  "buffer_draft": {
+   "instagram": "6b2ba835bb9e79a598ea10f4"
+  }
  },
  {
   "id": "paper-four-friends",
@@ -2383,6 +2399,44 @@
   "channels": [
    "youtube"
   ]
+ },
+ {
+  "id": "stand-10",
+  "kind": "reel",
+  "day": "2027-01-08",
+  "series": "stand",
+  "layout": "split",
+  "ai": false,
+  "verses": [
+   "Matthew 14:14"
+  ],
+  "topic": "Moved with Compassion",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-10_split_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-10_split_cover_1080x1920.jpg",
+    "cover_offset_ms": 20970,
+    "seconds": 24.47
+   }
+  ],
+  "caption": "Moved with Compassion.\n\nCompassion moved Jesus to heal. If you want His power, ask Him first for His heart.\n\n“When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.” (Matthew 14:14)\n\nFrom Chapter Ten of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #Compassion",
+  "youtube_replaced": {
+   "title": "Stand on this: Moved with Compassion | Chapter Ten | Read by the author",
+   "description": "Compassion moved Jesus to heal. If you want His power, ask Him first for His heart.\n\n“When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.” (Matthew 14:14)\n\nFrom Chapter Ten of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false,
+   "related": {
+    "best": [
+     "Film 1: I am willing (https://youtu.be/F94MlEUQmN4)",
+     "Full length: Is Jesus Still the Same Today?"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "youtube_replaced_note": "No Short for this item: on its day the Short is film-clip-i-am-willing-a (Graham, 22 December 2026: film clips go out sooner, in place of planned Shorts). Its Reel still goes out on Instagram as planned.",
+  "slot": "12:00 Eastern (second post of the day)",
+  "note": " Moved on 23 December 2026, 23:35 Melbourne, to make room for the Christmas posts of 24 December."
  },
  {
   "id": "episode-want-me-well",
@@ -5103,53 +5157,5 @@
   ],
   "held": true,
   "held_note": "Next in line for a free Short day."
- },
- {
-  "id": "christmas-52-prayers",
-  "kind": "still",
-  "day": "2026-12-24",
-  "held": true,
-  "held_note": "Book only once jesusisthehealer.shop/christmas opens (it was 404 at 12:31 UTC on 23 December). When it opens: move stand-12 (6b2871cc69ca630ae25fc0c6) and clothing-laundry (6b2ba835bb9e79a598ea10f4) to draft, with new days 28 December 08:00 and 30 December 12:00 Eastern, so that the day has three posts: prayers 09:00, card 17:00, Christmas prayer 19:00 (another thread books that one).",
-  "slot": "09:00 Eastern",
-  "channels": [
-   "instagram"
-  ],
-  "series": "christmas",
-  "layout": "christmas",
-  "verses": [],
-  "media": [
-   {
-    "type": "image",
-    "buffer_asset": "6b2bbf0d771c994adc32ae2d",
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/21be31f/media/christmas/christmas-52-prayers.jpg",
-    "alt": "52 prayers for the sick. Print them at home, tonight. Five prayer cards, each with a Bible verse and a gap for a name."
-   }
-  ],
-  "caption": "Somebody at your table is not well this year. Or somebody is missing from it.\n\nYou can still give them something tonight. 52 prayers for the sick, to print at home. Each one has a Bible verse, and a gap where their name goes. Put one inside their Christmas card.\n\nUS$7, and the files come by email, so there is no parcel to wait for: JesusIsTheHealer.shop/christmas\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor. The prayers were drafted with the help of artificial intelligence.\n\n#PrayForTheSick #HealingPrayer #ChristianChristmas #JesusIsTheHealer #ChristmasEve",
-  "note": "Asked by \"Grow followers and book sales\" on 23 December 2026 from Graham's words \"it's christmas in 2 days, can we do a christmas one for jesus birthday\", \"i want sales!!! Need to acknowledge jesus not santa claus\". Plan: plan/christmas/README.md (project files). "
- },
- {
-  "id": "christmas-card",
-  "kind": "still",
-  "day": "2026-12-24",
-  "held": true,
-  "held_note": "Book only once jesusisthehealer.shop/christmas opens (it was 404 at 12:31 UTC on 23 December). When it opens: move stand-12 (6b2871cc69ca630ae25fc0c6) and clothing-laundry (6b2ba835bb9e79a598ea10f4) to draft, with new days 28 December 08:00 and 30 December 12:00 Eastern, so that the day has three posts: prayers 09:00, card 17:00, Christmas prayer 19:00 (another thread books that one).",
-  "slot": "17:00 Eastern",
-  "channels": [
-   "instagram"
-  ],
-  "series": "christmas",
-  "layout": "christmas",
-  "verses": [],
-  "media": [
-   {
-    "type": "image",
-    "buffer_asset": "6b2bbf0c8ba4d975703129a3",
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/21be31f/media/christmas/christmas-card-to-sign.jpg",
-    "alt": "Happy birthday, Jesus. A gold star made of small squares on navy, and a line for your name. Sign His card: jesusisthehealer.shop/christmas"
-   }
-  ],
-  "caption": "Whose birthday is it?\n\nWe made Him a card. There is room on it for your name.\n\nWrite your name below, and it is signed. Or put your whole family on your own card, and send it to somebody who should be on it too: JesusIsTheHealer.shop/christmas\n\nHappy birthday, Jesus.\n\nJesus is the healer. Keep seeing your doctor.\n\n#HappyBirthdayJesus #JesusIsTheHealer #ChristmasEve #ChristianChristmas #Jesus",
-  "note": "Asked by \"Grow followers and book sales\" on 23 December 2026 from Graham's words \"it's christmas in 2 days, can we do a christmas one for jesus birthday\", \"i want sales!!! Need to acknowledge jesus not santa claus\". Plan: plan/christmas/README.md (project files). \"Keep seeing your doctor.\" added, as in every caption."
  }
 ]

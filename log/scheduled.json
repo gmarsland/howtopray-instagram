@@ -796,8 +796,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-24T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02)"
+  "status": "draft",
+  "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02); to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue"
  },
  {
   "queue_id": "stand-12-short",
@@ -970,8 +970,8 @@
   "kind": "reel",
   "slot": "16:00 Eastern",
   "due_at": "2026-12-24T16:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue"
+  "status": "draft",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue"
  },
  {
   "queue_id": "clothing-prayer",
@@ -1032,5 +1032,25 @@
   "due_at": "2026-12-26T09:35:00-05:00",
   "status": "scheduled",
   "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue"
+ },
+ {
+  "queue_id": "christmas-52-prayers",
+  "channel": "instagram",
+  "buffer_post_id": "6b2bc00b93abdf75b0fe861e",
+  "kind": "still",
+  "slot": "09:00 Eastern",
+  "due_at": "2026-12-24T09:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 23 Dec 23:35 Melbourne; the page /christmas was open (200) just before; words equal to the queue"
+ },
+ {
+  "queue_id": "christmas-card",
+  "channel": "instagram",
+  "buffer_post_id": "6b2bc00c61cab2cd599e2e76",
+  "kind": "still",
+  "slot": "17:00 Eastern",
+  "due_at": "2026-12-24T17:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 23 Dec 23:35 Melbourne; the page /christmas was open (200) just before; words equal to the queue"
  }
 ]
