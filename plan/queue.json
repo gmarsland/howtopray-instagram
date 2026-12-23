@@ -1855,9 +1855,40 @@
   ]
  },
  {
-  "id": "paper-simons-house",
+  "id": "clothing-bench",
   "kind": "reel",
   "day": "2027-01-04",
+  "series": "clothing",
+  "layout": "somebody-told-me",
+  "ai": true,
+  "verses": [],
+  "topic": "Heavyweight hoodie, navy: Jesus is the healer",
+  "media": [
+   {
+    "type": "video",
+    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/bench.mp4",
+    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/06-bench.mp4",
+    "buffer_asset": null,
+    "cover_offset_ms": 1500,
+    "seconds": 5
+   }
+  ],
+  "caption": null,
+  "youtube": {
+   "title": "Who needs to hear it?",
+   "description": null,
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "words_pending": true,
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 6 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
+  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
+ },
+ {
+  "id": "paper-simons-house",
+  "kind": "reel",
+  "day": "2027-01-05",
   "series": "story-film",
   "layout": "paper-world",
   "ai": true,
@@ -1887,49 +1918,44 @@
     "until_then": "https://youtu.be/F94MlEUQmN4"
    }
   },
-  "words_source": "plan/story-films/posts.json (project files): read again before booking"
+  "words_source": "plan/story-films/posts.json (project files): read again before booking",
+  "note": "Moved from 2027-01-04 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md)."
  },
  {
-  "id": "3-john-1-2",
+  "id": "clothing-laundry",
   "kind": "reel",
-  "slot": "morning",
-  "topic": "When you pray for a friend",
-  "layout": "arch",
+  "day": "2027-01-06",
+  "series": "clothing",
+  "layout": "somebody-told-me",
+  "ai": true,
+  "verses": [],
+  "topic": "T-shirt, white: It is finished",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-3-john-1-2_arch_1080x1920.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-3-john-1-2_arch_cover_1080x1920.jpg",
-    "cover_offset_ms": 11240,
-    "seconds": 14.74,
-    "alt": "When you pray for a friend. Graham Marsland reads 3 John 1:2: Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers. Jesus is the healer."
+    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/laundry.mp4",
+    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/01-laundry.mp4",
+    "buffer_asset": null,
+    "cover_offset_ms": 1500,
+    "seconds": 5
    }
   ],
-  "caption": "When you pray for a friend.\n\n“Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers.” (3 John 1:2)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PrayingForYou #Friendship",
-  "series": "verse",
-  "ai": false,
+  "caption": null,
   "youtube": {
-   "title": "When you pray for a friend | 3 John 1:2 | Healing Scripture read aloud",
-   "description": "“Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers.” (3 John 1:2)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "title": "Who told you?",
+   "description": null,
    "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Full length: Does God Want Me Well?",
-     "Film 6: He saw me"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
+   "isAiGenerated": true,
+   "madeForKids": false
   },
-  "day": "2027-01-05",
-  "verses": [
-   "3 John 1:2"
-  ]
+  "words_pending": true,
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 1 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
+  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "ad-book",
   "kind": "reel",
-  "day": "2027-01-06",
+  "day": "2027-01-07",
   "series": "advertisement",
   "layout": "book-advertisement",
   "ai": true,
@@ -1950,80 +1976,39 @@
    "isAiGenerated": true,
    "madeForKids": false
   },
-  "words_source": "plan/book-advertisement/post-words.md (project files): read again before booking"
+  "words_source": "plan/book-advertisement/post-words.md (project files): read again before booking",
+  "note": "Moved from 2027-01-06 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md)."
  },
  {
-  "id": "jeremiah-30-17",
-  "kind": "reel",
-  "slot": "morning",
-  "topic": "When you are waiting to be well",
-  "layout": "split",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-jeremiah-30-17_split_1080x1920.mp4",
-    "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-jeremiah-30-17_split_cover_1080x1920.jpg",
-    "cover_offset_ms": 9700,
-    "seconds": 13.2,
-    "alt": "When you are waiting to be well. Graham Marsland reads From Jeremiah 30:17: But I will restore your health and heal your wounds, declares the LORD. Jesus is the healer."
-   }
-  ],
-  "caption": "When you are waiting to be well.\n\n“But I will restore your health and heal your wounds, declares the LORD.” (From Jeremiah 30:17)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #GodHeals #Restoration",
-  "series": "verse",
-  "ai": false,
-  "youtube": {
-   "title": "What can I pray while I wait to be well? | Jeremiah 30:17 | Healing Scripture read aloud",
-   "description": "“But I will restore your health and heal your wounds, declares the LORD.” (From Jeremiah 30:17)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
-   "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Full length: Does God Want Me Well?",
-     "Film 6: He saw me"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
-  },
-  "day": "2027-01-07",
-  "verses": [
-   "From Jeremiah 30:17"
-  ],
-  "title_test": "plan/posts/youtube-titles/titles.md in the project files"
- },
- {
-  "id": "stand-13",
+  "id": "clothing-disco",
   "kind": "reel",
   "day": "2027-01-08",
-  "series": "stand",
-  "layout": "dawn",
-  "ai": false,
-  "verses": [
-   "Hebrews 10:35–36"
-  ],
-  "topic": "When You Do Not See It Yet",
+  "series": "clothing",
+  "layout": "somebody-told-me",
+  "ai": true,
+  "verses": [],
+  "topic": "Women's T-shirt, pink: Jesus is the healer",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-13_dawn_1080x1920.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-13_dawn_cover_1080x1920.jpg",
-    "cover_offset_ms": 27600,
-    "seconds": 31.1
+    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/disco.mp4",
+    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/04-disco.mp4",
+    "buffer_asset": null,
+    "cover_offset_ms": 1500,
+    "seconds": 5
    }
   ],
-  "caption": "When You Do Not See It Yet.\n\nDisappointment is real, but it is not a theology. Keep asking, and never lower the Word of God to the level of your experience.\n\n“So do not throw away your confidence; it holds a great reward. You need to persevere, so that after you have done the will of God, you will receive what He has promised.” (Hebrews 10:35–36)\n\nFrom Chapter Thirteen of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #Hope",
+  "caption": null,
   "youtube": {
-   "title": "Stand on this: When You Do Not See It Yet | Chapter Thirteen | Read by the author",
-   "description": "Disappointment is real, but it is not a theology. Keep asking, and never lower the Word of God to the level of your experience.\n\n“So do not throw away your confidence; it holds a great reward. You need to persevere, so that after you have done the will of God, you will receive what He has promised.” (Hebrews 10:35–36)\n\nFrom Chapter Thirteen of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "title": "What did it say?",
+   "description": null,
    "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Film 7: My father asked",
-     "Full length: How Do I Pray for My Child When I Am Frightened?"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
-  }
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "words_pending": true,
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 4 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
+  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "episode-want-me-well",
@@ -2064,41 +2049,35 @@
   "words_source": "plan/episode-pictures/posts.json (project files)"
  },
  {
-  "id": "john-14-12",
+  "id": "clothing-falls",
   "kind": "reel",
-  "slot": "morning",
-  "topic": "When you feel too ordinary to pray for the sick",
-  "layout": "highlight",
+  "day": "2027-01-10",
+  "series": "clothing",
+  "layout": "somebody-told-me",
+  "ai": true,
+  "verses": [],
+  "topic": "Premium jumper, white: I am willing",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-14-12_highlight_1080x1920.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-14-12_highlight_cover_1080x1920.jpg",
-    "cover_offset_ms": 13933,
-    "seconds": 17.43,
-    "alt": "When you feel too ordinary to pray for the sick. Graham Marsland reads John 14:12: Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father. Jesus is the healer."
+    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/falls.mp4",
+    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/15-falls.mp4",
+    "buffer_asset": null,
+    "cover_offset_ms": 1500,
+    "seconds": 5
    }
   ],
-  "caption": "When you feel too ordinary to pray for the sick.\n\n“Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.” (John 14:12)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #FaithInJesus #PrayForTheSick",
-  "series": "verse",
-  "ai": false,
+  "caption": null,
   "youtube": {
-   "title": "When you feel too ordinary to pray for the sick | John 14:12 | Healing Scripture read aloud",
-   "description": "“Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.” (John 14:12)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "title": "Where will you wear it?",
+   "description": null,
    "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)",
-     "Full length: Why Do Christians Pray 'in Jesus' Name'?"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
+   "isAiGenerated": true,
+   "madeForKids": false
   },
-  "day": "2027-01-10",
-  "verses": [
-   "John 14:12"
-  ]
+  "words_pending": true,
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 15 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
+  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "question-hardest",
@@ -2157,42 +2136,35 @@
   "words_source": "plan/story-films/posts.json (project files): read again before booking"
  },
  {
-  "id": "reel-john-16-24",
+  "id": "clothing-prayer",
   "kind": "reel",
   "day": "2027-01-13",
-  "slot": "morning",
-  "topic": "You are allowed to ask",
-  "layout": "headline",
+  "series": "clothing",
+  "layout": "somebody-told-me",
+  "ai": true,
+  "verses": [],
+  "topic": "The free prayer",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-16-24_headline_1080x1920.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-16-24_headline_cover_1080x1920.jpg",
-    "cover_offset_ms": 9080,
-    "seconds": 12.58,
-    "alt": "You are allowed to ask. Graham Marsland reads: Until now you have not asked for anything in My name. Ask and you will receive, so that your joy may be complete. John 16:24. Jesus is the healer."
+    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/prayer.mp4",
+    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/11-prayer.mp4",
+    "buffer_asset": null,
+    "cover_offset_ms": 1500,
+    "seconds": 5
    }
   ],
-  "caption": "You are allowed to ask.\n\n“Until now you have not asked for anything in My name. Ask and you will receive, so that your joy may be complete.” (John 16:24)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #HowToPray #JesusHeals",
-  "series": "verse",
-  "verses": [
-   "John 16:24"
-  ],
-  "ai": false,
+  "caption": null,
   "youtube": {
-   "title": "Am I allowed to ask God for this? | John 16:24 | Healing Scripture read aloud",
-   "description": "“Until now you have not asked for anything in My name. Ask and you will receive, so that your joy may be complete.” (John 16:24)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "title": "Can I pray for you?",
+   "description": null,
    "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Film 4: Call him (https://www.youtube.com/watch?v=Bjj2_IVntdc)"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
+   "isAiGenerated": true,
+   "madeForKids": false
   },
-  "note": "Made 23 December 2026 by Weekly videos. No Story goes with it (this week's orders).",
-  "title_test": "plan/posts/youtube-titles/titles.md in the project files"
+  "words_pending": true,
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 11 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
+  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "paper-soldier",
@@ -2230,40 +2202,35 @@
   "words_source": "plan/story-films/posts.json (project files): read again before booking"
  },
  {
-  "id": "stand-02",
+  "id": "clothing-roses",
   "kind": "reel",
-  "series": "stand",
-  "layout": "split",
-  "ai": false,
-  "verses": [
-   "1 Peter 2:24"
-  ],
-  "topic": "By His Stripes",
+  "day": "2027-01-15",
+  "series": "clothing",
+  "layout": "somebody-told-me",
+  "ai": true,
+  "verses": [],
+  "topic": "Women's T-shirt, pink: Moved with compassion",
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-02_split_1080x1920.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-02_split_cover_1080x1920.jpg",
-    "cover_offset_ms": 24433,
-    "seconds": 27.93
+    "project_file": "/mnt/project-files/shop-reels/somebody-told-me/scenes/roses.mp4",
+    "moving_file": "/mnt/project-files/shop-reels/somebody-told-me/moving/scenes/12-roses.mp4",
+    "buffer_asset": null,
+    "cover_offset_ms": 1500,
+    "seconds": 5
    }
   ],
-  "caption": "By His Stripes.\n\nHealing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed.\n\n“He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”” (1 Peter 2:24)\n\nFrom Chapter Two of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #ByHisStripes",
+  "caption": null,
   "youtube": {
-   "title": "Stand on this: By His Stripes | Chapter Two | Read by the author",
-   "description": "Healing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed.\n\n“He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”” (1 Peter 2:24)\n\nFrom Chapter Two of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "title": "Who came to see you?",
+   "description": null,
    "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Full length: What Did Jesus Carry for Us?",
-     "Film 5: Carried"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
+   "isAiGenerated": true,
+   "madeForKids": false
   },
-  "day": "2027-01-15",
-  "note": "Back in the plan on 23 December 2026, in the place the shop film left."
+  "words_pending": true,
+  "words_source": "shop-reels/somebody-told-me/moving/posts.md, scene 12 (project files): the captions are being rewritten, so write the caption and description from it only just before booking",
+  "note": "Use project_file (the still photograph version, whose style Graham liked on 23 December 2026). Use moving_file only if the thread \"Make reels for every shop item\" says that Graham has said yes to it. Not on the clothing YouTube channel on the same day."
  },
  {
   "id": "episode-someone-i-love",
@@ -2788,6 +2755,155 @@
   "note": "Moved from 26 December for the shop film, 23 December 2026. Not 15 January: the Matthew 10:8 Story is booked for 26 December, so the verse is free again from 25 January."
  },
  {
+  "id": "stand-02",
+  "kind": "reel",
+  "series": "stand",
+  "layout": "split",
+  "ai": false,
+  "verses": [
+   "1 Peter 2:24"
+  ],
+  "topic": "By His Stripes",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-02_split_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-02_split_cover_1080x1920.jpg",
+    "cover_offset_ms": 24433,
+    "seconds": 27.93
+   }
+  ],
+  "caption": "By His Stripes.\n\nHealing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed.\n\n“He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”” (1 Peter 2:24)\n\nFrom Chapter Two of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #ByHisStripes",
+  "youtube": {
+   "title": "Stand on this: By His Stripes | Chapter Two | Read by the author",
+   "description": "Healing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed.\n\n“He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”” (1 Peter 2:24)\n\nFrom Chapter Two of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false,
+   "related": {
+    "best": [
+     "Full length: What Did Jesus Carry for Us?",
+     "Film 5: Carried"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "day": "2027-01-30",
+  "note": "Back in the plan on 23 December 2026, in the place the shop film left. Moved from 2027-01-15 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md)."
+ },
+ {
+  "id": "3-john-1-2",
+  "kind": "reel",
+  "slot": "morning",
+  "topic": "When you pray for a friend",
+  "layout": "arch",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-3-john-1-2_arch_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-3-john-1-2_arch_cover_1080x1920.jpg",
+    "cover_offset_ms": 11240,
+    "seconds": 14.74,
+    "alt": "When you pray for a friend. Graham Marsland reads 3 John 1:2: Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers. Jesus is the healer."
+   }
+  ],
+  "caption": "When you pray for a friend.\n\n“Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers.” (3 John 1:2)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PrayingForYou #Friendship",
+  "series": "verse",
+  "ai": false,
+  "youtube": {
+   "title": "When you pray for a friend | 3 John 1:2 | Healing Scripture read aloud",
+   "description": "“Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers.” (3 John 1:2)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false,
+   "related": {
+    "best": [
+     "Full length: Does God Want Me Well?",
+     "Film 6: He saw me"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "day": "2027-01-31",
+  "verses": [
+   "3 John 1:2"
+  ],
+  "note": "Moved from 2027-01-05 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md)."
+ },
+ {
+  "id": "stand-13",
+  "kind": "reel",
+  "day": "2027-02-01",
+  "series": "stand",
+  "layout": "dawn",
+  "ai": false,
+  "verses": [
+   "Hebrews 10:35–36"
+  ],
+  "topic": "When You Do Not See It Yet",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-13_dawn_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-13_dawn_cover_1080x1920.jpg",
+    "cover_offset_ms": 27600,
+    "seconds": 31.1
+   }
+  ],
+  "caption": "When You Do Not See It Yet.\n\nDisappointment is real, but it is not a theology. Keep asking, and never lower the Word of God to the level of your experience.\n\n“So do not throw away your confidence; it holds a great reward. You need to persevere, so that after you have done the will of God, you will receive what He has promised.” (Hebrews 10:35–36)\n\nFrom Chapter Thirteen of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #Hope",
+  "youtube": {
+   "title": "Stand on this: When You Do Not See It Yet | Chapter Thirteen | Read by the author",
+   "description": "Disappointment is real, but it is not a theology. Keep asking, and never lower the Word of God to the level of your experience.\n\n“So do not throw away your confidence; it holds a great reward. You need to persevere, so that after you have done the will of God, you will receive what He has promised.” (Hebrews 10:35–36)\n\nFrom Chapter Thirteen of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false,
+   "related": {
+    "best": [
+     "Film 7: My father asked",
+     "Full length: How Do I Pray for My Child When I Am Frightened?"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "note": "Moved from 2027-01-08 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md)."
+ },
+ {
+  "id": "jeremiah-30-17",
+  "kind": "reel",
+  "slot": "morning",
+  "topic": "When you are waiting to be well",
+  "layout": "split",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-jeremiah-30-17_split_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-jeremiah-30-17_split_cover_1080x1920.jpg",
+    "cover_offset_ms": 9700,
+    "seconds": 13.2,
+    "alt": "When you are waiting to be well. Graham Marsland reads From Jeremiah 30:17: But I will restore your health and heal your wounds, declares the LORD. Jesus is the healer."
+   }
+  ],
+  "caption": "When you are waiting to be well.\n\n“But I will restore your health and heal your wounds, declares the LORD.” (From Jeremiah 30:17)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #GodHeals #Restoration",
+  "series": "verse",
+  "ai": false,
+  "youtube": {
+   "title": "What can I pray while I wait to be well? | Jeremiah 30:17 | Healing Scripture read aloud",
+   "description": "“But I will restore your health and heal your wounds, declares the LORD.” (From Jeremiah 30:17)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false,
+   "related": {
+    "best": [
+     "Full length: Does God Want Me Well?",
+     "Film 6: He saw me"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "day": "2027-02-02",
+  "verses": [
+   "From Jeremiah 30:17"
+  ],
+  "title_test": "plan/posts/youtube-titles/titles.md in the project files",
+  "note": "Moved from 2027-01-07 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md)."
+ },
+ {
   "id": "episode-keep-asking",
   "kind": "carousel",
   "channels": [
@@ -2824,6 +2940,82 @@
   "caption": "How long do I keep asking?\n\nElijah prayed for rain. Seven times he sent his servant to look toward the sea. (1 Kings 18:42–44)\n\nOne thing to do this week: start a record of answered prayers. When you are discouraged, read them back.\n\nIf you are still waiting, you are not to blame, and you are not forgotten.\n\nHear this question talked through, free, on the podcast at the link in my profile. Its two voices are made with artificial intelligence.\n\nJesus is the healer. Keep seeing your doctor.\n\n#HowToPrayForTheSick #PrayerForHealing #HealingPrayer #ChristianEncouragement #JesusHeals",
   "day": "2027-02-03",
   "words_source": "plan/episode-pictures/posts.json (project files)"
+ },
+ {
+  "id": "john-14-12",
+  "kind": "reel",
+  "slot": "morning",
+  "topic": "When you feel too ordinary to pray for the sick",
+  "layout": "highlight",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-14-12_highlight_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-14-12_highlight_cover_1080x1920.jpg",
+    "cover_offset_ms": 13933,
+    "seconds": 17.43,
+    "alt": "When you feel too ordinary to pray for the sick. Graham Marsland reads John 14:12: Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father. Jesus is the healer."
+   }
+  ],
+  "caption": "When you feel too ordinary to pray for the sick.\n\n“Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.” (John 14:12)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #FaithInJesus #PrayForTheSick",
+  "series": "verse",
+  "ai": false,
+  "youtube": {
+   "title": "When you feel too ordinary to pray for the sick | John 14:12 | Healing Scripture read aloud",
+   "description": "“Truly, truly, I tell you, whoever believes in Me will also do the works that I am doing. He will do even greater things than these, because I am going to the Father.” (John 14:12)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false,
+   "related": {
+    "best": [
+     "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)",
+     "Full length: Why Do Christians Pray 'in Jesus' Name'?"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "day": "2027-02-04",
+  "verses": [
+   "John 14:12"
+  ],
+  "note": "Moved from 2027-01-10 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md)."
+ },
+ {
+  "id": "reel-john-16-24",
+  "kind": "reel",
+  "day": "2027-02-06",
+  "slot": "morning",
+  "topic": "You are allowed to ask",
+  "layout": "headline",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-16-24_headline_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-john-16-24_headline_cover_1080x1920.jpg",
+    "cover_offset_ms": 9080,
+    "seconds": 12.58,
+    "alt": "You are allowed to ask. Graham Marsland reads: Until now you have not asked for anything in My name. Ask and you will receive, so that your joy may be complete. John 16:24. Jesus is the healer."
+   }
+  ],
+  "caption": "You are allowed to ask.\n\n“Until now you have not asked for anything in My name. Ask and you will receive, so that your joy may be complete.” (John 16:24)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #HowToPray #JesusHeals",
+  "series": "verse",
+  "verses": [
+   "John 16:24"
+  ],
+  "ai": false,
+  "youtube": {
+   "title": "Am I allowed to ask God for this? | John 16:24 | Healing Scripture read aloud",
+   "description": "“Until now you have not asked for anything in My name. Ask and you will receive, so that your joy may be complete.” (John 16:24)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false,
+   "related": {
+    "best": [
+     "Film 4: Call him (https://www.youtube.com/watch?v=Bjj2_IVntdc)"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "note": "Made 23 December 2026 by Weekly videos. No Story goes with it (this week's orders). Moved from 2027-01-13 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md).",
+  "title_test": "plan/posts/youtube-titles/titles.md in the project files"
  },
  {
   "id": "episode-lead-my-church",

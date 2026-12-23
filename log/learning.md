@@ -29,7 +29,9 @@ Updated 23 December 2026, 11:35 Melbourne (22 December, 19:35 US Eastern), by th
 
 **Changed later on 23 December:** the shop film moved from 15 January to 26 December, because the clothing leads (Graham, 23 December; plan/growth-plan.md). "When you are sent" (Matthew 10:8) moved to 29 January, not 15 January: its Story is booked for 26 December, and no verse returns inside 30 days. "Stand on this" Chapter Two took 15 January. Book nine at most on Instagram, so that one place stays free for a short shop offer.
 
-**Planned:** every day to 29 January 2027.
+**Clothing from 4 January (planned 23 December, evening):** scenes of "Somebody Told Me", lead pieces first: 4 January navy hoodie, 6 "It is finished" T-shirt, 8 pink T-shirt, 10 "I am willing" jumper, 13 the free prayer, 15 "Moved with compassion". "Simon's house" moved to 5 January and the book advertisement to 7 January. Six verse and "Stand on this" videos moved to between 30 January and 6 February; none was dropped. The week of 11 January has two scenes, not four: its other days hold dates agreed earlier. More scenes from 18 January wait for the first results and for Graham's answer on the moving version.
+
+**Planned:** every day to 4 February 2027.
 
 **Related video to set in YouTube Studio:** none new. No Short from the queue has gone out since 21 December.
 
