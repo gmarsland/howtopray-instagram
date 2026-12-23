@@ -65,8 +65,10 @@ if (!existsSync(F)) fail(F + ' is not there');
 let mail = readFileSync(F, 'utf8');
 const put = (find, make) => { const n = mail.split(find).length - 1; if (n !== 1) fail('expected once in the emails, found ' + n + ': ' + find.slice(0, 70)); mail = mail.replace(find, () => make); };
 const PIECE = `${SHOP}/shop/hoodie?g=heavyweight-hoodie--jesus-is-the-healer&c=navy&utm_source=email&utm_medium=email&utm_content=day5-hoodie`;
-put('we have put them on clothing. The code on the back opens a free prayer for anyone who asks. You can see it here: [the shop](/shop?utm_source=email&utm_medium=welcome&utm_campaign=day5).',
-  `this is our original, a navy hoodie. I ordered one, and it fit, and it is good. The code on the back opens a free prayer for anyone who asks. It is from US$79, with postage added at checkout, and it runs small, so choose one size bigger: [see the hoodie](${PIECE}). Nothing sold here is a promise of healing.`);
+// shop-moved.mjs has already turned the link into the shop's own address, so the end of the sentence is found by its shape
+const old = mail.match(/we have put them on clothing\. The code on the back opens a free prayer for anyone who asks\. You can see it here: \[the shop\]\([^()\s]*utm_campaign=day5\)\./g) || [];
+if (old.length !== 1) fail('expected the day 5 offer once, found ' + old.length);
+put(old[0], `this is our original, a navy hoodie. I ordered one, and it fit, and it is good. The code on the back opens a free prayer for anyone who asks. It is from US$79, with postage added at checkout, and it runs small, so choose one size bigger: [see the hoodie](${PIECE}). Nothing sold here is a promise of healing.`);
 const POD = 'It is an episode of the podcast. The voices are made by artificial intelligence.';
 const FOLLOW = 'You can follow the podcast on that page, free, and each new episode will come to you.';
 put(POD, POD + ' ' + FOLLOW);
