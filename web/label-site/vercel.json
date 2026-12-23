@@ -1,0 +1,27 @@
+{
+  "framework": null,
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "public",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/shop", "destination": "/", "permanent": true },
+    { "source": "/(wear|pray|cards|films|audiobook|podcast|app|free-copy|privacy|church|40)", "destination": "https://howtoprayforthesickandexpectamiracle.com/$1", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/api/shop", "destination": "https://howtoprayforthesickandexpectamiracle.com/api/shop" },
+    { "source": "/gifts-for-someone-who-is-sick", "destination": "/api/gifts" },
+    { "source": "/somebody-told-me", "destination": "/somebody-told-me.html" },
+    { "source": "/christmas", "destination": "/christmas.html" },
+    { "source": "/shop/:slug", "destination": "/api/piece?slug=:slug" },
+    { "source": "/sitemap.xml", "destination": "/api/sitemap" }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+      { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+    ] },
+    { "source": "/(shop-people|films|song|rise)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+  ]
+}

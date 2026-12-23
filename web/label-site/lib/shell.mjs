@@ -1,0 +1,66 @@
+// The one page of the label's website: the head, the header, the shop and the footer. Used by build.mjs and api/piece.mjs.
+export const SITE = 'https://jesusisthehealer.shop';
+export const BOOK = 'https://howtoprayforthesickandexpectamiracle.com';
+export const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const EMBLEM = '<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10"/><g stroke-width="1.3"><path d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></g></svg>';
+const book = (path, place) => { const [p, h] = path.split('#'); return BOOK + p + '?utm_source=label&amp;utm_content=' + place + (h ? '#' + h : ''); };
+const NAV = [['/pray', 'Free prayer', 'Prayer'], ['/cards', 'Prayer cards', 'Cards'], ['/films', 'The films', 'Films'], ['/#book', 'The book', 'Book'], ['/audiobook', 'The audiobook', 'Audiobook'], ['/podcast', 'The podcast', 'Podcast']];
+const FOOT = [['/pray', 'Free prayer'], ['/cards', 'Prayer cards'], ['/films', 'The films'], ['/#book', 'The book'], ['/audiobook', 'The audiobook'], ['/podcast', 'The podcast'], ['/40', 'Forty days of prayer'], ['/church', 'For churches'], ['/app', 'Help build the prayer app'], ['/privacy', 'Privacy']];
+
+export function page({ title, description, path, image, type = 'website', data, closedHidden, box, boxAttr = '', noindex, ogTitle, ogPath, ogImage, ogDescription, main }) {
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${SITE}${esc(path)}">`}
+<meta property="og:site_name" content="Jesus is the healer">
+<meta property="og:title" content="${esc(ogTitle || title)}">
+<meta property="og:description" content="${esc(ogDescription || description)}">
+<meta property="og:url" content="${SITE}${esc(ogPath || path)}">
+<meta property="og:type" content="${type}">
+<meta property="og:image" content="${esc(ogImage || image || SITE + '/og.jpg')}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#13233f">
+<link rel="preconnect" href="${BOOK}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,500;0,700;1,400;1,700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/shop.css">
+<link rel="stylesheet" href="/lp-feature.css">
+<script defer src="/_vercel/insights/script.js"></script>
+${data ? '<script type="application/ld+json">' + JSON.stringify(data).replace(/</g, '\\u003c') + '</script>\n' : ''}</head>
+<body class="shop-pg">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Jesus is the healer, home">${EMBLEM}<span>Jesus is the healer</span></a>
+  <nav aria-label="Site"><a href="/"${path === '/' ? ' aria-current="page"' : ''}>Shop</a>${NAV.map(([p, w, t]) => `<a href="${book(p, 'menu')}"><span class="wide">${w}</span><span class="tight">${t}</span></a>`).join('')}</nav>
+</div></header>
+<main id="main"${main ? ' data-shop-bag' : ''}>
+${main || `<section class="band" data-shop-closed${closedHidden ? ' hidden' : ''}><div class="wrap stack-lg">
+  <div class="narrow center stack shop-soon">${path === '/' ? '<h1>Jesus is the healer</h1>' : ''}<p class="lede">Clothing and gifts that say Jesus is the healer. If the shop does not show here, please try again in a few minutes. In the meantime, the prayer is free.</p><p class="shop-soon-go"><a class="btn navy" href="${book('/pray', 'closed')}">Pray the free prayer</a> <a class="btn line" href="${book('/#book', 'closed')}">The book</a></p></div>
+</div></section>
+<div data-shop-open${box ? '' : ' hidden'}><div data-shop-page${boxAttr}>${box || ''}</div></div>
+<noscript><div class="wrap"><p class="center">Please turn on JavaScript to see the shop.</p></div></noscript>`}
+</main>
+<footer><div class="wrap">
+  <p class="glory">Jesus is the healer.</p>
+  <p class="care">The clothes come from the book <a href="${book('/#book', 'foot')}">How to Pray for the Sick and Expect a Miracle</a>, by Graham Marsland.</p>
+  <p class="care">This site and the book are not medical advice. Please keep seeing your doctor and following any treatment you have been prescribed. In an emergency, call emergency services first. And find a Bible-believing local church where the sick are prayed for: you were never meant to do this alone.</p>
+  <p class="sendpage"><button class="btn sendbtn" type="button" data-send-page>Send this page to someone</button><span class="sendmsg" role="status" aria-live="polite"></span></p>
+  <nav aria-label="Footer"><a href="/">Shop</a><a href="/gifts-for-someone-who-is-sick">Gifts for someone who is sick</a><a href="/somebody-told-me">Thank the one who told you</a><a href="/christmas">Happy birthday, Jesus</a>${FOOT.map(([p, w]) => `<a href="${book(p, 'foot')}">${w}</a>`).join('')}</nav>
+  <p class="follow">Follow: <a href="https://www.youtube.com/@JesusIsTheHealerShop" rel="noopener">Our films on YouTube</a> <a href="https://www.instagram.com/howtoprayforthesick/" rel="noopener">Instagram</a> <a href="https://www.youtube.com/@HowtoPrayfortheSick" rel="noopener">The book on YouTube</a> <a href="https://www.facebook.com/profile.php?id=61597386930428" rel="noopener">Facebook</a> <a href="https://www.pinterest.com/howtoprayforthesick/" rel="noopener">Pinterest</a> <a href="https://podcasts.apple.com/us/podcast/how-to-pray-for-the-sick-and-expect-a-miracle/id6841931465" rel="noopener">Apple Podcasts</a> <a href="https://open.spotify.com/show/0FoLgqJFaYOGPjuS9TTMEM" rel="noopener">Spotify</a></p>
+  <p class="fine">© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia. Scripture quotations from the Berean Standard Bible.</p>
+</div></footer>
+<script src="/site.js" defer></script>
+<script src="/lp-feature.js" defer></script>
+<script src="/shop-ui.js" defer></script>
+</body>
+</html>
+`;
+}

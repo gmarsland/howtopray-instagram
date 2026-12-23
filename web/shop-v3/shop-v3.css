@@ -221,3 +221,24 @@ body.lx main { overflow-x: clip; }
   .lx-pic img, .lx-tile-pic img, .lx-line, .lx-acc summary::after { transition: none; }
   .lx-lk:hover .lx-pic img, .lx-tile:hover .lx-tile-pic img { transform: none !important; }
 }
+
+/* ---------- 22 December 2026, evening: people first ---------- */
+.lx-inset { position: absolute; right: 7px; bottom: 7px; z-index: 2; width: 29%; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 5px; background: var(--tile); box-shadow: 0 0 0 2px #ffffff, 0 6px 18px rgba(9, 20, 40, 0.35); }
+.lx-inset img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; transform: none !important; }
+.lx-pic .card-two { z-index: 1; }
+@media (hover: hover) and (pointer: fine) { .lx-inset { transition: opacity 0.35s var(--sh-ease); } .lx-lk:hover .card-two.ready ~ .lx-inset, .lx-lk:hover .lx-pic:has(.card-two.ready) .lx-inset { opacity: 0; } }
+.lx-ai { color: var(--muted); font-size: 0.95rem; line-height: 1.4; margin-top: 0.3rem; }
+.lx-hero-pic img { object-position: 50% 22%; }
+.lx-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.6rem; }
+.lx-steps li { position: relative; border-top: 1.5px solid var(--rule); padding-top: 1.5rem; }
+.lx-step-n { position: absolute; top: -1.1rem; left: 0; width: 2.2rem; height: 2.2rem; display: grid; place-items: center; border: 1.5px solid var(--gold); border-radius: 50%; background: var(--paper); color: var(--ink); font-family: var(--serif); font-weight: 700; }
+.lx-steps h3 { font-size: 1.22rem; margin-bottom: 0.35rem; }
+.lx-steps p { color: var(--muted); font-size: 1.05rem; line-height: 1.5; }
+.lx-steps .lx-link { display: inline-flex; align-items: center; min-height: 44px; }
+.lx-way .lx-hd { margin-bottom: 2.4rem; }
+@media (max-width: 999px) {
+  .lx-steps { grid-template-columns: 1fr; gap: 0; }
+  .lx-steps li { border-top: 0; border-left: 1.5px solid var(--rule); margin-left: 1.1rem; padding: 0.25rem 0 1.5rem 1.9rem; }
+  .lx-steps li:last-child { border-left-color: transparent; }
+  .lx-step-n { top: 0; left: -1.15rem; }
+}

@@ -1,0 +1,25 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json",
+"buildCommand":"node scripts/patch-site.mjs && node scripts/patch-home.mjs && node scripts/copy-art.mjs && node scripts/copy-films.mjs && node scripts/patch-last.mjs",
+"outputDirectory":"public","cleanUrls":true,"trailingSlash":false,
+"redirects":[
+{"source":"/shop","destination":"https://jesusisthehealer.shop/","permanent":true},
+{"source":"/shop/:slug","destination":"https://jesusisthehealer.shop/shop/:slug","permanent":true},
+{"source":"/:path*","has":[{"type":"host","value":"how-to-pray-for-the-sick.vercel.app"}],"destination":"https://howtoprayforthesickandexpectamiracle.com/:path*","permanent":true},
+{"source":"/:path*","has":[{"type":"host","value":"how-to-pray-for-the-sick-infinite-intelligence.vercel.app"}],"destination":"https://howtoprayforthesickandexpectamiracle.com/:path*","permanent":true},
+{"source":"/listen","destination":"/audiobook","permanent":false},
+{"source":"/index","destination":"/","permanent":true}],
+"rewrites":[
+{"source":"/buy/:edition","destination":"/api/buy?e=:edition"},
+{"source":"/shop/:slug","destination":"/api/piece?slug=:slug"},
+{"source":"/twelve/:code","destination":"/twelve"},
+{"source":"/shop-sitemap.xml","destination":"/api/sitemap"}],
+"headers":[
+{"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"},{"key":"X-Frame-Options","value":"SAMEORIGIN"},{"key":"Permissions-Policy","value":"camera=(), microphone=(), geolocation=()"}]},
+{"source":"/img/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=604800"}]},
+{"source":"/audiobook/listen","headers":[{"key":"Referrer-Policy","value":"no-referrer"}]},
+{"source":"/twelve/(.*)","headers":[{"key":"Referrer-Policy","value":"no-referrer"}]},
+{"source":"/films/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=31536000, immutable"}]},
+{"source":"/shop-art/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=2592000, immutable"},{"key":"X-Robots-Tag","value":"noindex"}]}],
+"images":{"sizes":[384,640,828,1200],"formats":["image/avif","image/webp"],"minimumCacheTTL":2592000,"remotePatterns":[{"protocol":"https","hostname":"imgproxy.fourthwall.dev"},{"protocol":"https","hostname":"imgproxy.fourthwall.com"},{"protocol":"https","hostname":"cdn.fourthwall.com"}]},
+"crons":[{"path":"/api/sequence","schedule":"7 * * * *"},{"path":"/api/forty-send","schedule":"22 * * * *"}],
+"functions":{"api/sequence.js":{"maxDuration":300},"api/forty-send.js":{"maxDuration":300}}}
