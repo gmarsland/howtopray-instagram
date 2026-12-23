@@ -2,7 +2,6 @@
   "framework": null,
   "buildCommand": "node build.mjs",
   "outputDirectory": "public",
-  "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
     { "source": "/shop", "destination": "/", "permanent": true },
@@ -10,6 +9,7 @@
   ],
   "rewrites": [
     { "source": "/api/shop", "destination": "https://howtoprayforthesickandexpectamiracle.com/api/shop" },
+    { "source": "/gifts-for-someone-who-is-sick", "destination": "/api/gifts" },
     { "source": "/shop/:slug", "destination": "/api/piece?slug=:slug" },
     { "source": "/sitemap.xml", "destination": "/api/sitemap" }
   ],

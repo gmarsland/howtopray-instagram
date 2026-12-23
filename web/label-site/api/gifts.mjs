@@ -1,0 +1,44 @@
+// /gifts-for-someone-who-is-sick: for a person who knows someone sick and is looking for a gift.
+// The free prayer comes first. A gift that is not on sale leaves the page by itself. No line may say or hint that a thing heals.
+import { page, esc, SITE, BOOK } from '../lib/shell.mjs';
+
+const PATH = '/gifts-for-someone-who-is-sick';
+const GIFTS = [
+  ['the-hem-a-knitted-blanket-with-a-fringe-to-hold', 'The Hem, a knitted blanket', 'For someone who is cold, or alone at night. It has a fringe to hold on to.'],
+  ['greeting-card', 'Praying for you, a card', 'For when you do not know what to write.'],
+  ['the-last-piece-a-puzzle-for-a-hospital-table', 'The Last Piece, a puzzle', 'For the long hours beside a bed. One hundred large pieces, made for a hospital table.'],
+  ['journal', 'Prayer journal', 'For the one who is praying. A place for what you asked, and what He did.'],
+  ['blanket', 'Blessing blanket', 'For someone going home. It says: May the LORD bless you and keep you.'],
+  ['poster-psalm-103', 'Psalm 103, a poster', 'For the wall across from the bed, where they can read it.'],
+  ['mug', 'Jesus is the healer, a mug', 'For the friend who makes the tea and sits with them.'],
+];
+const go = (path, place) => `${BOOK}${path}?utm_source=label&amp;utm_medium=gifts&amp;utm_content=${place}`;
+
+export default async function handler(req, res) {
+  let s = null;
+  try { s = await (await fetch(BOOK + '/api/shop?view=list', { signal: AbortSignal.timeout(8000) })).json(); } catch (e) { console.error('gifts: the list did not come:', e.message); }
+  const pieces = (s && s.on && s.open !== false && s.pieces) || [];
+  const here = GIFTS.map(([slug, name, why]) => ({ x: pieces.find((p) => p.slug === slug && (!p.until || Date.now() < Date.parse(p.until))), name, why })).filter((g) => g.x);
+  const cards = here.map(({ x, name, why }) => `<li><a href="/shop/${esc(x.slug)}"><img src="${BOOK}/_vercel/image?url=${encodeURIComponent(x.image)}&amp;w=640&amp;q=75" alt="${esc(x.alt || name)}" width="600" height="800" loading="lazy"><b>${esc(name)}</b></a><p>${esc(why)}</p><p class="gf-price">${x.from ? 'From ' : ''}US$${x.price % 1 ? x.price.toFixed(2) : x.price}</p></li>`).join('\n');
+  res.statusCode = 200;
+  res.setHeader('Content-Type', 'text/html; charset=utf-8');
+  res.setHeader('Cache-Control', here.length ? 'public, max-age=0, s-maxage=600, stale-while-revalidate=86400' : 'no-store');
+  res.end(page({
+    title: 'Christian Gifts for Someone Who Is Sick', path: PATH,
+    description: 'A free prayer to pray today, and Christian gifts for someone who is sick: a blanket to hold, a card, a puzzle for a hospital table, a prayer journal.',
+    data: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Christian Gifts for Someone Who Is Sick', url: SITE + PATH,
+      mainEntity: { '@type': 'ItemList', itemListElement: here.map(({ x, name }, i) => ({ '@type': 'ListItem', position: i + 1, name, url: SITE + '/shop/' + x.slug })) } },
+    main: `<div class="sh-wide gf">
+<h1>Christian gifts for someone who is sick</h1>
+<section class="gf-first" aria-labelledby="gf-pray"><h2 id="gf-pray">Pray first. It costs nothing.</h2>
+<p>You can pray for them now, even if you have never done it. The words are ready for you.</p>
+<p class="gf-go"><a class="btn navy" href="${go('/pray', 'first')}">Pray the free prayer</a></p></section>
+<section aria-labelledby="gf-today"><h2 id="gf-today">If you are seeing them today</h2>
+<p>Each gift here is made after you order it, and then posted. That usually takes weeks, not days, and we cannot promise a day. If they are in hospital now, print a prayer card at home and take it with you. The cards are free.</p>
+<p class="gf-go"><a class="btn line" href="${go('/cards', 'today')}">Print a free prayer card</a></p></section>
+${cards ? `<section aria-labelledby="gf-gifts"><h2 id="gf-gifts">Gifts to send</h2>\n<ul class="gf-list">\n${cards}\n</ul>\n<p class="sh-small">Prices are in US dollars. Postage and any tax are shown at checkout, before you pay. The people and places in many pictures are made with artificial intelligence. The designs are the real ones.</p></section>` : ''}
+<p class="gf-care">Nothing sold here is a promise of healing. Keep seeing your doctor.</p>
+<p class="gf-go"><a class="btn line" href="/">See the whole shop</a></p>
+</div>`,
+  }));
+}

@@ -8,7 +8,7 @@ const book = (path, place) => { const [p, h] = path.split('#'); return BOOK + p 
 const NAV = [['/pray', 'Free prayer', 'Prayer'], ['/cards', 'Prayer cards', 'Cards'], ['/films', 'The films', 'Films'], ['/#book', 'The book', 'Book'], ['/audiobook', 'The audiobook', 'Audiobook'], ['/podcast', 'The podcast', 'Podcast']];
 const FOOT = [['/pray', 'Free prayer'], ['/cards', 'Prayer cards'], ['/films', 'The films'], ['/#book', 'The book'], ['/audiobook', 'The audiobook'], ['/podcast', 'The podcast'], ['/40', 'Forty days of prayer'], ['/church', 'For churches'], ['/app', 'Help build the prayer app'], ['/privacy', 'Privacy']];
 
-export function page({ title, description, path, image, type = 'website', data, closedHidden, box, boxAttr = '', noindex }) {
+export function page({ title, description, path, image, type = 'website', data, closedHidden, box, boxAttr = '', noindex, ogTitle, main }) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -19,7 +19,7 @@ export function page({ title, description, path, image, type = 'website', data, 
 <meta name="description" content="${esc(description)}">
 ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${SITE}${esc(path)}">`}
 <meta property="og:site_name" content="Jesus is the healer">
-<meta property="og:title" content="${esc(title)}">
+<meta property="og:title" content="${esc(ogTitle || title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${SITE}${esc(path)}">
 <meta property="og:type" content="${type}">
@@ -41,19 +41,19 @@ ${data ? '<script type="application/ld+json">' + JSON.stringify(data).replace(/<
   <a class="brand" href="/" aria-label="Jesus is the healer, home">${EMBLEM}<span>Jesus is the healer</span></a>
   <nav aria-label="Site"><a href="/"${path === '/' ? ' aria-current="page"' : ''}>Shop</a>${NAV.map(([p, w, t]) => `<a href="${book(p, 'menu')}"><span class="wide">${w}</span><span class="tight">${t}</span></a>`).join('')}</nav>
 </div></header>
-<main id="main">
-<section class="band" data-shop-closed${closedHidden ? ' hidden' : ''}><div class="wrap stack-lg">
+<main id="main"${main ? ' data-shop-bag' : ''}>
+${main || `<section class="band" data-shop-closed${closedHidden ? ' hidden' : ''}><div class="wrap stack-lg">
   <div class="narrow center stack shop-soon">${path === '/' ? '<h1>Jesus is the healer</h1>' : ''}<p class="lede">Clothing and gifts that say Jesus is the healer. If the shop does not show here, please try again in a few minutes. In the meantime, the prayer is free.</p><p class="shop-soon-go"><a class="btn navy" href="${book('/pray', 'closed')}">Pray the free prayer</a> <a class="btn line" href="${book('/#book', 'closed')}">The book</a></p></div>
 </div></section>
 <div data-shop-open${box ? '' : ' hidden'}><div data-shop-page${boxAttr}>${box || ''}</div></div>
-<noscript><div class="wrap"><p class="center">Please turn on JavaScript to see the shop.</p></div></noscript>
+<noscript><div class="wrap"><p class="center">Please turn on JavaScript to see the shop.</p></div></noscript>`}
 </main>
 <footer><div class="wrap">
   <p class="glory">Jesus is the healer.</p>
   <p class="care">The clothes come from the book <a href="${book('/#book', 'foot')}">How to Pray for the Sick and Expect a Miracle</a>, by Graham Marsland.</p>
   <p class="care">This site and the book are not medical advice. Please keep seeing your doctor and following any treatment you have been prescribed. In an emergency, call emergency services first. And find a Bible-believing local church where the sick are prayed for: you were never meant to do this alone.</p>
   <p class="sendpage"><button class="btn sendbtn" type="button" data-send-page>Send this page to someone</button><span class="sendmsg" role="status" aria-live="polite"></span></p>
-  <nav aria-label="Footer"><a href="/">Shop</a>${FOOT.map(([p, w]) => `<a href="${book(p, 'foot')}">${w}</a>`).join('')}</nav>
+  <nav aria-label="Footer"><a href="/">Shop</a><a href="/gifts-for-someone-who-is-sick">Gifts for someone who is sick</a>${FOOT.map(([p, w]) => `<a href="${book(p, 'foot')}">${w}</a>`).join('')}</nav>
   <p class="follow">Follow: <a href="https://www.instagram.com/howtoprayforthesick/" rel="noopener">Instagram</a> <a href="https://www.youtube.com/@HowtoPrayfortheSick" rel="noopener">YouTube</a> <a href="https://www.facebook.com/profile.php?id=61597386930428" rel="noopener">Facebook</a> <a href="https://www.pinterest.com/howtoprayforthesick/" rel="noopener">Pinterest</a> <a href="https://podcasts.apple.com/us/podcast/how-to-pray-for-the-sick-and-expect-a-miracle/id6841931465" rel="noopener">Apple Podcasts</a> <a href="https://open.spotify.com/show/0FoLgqJFaYOGPjuS9TTMEM" rel="noopener">Spotify</a></p>
   <p class="fine">© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia. Scripture quotations from the Berean Standard Bible.</p>
 </div></footer>

@@ -542,6 +542,9 @@
     return '<section class="lx-sec lx-gifts" id="there" aria-labelledby="there-h"><div class="sh-wide">' +
       railHead('there-h', 'Things that were really there', 'There was a cushion in the boat. There was a mat. There were crumbs.', '') + rail(list, 'Things that were really there') + '</div></section>';
   }
+  function sickGift() {
+    return '<section class="lx-sec lx-sick" aria-labelledby="sick-h"><div class="sh-wide"><h2 id="sick-h">Do you know someone who is sick?</h2><p>Pray first. It costs nothing. Then see what you could send.</p><p class="lx-on-go"><a class="btn navy" href="/gifts-for-someone-who-is-sick">Gifts for someone who is sick</a></p></div></section>';
+  }
   function giftsRail() {
     var rank = function (g) { var k = g.kind.toLowerCase(); for (var i = 0; i < GIFT_ORDER.length; i++) if (k.indexOf(GIFT_ORDER[i]) >= 0) return i; return 99; };
     var list = GROUPS.filter(function (g) { return !g.base && !/socks/i.test(g.kind) && !inRow(g); }).sort(function (a, b) { return rank(a) - rank(b) || a.order - b.order; });
@@ -565,7 +568,7 @@
   function shopPage(box) {
     readFilters();
     box.innerHTML = (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') +
-      opening() + startHere() + promise() + people() + linesRail() + quietRail() + puzzlesRail() + thereRail() + catalogue() + backStory() + journey() + giftsRail() + trust() + verse();
+      opening() + startHere() + promise() + people() + linesRail() + quietRail() + puzzlesRail() + thereRail() + catalogue() + backStory() + journey() + sickGift() + giftsRail() + trust() + verse();
     document.body.classList.add('lx');
     draw(true);
     wire(box);
@@ -745,7 +748,9 @@
       '<nav class="sh-crumbs" aria-label="Where you are"><a href="' + esc(shopHref()) + '">Shop</a><span aria-hidden="true">/</span><a id="lx-crumb" href="#"></a></nav>' +
       '<div class="lx-pd"><div class="lx-pd-media"></div><div class="lx-pd-info"></div></div></div><div class="lx-pd-after"></div>';
     document.body.classList.add('lx');
+    var served = document.title;
     drawPiece();
+    if (!sp.get('g')) document.title = served; // the piece's own address keeps the title written for searches
     stickyBar();
     wire(box);
   }
@@ -1037,6 +1042,7 @@
     $$('[data-shop-closed]').forEach(function (e) { e.hidden = true; });
     $$('[data-shop-open]').forEach(function (e) { e.hidden = false; });
     var box = $('[data-shop-page]');
+    if (!box && $('[data-shop-bag]')) { loadBag(); freshBag(); shopChrome(); }
     if (box) {
       loadBag(); freshBag(); shopChrome();
       if (box.hasAttribute('data-piece')) piecePage(box);

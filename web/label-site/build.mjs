@@ -25,7 +25,7 @@ await Promise.all(Array.from({ length: 8 }, async () => { while (at < jobs.lengt
 const film = Buffer.from(await (await fetch('https://raw.githubusercontent.com/gmarsland/howtopray-instagram/ac0c96261e70020306d74d1e828fab12f7373372/web/shop-ad/shop-advertisement-wide-v2.mp4', { signal: AbortSignal.timeout(60000) })).arrayBuffer());
 if (createHash('sha1').update(film).digest('hex') !== '1a69dedda192c549c02df4567b20c5bdfa292ef2') throw new Error('the film is not the file that was checked');
 await writeFile('public/films/back-v2.mp4', film);
-await writeFile('public/index.html', page({ title: 'Jesus is the healer: clothing and gifts', description: 'Clothing and gifts that carry the message Jesus is the healer, from the book How to Pray for the Sick and Expect a Miracle.', path: '/',
+await writeFile('public/index.html', page({ title: 'Christian Clothing and Gifts: Jesus Is the Healer', ogTitle: 'Jesus is the healer: clothing and gifts', description: 'Clothing and gifts that carry the message Jesus is the healer, from the book How to Pray for the Sick and Expect a Miracle.', path: '/',
   data: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Jesus is the healer', url: 'https://jesusisthehealer.shop/' } }));
 await writeFile('public/404.html', page({ title: 'Page not found · Jesus is the healer', description: 'This page is not here.', path: '/404', noindex: true }).replace(/<p class="lede">.*?<\/p>/, '<h1>This page is not here.</h1><p class="lede">The whole shop is one step away.</p><p><a class="btn navy" href="/">See the shop</a></p>').replace(/<script src="\/shop-ui\.js" defer><\/script>\n/, ''));
 console.log('label-site: ' + jobs.length + ' files copied, 2 pages written');
