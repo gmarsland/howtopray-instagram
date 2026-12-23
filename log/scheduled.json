@@ -857,7 +857,7 @@
   "due_at": "2026-12-27T09:50:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1 (Film and Animation), notifySubscribers true; 24 h 15 min after the 26 Dec Short (09:35 Eastern by the rule); asset 6b2a71816b687b80131e99a9 (25.1 s, MD5 05e3843c58b279de6514b6775521da74); Mark 1:40 checked word for word against the Berean Standard Bible line on biblehub.com/mark/1-40.htm; replaces the stand-10 Short; related video to set: Film 1 https://youtu.be/F94MlEUQmN4"
+  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1 (Film and Animation), notifySubscribers true; 24 h 15 min after the 26 Dec Short (09:35 Eastern by the rule); asset 6b2a71816b687b80131e99a9 (25.1 s, MD5 05e3843c58b279de6514b6775521da74); Mark 1:40 checked word for word against the Berean Standard Bible line on biblehub.com/mark/1-40.htm; replaces the stand-10 Short; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
  },
  {
   "queue_id": "film-clip-i-am-willing-b",
@@ -867,7 +867,7 @@
   "due_at": "2027-01-03T11:35:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1, notifySubscribers true; first booked for 10:35 Eastern on 30 Dec; moved at 13:10 UTC on 22 Dec to 11:35 Eastern on 3 Jan (a still day with no Short; 24 h 15 min after the 2 Jan Short at 11:20 by the rule), because another chat had booked the whole film as a Short on 29 Dec; asset 6b2a718313dd7b0da5c36d57 (35.26 s, MD5 51e06a80a362adaef39e77153334ebde); Mark 1:40–42 checked word for word against the Berean Standard Bible lines on biblehub.com/mark/1-40.htm, 1-41.htm and 1-42.htm; the numbers-23-19 Short on 30 Dec is back in the plan; related video to set: Film 1 https://youtu.be/F94MlEUQmN4"
+  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1, notifySubscribers true; first booked for 10:35 Eastern on 30 Dec; moved at 13:10 UTC on 22 Dec to 11:35 Eastern on 3 Jan (a still day with no Short; 24 h 15 min after the 2 Jan Short at 11:20 by the rule), because another chat had booked the whole film as a Short on 29 Dec; asset 6b2a718313dd7b0da5c36d57 (35.26 s, MD5 51e06a80a362adaef39e77153334ebde); Mark 1:40–42 checked word for word against the Berean Standard Bible lines on biblehub.com/mark/1-40.htm, 1-41.htm and 1-42.htm; the numbers-23-19 Short on 30 Dec is back in the plan; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
  },
  {
   "queue_id": "film-i-am-willing",
@@ -887,7 +887,7 @@
   "due_at": "2026-12-29T10:20:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1 as a Short, AI Yes, category 1; related video to set: Film 1 https://youtu.be/F94MlEUQmN4"
+  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1 as a Short, AI Yes, category 1; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
  },
  {
   "queue_id": "film-short-daughter",
@@ -897,7 +897,7 @@
   "due_at": "2027-01-01T11:05:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 2 as a Short, AI Yes, category 1; related video to set: Film 2 https://youtu.be/5osmNP008wc"
+  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 2 as a Short, AI Yes, category 1; related video to set: Film 2 https://youtu.be/5osmNP008wc; 24 Dec 00:30 Melbourne: new title, equal to the queue"
  },
  {
   "queue_id": "film-daughter",
