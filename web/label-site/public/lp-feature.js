@@ -58,7 +58,7 @@
     return TELL;
   }
   function draw() {
-    var old = document.getElementById('lp-place'), hero = document.querySelector(O && O.open ? '.lx-hero' : '.lx-start') || document.querySelector('.lx-hero'); // an offer comes first; a weekly piece follows the pieces to begin with
+    var old = document.getElementById('lp-place'), hero = document.querySelector(O && O.open ? '.lx-hero' : '.lx-song') || document.querySelector('.lx-hero'); // an offer comes first; a weekly piece follows the film
     if (!hero || !O) { if (old) old.remove(); return; }
     var f = O.open ? O : O.feature, one = !O.open && f ? pieceOf(f.id) : null, some = O.open ? O.pieces.map(pieceOf).filter(Boolean) : [];
     if (!f || (O.open ? !some.length : !one)) { if (old) old.remove(); return; }

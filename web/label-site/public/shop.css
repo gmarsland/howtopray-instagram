@@ -577,3 +577,33 @@ body.lx main { overflow-x: clip; }
 .gf-list .gf-price { font-weight: 700; }
 .gf-care { margin-top: 2rem; font-family: var(--serif); font-style: italic; font-size: 1.2rem; }
 @media (min-width: 760px) { .gf-list { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* the film "Somebody told me", on its own dark band in both themes, and a scene of it on a piece's page */
+.lx-song { background: #13233f; color: #f5f0e4; padding-block: clamp(1.8rem, 5vw, 4rem); }
+.lx-song-in { display: grid; gap: 1.4rem clamp(1.6rem, 6vw, 6rem); align-items: center; }
+.lx-song-v video { display: block; width: 100%; height: auto; max-height: calc(100svh - var(--sh-hd) - 2rem); aspect-ratio: 9 / 16; object-fit: contain; border-radius: 10px; background: #0b1528; }
+.lx-song h2 { color: #f5f0e4; font-size: clamp(2.2rem, 6vw, 4.4rem); line-height: 1.02; letter-spacing: -0.015em; }
+.lx-song-t > p { margin-top: 0.9rem; max-width: 30rem; font-size: 1.2rem; line-height: 1.45; }
+.lx-song .btn { background: #d6b668; color: #13233f; }
+.lx-song .btn:hover { background: #e2c47e; }
+.lx-song-now { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 1rem; max-width: 30rem; min-height: 6.4rem; margin-top: 1.4rem; padding: 0.9rem 1.1rem; border: 1px solid #d6b668; border-radius: 8px; background: #1a2b49; color: #f5f0e4; text-decoration: none; }
+.lx-song-now span { grid-column: 1; color: #d6b668; font-size: 0.95rem; font-weight: 700; }
+.lx-song-now b { grid-column: 1; font-family: var(--serif); font-size: 1.25rem; line-height: 1.25; }
+.lx-song-now i { grid-column: 1; font-style: normal; font-size: 1rem; color: #c9cfdb; }
+.lx-song-now i:empty { display: none; }
+.lx-song-now svg { grid-column: 2; grid-row: 1 / span 3; color: #d6b668; }
+.lx-song-t > .lx-song-ai { font-size: 0.95rem; color: #c9cfdb; }
+@media (min-width: 760px) { .lx-song-in { grid-template-columns: auto minmax(0, 1fr); } .lx-song-v video { width: auto; height: min(46rem, calc(100svh - var(--sh-hd) - 3rem)); } }
+.lx-scene { background: #13233f; }
+.lx-scene video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.lx-scene-b { position: absolute; right: 8px; bottom: 8px; display: flex; gap: 6px; }
+.lx-scene-b button { font: 700 0.95rem/1 var(--sans); min-height: 44px; padding: 0 0.9rem; border: 0; border-radius: 6px; background: rgba(245, 240, 228, 0.94); color: #13233f; cursor: pointer; }
+@media (max-width: 759px) {
+  .lx-song-in { gap: 1rem; }
+  .lx-song-t { display: contents; }
+  .lx-song h2 { order: -1; }
+  .lx-song-t > p, .lx-song-now { margin-top: 0; }
+  .lx-song-go { order: 1; } .lx-song-now { order: 2; } .lx-song-t > p:not(.lx-song-go) { order: 3; }
+  .lx-song-v video { width: auto; max-width: 100%; height: min(72svh, 46rem); margin-inline: auto; }
+  .lx-song-go .btn { width: 100%; }
+}

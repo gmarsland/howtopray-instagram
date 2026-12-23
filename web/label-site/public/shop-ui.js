@@ -435,13 +435,98 @@
       '<a class="btn lx-btn-ghost" href="' + esc(shopHref('for=kids', '#shop-all')) + '" data-for="kids">Shop kids</a></p>' +
       '</div></div></section>';
   }
+  // ---------- the film "Somebody told me" ----------
+  // Graham, 23 December 2026: "can we add a video for some of them in the shop? or maybe have that 90 second video play?"
+  // Ninety seconds, eighteen scenes of five seconds, in this order: [the group or the piece, the colour, the scene's own file],
+  // or [an address on the book's website, what to call it]. A scene with a file also plays on its own piece's page.
+  var SONG = [
+    ['heavyweight-t-shirt--it-is-finished', 'white', 'laundry'],
+    ['premium-hoodie--jesus-christ-is-the-same-yesterday-and-today-and-forever', 'navy', 'arcade'],
+    ['heavyweight-t-shirt--taking-jesus-at-his-word', 'navy', 'balls'],
+    ['womens-relaxed-t-shirt--jesus-is-the-healer', 'pink', 'disco'],
+    ['premium-hoodie--at-the-name-of-jesus-every-knee-should-bow', 'pink', 'pottery'],
+    ['heavyweight-hoodie--jesus-is-the-healer', 'navy', 'bench'],
+    ['candle', '', 'candle'],
+    ['greeting-card', '', 'greeting'],
+    ['/#book', 'The book'],
+    ['/podcast', 'The podcast, free'],
+    ['/pray', 'The free prayer'],
+    ['womens-relaxed-t-shirt--moved-with-compassion', 'pink', 'roses'],
+    ['/audiobook', 'The audiobook, free'],
+    ['premium-crew-jumper--heal-the-sick', 'pink', 'bumper'],
+    ['premium-crew-jumper--i-am-willing', 'white', 'falls'],
+    ['premium-hoodie--let-us-fix-our-eyes-on-jesus', 'pink', 'stage'],
+    ['premium-crew-jumper--greater-things-than-these', 'pink', 'bounce'],
+    ['/wear', 'What the code opens']
+  ];
+  var NODATA = !!(navigator.connection && navigator.connection.saveData), songIO = null;
+  function songGroup(x) { return GKEY[x[0]] || GROUPS.filter(function (g) { return g.piece.slug === x[0]; })[0] || null; }
+  function sceneOf(g, c) {
+    var x = SONG.filter(function (s) { return s[2] && songGroup(s) === g && (!s[1] || (c && c.key === s[1])); })[0];
+    return x ? x[2] : '';
+  }
+  function songNow(n) {
+    var x = SONG[n], g = x[2] ? songGroup(x) : null;
+    if (g) return { href: groupHref(g, x[1]), name: title(g), kind: g.label || g.hero ? g.kind : '' };
+    if (x[2]) return { href: '#shop-all', name: 'Everything in the shop', kind: '' };
+    var a = x[0].split('#');
+    return { href: BOOK + a[0] + '?utm_source=label&utm_content=song' + (a[1] ? '#' + a[1] : ''), name: x[1], kind: '' };
+  }
+  function songFilm() {
+    return '<section class="lx-song" aria-labelledby="song-h"><div class="sh-wide lx-song-in">' +
+      '<div class="lx-song-v"><video id="lx-song" controls controlslist="nodownload" playsinline muted loop preload="none" width="720" height="1280" poster="/song/somebody-told-me-v1.webp" src="/song/somebody-told-me-v1.mp4" aria-label="A gospel song in ninety seconds. People in eighteen places ask a question, such as: Who told you? The answer comes on the back of the clothes, on a card, or in a free prayer."></video></div>' +
+      '<div class="lx-song-t"><h2 id="song-h">Somebody told me</h2><p>A gospel song, ninety seconds long. They ask. Watch the back for the answer.</p>' +
+      '<p class="lx-song-go"><button type="button" class="btn" data-song>Play it with sound</button></p>' +
+      '<a class="lx-song-now" href="#"><span>On screen now</span><b></b><i></i>' + ARROW + '</a>' +
+      '<p class="lx-song-ai">The people, places and song are made with artificial intelligence. The clothes and their words are the ones in the shop.</p></div></div></section>';
+  }
+  // a film plays without sound while it can be seen, and stops when it cannot; not for a person who asked for less motion or less data
+  function playSeen(v) {
+    if (REDUCE || NODATA || !('IntersectionObserver' in window)) return;
+    songIO = songIO || new IntersectionObserver(function (es) { es.forEach(function (e) {
+      var f = e.target;
+      if (e.isIntersecting) { if (!f.hasAttribute('data-held')) { var p = f.play(); if (p && p.catch) p.catch(function () { /* the browser waits for a press */ }); } }
+      else if (!f.paused && (f.muted || f.hasAttribute('data-scene'))) { f.setAttribute('data-auto', ''); f.pause(); }
+    }); }, { threshold: 0.35 });
+    songIO.observe(v);
+  }
+  function song() {
+    var v = $('#lx-song'), a = $('.lx-song-now'), b = $('[data-song]'), at = -1; if (!v) return;
+    function now() {
+      var n = Math.min(SONG.length - 1, Math.floor(v.currentTime / 5)); if (n === at) return; at = n;
+      var x = songNow(n); a.setAttribute('href', x.href); $('b', a).textContent = x.name; $('i', a).textContent = x.kind;
+    }
+    now(); v.addEventListener('timeupdate', now); v.addEventListener('seeked', now);
+    v.addEventListener('pause', function () { if (v.hasAttribute('data-auto')) v.removeAttribute('data-auto'); else if (!v.ended) v.setAttribute('data-held', ''); });
+    v.addEventListener('play', function () { v.removeAttribute('data-held'); });
+    v.addEventListener('volumechange', function () { b.hidden = !v.muted; });
+    b.addEventListener('click', function () { count('Film: with sound'); v.loop = false; v.muted = false; v.currentTime = 0; v.play(); v.focus({ preventScroll: true }); });
+    v.addEventListener('ended', function () { b.hidden = false; b.textContent = 'Play it again'; });
+    playSeen(v);
+  }
+  function sceneTile(name, i) {
+    return '<figure class="lx-gf lx-scene" data-i="' + i + '"><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="/song/' + name + '-v1.webp" src="/song/' + name + '-v1.mp4" aria-label="A five second film of this piece, with a line from the song Somebody told me"></video>' +
+      '<div class="lx-scene-b"><button type="button" data-scene-play aria-label="Stop the film">Stop</button><button type="button" data-scene-sound aria-pressed="false">Sound on</button></div></figure>';
+  }
+  function scene() {
+    var v = $('video[data-scene]'); if (!v) return;
+    var p = $('[data-scene-play]'), s = $('[data-scene-sound]');
+    function show() { p.textContent = v.paused ? 'Play' : 'Stop'; p.setAttribute('aria-label', (v.paused ? 'Play' : 'Stop') + ' the film'); s.textContent = v.muted ? 'Sound on' : 'Sound off'; }
+    show(); ['play', 'pause', 'volumechange'].forEach(function (t) { v.addEventListener(t, show); });
+    p.addEventListener('click', function () { if (v.paused) { v.removeAttribute('data-held'); v.play(); } else { v.setAttribute('data-held', ''); v.pause(); } });
+    s.addEventListener('click', function () { v.muted = !v.muted; if (!v.muted) { v.removeAttribute('data-held'); v.currentTime = 0; v.play(); } });
+    playSeen(v);
+  }
+
   function promise() {
     return '<div class="lx-promise"><ul class="sh-wide">' +
       '<li>' + ICONS.cross + '<span><b>One front.</b> JESUS is the healer, on every piece.</span></li>' +
       '<li>' + ICONS.word + '<span><b>A line on the back.</b> Scripture word for word, or a line from the book.</span></li>' +
       '<li>' + ICONS.code + '<span><b>A free prayer.</b> The code on the back opens it on a phone.</span></li>' +
-      '</ul></div>' +
-      '<section class="lx-sec lx-film" aria-labelledby="film-h"><div class="sh-wide">' +
+      '</ul></div>';
+  }
+  function backFilm() {
+    return '<section class="lx-sec lx-film" aria-labelledby="film-h"><div class="sh-wide">' +
       '<div class="lx-film-in"><video controls playsinline preload="none" width="1280" height="720" poster="/films/back-v1.webp" src="/films/back-v2.mp4" aria-label="A short film. A woman in a coffee queue scans the code on the back of a hoodie, a free prayer opens, and the man turns around and asks: Can I pray for you?"></video>' +
       '<div class="lx-film-t"><h2 id="film-h">What happens when you wear it</h2><p>Someone reads your back. They scan the code, and a free prayer opens, for them or for someone they love. Then you turn around.</p><p class="lx-ai">26 seconds, with music. Drawings and music made with AI. The designs are the real ones.</p></div></div></div></section>';
   }
@@ -568,11 +653,12 @@
   function shopPage(box) {
     readFilters();
     box.innerHTML = (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') +
-      opening() + startHere() + promise() + people() + linesRail() + quietRail() + puzzlesRail() + thereRail() + catalogue() + backStory() + journey() + sickGift() + giftsRail() + trust() + verse();
+      opening() + startHere() + songFilm() + promise() + people() + linesRail() + quietRail() + puzzlesRail() + thereRail() + catalogue() + backStory() + backFilm() + journey() + sickGift() + giftsRail() + trust() + verse();
     document.body.classList.add('lx');
     draw(true);
     wire(box);
     if (!S.sample) facts();
+    song();
     if (window.lpPlace) lpPlace(S);
     var back = null;
     try { back = JSON.parse(sessionStorage.getItem('lx-back') || 'null'); } catch (e) { back = null; }
@@ -671,12 +757,13 @@
     var all = photosOf(ch.g, ch.c), max = 6;
     var list = ST.all || all.length <= max + 1 ? all : all.slice(0, max), n = list.length;
     GAL = all;
+    var film = sceneOf(ch.g, ch.c);
     var h = '<div class="lx-gal" role="group" aria-label="' + esc('Pictures of ' + title(ch.g)) + '">' + list.map(function (ph, i) {
-      return '<figure class="lx-gf" data-i="' + i + '"><button type="button" class="g-z" data-z="' + i + '" aria-label="' + esc('See larger: picture ' + (i + 1) + ' of ' + all.length) + '">' +
+      return (film && i === 1 ? sceneTile(film, 1) : '') + '<figure class="lx-gf" data-i="' + (film && i ? i + 1 : i) + '"><button type="button" class="g-z" data-z="' + i + '" aria-label="' + esc('See larger: picture ' + (i + 1) + ' of ' + all.length) + '">' +
         img(ph.src, ph.alt || title(ch.g), { eager: i < 2, sizes: '(min-width: 960px) 28vw, 92vw', w: 828, style: i === 0 ? 'view-transition-name: pp-hero' : '' }) + '</button>' +
         (ph.caption ? '<figcaption>' + esc(ph.caption) + '</figcaption>' : '') + '</figure>';
-    }).join('') + '</div>';
-    if (n > 1) h += '<p class="lx-gal-n" aria-hidden="true"><span id="lx-gi">1</span> / ' + n + '</p>';
+    }).join('') + (film && n === 1 ? sceneTile(film, 1) : '') + '</div>';
+    if (n > 1 || film) h += '<p class="lx-gal-n" aria-hidden="true"><span id="lx-gi">1</span> / ' + (n + (film ? 1 : 0)) + '</p>';
     if (n < all.length) h += '<p class="g-more"><button type="button" class="btn line" data-gmore>See all ' + all.length + ' pictures</button></p>';
     if ((ch.g.ai && !ch.g.quiet) || shotOf(ch.g, ch.c)) h += '<p class="sh-small g-ai">Some pictures show the real design in a scene made with artificial intelligence.</p>';
     return h;
@@ -763,7 +850,7 @@
     media.innerHTML = gallery(ch); inf.innerHTML = info(ch);
     var cr = $('#lx-crumb'); if (cr) { cr.textContent = CAT_NAME[g.cat] || 'Shop'; cr.setAttribute('href', shopHref('cat=' + g.cat, '#shop-all')); }
     var after = $('.lx-pd-after'); if (after) { after.innerHTML = sameLine(g) + moreLike(g) + leadsOn(); wire(after); }
-    shown(media); galWatch(); setPrice(); watchAdd();
+    shown(media); galWatch(); scene(); setPrice(); watchAdd();
     var sb = $('#sh-stick b'); if (sb) sb.textContent = title(g);
     try { history.replaceState(history.state, '', groupHref(g, ch.c && ch.c.key)); } catch (e) { /* sandbox */ }
     document.title = title(g) + (g.label || g.hero ? ' · ' + g.kind : '') + (title(g) === 'Jesus is the healer' ? '' : ' · Jesus is the healer');
