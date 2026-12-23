@@ -25,7 +25,7 @@ Updated 23 December 2026, 11:35 Melbourne (22 December, 19:35 US Eastern), by th
 - Not yet 48 hours old, so not in the table: film 4 "Call him" as a Reel (22 December, 5 views after a day; it was sent outside this task) and "Keep seeing your doctor" (6 views on each channel after a day).
 - Small numbers: one to five posts of a kind. Strong hints, not proof.
 
-**Booked in Buffer:** Instagram 10 of 10 (to 1 January), YouTube 9 of 10 (to 9 January). Next to book, as places open at 08:00 Eastern on 23 December: the shop film "Someone is reading your back" with its Short (26 December), then Stand on this Ten (27 December). The shop film waits for a corrected file (the first one ends on the old shop address). The Christmas prayer pictures are on hold until Graham has read the prayer, so no place is kept for them.
+**Booked in Buffer:** Instagram 10 of 10 (to 1 January), YouTube 9 of 10 (to 9 January). Next to book, as places open at 08:00 Eastern on 23 December: the shop film "Someone is reading your back" with its Short (26 December), then Stand on this Ten (27 December). The shop film was remade with the new shop address (Buffer asset 6b2b6e5bbd43c3e6cdf82b57, last picture checked) and is ready to book. The Christmas prayer pictures are on hold until Graham has read the prayer, so no place is kept for them.
 
 **Changed later on 23 December:** the shop film moved from 15 January to 26 December, because the clothing leads (Graham, 23 December; plan/growth-plan.md). "When you are sent" (Matthew 10:8) moved to 29 January, not 15 January: its Story is booked for 26 December, and no verse returns inside 30 days. "Stand on this" Chapter Two took 15 January. Book nine at most on Instagram, so that one place stays free for a short shop offer.
 
