@@ -14,4 +14,17 @@
 .lp-small { color: var(--muted); font-size: 0.98rem; line-height: 1.45; }
 .lp-go { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center; }
 .lp-bag { background: var(--mist); border-left: 3px solid var(--gold); padding: 0.6rem 0.8rem; margin: 0.6rem 0; font-size: 1rem; line-height: 1.4; }
-@media (min-width: 56rem) { .lp-in { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } }
+/* the form under it */
+.lp-tell { display: grid; gap: 0.9rem 3rem; margin-top: clamp(1.6rem, 4vw, 2.8rem); }
+.lp-tell > div:first-child { border-top: 1px solid var(--rule); padding-top: clamp(1.2rem, 3vw, 1.8rem); }
+.lp-tell h3 { font-size: 1.35rem; line-height: 1.25; margin-bottom: 0.4rem; }
+.lp-tell label { display: block; font-size: 1rem; margin-bottom: 0.25rem; }
+.lp-row { display: grid; gap: 0.7rem; }
+.lp-row input { width: 100%; min-width: 0; font: inherit; font-size: 1.1rem; padding: 0.7rem 0.9rem; min-height: 3.2rem; border-radius: 6px; border: 1.5px solid #8d97a8; background: #fff; color: #1d2128; }
+.lp-row input:focus-visible { outline: 3px solid var(--gold-soft); outline-offset: 1px; border-color: var(--gold); }
+.lp-msg { font-weight: 700; color: var(--ink); line-height: 1.4; }
+.lp-msg:not(:empty) { margin: 0.7rem 0; }
+.lp-msg.lp-bad { color: var(--error); }
+.lp-msg:empty { margin-top: 0.7rem; }
+@media (min-width: 40rem) { .lp-row { grid-template-columns: minmax(0, 1fr) auto; } }
+@media (min-width: 56rem) { .lp-in { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } .lp-tell { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); } .lp-tell > div { border-top: 1px solid var(--rule); padding-top: 1.8rem; } }
