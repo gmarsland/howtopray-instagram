@@ -22,8 +22,8 @@
   "comment": "What is the best thing you have read on the back of somebody's shirt?\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "02.jpg",
   "size": 6077482,
-  "et_day": "2027-01-03",
-  "melbourne": "Jan 4, 2027 4:00 AM"
+  "et_day": "2027-01-13",
+  "melbourne": "Jan 14, 2027 4:00 AM"
  },
  "03": {
   "title": "Who told him? | Christian T-shirt: Taking Jesus at His word",
@@ -74,8 +74,8 @@
   "comment": "Who would you ask to sit there?\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "06.jpg",
   "size": 5191123,
-  "et_day": "2026-12-25",
-  "melbourne": "Dec 26, 2026 4:00 AM"
+  "et_day": "2027-01-03",
+  "melbourne": "Jan 4, 2027 4:00 AM"
  },
  "07": {
   "title": "Is she still sick? | Candle: Your word is a lamp to my feet",
@@ -272,5 +272,19 @@
   "size": 39833158,
   "et_day": "2027-01-07",
   "melbourne": "Jan 8, 2027 4:00 AM"
+ },
+ "xmas": {
+  "title": "Whose birthday is it? | Happy birthday, Jesus!",
+  "desc": "Whose birthday is it? Sing it with us, then sign His card.\n\nThe card: https://jesusisthehealer.shop/christmas?utm_source=youtube-shop&utm_campaign=christmas\n\nTo open the shop, tap our name and then the first link.\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\n\"Do not be afraid!\" Luke 2:10\n\nSend this to the one who told you.\n\nThe people and voices are made with AI, and the song is our own. The people are not real. The birthday is.\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\n\n#happybirthdayjesus #christmas #jesusisthehealer #christmassong #luke2",
+  "parts": [
+   "xmas.part0",
+   "xmas.part1"
+  ],
+  "list": "Start here: Somebody Told Me",
+  "cover": "xmas.jpg",
+  "comment": "What would you write in His card?\n\nSign it here: jesusisthehealer.shop/christmas",
+  "size": 52573892,
+  "et_day": "2026-12-25",
+  "melbourne": "Dec 26, 2026 4:00 AM"
  }
 }
