@@ -785,7 +785,7 @@ body.lx main { overflow-x: clip; }
   .lx-people { display: none; }
   /* the first screen: a film, the name and the three ways in, on every phone, whatever its height */
   .lx-hero-pics { width: 100%; padding-top: 10px; display: flex; justify-content: center; overflow: hidden; }
-  .lx-hero-pic, .lx-hero-pic.mid { --hh: clamp(210px, calc(100svh - var(--sh-hd) - 262px), 600px); display: block; flex: none; width: min(100vw, calc(var(--hh) * 0.75)); }
+  .lx-hero-pic, .lx-hero-pic.mid { --hh: clamp(160px, calc(100svh - var(--sh-hd) - var(--strip, 0px) - 262px), 600px); display: block; flex: none; width: min(100vw, calc(var(--hh) * 0.75)); }
   .lx-hero-pic:not(.mid) { margin-inline: 10px; opacity: 0.45; }
   .lx-hero-pic.mid .lx-hero-frame { border-radius: 10px; }
   .lx-hero-pic:not(.mid) .lx-hero-frame { border-radius: 10px; }

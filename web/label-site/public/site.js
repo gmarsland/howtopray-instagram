@@ -27,6 +27,8 @@
     bday.className = 'strip';
     bday.innerHTML = '<div class="wrap"><span>Whose birthday is it?</span> <a href="/christmas?utm_source=label&utm_medium=strip&utm_content=christmas">Sign His card</a></div>';
     document.querySelector('header.top').before(bday);
+    var room = function () { document.documentElement.style.setProperty('--strip', bday.offsetHeight + 'px'); }; // the opening film makes room for it
+    room(); addEventListener('resize', room);
   }
 
   var m = document.querySelector('meta[name=theme-color]');
