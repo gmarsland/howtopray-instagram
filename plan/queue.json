@@ -5103,5 +5103,53 @@
   ],
   "held": true,
   "held_note": "Next in line for a free Short day."
+ },
+ {
+  "id": "christmas-52-prayers",
+  "kind": "still",
+  "day": "2026-12-24",
+  "held": true,
+  "held_note": "Book only once jesusisthehealer.shop/christmas opens (it was 404 at 12:31 UTC on 23 December). When it opens: move stand-12 (6b2871cc69ca630ae25fc0c6) and clothing-laundry (6b2ba835bb9e79a598ea10f4) to draft, with new days 28 December 08:00 and 30 December 12:00 Eastern, so that the day has three posts: prayers 09:00, card 17:00, Christmas prayer 19:00 (another thread books that one).",
+  "slot": "09:00 Eastern",
+  "channels": [
+   "instagram"
+  ],
+  "series": "christmas",
+  "layout": "christmas",
+  "verses": [],
+  "media": [
+   {
+    "type": "image",
+    "buffer_asset": "6b2bbf0d771c994adc32ae2d",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/21be31f/media/christmas/christmas-52-prayers.jpg",
+    "alt": "52 prayers for the sick. Print them at home, tonight. Five prayer cards, each with a Bible verse and a gap for a name."
+   }
+  ],
+  "caption": "Somebody at your table is not well this year. Or somebody is missing from it.\n\nYou can still give them something tonight. 52 prayers for the sick, to print at home. Each one has a Bible verse, and a gap where their name goes. Put one inside their Christmas card.\n\nUS$7, and the files come by email, so there is no parcel to wait for: JesusIsTheHealer.shop/christmas\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor. The prayers were drafted with the help of artificial intelligence.\n\n#PrayForTheSick #HealingPrayer #ChristianChristmas #JesusIsTheHealer #ChristmasEve",
+  "note": "Asked by \"Grow followers and book sales\" on 23 December 2026 from Graham's words \"it's christmas in 2 days, can we do a christmas one for jesus birthday\", \"i want sales!!! Need to acknowledge jesus not santa claus\". Plan: plan/christmas/README.md (project files). "
+ },
+ {
+  "id": "christmas-card",
+  "kind": "still",
+  "day": "2026-12-24",
+  "held": true,
+  "held_note": "Book only once jesusisthehealer.shop/christmas opens (it was 404 at 12:31 UTC on 23 December). When it opens: move stand-12 (6b2871cc69ca630ae25fc0c6) and clothing-laundry (6b2ba835bb9e79a598ea10f4) to draft, with new days 28 December 08:00 and 30 December 12:00 Eastern, so that the day has three posts: prayers 09:00, card 17:00, Christmas prayer 19:00 (another thread books that one).",
+  "slot": "17:00 Eastern",
+  "channels": [
+   "instagram"
+  ],
+  "series": "christmas",
+  "layout": "christmas",
+  "verses": [],
+  "media": [
+   {
+    "type": "image",
+    "buffer_asset": "6b2bbf0c8ba4d975703129a3",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/21be31f/media/christmas/christmas-card-to-sign.jpg",
+    "alt": "Happy birthday, Jesus. A gold star made of small squares on navy, and a line for your name. Sign His card: jesusisthehealer.shop/christmas"
+   }
+  ],
+  "caption": "Whose birthday is it?\n\nWe made Him a card. There is room on it for your name.\n\nWrite your name below, and it is signed. Or put your whole family on your own card, and send it to somebody who should be on it too: JesusIsTheHealer.shop/christmas\n\nHappy birthday, Jesus.\n\nJesus is the healer. Keep seeing your doctor.\n\n#HappyBirthdayJesus #JesusIsTheHealer #ChristmasEve #ChristianChristmas #Jesus",
+  "note": "Asked by \"Grow followers and book sales\" on 23 December 2026 from Graham's words \"it's christmas in 2 days, can we do a christmas one for jesus birthday\", \"i want sales!!! Need to acknowledge jesus not santa claus\". Plan: plan/christmas/README.md (project files). \"Keep seeing your doctor.\" added, as in every caption."
  }
 ]
