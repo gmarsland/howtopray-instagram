@@ -1468,7 +1468,7 @@
   "media": [
    {
     "type": "video",
-    "buffer_asset": "6b2aad213acf0e4fb4cc4e8e",
+    "buffer_asset": null,
     "cover_offset_ms": 1200,
     "seconds": 26
    }
@@ -1482,7 +1482,7 @@
    "madeForKids": false
   },
   "words_source": "plan/shop-advertisement/post-words.md (project files): read again before booking",
-  "note": "Moved from 15 January to 26 December on 23 December 2026 (the clothing leads: plan/growth-plan.md). Shop address now JesusIsTheHealer.shop."
+  "note": "Moved from 15 January to 26 December on 23 December 2026 (the clothing leads: plan/growth-plan.md). Shop address now JesusIsTheHealer.shop. DO NOT BOOK Buffer asset 6b2aad213acf0e4fb4cc4e8e: its last picture shows the old shop address. The corrected film is coming from the thread \"Finish the ideas we never did\"; put its asset id here, check its last picture, then book."
  },
  {
   "id": "film-clip-i-am-willing-a",
