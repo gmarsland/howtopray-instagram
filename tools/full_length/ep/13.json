@@ -1,0 +1,156 @@
+{
+ "pic": "cloud",
+ "close": 667.32,
+ "chapters": [
+  {
+   "t": 24.63,
+   "title": "How long do I keep asking?",
+   "pics": [
+    [
+     24.63,
+     "table"
+    ],
+    [
+     73.31,
+     "jug"
+    ]
+   ]
+  },
+  {
+   "t": 125.84,
+   "title": "When nothing seems to change",
+   "pics": [
+    [
+     125.84,
+     "clock"
+    ]
+   ]
+  },
+  {
+   "t": 163.87,
+   "title": "Never blame the sick person",
+   "pics": [
+    [
+     163.87,
+     "shield"
+    ],
+    [
+     204.45,
+     "doctor"
+    ],
+    [
+     254.38,
+     "hand-in-hand"
+    ]
+   ]
+  },
+  {
+   "t": 291.32,
+   "title": "Elijah looked for rain",
+   "pics": [
+    [
+     291.32,
+     "mountain"
+    ],
+    [
+     339.17,
+     "cloud"
+    ],
+    [
+     406.16,
+     "clock"
+    ]
+   ]
+  },
+  {
+   "t": 421.12,
+   "title": "The widow who kept asking",
+   "pics": [
+    [
+     421.12,
+     "door"
+    ],
+    [
+     479.65,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 510.12,
+   "title": "When it hurts most",
+   "pics": [
+    [
+     510.12,
+     "flame"
+    ],
+    [
+     549.44,
+     "rock"
+    ]
+   ]
+  },
+  {
+   "t": 570.81,
+   "title": "Do not throw away your confidence",
+   "pics": [
+    [
+     570.81,
+     "wheat"
+    ]
+   ]
+  },
+  {
+   "t": 604.42,
+   "title": "One thing to do this week",
+   "pics": [
+    [
+     604.42,
+     "letter"
+    ]
+   ]
+  },
+  {
+   "t": 625.02,
+   "title": "Pray with us",
+   "pics": [
+    [
+     625.02,
+     "kneel"
+    ]
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "t": 274,
+   "d": 9,
+   "text": "I do believe; help my unbelief!",
+   "ref": "From Mark 9:24"
+  },
+  {
+   "t": 377,
+   "d": 9,
+   "text": "There is a cloud as small as a man’s hand rising from the sea.",
+   "ref": "From 1 Kings 18:44"
+  },
+  {
+   "t": 434,
+   "d": 10.692307692307693,
+   "text": "Then Jesus told them a parable about their need to pray at all times and not lose heart",
+   "ref": "Luke 18:1"
+  },
+  {
+   "t": 543,
+   "d": 9,
+   "text": "The secret things belong to the LORD our God",
+   "ref": "From Deuteronomy 29:29"
+  },
+  {
+   "t": 576,
+   "d": 17.0,
+   "text": "So do not throw away your confidence; it holds a great reward. You need to persevere, so that after you have done the will of God, you will receive what He has promised.",
+   "ref": "Hebrews 10:35–36"
+  }
+ ]
+}
