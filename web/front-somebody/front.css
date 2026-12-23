@@ -148,3 +148,4 @@ header .toshop{border:1.5px solid var(--gold);border-radius:4px;margin-left:8px;
 @media(max-width:860px) and (max-height:720px){.acts{flex-wrap:nowrap;gap:8px}.acts .btn{padding-inline:8px}#music{flex:0 0 52px}#music span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 @media(min-width:861px){html.film #line{font:600 clamp(32px,3.3vw,60px)/1.14 Gelasio,Georgia,serif;letter-spacing:-.012em;margin-bottom:30px;text-wrap:balance}html.film .talk{max-width:820px}}
 @media(min-width:861px){html.film #say{background:linear-gradient(90deg,#0d1a2e00 46%,#0d1a2ed9 64%)}span.film{transform-origin:50% 100%}}
+html:not(.in) header .toshop{background:#13233f}
