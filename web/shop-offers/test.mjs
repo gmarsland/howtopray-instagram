@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'; import {writeFileSync} from 'node:fs';
-process.env.RESEND_API_KEY='x';process.env.VERCEL_ENV='production';
+process.env.RESEND_API_KEY='x';process.env.LINK_SECRET='s';process.env.VERCEL_ENV='production';
 const C=new Map(),mail=[];let offer={open:false};
 const seg=new Set();const R=(d,s=200)=>new Response(JSON.stringify(d),{status:s});
 globalThis.setTimeout=((f)=>{f();return 0});
@@ -12,7 +12,15 @@ globalThis.fetch=async(u,o={})=>{const url=new URL(u),m=o.method||'GET',b=o.body
  if(url.pathname==='/contacts')return R({data:[...seg].map(e=>{const{properties,...r}=C.get(e);return r}),has_more:false});throw new Error(m+u)};
 const api=await import('./api/offers.js'),send=await import('./api/offers-send.js'),lib=await import('./lib/offers.js');
 const O='https://howtoprayforthesickandexpectamiracle.com';
-const post=(b)=>api.POST(new Request(O+'/api/offers',{method:'POST',headers:{'content-type':'application/json',origin:'https://jesusisthehealer.shop'},body:JSON.stringify(b)}));
+let visitor=1;const post=(b,h={})=>api.POST(new Request(O+'/api/offers',{method:'POST',headers:{'content-type':'application/json',origin:'https://jesusisthehealer.shop','x-real-ip':'10.0.0.'+visitor,...h},body:JSON.stringify(b)}));
+// the brake: other sites are refused, and so is a visitor's fourth ask in an hour, the 21st from everyone, and any ask that cannot be counted
+const {blobs}=await import('@vercel/blob');
+for(const origin of['https://example.com','null',''])assert.equal((await post({email:'s@e.com'},{origin})).status,403);
+assert.equal((await post({email:'s@e.com'},{'x-real-ip':''})).status,429);assert.equal(mail.length,0);assert.equal(blobs.size,0,'a refused ask is not kept');
+visitor=9;const burst=await Promise.all(Array.from({length:12},(_,i)=>post({email:`b${i}@e.com`})));assert.ok(burst.filter(x=>x.status===200).length<=3,'asks at once');
+assert.equal((await post({email:'more@e.com'})).status,429);blobs.clear();mail.length=0;
+for(let i=0;i<20;i++){visitor=20+Math.floor(i/2);assert.equal((await post({email:`h${i}@e.com`})).status,200)}
+visitor=99;assert.equal((await post({email:'full@e.com'})).status,429,'the hour is full');assert.equal(mail.length,20);blobs.clear();mail.length=0;visitor=1;
 const cron=async(q='')=>(await send.GET(new Request(O+'/api/offers-send'+q,{headers:{'user-agent':'vercel-cron/1.0'}}))).json();
 let r=await post({email:'New@Example.com'});assert.equal((await r.json()).ok,true);assert.equal(r.headers.get('access-control-allow-origin'),'https://jesusisthehealer.shop');
 await post({email:'new@example.com'});assert.equal(mail.length,1,'asked once');assert.equal(C.size,0,'nothing kept');
