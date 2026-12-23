@@ -63,6 +63,8 @@
   var EMBLEM = '<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10"/><g stroke-width="1.3"><path d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></g></svg>';
   var BAGICON = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>';
   var ICONS = {
+    who: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.6-4 3.4-6 7.2-6s6.6 2 7.2 6"/></svg>',
+    back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5 4.5 9l4 4"/><path d="M4.5 9H14a5.5 5.5 0 0 1 0 11H8"/></svg>',
     made: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l4 2 4-2 4 3-2 4h-2v9H8v-9H6L4 7z"/></svg>',
     lock: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>',
     globe: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.3 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.3-3.8-8.5S9.4 5.9 12 3.5z"/></svg>',
@@ -77,11 +79,29 @@
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   function count(name) { try { window.va('event', { name: name }); } catch (e) { /* the shop works without it */ } }
 
+  var ONCE = {};
+  function once(name) { if (!ONCE[name]) { ONCE[name] = 1; count(name); } }
+
   // ---------- postage, delivery and sizes ----------
   // Read from Fourthwall's catalogue on 23 December 2026, for the first piece in an order, in US dollars, rounded.
   // [United States, United Kingdom, Canada, Australia, Germany]. Fourthwall works out the exact figure at checkout.
   var POST_TO = ['the United States', 'the United Kingdom', 'Canada', 'Australia', 'Germany'];
   var POST = { hoodie: [8, 7, 9, 13, 7], jumper: [8, 7, 9, 13, 7], tee: [4, 4, 7, 8, 5], 'kids-hoodie': [8, 7, 10, 13, 7], 'kids-tee': [5, 5, 7, 8, 5] };
+  // Where the visitor is likely to be, from the clock on their own device, so that the postage line speaks to them. It is never sent
+  // anywhere. -1 when it is not one of the five above: then all of them are named.
+  var HERE = (function () {
+    var z = ''; try { z = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { /* an old browser */ }
+    return /^Australia\//.test(z) ? 3 : z === 'Europe/London' ? 1 : z === 'Europe/Berlin' ? 4 : /^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Regina|St_Johns|Moncton)$/.test(z) ? 2 :
+      /^(America\/(New_York|Detroit|Chicago|Denver|Phoenix|Los_Angeles|Anchorage|Boise|Indiana\/.*|Kentucky\/.*)|Pacific\/Honolulu)$/.test(z) ? 0 : -1;
+  })();
+  // Fourthwall's own times, read on 23 December 2026: made in 2 to 5 working days, then 3 to 7 working days inside the United States, or 2 to 4 weeks abroad
+  function arrives() {
+    return HERE === 0 ? 'then about 3 to 7 working days to reach you in the United States' : HERE > 0 ? 'then about 2 to 4 weeks to reach you in ' + POST_TO[HERE] :
+      'then about 3 to 7 working days inside the United States, or 2 to 4 weeks to other countries';
+  }
+  function postLine(t) {
+    return HERE >= 0 ? 'Postage about US$' + t[HERE] + ' to ' + POST_TO[HERE] + ', for one piece' : 'Postage about US$' + t[0] + ' in the United States, US$' + t[1] + ' to the United Kingdom, US$' + t[3] + ' to Australia';
+  }
   function postOf(g) { return g.kind === 'Knitted Jumper' || !g.base ? null : POST[(g.person === 'kids' ? 'kids-' : '') + g.base] || null; }
   // The printed clothes take 2 to 5 working days. The knitted jumper takes 7 to 10 days, as its own description says. Nothing is claimed for the rest.
   function madeIn(g) { return postOf(g) ? ', in about 2 to 5 working days' : g.kind === 'Knitted Jumper' ? ', in about 7 to 10 days' : ''; }
@@ -871,8 +891,10 @@
   }
   function trust() {
     return '<section class="lx-trust" aria-label="How the shop works"><ul class="sh-wide">' +
-      '<li>' + ICONS.made + '<span><b>Made for you</b>Each piece is made when you order it.</span></li>' +
-      '<li>' + ICONS.lock + '<span><b>Secure checkout</b>By our shop partner, Fourthwall.</span></li>' +
+      '<li>' + ICONS.who + '<span><b>Who is behind it</b>Graham Marsland, in Australia. He wrote the book <i>How to Pray for the Sick and Expect a Miracle</i>.</span></li>' +
+      '<li>' + ICONS.made + '<span><b>Made for you</b>Clothes are made in about 2 to 5 working days, ' + arrives() + '.</span></li>' +
+      '<li>' + ICONS.back + '<span><b>If something is wrong</b>Tell us within 30 days if it is faulty or damaged. It is replaced or refunded. <a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/contact">Write to us</a></span></li>' +
+      '<li>' + ICONS.lock + '<span><b>Secure checkout</b>By our shop partner, Fourthwall. You can pay by card, PayPal or Google Pay.</span></li>' +
       '<li>' + ICONS.globe + '<span><b>Prices in US dollars</b>Your bank changes it to your own money.</span></li>' +
       '<li>' + ICONS.box + '<span><b>Posted to you</b>Postage and any tax are shown at checkout, before you pay.</span></li>' +
       '</ul><div class="sh-wide"><p class="sh-small">Nothing sold here is a promise of healing. Please keep seeing your doctor. The people and places in many pictures are made with artificial intelligence. The designs are the real ones.</p></div></section>';
@@ -893,6 +915,11 @@
     wire(box);
     if (!S.sample) facts();
     song(); heroLive(); rise(); worn();
+    // how far down the front page people come: the four pieces, and everything in the shop
+    [['#start', 'Front: four pieces seen'], ['#shop-all', 'Front: whole shop seen']].forEach(function (x) {
+      var e = $(x[0]); if (!e || !('IntersectionObserver' in window)) return;
+      var io = new IntersectionObserver(function (es) { if (es.some(function (k) { return k.isIntersecting; })) { io.disconnect(); once(x[1]); } }, { rootMargin: '0px 0px -40% 0px' }); io.observe(e);
+    });
     if (window.lpPlace) lpPlace(S);
     var back = null;
     try { back = JSON.parse(sessionStorage.getItem('lx-back') || 'null'); } catch (e) { back = null; }
@@ -1033,9 +1060,11 @@
     if (look.note && sz.length < 2) h += '<p class="sh-small opt-note">' + esc(look.note) + '</p>';
     h += '<p class="sh-err" id="sh-err" role="alert"></p>';
     h += '<div class="pdp-buy"><button class="btn navy" id="sh-add" type="button" data-add>Add to bag<span></span></button></div>';
-    h += '<ul class="lx-facts"><li>' + ICONS.made + (p._file ? 'Files to print, sent by email when you order' : 'Made for you when you order' + madeIn(g)) + '</li>' +
-      (p._file ? '' : '<li>' + ICONS.box + '<span>' + (postOf(g) ? 'Postage about US$' + postOf(g)[0] + ' in the United States, US$' + postOf(g)[1] + ' to the United Kingdom, US$' + postOf(g)[3] + ' to Australia' : 'Postage is shown at checkout, before you pay') + '</span></li>') +
-      '<li>' + ICONS.lock + 'Secure checkout by Fourthwall, in US dollars</li></ul>' +
+    h += '<ul class="lx-facts"><li>' + ICONS.made + (p._file ? 'Files to print, sent by email when you order' : '<span>Made for you when you order' + madeIn(g) + (postOf(g) ? ', ' + arrives() : '') + '</span>') + '</li>' +
+      (p._file ? '' : '<li>' + ICONS.box + '<span>' + (postOf(g) ? postLine(postOf(g)) : 'Postage is shown at checkout, before you pay') + '</span></li>' +
+        '<li>' + ICONS.back + '<span>Faulty or damaged? Tell us within 30 days, and it is replaced or refunded.' + (sz.length > 1 ? ' Wrong size chosen? You can change it for a short time after you order.' : '') + '</span></li>') +
+      '<li>' + ICONS.lock + 'Secure checkout by Fourthwall, in US dollars</li>' +
+      '<li>' + ICONS.who + '<span>From Graham Marsland in Australia, who wrote the book <i>How to Pray for the Sick and Expect a Miracle</i></span></li></ul>' +
       '<div class="lx-tell one"><button type="button" class="btn line" data-tell="piece">Tell somebody about this one</button><p class="lx-tell-said" role="status"></p></div>';
     // Graham's own words as the founder (23 December 2026), on the piece that he bought. Never shown as a customer's review.
     if (g.key === 'heavyweight-hoodie--jesus-is-the-healer' && ch.c && ch.c.key === 'navy') h += '<blockquote class="lx-founder"><p>\u201cI ordered one and it fit and it\u2019s good.\u201d</p><cite>Graham Marsland, who wrote the book and began this label</cite></blockquote>';
@@ -1049,7 +1078,7 @@
     if (p._file) h += '<details><summary>Paid for and sent by email</summary><div><p>This is a download. Nothing is sent in the post. Our shop partner Fourthwall takes the payment and emails the files to you. Any tax is worked out at checkout. The checkout is in US dollars, and your bank changes it to your own money.</p></div></details>';
     else h += '<details><summary>Postage and delivery</summary><div>' + postTable(g) + '<p>' + (postOf(g) ? 'Making it takes about 2 to 5 working days. After that, delivery takes about 3 to 7 working days inside the United States, and about 2 to 4 weeks to other countries.' : 'It is made for you' + madeIn(g) + ', then posted. The checkout shows the postage to your address before you pay.') + '</p>' +
       '<p>The checkout shows the exact postage and any tax before you pay. Some countries charge import duty, which the buyer pays. The checkout is in US dollars, and your bank changes it to your own money. Our shop partner, Fourthwall, takes the payment and posts your order to you.</p></div></details>' +
-      '<details><summary>If something is wrong</summary><div><p>If the print is faulty or the piece is damaged, tell us within 30 days of receiving it, with a clear photograph. Fourthwall replaces it or refunds it.</p><p>Each piece is made for you, so it cannot be sent back because of its size' + (chartOf(g) ? '. Please look at the size guide first' : '') + '. Your rights under the law where you live stay the same.</p><p><a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/pages/returns-faq">The full returns page</a></p></div></details>';
+      '<details><summary>If something is wrong</summary><div><p>If the print is faulty or the piece is damaged, tell us within 30 days of receiving it, with a clear photograph. Fourthwall replaces it or refunds it.</p><p>Each piece is made for you, so it cannot be sent back because of its size' + (chartOf(g) ? '. Please look at the size guide first' : '') + '. If you notice a mistake soon after you order, the link in your confirmation email lets you change it until we begin to make it. Your rights under the law where you live stay the same.</p><p><a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/pages/returns-faq">The full returns page</a> \u00b7 <a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/contact">Write to us</a></p></div></details>';
     h += '</div>';
     h += '<p class="sh-small lx-fine">' + (p.scripture ? 'Scripture from the Berean Standard Bible. ' : '') + 'Nothing sold here is a promise of healing.</p>';
     return h;
@@ -1226,6 +1255,13 @@
     saveBag();
   }
   function bagCount() { return BAG.reduce(function (a, l) { return a + l.q; }, 0); }
+  // what a stranger wants to know before the pay page, in three short lines
+  function bagFacts() {
+    var posts = BAG.map(function (l) { var t = GKEY[l.g] && postOf(GKEY[l.g]); return t ? (HERE >= 0 ? t[HERE] : Math.min.apply(null, t)) : 0; }), most = Math.max.apply(null, posts);
+    return '<ul class="lx-facts bag-facts"><li>' + ICONS.box + '<span>' + (most ? 'Postage begins at about US$' + most + (HERE >= 0 ? ' to ' + POST_TO[HERE] : '') + '. You see it, and any tax, before you pay.' : 'You see the postage and any tax before you pay.') + '</span></li>' +
+      (most ? '<li>' + ICONS.made + '<span>Clothes: made in about 2 to 5 working days, ' + arrives() + '.</span></li>' : '') +
+      '<li>' + ICONS.back + '<span>Faulty or damaged? Tell us within 30 days, and it is replaced or refunded.</span></li></ul>';
+  }
   function drawBag() {
     var n = bagCount(), b = $('#sh-bagn'); if (b) { b.textContent = n; b.hidden = !n; }
     var btn = $('#sh-bagbtn'); if (btn) btn.setAttribute('aria-label', n ? 'Bag, ' + n + (n === 1 ? ' item' : ' items') : 'Bag, empty');
@@ -1237,7 +1273,7 @@
         '<button type="button" data-q="1" data-i="' + i + '" aria-label="' + esc('One more: ' + l.t) + '"' + (l.q >= 20 ? ' disabled' : '') + '>+</button>' +
         '<button type="button" class="bag-rm" data-rm="' + i + '">Remove<span class="vh"> ' + esc(l.t) + '</span></button></div></div><em>' + money(l.p * l.q) + '</em></div>';
     }).join('') : '<div class="bag-empty">' + EMBLEM + '<p>Your bag is empty.</p><button type="button" class="btn line" data-close>Keep looking</button></div>';
-    $('.bag-ft', BAGD).innerHTML = BAG.length ? '<p class="bag-sub"><span>Subtotal</span><b>' + money(sum) + '</b></p>' + (window.lpBag ? lpBag(BAG, S) : '') + '<p class="sh-small">Postage and any tax are added at checkout, and shown before you pay.' + (BAG.some(function (l) { return GKEY[l.g] && postOf(GKEY[l.g]); }) ? ' Postage begins at about US$' + Math.max.apply(null, BAG.map(function (l) { var t = GKEY[l.g] && postOf(GKEY[l.g]); return t ? Math.min.apply(null, t) : 0; })) + '.' : '') + '</p>' +
+    $('.bag-ft', BAGD).innerHTML = BAG.length ? '<p class="bag-sub"><span>Subtotal</span><b>' + money(sum) + '</b></p>' + (window.lpBag ? lpBag(BAG, S) : '') + bagFacts() +
       '<button type="button" class="btn navy" data-checkout>Check out</button><button type="button" class="btn line" data-close>Keep shopping</button><p class="sh-small bag-note" role="status"></p>' +
       '<p class="sh-small bag-trust">' + ICONS.lock + 'Secure checkout by Fourthwall</p>' : '';
   }
@@ -1333,7 +1369,7 @@
       drawPiece('[data-colour="' + ST.colour + '"]'); return;
     }
     if ((b = c('[data-size]'))) {
-      ST.size = b.getAttribute('data-size');
+      ST.size = b.getAttribute('data-size'); once('Size chosen');
       $$('[data-size]').forEach(function (e) { e.setAttribute('aria-pressed', e === b ? 'true' : 'false'); });
       var sz = $('#sh-size'); if (sz) sz.textContent = ST.size;
       say(b.getAttribute('data-out') ? 'That size is sold out at the moment. Please choose another.' : ''); setPrice();

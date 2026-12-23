@@ -33,6 +33,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/shop.css">
 <link rel="stylesheet" href="/lp-feature.css">
+<script defer src="/ours.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 ${data ? '<script type="application/ld+json">' + JSON.stringify(data).replace(/</g, '\\u003c') + '</script>\n' : ''}</head>
 <body class="shop-pg">
