@@ -2945,7 +2945,7 @@
  {
   "id": "paper-blind-man",
   "kind": "reel",
-  "day": "2027-01-19",
+  "day": "2027-01-28",
   "series": "story-film",
   "layout": "paper-world",
   "ai": true,
@@ -2977,7 +2977,7 @@
    }
   },
   "words_source": "plan/story-films/posts.json (project files): read again before booking",
-  "note": " Version 2 since 24 December 2026: opens close to the people with one large line, and the voice begins at once. Never book the old file."
+  "note": " Version 2 since 24 December 2026: opens close to the people with one large line, and the voice begins at once. Never book the old file. Moved from 19 January: \"Call him\" tells the same verses on 28 December."
  },
  {
   "id": "reel-1-john-5-14-15",
@@ -3828,7 +3828,7 @@
  {
   "id": "films-teaser",
   "kind": "reel",
-  "day": "2027-02-18",
+  "day": "2027-02-27",
   "series": "film",
   "layout": "teaser",
   "ai": true,
@@ -3862,7 +3862,8 @@
     "until_then": "https://youtu.be/3oUM_6GyFCk"
    }
   },
-  "words_source": "plan/teaser/post-words.md (project files): read again before booking"
+  "words_source": "plan/teaser/post-words.md (project files): read again before booking",
+  "note": " Moved from 18 February, 30 days after the blind man film."
  },
  {
   "id": "episode-what-is-jesus-like",
@@ -6147,5 +6148,35 @@
   "words_source": "plan/posts/pin-pictures/words.md (project files): read again before booking",
   "held": true,
   "held_note": "From \"Grow followers and book sales\", 24 December 2026. Waits for the judging on 6 January: still pictures reach 2 people a post here, and more of them would blur the test of the Reels. Then one a day at most, never a prayer and a sale on one day. Before booking, check the verses on the picture against the 30 day rule."
+ },
+ {
+  "id": "film-call-him-short",
+  "kind": "short",
+  "day": "2026-12-28",
+  "series": "film",
+  "layout": null,
+  "ai": true,
+  "topic": "Film 4: Call him, upright",
+  "verses": [
+   "Mark 10:47–52"
+  ],
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b29c389faf688c05aa4041a",
+    "seconds": 56.7
+   }
+  ],
+  "youtube": {
+   "title": "They told the blind man to be quiet (Mark 10:47–52)",
+   "description": "A free prayer for tonight: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=call-him\n\nThey told the blind man to be quiet. He cried out all the louder. Then Jesus stopped, and said, “Call him.”\n\nSend this to someone who has been told to stop asking.\n\nRead it in Mark 10:47–52.\n\nJesus is the healer. If you are still sick, you are not to blame. Keep seeing your doctor.\n\nThe pictures, the music and the voices are made with artificial intelligence. Every word spoken in the story is from the Bible.",
+   "categoryId": "1",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "channels": [
+   "youtube"
+  ],
+  "note": "Booked by \"Grow followers and book sales\"."
  }
 ]

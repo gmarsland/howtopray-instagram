@@ -1150,10 +1150,10 @@
   "channel": "youtube",
   "buffer_post_id": "6b2be6afcec113a4e079c1ce",
   "kind": "short",
-  "slot": "21:00 Eastern",
-  "due_at": "2026-12-28T21:00:00-05:00",
+  "slot": "21:20 Eastern",
+  "due_at": "2026-12-28T21:20:00-05:00",
   "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne. Moved 20 minutes later on 24 Dec 08:50 Melbourne: \"Call him\" goes out at 16:00, and Buffer lets three out in any 24 hours."
  },
  {
   "queue_id": "ephesians-3-20-short",
@@ -1394,5 +1394,15 @@
   "due_at": "2027-01-06T12:20:00-05:00",
   "status": "scheduled",
   "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "film-call-him-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2c41ad19ced2050a731890",
+  "kind": "short",
+  "slot": "16:00 Eastern",
+  "due_at": "2026-12-28T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 08:48 Melbourne; read back here: public, AI mark on, not for children. After it is out, set its related video to the night prayer."
  }
 ]
