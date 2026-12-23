@@ -17,8 +17,8 @@ export function helpPage(js) {
     title: 'Postage, Returns and Contact · Jesus is the healer', path: HELP,
     description: 'What postage costs, how long an order takes, what to do if something is wrong, how to pay, and how to write to us.',
     data: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Postage, returns and contact', url: SITE + HELP },
-    main: `<style>.hp section > p + p { margin-top: 0.9rem; } .hp table { max-width: 42rem; margin-bottom: 1rem; }</style>
-<div class="sh-wide gf hp">
+    main: `<style>.help-pg section > p + p { margin-top: 0.9rem; } .help-pg table { max-width: 42rem; margin-bottom: 1rem; }</style>
+<div class="sh-wide gf help-pg">
 <h1>Postage, returns and contact</h1>
 <section aria-labelledby="hp-post"><h2 id="hp-post">What postage costs</h2>
 ${table}
