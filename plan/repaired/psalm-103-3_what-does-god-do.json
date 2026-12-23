@@ -1,0 +1,29 @@
+{
+ "voice": "media/reels/reel-psalm-103-3_highlight_1080x1920.mp4",
+ "picture": "/mnt/project-files/shop-reels/somebody-told-me/moving/clean/long/arcade.mp4",
+ "question": "What does God<br>do for you?",
+ "gap": 0,
+ "phrases": [
+  [
+   0.34,
+   1.37,
+   "“He who forgives"
+  ],
+  [
+   1.37,
+   2.76,
+   "all your iniquities"
+  ],
+  [
+   2.76,
+   4.72,
+   "and heals<br>all your diseases”"
+  ]
+ ],
+ "end": [
+  "Send this to one person who needs it today.",
+  "Psalm 103:3, read by Graham Marsland. Jesus is the healer. Keep seeing your doctor. The person is made with AI."
+ ],
+ "top": 1230,
+ "lift": true
+}

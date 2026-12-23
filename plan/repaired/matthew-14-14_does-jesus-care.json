@@ -1,0 +1,33 @@
+{
+ "voice": "media/reels/reel-matthew-14-14_dawn_1080x1920.mp4",
+ "picture": "/mnt/project-files/shop-reels/somebody-told-me/moving/clean/long/prayer.mp4",
+ "question": "Does Jesus care<br>about the sick?",
+ "gap": 0.16,
+ "phrases": [
+  [
+   0.36,
+   1.88,
+   "“When He<br>stepped ashore"
+  ],
+  [
+   1.93,
+   3.42,
+   "and saw<br>a large crowd,"
+  ],
+  [
+   3.82,
+   5.42,
+   "He had compassion<br>on them"
+  ],
+  [
+   5.74,
+   7.12,
+   "and healed<br>their sick.”"
+  ]
+ ],
+ "end": [
+  "Send this to someone who is sitting beside a bed.",
+  "Matthew 14:14, read by Graham Marsland. Jesus is the healer. Keep seeing your doctor. The person is made with AI."
+ ],
+ "top": 1185
+}

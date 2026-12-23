@@ -1,0 +1,24 @@
+{
+ "voice": "media/reels/reel-exodus-15-26_headline_1080x1920.mp4",
+ "picture": "/mnt/project-files/shop-reels/somebody-told-me/moving/clean/long/falls.mp4",
+ "question": "Who heals<br>the sick?",
+ "gap": 0,
+ "phrases": [
+  [
+   0.34,
+   1.36,
+   "“For I am<br>the LORD"
+  ],
+  [
+   1.36,
+   2.3,
+   "who heals you.”"
+  ]
+ ],
+ "end": [
+  "Send this to one person who is sick today.",
+  "From Exodus 15:26, read by Graham Marsland. Jesus is the healer. Keep seeing your doctor. The person is made with AI."
+ ],
+ "top": 1230,
+ "lift": true
+}
