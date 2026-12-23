@@ -74,9 +74,9 @@ export function askEmail({ yes, postal }) {
       line('Someone, we hope you, asked us to write when the next short offer opens at JesusIsTheHealer.shop.'),
       line('Offers are open for less than a day, and not every week. We do not say beforehand when one is coming. We write once, when it opens.'),
       { h: btn(yes, 'Yes, tell me'), t: 'Yes, tell me: ' + yes },
-      line('If it was not you, do nothing. We have not kept your address, and you will not hear from us again.'),
+      line('If it was not you, do nothing. Your address is on no list, and nothing more will come from this.'),
     ],
-    foot: [{ h: 'Sent once, because this address was typed into the form at JesusIsTheHealer.shop.', t: 'Sent once, because this address was typed into the form at JesusIsTheHealer.shop.' }],
+    foot: [{ h: 'Sent because this address was typed into the form at JesusIsTheHealer.shop.', t: 'Sent because this address was typed into the form at JesusIsTheHealer.shop.' }],
     postal,
   });
 }

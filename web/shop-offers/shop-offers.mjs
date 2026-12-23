@@ -9,7 +9,7 @@ const swap = (file, find, put) => {
 swap('api/subscribe.js', "const properties = { offer: gift ? 'free-copy' : 'free-chapter' };", "const properties = { offer: gift ? 'free-copy' : 'free-chapter', joined_for: 'book' };");
 swap('api/forty.js', "offer: freeCopyOn() ? 'free-copy' : 'free-chapter', source }", "offer: freeCopyOn() ? 'free-copy' : 'free-chapter', source, joined_for: 'book' }");
 const line = 'so that the emails arrive in your morning.</li>';
-swap('public/privacy.html', line, line + '\n    <li>If you ask to hear when the shop has an offer: your email address, until you stop those emails. We keep it only after you press the button in the first one.</li>');
+swap('public/privacy.html', line, line + '\n    <li>If you ask to hear when the shop has an offer: your email address, until you stop those emails. It goes on the list only after you press the button in the first one.</li>');
 const { offerEmail, askEmail } = await import('../lib/offers.js');
 const m = offerEmail({ id: 'try', name: 'Buy two. The third is free.', words: 'Any three.', picture: '/lp/hands.jpg', closes: '2027-01-01T13:58Z' }, { stop: 'https://example.com/stop', origin: 'https://example.com' });
 if (!m.text.includes('12.58 am on Saturday in Melbourne') || !m.html.includes('https://example.com/stop') || !askEmail({ yes: 'https://example.com/yes' }).text.includes('https://example.com/yes')) { console.error('Shop offers: the emails are not as expected'); process.exit(1); }
