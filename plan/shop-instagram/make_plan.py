@@ -18,13 +18,15 @@ FREE = {"09": "The book is at HowToPrayForTheSickAndExpectAMiracle.com",
         "13": "Hear it free at HowToPrayForTheSickAndExpectAMiracle.com/audiobook"}
 RAW = "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/"
 def due(day, hour): return datetime.fromisoformat(f"{day}T{hour:02d}:00").replace(tzinfo=ET).isoformat()
+MOVED = {"wear": "2026-12-28", "11": "2026-12-27"}   # the book's Instagram has the wear film on 27 December
 items = []
 for k, m in meta.items():
-    if k in ("wide", "xmas"): continue          # the wide film is the same film; the Christmas film is on the book's Instagram that day
+    if k in ("wide", "wearwide", "xmas"): continue   # the wide films are for YouTube; the Christmas film is on the book's Instagram that day
     paras = m["desc"].split("\n\n"); send = next((p for p in paras if p.startswith("Send this")), "Send this to the one who told you.")
     q = m["title"].split(" | ")[0]
     if k in ("90", "30"): q = "Who told you?"
-    if k == "12": send = ""                       # its first words already ask the reader to send it
+    m["et_day"] = MOVED.get(k, m["et_day"])
+    if "Send" in paras[0]: send = ""                       # its first words already ask the reader to send it
     items.append({"id": "film-" + k, "kind": "reel", "day": m["et_day"], "due": due(m["et_day"], 18), "ai": True, "cover_offset_ms": 1500,
                   "source": {"90": "media/clothing/somebody-told-me-90.mp4", "30": "media/clothing/somebody-told-me-30.mp4"}.get(k, "media/clothing-youtube/somebody-told-me/" + k + ".mp4 on branch claude/project-thread-zpll3q"),
                   "caption": "\n\n".join(filter(None, [q, paras[0], FREE.get(k, SHOP), send, END, TAGS]))})
@@ -43,6 +45,8 @@ for x in queue:
     if "instagram" in x.get("channels", []) and x["id"].startswith("clothing-") and x.get("day"):
         n = x["id"].removeprefix("clothing-"); k = n[5:] if n.startswith("film-") else f"{NAMES.index(n)+1:02d}"
         book[k] = x["day"]
+    if "instagram" in x.get("channels", []) and x["id"].startswith("wear-") and x.get("day"):
+        book[x["id"].replace("wear-film", "wear").replace("wear-scene-", "wear")] = x["day"]
 clash = [x["id"] for x in items if x["id"].startswith("film-") and book.get(x["id"][5:]) == x["day"]]
 assert not clash, clash
 assert all(len(x["caption"]) <= 2200 and x["caption"].count("#") <= 5 for x in items)

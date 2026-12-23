@@ -13,9 +13,11 @@ Graham, 24 December 2026, 12.20 am Melbourne: "make a shop Instagram and make a 
 | Kind | Professional, business, Clothing (Brand) |
 
 ## What goes out
-- `plan.json`, made by `make_plan.py`: 19 films and 4 picture posts, 24 December to 13 January (US Eastern days).
+- `plan.json`, made by `make_plan.py`: 27 films and 4 picture posts, 24 December to 20 January (US Eastern days).
 - Films keep the day that the clothing YouTube channel has for them, at 6 pm Eastern. So the label has one calendar, and the book's Instagram never has the same film on the same day (the script stops if it does). If a date moves on either side, run it again.
-- "Somebody Told Me", 90 seconds, is the first post and is pinned. If the account opens later than 24 December, the 90 seconds still goes first, on any day but 27 December, when the book's Instagram has it.
+- "Somebody Told Me", 90 seconds, is the first post and is pinned. If the account opens later than 24 December, the 90 seconds still goes first, on any day but 9 January, when the book's Instagram has it.
+- Graham wants the shop's address on every film from first to last. Use those new files (from "Make reels for every shop item") as soon as they are ready.
+- One swap: "What happens when you wear it" is on 28 December here and scene 11 on 27 December, because the book's Instagram has the wear film on the 27th.
 - No film on 25 December: the Christmas film is on the book's Instagram that day.
 - Every post carries the AI mark. A new film goes out only after Graham's own yes.
 - Picture posts: `tools/shop_carousels.js`. Prices are those of 23 December 2026: read them again before booking.
