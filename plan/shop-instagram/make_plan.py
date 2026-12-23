@@ -28,7 +28,7 @@ for k, m in meta.items():
     m["et_day"] = MOVED.get(k, m["et_day"])
     if "Send" in paras[0]: send = ""                       # its first words already ask the reader to send it
     items.append({"id": "film-" + k, "kind": "reel", "day": m["et_day"], "due": due(m["et_day"], 18), "ai": True, "cover_offset_ms": 1500,
-                  "source": {"90": "media/clothing/somebody-told-me-90.mp4", "30": "media/clothing/somebody-told-me-30.mp4"}.get(k, "media/clothing-youtube/somebody-told-me/" + k + ".mp4 on branch claude/project-thread-zpll3q"),
+                  "source": {"90": "media/shop-instagram/films/somebody-told-me-90-shop-button.mp4", "30": "media/clothing/somebody-told-me-30.mp4"}.get(k, "media/clothing-youtube/somebody-told-me/" + k + ".mp4 on branch claude/project-thread-zpll3q"),
                   "caption": "\n\n".join(filter(None, [q, paras[0], FREE.get(k, SHOP), send, END, TAGS]))})
 C = [("hoodie-jesus-is-the-healer", "2026-12-24", 20, "Who would you wear it for?", "The person in front of you may love somebody who is sick. The front says who Jesus is. The code on the back opens a free prayer.\n\nHeavyweight hoodie, navy, from US$79. Made when you order it. It runs small, so order one size up.", "Send this to the one who told you."),
      ("t-shirt-jesus-is-the-healer-pink", "2026-12-28", 12, "Who will ask you about it?", "Four words on the front. If somebody asks, you can say, “May I pray for you?” The code on the back opens a free prayer you can read together.\n\nWomen’s T-shirt, pink, from US$45. Made when you order it.", "Send this to the friend you would have coffee with."),
