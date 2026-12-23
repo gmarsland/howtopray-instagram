@@ -1,5 +1,6 @@
 // /shop/<slug>: the piece's own title, picture and price for search engines and shared links; shop-ui.js then draws the page.
 import { page, esc, SITE, BOOK } from '../lib/shell.mjs';
+import { listOf, groupsOf, factsOf, nameOf, money } from '../lib/groups.mjs';
 import { named as pieceNamed } from '../lib/named.mjs';
 
 // What strangers type into a search. The title tag only: the words on the page, and on a shared link, stay as they are.
@@ -26,7 +27,7 @@ export default async function handler(req, res) {
   const asked = new URL(req.url, SITE).searchParams, ask = (k) => String(asked.get(k) || req.query?.[k] || '');
   const slug = ask('slug');
   let s = null;
-  try { s = await (await fetch(BOOK + '/api/shop?view=list', { signal: AbortSignal.timeout(8000) })).json(); } catch (e) { console.error('piece: the list did not come:', e.message); }
+  try { s = await listOf(); } catch (e) { console.error('piece: the list did not come:', e.message); }
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
   const known = s && Array.isArray(s.pieces) && s.pieces.length;
   const x = known ? s.pieces.find((p) => p.slug === slug) : null;
@@ -39,9 +40,9 @@ export default async function handler(req, res) {
     return;
   }
   const words = x.words ? ': ' + x.words : '', price = 'US$' + (x.price % 1 ? x.price.toFixed(2) : x.price);
-  const items = s.products.filter((p) => x.ids.includes(p.id));
-  const inStock = items.some((p) => !p.variants || !p.variants.length || p.variants.some((v) => !v.out));
-  const url = SITE + '/shop/' + x.slug;
+  // The design this address opens on. One that is not the piece's first has its own title and its own place in searches.
+  const mine = groupsOf(s).filter((g) => g.piece === x), g = mine.find((y) => y.key === ask('g')) || mine[0], own = g && !g.first;
+  const cheapest = g && g.variants.length ? Math.min(...g.variants.map((v) => v.price)) : x.price;
   const description = `${x.title}${words}. ${x.from ? 'From ' : ''}${price}. Clothing and gifts that carry the message: Jesus is the healer.`;
   const named = x.title + words + (x.words === 'Jesus is the healer' ? '' : ' · Jesus is the healer');
   // A link that names one piece shows that piece when it is shared; the page's own address for searches stays the same.
@@ -51,11 +52,13 @@ export default async function handler(req, res) {
   if (one && !/t-shirt|hoodie|crew|jumper|sweatshirt/i.test(one.title)) delete share.ogDescription;
   res.statusCode = 200;
   res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=600, stale-while-revalidate=86400');
+  const shown = own ? { h: g.words || g.kind, w: [g.words ? g.kind : '', g.ref].filter(Boolean).join(' \u00b7 '), image: g.colours[0]?.image || x.image, from: g.variants.some((v) => v.price > cheapest) } : { h: x.title, w: x.words, image: x.image, from: x.from };
   res.end(page({
-    title: SEARCH[x.slug] || named, ogTitle: named, description, path: '/shop/' + x.slug, image: x.image, type: 'product', closedHidden: true, ...share,
+    title: own ? nameOf(g) : SEARCH[x.slug] || named, ogTitle: named, path: g ? g.path : '/shop/' + x.slug, image: x.image,
+    description: own ? `${nameOf(g)}. ${shown.from ? 'From ' : ''}US$${money(cheapest)}. ${g.base ? 'The code on the back opens a free prayer.' : 'Clothing and gifts that carry the message: Jesus is the healer.'}` : description,
+    sale: { price: one ? one.price : cheapest, out: !!g && g.variants.length > 0 && g.variants.every((v) => v.out) }, type: 'product', closedHidden: true, ...share,
     boxAttr: ` data-piece="${esc(x.slug)}"`,
-    box: `<div class="sh-wide"><nav class="sh-crumbs" aria-label="Where you are"><a href="/">Shop</a></nav><div class="pdp"><div class="pdp-media"><div class="g"><figure class="g-f"><img src="${BOOK}/_vercel/image?url=${encodeURIComponent(x.image)}&amp;w=640&amp;q=75" alt="${esc(x.alt || x.title)}" width="900" height="1200"></figure></div></div><div class="pdp-info"><h1 class="pdp-t">${esc(x.title)}</h1><p class="pdp-w">${esc(x.words)}</p><p class="pdp-price">${x.from ? 'From ' : ''}${price}</p></div></div></div>`,
-    data: { '@context': 'https://schema.org', '@type': 'Product', name: x.title + words, image: [x.image], description, url, brand: { '@type': 'Brand', name: 'Jesus is the healer' },
-      offers: { '@type': 'AggregateOffer', lowPrice: String(x.price), priceCurrency: 'USD', offerCount: items.reduce((n, p) => n + ((p.variants || []).length || 1), 0), availability: 'https://schema.org/' + (inStock ? 'InStock' : 'OutOfStock'), url } },
+    box: `<div class="sh-wide"><nav class="sh-crumbs" aria-label="Where you are"><a href="/">Shop</a></nav><div class="pdp"><div class="pdp-media"><div class="g"><figure class="g-f"><img src="${BOOK}/_vercel/image?url=${encodeURIComponent(shown.image)}&amp;w=640&amp;q=75" alt="${esc(own ? nameOf(g) : x.alt || x.title)}" width="900" height="1200"></figure></div></div><div class="pdp-info"><h1 class="pdp-t">${esc(shown.h)}</h1><p class="pdp-w">${esc(shown.w)}</p><p class="pdp-price">${shown.from ? 'From ' : ''}${own ? 'US$' + money(cheapest) : price}</p></div></div></div>`,
+    data: g && factsOf(g),
   }));
 }

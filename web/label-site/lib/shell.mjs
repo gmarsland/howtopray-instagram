@@ -8,7 +8,7 @@ const book = (path, place) => { const [p, h] = path.split('#'); return BOOK + p 
 const NAV = [['/pray', 'Free prayer', 'Prayer'], ['/cards', 'Prayer cards', 'Cards'], ['/films', 'The films', 'Films'], ['/#book', 'The book', 'Book'], ['/audiobook', 'The audiobook', 'Audiobook'], ['/podcast', 'The podcast', 'Podcast']];
 const FOOT = [['/pray', 'Free prayer'], ['/cards', 'Prayer cards'], ['/films', 'The films'], ['/#book', 'The book'], ['/audiobook', 'The audiobook'], ['/podcast', 'The podcast'], ['/40', 'Forty days of prayer'], ['/church', 'For churches'], ['/app', 'Help build the prayer app'], ['/privacy', 'Privacy']];
 
-export function page({ title, description, path, image, type = 'website', data, closedHidden, box, boxAttr = '', noindex, ogTitle, ogPath, ogImage, ogDescription, main }) {
+export function page({ title, description, path, image, type = 'website', data, closedHidden, box, boxAttr = '', noindex, ogTitle, ogPath, ogImage, ogDescription, main, sale }) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -25,6 +25,11 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <meta property="og:type" content="${type}">
 <meta property="og:image" content="${esc(ogImage || image || SITE + '/og.jpg')}">
 <meta name="twitter:card" content="summary_large_image">
+${sale ? `<meta property="product:brand" content="Jesus is the healer">
+<meta property="product:price:amount" content="${sale.price.toFixed(2)}">
+<meta property="product:price:currency" content="USD">
+<meta property="og:availability" content="${sale.out ? 'out of stock' : 'instock'}">
+` : ''}<meta name="p:domain_verify" content="e746768ef6ece7ccaaf005ce6d56ff5d">
 <meta name="theme-color" content="#13233f">
 <link rel="preconnect" href="${BOOK}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
