@@ -7,6 +7,7 @@ const BOOK = OWN ? '' : 'https://howtoprayforthesickandexpectamiracle.com', SHOP
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
 let film = !calm; root.classList.toggle('film', film);         // the films carry their own words; without them the page writes the words itself
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+const lite = matchMedia('(max-width:860px)').matches;           // a phone: lighter films and faces, and the words stand there from the first moment
 const B = .625;                                             // one beat of the song, in seconds
 
 /* ---------- the people. q and a: [word, beat it is sung on]; a slash starts a new line */
@@ -29,7 +30,11 @@ const PEOPLE = [
   ['bumper',  [['Who',0],['you',.5],['/gonna',1],['tell?',1.5]], [['Everybody!',0]], 'Heal the sick. The pink jumper, with the code on the back.', 'See the jumper', SHOP+'/shop/premium-crew-jumper?g=premium-crew-jumper--heal-the-sick&c=pink'],
   ['bounce',  [['Say',0],['it',.5],['/again!',1]], [['Tell',0],['/somebody!',1]], 'Greater things than these. The pink jumper, with the code on the back.', 'See the jumper', SHOP+'/shop/premium-crew-jumper?g=premium-crew-jumper--greater-things-than-these&c=pink'],
   ['finale',  [['One',0],['more',.5],['/time!',1]], [['Tell',0],['/somebody!',1]], 'Every square of the code is somebody. Who is yours?', 'Tell somebody', '#tell'],
-].map(([id, q, a, say, door, href]) => ({ id, q, a, say, door, href, img: Object.assign(new Image(), { src: `${AT}v/${id}.webp` }) }));
+].map(([id, q, a, say, door, href]) => ({ id, q, a, say, door, href: OWN && href.startsWith(SHOP) ? `${href}&utm_source=book-site&utm_medium=front&utm_content=${href.match(/[?&]g=([^&]+)/)[1]}` : href, img: new Image() }));
+const pic = p => { if (!p.img.src) p.img.src = `${AT}v/${p.id}.webp`; return p.img; };   // a picture is only fetched when somebody is about to see it
+PEOPLE.slice(0, 1).forEach(pic);
+let all = false; const everyone = () => { if (all) return; all = true; PEOPLE.reduce((before, p) => before.then(() => new Promise(done => { const i = pic(p); if (i.complete) return done(); i.addEventListener('load', done); i.addEventListener('error', done); })), Promise.resolve()); };
+setTimeout(everyone, 9000);
 const plain = w => w.map(x => x[0].replace('/', '')).join(' ');
 
 /* ---------- the code itself: 37 rows. Point a phone camera at it, and it opens the free prayer */
@@ -46,17 +51,18 @@ const deck = []; while (deck.length < N * N) { const d = [...Array(120).keys()];
 const LIVING = new Map(PEOPLE.map((p, i) => [p.r * N + p.c, i]));
 
 /* ---------- faces: colour, and the same faces in navy ink */
-const CELL = 144, faces = new Image(); let ink, small, ready = false;
+const faces = new Image(); let CELL = 144, ink, small, ready = false;
 faces.onload = () => {
+  CELL = faces.width / 12;
   const make = (w, h) => Object.assign(document.createElement('canvas'), { width: w, height: h });
   ink = make(faces.width, faces.height); const g = ink.getContext('2d', { willReadFrequently: true }); g.drawImage(faces, 0, 0);
   const d = g.getImageData(0, 0, ink.width, ink.height), p = d.data;
   for (let i = 0; i < p.length; i += 4) { let v = (p[i] * .3 + p[i + 1] * .59 + p[i + 2] * .11) / 255; v = Math.max(0, Math.min(1, (v - .12) * 1.02)); p[i] = 17 + v * 128; p[i + 1] = 31 + v * 142; p[i + 2] = 57 + v * 152; }
   g.putImageData(d, 0, 0);
   small = make(12 * 36, 10 * 36); const s = small.getContext('2d'); s.imageSmoothingQuality = 'high'; s.drawImage(ink, 0, 0, small.width, small.height);
-  ready = true; kick();
+  ready = true; if (lite && !calm && mode === 'intro') load(slots[A], 0); kick();   // the first film is fetched while the camera falls
 };
-faces.src = AT + 'faces.webp';
+faces.src = AT + (lite ? 'faces-s.webp' : 'faces.webp');
 
 /* ---------- drawing the code: cam = {x, y in squares, m = pixels a square}; it lands at fx, fy */
 const mix = (a, b, k) => `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * k)).join()})`;
@@ -91,6 +97,7 @@ const wall = $('#wall'), cv = $('#code'), g = cv.getContext('2d'), slots = [...d
 let W = 0, H = 0, D = 1, wide = false, M = 100;
 let topEnd = 200, actsTop = 700;
 const cam = { x: 18.5, y: 18.5, m: 8 }, HOME = { x: 18.5, y: 18.5 };
+const late = lite && performance.now() > 3500;               // a slow line: no opening, straight to the people
 let mode = 'intro', t0 = 0, awake = -1, awakeAt = 0, grow = 0, open = -1, want = -1, tour = 0, pointer = null, light = { x: 0, y: 0, r: 1, k: 0 }, seen = true, fall = null, A = 0;
 const focus = () => wide ? [W * .66, H * .52] : [W * .5, H * .53];
 function size() {
@@ -101,11 +108,12 @@ const io = k => k < .5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2, out = k => 1 - 
 
 function load(slot, i) {
   const p = PEOPLE[i], v = slot.querySelector('video'); if (slot.who === i) return; slot.who = i;
-  v.poster = p.img.src; v.src = `${AT}v/${p.id}.mp4`; if (!calm) v.preload = 'auto';
+  v.poster = pic(p).src; v.src = `${AT}${lite ? 's' : 'v'}/${p.id}.mp4`; if (!calm) v.preload = 'auto';
   const a = slot.querySelector('canvas'), t = document.createElement('canvas'); t.width = 14; t.height = 24;   // the room round the person: their own picture, very small, spread wide
   const paint = () => { if (slot.who !== i) return; const x = t.getContext('2d'); x.drawImage(p.img, 0, 0, 14, 24); a.width = 160; a.height = 270; const y = a.getContext('2d'); y.imageSmoothingQuality = 'high'; y.drawImage(t, 0, 0, 160, 270); };
   p.img.complete && p.img.naturalWidth ? paint() : p.img.addEventListener('load', paint, { once: true });
 }
+const ahead = (slot, i, still) => { const v = slot.querySelector('video'), go = () => { if (still()) { load(slots[1 - slots.indexOf(slot)], (i + 1) % PEOPLE.length); everyone(); } }; if (v.readyState > 3) go(); else v.addEventListener('canplaythrough', go, { once: true }); };   // the next person is fetched when this one can play to the end
 const play = slot => { if (!calm) slot.querySelector('video').play().catch(e => { if (e.name === 'NotAllowedError') { film = false; root.classList.remove('film'); } }); };   // a phone that saves its battery refuses to play: then the page writes the words
 for (const s of slots) s.querySelector('video').addEventListener('playing', e => { if (s !== slots[A]) return; const left = 8 * B - e.target.currentTime; if (mode === 'wall' && !awakeMine) tour = now + left; if (on) sing(s.who); });
 const pause = slot => slot.querySelector('video').pause();
@@ -129,7 +137,7 @@ function wake(i, mine) {
   awake = i; awakeAt = now; grow = 0; load(s, i); s.z = 2; const v = s.querySelector('video'); try { v.currentTime = 0; } catch {} play(s);
   words($('#hq'), PEOPLE[i].q); words($('#ha'), PEOPLE[i].a.map(([w, b]) => [w, b + 4]), true); hint.classList.add('on');
   tour = now + 8 * B + 1.5; if (calm || !film) sing(i); else hush();
-  if (!calm) load(slots[1 - A], (i + 1) % PEOPLE.length);
+  if (!calm) ahead(s, i, () => awake === i && open < 0 && mode === 'wall');
 }
 const at = p => { const [fx, fy] = focus(); return [fx + (p.c + .5 - cam.x) * cam.m, fy + (p.r + .5 - cam.y) * cam.m]; };
 function card(p) {
@@ -143,9 +151,10 @@ function tick(ms) {
   raf = 0; now = ms / 1000; const dt = Math.min(.05, now - last || .016); last = now;
   const [fx, fy] = focus(); g.setTransform(D, 0, 0, D, 0, 0); g.imageSmoothingQuality = 'medium';
   if (mode === 'intro') {                                    // the code, whole; then the camera falls in among the people
-    t0 ||= now; const k = calm ? 1 : clamp((now - t0 - .35) / 1.9, 0, 1), e = io(k), m0 = Math.min(W, H) * .8 / N;
-    cam.m = m0 * (M / m0) ** e; const q = 1 - e; draw(g, W, H, { ...HOME, m: cam.m }, lerp(fx, W / 2, q), lerp(fy, H / 2, q), { day: 1 - clamp(k * 1.7, 0, 1), living: clamp(k * 2 - 1, 0, 1) });
-    if (k > .5) root.classList.add('in'); if (k === 1 && ready) { mode = 'wall'; cam.m = M; root.classList.add('in'); tour = now + .1; if (want >= 0) { const i = want; want = -1; enter(i); return; } }
+    t0 ||= now; const k = calm || late ? 1 : clamp((now - t0 - .35) / 1.9, 0, 1), e = io(k), room = (actsTop - topEnd) / (N + 6), m0 = lite ? Math.min(W * .8 / N, room) : Math.min(W, H) * .8 / N;
+    cam.m = m0 * (M / m0) ** e; const q = 1 - e; if (lite) { g.fillStyle = '#0d1a2e'; g.fillRect(0, 0, W, H); }   // on a phone the code lies between the words and the buttons, like a card
+    draw(g, W, H, { ...HOME, m: cam.m }, lerp(fx, W / 2, q), lerp(fy, lite ? (topEnd + actsTop) / 2 : H / 2, q), { over: lite, day: 1 - clamp(k * 1.7, 0, 1), living: clamp(k * 2 - 1, 0, 1) });
+    if (k > .5) root.classList.add('in'); if (k === 1) { mode = 'wall'; cam.m = M; root.classList.add('in'); tour = now + .1; if (want >= 0) { const i = want; want = -1; enter(i); return; } }
   } else if (mode === 'wall') wallFrame(dt, fx, fy);
   else if (mode === 'opening') {
     const k = clamp((now - fall.t) / .85, 0, 1), e = io(k), p = PEOPLE[open], f = fall.from, mx = Math.max(W, H) * 1.15;
@@ -177,7 +186,7 @@ function wallFrame(dt, fx, fy) {
     light.x += (pointer.x - light.x) * Math.min(1, dt * 12); light.y += (pointer.y - light.y) * Math.min(1, dt * 12); light.k += (.85 - light.k) * dt * 6;
   } else {
     light.k *= 1 - dt * 3;
-    if (!calm && now > tour) {                               // nobody is touching it: one person after another, on the beat
+    if (!calm && now > tour && !(film && awake >= 0 && s.querySelector('video').readyState < 3 && now - awakeAt < 14)) {                               // nobody is touching it: one person after another, on the beat
       let i = awake; do i = (i + 1) % PEOPLE.length; while (wide && at(PEOPLE[i])[0] < W * .52);
       awakeMine = false; wake(i);
     }
@@ -211,7 +220,7 @@ function speak(i) {
   words($('#q'), p.q); words($('#a'), p.a.map(([w, b]) => [w, b + 4]), true); $('#line').textContent = p.say; const d = $('#door'); d.textContent = p.door; d.href = p.href; d.target = /^https/.test(p.href) ? '_blank' : ''; d.rel = 'noopener';
   $('#count').textContent = `${i + 1} of ${PEOPLE.length}`; say.hidden = false; say.classList.add('on'); say.setAttribute('aria-label', plain(p.q) + ' ' + plain(p.a));
 }
-function settle() { frame(slots[A], 0, 0, W, H, 1, 0); slots[A].z = 2; cv.style.opacity = ''; cv.style.zIndex = ''; mode = 'open'; if (!calm) load(slots[1 - A], (open + 1) % PEOPLE.length); $('#close').focus({ preventScroll: true }); }
+function settle() { frame(slots[A], 0, 0, W, H, 1, 0); slots[A].z = 2; cv.style.opacity = ''; cv.style.zIndex = ''; mode = 'open'; { const i = open; if (!calm) ahead(slots[A], i, () => open === i && mode === 'open'); } $('#close').focus({ preventScroll: true }); }
 function next(step = 1) {
   if (mode !== 'open') return; const to = (open + step + PEOPLE.length) % PEOPLE.length; A = 1 - A; const n = slots[A]; load(n, to); n.z = 4; slots[1 - A].z = 2; try { n.querySelector('video').currentTime = 0; } catch {} say.classList.remove('on');
   if (calm) { sing(to); speak(to); slots[1 - A].style.cssText = ''; open = to; settle(); return; }
@@ -261,10 +270,13 @@ for (const a of document.querySelectorAll('.toshop')) a.addEventListener('click'
 
 /* ---------- further down: everything that moves, moves when you point at it, or when it reaches the middle of a phone */
 const live = [...document.querySelectorAll('[data-play]')]; let playing = null;
-function start(el) { if (playing === el) return; stop(); playing = el; el.classList.add('live'); const v = el.querySelector('video'); if (!v.src) { v.src = v.dataset.src; if (v.dataset.from) v.addEventListener('loadedmetadata', () => { v.currentTime = +v.dataset.from; }, { once: true }); } if (!calm) v.play().catch(() => {}); }
+function start(el) { if (playing === el) return; stop(); playing = el; el.classList.add('live'); const v = el.querySelector('video'); if (!v.src) { v.src = lite ? v.dataset.src.replace(/\/v\/(?!bookfilm)/, '/s/') : v.dataset.src; if (v.dataset.from) v.addEventListener('loadedmetadata', () => { v.currentTime = +v.dataset.from; }, { once: true }); } if (!calm) v.play().catch(() => {}); }
 function stop() { if (!playing) return; playing.classList.remove('live'); playing.querySelector('video').pause(); playing = null; }
 for (const el of live) { el.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') start(el); }); el.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') stop(); }); el.addEventListener('focusin', () => start(el)); }
 if (!fine) { const mid = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) start(e.target); else if (playing === e.target) stop(); }, { rootMargin: '-38% 0px -38% 0px' }); live.forEach(el => mid.observe(el)); }
+
+/* pictures further down are fetched shortly before they are reached */
+{ const soon = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.poster = e.target.dataset.poster; soon.unobserve(e.target); } }, { rootMargin: '900px 0px' }); document.querySelectorAll('video[data-poster]').forEach(v => soon.observe(v)); }
 
 /* their name, in the prayer. It is never sent anywhere */
 const name = $('#name'), named = document.querySelectorAll('.their');

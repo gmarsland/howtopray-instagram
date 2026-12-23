@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 const fail = (m) => { console.error('Front page: ' + m); process.exit(1); };
 const one = (t, re, what) => { const m = [...t.matchAll(re)]; if (m.length !== 1) fail('expected one ' + what + ', found ' + m.length); return m[0]; };
 const swap = (t, find, put, count = 1) => { const n = t.split(find).length - 1; if (n !== count) fail(`expected ${count}, found ${n}: ${find.slice(0, 70)}`); return t.split(find).join(put); };
-const SITE = 'https://howtoprayforthesickandexpectamiracle.com', OUT = 'public/films/front-v1/';
+const SITE = 'https://howtoprayforthesickandexpectamiracle.com', OUT = 'public/films/front-v2/';
 
 export default function build(get) {          // get(path): one file of web/front-somebody, already checked
   const old = readFileSync('public/index.html', 'utf8'), js = String(get('front.js'));
@@ -16,7 +16,7 @@ export default function build(get) {          // get(path): one file of web/fron
   const keep = [/<title>[^<]*<\/title>/g, /<meta name="description"[^>]*>/g, /<link rel="canonical"[^>]*>/g, /<meta property="og:title"[^>]*>/g, /<meta property="og:description"[^>]*>/g, /<meta property="og:url"[^>]*>/g, /<script type="application\/ld\+json">[\s\S]*?<\/script>/g, /<script defer src="\/_vercel\/insights\/script\.js"><\/script>/g].map((re) => one(head, re, re.source)[0]);
   const from = old.indexOf('<section class="getfree" id="listen-free"'), to = old.indexOf('</script>', from);
   if (from < 0 || to < 0) fail('the free audiobook was not found');
-  const listen = old.slice(from, to + 9);
+  const listen = old.slice(from, to + 9).replace(/<img (?![^>]*loading=)/g, '<img loading="lazy" ');
   for (const need of ['class="gf-form"', '/api/start', '/api/audiobook/tracks', 'class="gf-note"']) if (!listen.includes(need)) fail('the free audiobook has no ' + need);
   const paper = one(old, /<h3>Paperback<\/h3><p class="offer-price"><b>([^<]+)<\/b>/g, 'paperback price')[1], kindle = one(old, /<span data-kindle-price><b>([^<]+)<\/b>/g, 'Kindle price')[1];
   const until = one(readFileSync('public/site.js', 'utf8'), /Date\.now\(\) < Date\.parse\('([^']+)'\)\) return;\s*document\.querySelectorAll\('\[data-kindle-price\]'\)/g, 'last day of the Kindle price')[1];
@@ -44,7 +44,8 @@ export default function build(get) {          // get(path): one file of web/fron
   for (const [id, where] of Object.entries(missing)) console.log(`Front page: nothing on the new page answers to #${id}, used in ${[...where].slice(0, 6).join(', ')}`);
   if (Object.keys(missing).length) fail('links to a part of the front page that is not there');
 
-  for (const d of ['v', 'a']) mkdirSync(OUT + d, { recursive: true });
+  for (const d of ['v', 's', 'a']) mkdirSync(OUT + d, { recursive: true });
   for (const f of get.all) if (!['site.html', 'build-step.mjs'].includes(f)) writeFileSync(OUT + f, get(f));
+  mkdirSync('public/films/front-v1', { recursive: true }); writeFileSync('public/films/front-v1/share.jpg', get('share.jpg'));   // links already shared show this picture
   console.log(`Front page: new at /, the old one at /home, ${get.all.length - 2} files, ${paper}, ${kindle} until ${until}.`);
 }
