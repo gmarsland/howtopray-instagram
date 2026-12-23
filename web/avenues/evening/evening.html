@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Tonight’s prayer for someone who is sick</title>
-<meta name="description" content="One verse and one short prayer each evening, for someone you love who is sick. Say it with their name. Free. No app, and no email is asked.">
+<meta name="description" content="One verse and one short prayer each evening, for someone you love who is sick. Read it here, or let it arrive in your phone’s own calendar. Free. No app, and no email.">
 <link rel="canonical" href="https://howtoprayforthesickandexpectamiracle.com/evening">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Tonight’s prayer for someone who is sick">
-<meta property="og:description" content="One verse and one short prayer each evening.">
+<meta property="og:description" content="One verse and one short prayer each evening. In your phone’s own calendar, if you like.">
 <meta property="og:url" content="https://howtoprayforthesickandexpectamiracle.com/evening">
 <meta property="og:image" content="https://howtoprayforthesickandexpectamiracle.com/link/evening.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -43,6 +43,12 @@ main section{max-width:37rem;margin:0 auto;padding:3.4rem 1.35rem}
 main section+section{border-top:1px solid rgba(214,182,104,.28)}
 h2{font-size:clamp(1.85rem,7.4vw,2.6rem);line-height:1.16;margin-bottom:1rem}
 p+p{margin-top:1rem}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;border:0;padding:0;margin:1.4rem 0}
+.times legend{margin-bottom:.7rem}
+.times label{position:relative;display:flex;align-items:center;justify-content:center;min-height:54px;border:1px solid rgba(214,182,104,.5);border-radius:14px;cursor:pointer}
+.times input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.times label:has(:checked){background:var(--gold);color:#13233f;font-weight:700}
+.times label:has(:focus-visible){outline:2px solid var(--ink);outline-offset:3px}
 .btn{display:flex;align-items:center;justify-content:center;min-height:54px;padding:.8rem 1.4rem;border-radius:99px;border:1px solid var(--gold);color:var(--ink);text-decoration:none;text-align:center}
 .btn.on{background:var(--gold);color:#13233f;font-weight:700}
 .ways{display:grid;gap:.75rem}
@@ -64,6 +70,21 @@ footer p+p{margin-top:.8rem}
   <svg class="town" id="town" viewBox="0 0 736 220" aria-hidden="true"></svg>
 </div>
 <main>
+<section>
+  <h2>Let tomorrow’s find you</h2>
+  <p>In the Gospels, evening was when people brought the sick to Jesus. You can do the same, in one minute, every night.</p>
+  <p>Choose a time. A verse and a short prayer will arrive in your phone’s own calendar. No app to install, and no email to give.</p>
+  <fieldset class="times" id="times"><legend>When?</legend>
+    <label><input type="radio" name="t" value="1800">6.00 pm</label><label><input type="radio" name="t" value="1900">7.00 pm</label><label><input type="radio" name="t" value="2000">8.00 pm</label>
+    <label><input type="radio" name="t" value="2030" checked>8.30 pm</label><label><input type="radio" name="t" value="2100">9.00 pm</label><label><input type="radio" name="t" value="2200">10.00 pm</label>
+  </fieldset>
+  <div class="ways">
+    <a class="btn on" id="apple" href="webcal://howtoprayforthesickandexpectamiracle.com/evening/2030.ics">iPhone, iPad or Mac</a>
+    <a class="btn" id="google" href="/evening/2030.ics" target="_blank" rel="noopener">Google Calendar</a>
+    <a class="btn" id="file" href="/evening/2030.ics" download="evening-prayer.ics">Outlook, or another calendar</a>
+  </div>
+  <p class="tiny">You can remove it at any time in your calendar. If your phone asks about alerts, keep them on.</p>
+</section>
 <section>
   <h2>Send tonight’s prayer to someone</h2>
   <p>To the one who is sick, or to someone else who loves them. Then two of you are praying.</p>
@@ -96,6 +117,11 @@ $('nm').addEventListener('input',function(){who=this.value.trim();$('prayer').te
 var H=[[0,96,86],[78,122,74],[146,78,92],[232,112,66],[292,64,96],[382,104,78],[454,84,84],[532,118,70],[596,72,88],[676,102,70]],s='',c=0,q=11;
 H.forEach(function(h,i){s+='<path fill="'+(i%2?'#101d36':'#0f1b32')+'" d="M'+h[0]+' 220V'+h[1]+'h'+h[2]+'V220z"/>';for(var a=0;a<3;a++){q=(q*37+17)%101;var x=h[0]+14+(a%2)*(h[2]-40),y=h[1]+18+a*24;s+='<rect class="w" data-i="'+((i*7+a*11)%30)+'" x="'+x+'" y="'+y+'" width="10" height="13"/>'}});
 $('town').innerHTML=s;setTimeout(function(){document.querySelectorAll('.w').forEach(function(w){if(+w.dataset.i<=k)w.classList.add('on'),w.classList.remove('w')})},700);
+function links(){var t=document.querySelector('[name=t]:checked').value,b='howtoprayforthesickandexpectamiracle.com/evening/'+t+'.ics';
+  $('apple').href='webcal://'+b;$('file').href='/evening/'+t+'.ics';
+  var s=now.getFullYear()+('0'+(now.getMonth()+1)).slice(-2)+('0'+now.getDate()).slice(-2)+'T',e=+t.slice(0,2)*60+ +t.slice(2)+5,z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(x){}
+  $('google').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Pray for someone who is sick')+'&dates='+s+t+'00/'+s+('0'+Math.floor(e/60)).slice(-2)+('0'+e%60).slice(-2)+'00&recur=RRULE:FREQ%3DDAILY'+(z?'&ctz='+encodeURIComponent(z):'')+'&details='+encodeURIComponent('Tonight’s verse and prayer: https://howtoprayforthesickandexpectamiracle.com/evening')}
+$('times').addEventListener('change',links);links();
 $('send').addEventListener('click',function(){var m='“'+n[1]+'” '+n[0]+'\n\n'+n[2].split('{}').join('the one I love')+' Amen.',u='https://howtoprayforthesickandexpectamiracle.com/evening';
   if(navigator.share)navigator.share({text:m,url:u}).catch(function(){});
   else if(navigator.clipboard)navigator.clipboard.writeText(m+'\n\n'+u).then(function(){$('sent').textContent='Copied. Now paste it to them.'})});

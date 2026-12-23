@@ -64,15 +64,15 @@ def fold(l):
         out.append(b[:k]); b=b' '+b[k:]
     out.append(b); return b'\r\n'.join(out)
 D0=datetime.date(2026,12,24)
-# Off since 23 December 2026: the prayers in N wait for Graham's yes. Until then the calendar files carry the Bible verse only,
-# and the page has no calendar buttons (they are in evening.src.html before commit d5c0caa3). True puts the prayers back.
-PRAYERS=False
+# Graham approved the prayers in N on 23 December 2026, 11.21 pm Melbourne. A changed or new prayer needs his yes again.
+# False makes calendar files with the Bible verse only.
+PRAYERS=True
 def ics(hm):
     x=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//How to Pray for the Sick//Evening prayer//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:Evening prayer for someone sick','NAME:Evening prayer for someone sick','X-APPLE-CALENDAR-COLOR:#d6b668','COLOR:goldenrod','REFRESH-INTERVAL;VALUE=DURATION:P7D']
     for i,(ref,v,p) in enumerate(L):
         d=(D0+datetime.timedelta(days=i)).strftime('%Y%m%d'); pr=p.replace('{}','the one I love')
         h,m=int(hm[:2]),int(hm[2:]); e=h*60+m+5
-        x+=['BEGIN:VEVENT',f'UID:evening-{i+1:02d}-{hm}@howtoprayforthesickandexpectamiracle.com','DTSTAMP:20261223T010000Z','SEQUENCE:1',f'DTSTART:{d}T{hm}00',f'DTEND:{d}T{e//60:02d}{e%60:02d}00','RRULE:FREQ=DAILY;INTERVAL=30','SUMMARY:'+esc('Pray for them: '+(pr.split('. ')[0].rstrip('.')+'.' if PRAYERS else ref)),
+        x+=['BEGIN:VEVENT',f'UID:evening-{i+1:02d}-{hm}@howtoprayforthesickandexpectamiracle.com','DTSTAMP:20261223T122500Z','SEQUENCE:2',f'DTSTART:{d}T{hm}00',f'DTEND:{d}T{e//60:02d}{e%60:02d}00','RRULE:FREQ=DAILY;INTERVAL=30','SUMMARY:'+esc('Pray for them: '+(pr.split('. ')[0].rstrip('.')+'.' if PRAYERS else ref)),
             'DESCRIPTION:'+esc(f'“{v}”\n{ref}'+(f'\n\nSay it out loud, with their name:\n{pr}\nAmen.\n\nTonight on the page: {SITE}/evening' if PRAYERS else f'\n\n{SITE}/evening')),f'URL:{SITE}/evening','TRANSP:TRANSPARENT','CLASS:PRIVATE','BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:PT0M','DESCRIPTION:Pray for them','END:VALARM','END:VEVENT']
     x.append('END:VCALENDAR'); return b'\r\n'.join(fold(l) for l in x)+b'\r\n'
 TIMES=['1800','1900','2000','2030','2100','2200']
