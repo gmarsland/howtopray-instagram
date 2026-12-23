@@ -1,7 +1,0 @@
-const {chromium}=require('playwright');const {execFileSync}=require('child_process');const fs=require('fs');const D='https://howtoprayforthesickandexpectamiracle.com';
-(async()=>{const b=await chromium.launch();for(const w of [360,1100]){const p=await b.newPage({viewport:{width:w,height:800}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
-await p.route('**/*',r=>{const u=new URL(r.request().url());const f={'/church':'site/church.html','/app':'site/app.html','/church/kit':'site/church/kit.html'}[u.pathname];if(f)return r.fulfill({contentType:'text/html',body:fs.readFileSync(f)});if(!u.href.startsWith(D)||r.request().method()!='GET'||u.pathname.startsWith('/api')||u.pathname.startsWith('/_vercel'))return r.abort();try{const o=execFileSync('curl',['-sSf','-m','20',u.href],{maxBuffer:5e7});const t=u.pathname.endsWith('.css')?'text/css':u.pathname.endsWith('.js')?'text/javascript':undefined;r.fulfill({body:o,contentType:t})}catch(e){r.abort()}});
-await p.goto(D+'/church',{waitUntil:'load'});await p.waitForTimeout(500);console.log(w,'width',await p.evaluate(()=>document.documentElement.scrollWidth),errs);
-for(const id of ['app','price','yes','book'])await p.locator('#'+id).screenshot({path:`${id}-${w}.png`});
-if(w==360){console.log(await p.locator('#yes a.btn').getAttribute('href'));await p.goto(D+'/app');console.log(await p.evaluate(()=>document.documentElement.scrollWidth), await p.locator('main').innerText().then(t=>t.slice(0,1500)))}}
-await b.close()})()
