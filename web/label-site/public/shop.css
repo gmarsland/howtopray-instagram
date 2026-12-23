@@ -791,7 +791,7 @@ body.lx main { overflow-x: clip; }
   .lx-hero-pic:not(.mid) .lx-hero-frame { border-radius: 10px; }
   .lx-hero-pic.mid .lx-hero-tag, .lx-hero-tag { min-height: 3.3rem; padding: 0.5rem 0 0; text-align: center; }
   .lx-hero-pic.mid .lx-hero-tag { width: calc(100vw - 32px); margin-left: 50%; transform: translateX(-50%); }
-  .lx-hero-tag b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 1.1rem; }
+  .lx-hero-tag b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 0.98rem; }
   .lx-hero-tag i { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 0.98rem; }
   .lx-hero-stop { bottom: auto; top: 20px; right: 12px; background: rgba(19, 35, 63, 0.8); }
   .lx-hero-copy { padding-block: 0.4rem 1.1rem; }
