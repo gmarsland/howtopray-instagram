@@ -766,8 +766,10 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-23T09:15:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 20 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 3910; From Matthew 8:17 (caption and on screen: “He took up our infirmities and carried our diseases.”) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/8-17.htm and on biblestudytools.com/matthew/8-17-compare.html (both “took up”, exact match; the biblehub page title and its interlinear context read “took on”, not the Standard line); cover and a sheet of frames looked at (dawn layout); video committed on main, 1080 x 1920, H.264 and AAC, 7.41 s, uploaded to Buffer as asset 6b27217f4068b6b35bd35128; goes with story-matthew-8-17-1223 (6b25cea347b676a5063c3936) and its Short 6b27218c8853afb10bf7bada, same day; caption equal to the queue; repaired 23 Dec 23:48 Melbourne: new video 6b2bc30517d8044be0c901c2, new caption, isAiGenerated true, due 14:15 UTC, read back"
+  "status": "sent",
+  "note": "daily task 20 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 3910; From Matthew 8:17 (caption and on screen: “He took up our infirmities and carried our diseases.”) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/8-17.htm and on biblestudytools.com/matthew/8-17-compare.html (both “took up”, exact match; the biblehub page title and its interlinear context read “took on”, not the Standard line); cover and a sheet of frames looked at (dawn layout); video committed on main, 1080 x 1920, H.264 and AAC, 7.41 s, uploaded to Buffer as asset 6b27217f4068b6b35bd35128; goes with story-matthew-8-17-1223 (6b25cea347b676a5063c3936) and its Short 6b27218c8853afb10bf7bada, same day; caption equal to the queue; repaired 23 Dec 23:48 Melbourne: new video 6b2bc30517d8044be0c901c2, new caption, isAiGenerated true, due 14:15 UTC, read back",
+  "sent_at": "2026-12-23T14:17:52Z",
+  "url": "https://www.instagram.com/reel/DhS0qa_h3NX/"
  },
  {
   "queue_id": "matthew-8-17-short",
@@ -1092,5 +1094,15 @@
   "due_at": "2026-12-27T12:00:00-05:00",
   "status": "draft",
   "note": "draft 24 Dec 00:28 Melbourne, because Instagram has ten waiting; schedule it for its time as soon as a place opens (daily run of 24 December); isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21373a2d20aa6ce1e26"
+ },
+ {
+  "queue_id": "christmas-prayer",
+  "channel": "instagram",
+  "buffer_post_id": "6b2bd941ff3a78fdea549463",
+  "kind": "carousel",
+  "slot": "19:00 Eastern",
+  "due_at": "2026-12-24T19:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by the journal thread 24 Dec 01:22 Melbourne; read back 01:26: three pictures looked at, prayer equal to number 79 on the page Graham approved, Matthew 1:23 is in no other post"
  }
 ]
