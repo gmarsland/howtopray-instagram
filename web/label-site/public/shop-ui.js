@@ -215,7 +215,7 @@
   function catOf(kind) {
     if (/to print at home/i.test(kind)) return 'cards';
     if (/hoodie/i.test(kind)) return 'hoodies';
-    if (/crew|jumper|sweatshirt/i.test(kind)) return 'jumpers';
+    if (/crew(?! socks)|jumper|sweatshirt/i.test(kind)) return 'jumpers';
     if (/t-shirt/i.test(kind)) return 't-shirts';
     if (/poster|print/i.test(kind)) return 'wall-art';
     if (/card|journal/i.test(kind)) return 'cards';
@@ -233,7 +233,7 @@
     if (/^from the book$/i.test(p._ref)) p._ref = 'From the book';
     p._lineKey = slug(p._words);
     p._person = /women/i.test(kind) ? 'women' : /kids/i.test(kind) ? 'kids' : 'all';
-    p._base = /t-shirt/i.test(kind) ? 'tee' : /hoodie/i.test(kind) ? 'hoodie' : /crew|jumper|sweatshirt/i.test(kind) ? 'jumper' : '';
+    p._base = /t-shirt/i.test(kind) ? 'tee' : /hoodie/i.test(kind) ? 'hoodie' : /crew(?! socks)|jumper|sweatshirt/i.test(kind) ? 'jumper' : '';
     p._cat = catOf(kind);
     p._file = /to print at home/i.test(name);
     p._hero = !!p._base && /^jesus is the healer$/i.test(p._words);
