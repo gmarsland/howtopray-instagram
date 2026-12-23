@@ -1188,9 +1188,11 @@
     h += '<p class="sh-small lx-fine">' + (p.scripture ? 'Scripture from the Berean Standard Bible. ' : '') + 'Nothing sold here is a promise of healing.</p>';
     return h;
   }
-  function piecePage(box) {
-    var x = pieceBySlug(box.getAttribute('data-piece'));
-    if (!x) { missing(box); return; }
+  // PART: the page has drawn itself from what it carried (window.lxOne, api/piece.mjs), and the whole list is still on its way
+  var PART = false;
+  function stub(g) { return g.items.some(function (p) { return p.stub; }); }
+  // the design that this address opens on
+  function wanted(x) {
     var sp = new URLSearchParams(location.search), g = GKEY[sp.get('g') || ''] || null;
     if (!g) {
       var gs = groupsOfPiece(x), want = sp.get('c') || '', cut = (sp.get('f') || '').toLowerCase();
@@ -1198,6 +1200,19 @@
       if (!g && want) g = gs.filter(function (k) { return k.colours.some(function (c) { return c.key === want; }); })[0] || null;
       g = g || gs[0];
     }
+    return g || null;
+  }
+  // what a buyer can choose, to see whether the whole list says something else than the page did
+  function sig(g) { return JSON.stringify([g.colours.map(function (c) { return [c.key, (c.photos || []).length]; }), g.items.map(function (p) { return [p.id, p.price, p.variants]; })]); }
+  // the whole list has come: the page stays as it stands, and what was missing is put under it
+  function pieceRest(box, was) {
+    ST.g = GKEY[ST.g.key]; if (!ST.g) { missing(box); return; }
+    if (sig(ST.g) !== was) { drawPiece(); stickyBar(); } else afterPiece(ST.g);
+    drawBag();
+  }
+  function afterPiece(g) { var after = $('.lx-pd-after'); if (after && !PART) { after.innerHTML = sameLine(g) + moreLike(g) + leadsOn(g); wire(after); } }
+  function piecePage(box) {
+    var x = pieceBySlug(box.getAttribute('data-piece')), g = x && wanted(x), sp = new URLSearchParams(location.search);
     if (!g) { missing(box); return; }
     // Until 24 December 2026 the cream pieces were called white here. A link in a post from before then shows the cream one, and opens on it.
     if (sp.get('c') === 'white' && /[?&]utm_/.test(location.search) && !sp.get('s') && g.colours.some(function (c) { return c.key === 'cream'; })) sp.set('c', 'cream');
@@ -1223,7 +1238,7 @@
     media.innerHTML = gallery(ch); inf.innerHTML = info(ch);
     var first = $('img', media); if (first) first.classList.remove('fd'); // it stands on the page already: no second fading in
     var cr = $('#lx-crumb'); if (cr) { cr.textContent = CAT_NAME[g.cat] || 'Shop'; cr.setAttribute('href', shopHref('cat=' + g.cat, '#shop-all')); }
-    var after = $('.lx-pd-after'); if (after) { after.innerHTML = sameLine(g) + moreLike(g) + leadsOn(g); wire(after); }
+    afterPiece(g);
     shown(media); galWatch(); scene(); setPrice(); watchAdd(); teamSum();
     var sb = $('#sh-stick b'); if (sb) sb.textContent = title(g);
     try { history.replaceState(history.state, '', groupHref(g, ch.c && ch.c.key)); } catch (e) { /* sandbox */ }
@@ -1323,6 +1338,7 @@
     addIO.observe(add);
   }
   function switchGroup(h, focusSel) {
+    if (stub(h)) { location.href = groupHref(h, ST.colour); return; }
     var keep = ST.colour; ST.g = h; ST.all = false;
     if (!h.colours.some(function (c) { return c.key === keep; })) { var c0 = lead(h, h.person === 'women' ? 'women' : ''); ST.colour = c0 ? c0.key : ''; }
     var ch = chosen(); if (ST.size && sizesOf(ch.p, ch.c).indexOf(ST.size) < 0) ST.size = '';
@@ -1411,6 +1427,7 @@
   }
   function checkout() {
     var note = BAGD && $('.bag-note', BAGD);
+    if (PART) { if (note) note.textContent = 'One moment.'; setTimeout(checkout, 200); return; } // an open offer is reckoned from the whole list
     var ok = BAG.length && BAG.every(function (l) { return UUID.test(l.v); }) && S && /^https:\/\//.test(S.shopUrl || '');
     if (!ok) { if (note) note.textContent = 'This test version shows sample products, so the checkout cannot open from here.'; return; }
     count('Check out');
@@ -1526,7 +1543,12 @@
   // on the shop's pages, the "opens soon" words wait for the answer, so an open shop does not flash them first
   var soon = $$('[data-shop-closed]'); soon.forEach(function (e) { e.style.visibility = 'hidden'; });
   // no shop: the front page says so, and there is no bag
-  function closed() { if (S) return; var b = $('#sh-bagbtn'); if (b) b.remove(); if (ON_SHOP) { $$('[data-shop-closed]').forEach(function (e) { e.hidden = false; }); $$('[data-shop-open]').forEach(function (e) { e.hidden = true; }); } }
+  function closed(shut) {
+    if (PART) { // the list did not come: the page still sells what it carries. The shop is closed: nothing to buy.
+      PART = false; if (!shut) return;
+      S = null; $$('[data-add], .lx-team, #sh-stick').forEach(function (e) { e.remove(); });
+    }
+    if (S) return; var b = $('#sh-bagbtn'); if (b) b.remove(); if (ON_SHOP) { $$('[data-shop-closed]').forEach(function (e) { e.hidden = false; }); $$('[data-shop-open]').forEach(function (e) { e.hidden = true; }); } }
   function settle() { soon.forEach(function (e) { e.style.visibility = ''; }); }
   // the short list has two pictures for each colour; where the back is the third, it comes from /api/backs (never waited for longer than 0.4 seconds)
   var backs = ON_PIECE ? null : fetch('/api/backs?v=3').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
@@ -1545,11 +1567,25 @@
     });
     return Promise.race([backs, new Promise(function (ok) { setTimeout(ok, 400, {}); })]).then(put);
   }
+  // a piece's page carries its own design inside it, and shows it at once
+  if (ON_PIECE && window.lxOne && !ASK && $('[data-piece]')) {
+    try {
+      setData(window.lxOne);
+      var x1 = pieceBySlug($('[data-piece]').getAttribute('data-piece')), g1 = x1 && wanted(x1);
+      if (g1 && !stub(g1)) {
+        PART = true; settle(); loadBag(); shopChrome();
+        $$('[data-shop-closed]').forEach(function (e) { e.hidden = true; });
+        $$('[data-shop-open]').forEach(function (e) { e.hidden = false; });
+        piecePage($('[data-piece]'));
+      } else S = null;
+    } catch (e) { PART = false; S = null; if (window.console) console.error('piece', e); }
+  }
   // asked for in the head of the page already (lib/shell.mjs); asked again here only if that failed
   Promise.resolve(window.lxList).then(function (s) { return s && s.products ? s : fetch('/api/shop' + '?view=list' + (ON_PIECE ? '&full=' + encodeURIComponent(path.split('/')[2]) : '') + (ASK ? '&state=' + ASK : ''), { headers: { accept: 'application/json' } }).then(function (r) { return r.json(); }); }).then(function (s) { return ON_PIECE ? s : withBacks(s); }).then(function (s) {
     settle();
     // nothing from the shop while the Fourthwall shop is closed: no link, no section, no buy button (/shop says it opens soon)
-    if (!s || !s.on || s.open === false || !s.products || !s.products.length) { closed(); return; }
+    if (!s || !s.on || s.open === false || !s.products || !s.products.length) { closed(!!s && !!s.on && s.open === false); return; } // a list that failed says on: false
+    if (PART) { var was = sig(ST.g); setData(s); PART = false; freshBag(); pieceRest($('[data-piece]'), was); return; }
     setData(s);
     $$('[data-shop-closed]').forEach(function (e) { e.hidden = true; });
     $$('[data-shop-open]').forEach(function (e) { e.hidden = false; });

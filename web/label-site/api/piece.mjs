@@ -1,5 +1,8 @@
 // /shop/<slug>: the piece's own title, picture and price for search engines and shared links; shop-ui.js then draws the page.
 import { page, esc, SITE, BOOK } from '../lib/shell.mjs';
+import { withShades } from '../lib/shades.mjs';
+import { withWords } from '../lib/words.mjs';
+import { withSets } from '../lib/stage.mjs';
 import { listOf, groupsOf, factsOf, nameOf, money } from '../lib/groups.mjs';
 import { named as pieceNamed } from '../lib/named.mjs';
 
@@ -23,10 +26,23 @@ const SEARCH = {
   calendar: '2027 Healing Scripture Wall Calendar',
 };
 
+// Everything the page needs to show and sell this one design, carried inside it, so that the button to buy does not wait for the whole
+// list (over 200 KB). Of every other design only the name, for the menus. shop-ui.js (window.lxOne) draws with this, and takes the whole list when it comes.
+const everyPicture = async () => withSets(withWords(withShades(await (await fetch(BOOK + '/api/shop', { signal: AbortSignal.timeout(3000) })).json())));
+function oneOf(all, g) {
+  if (!all || !all.on || all.open === false || !g) return '';
+  const mine = new Set(g.items.map((p) => p.id));
+  if (!(all.products || []).some((p) => mine.has(p.id))) return '';
+  const products = all.products.map((p) => mine.has(p.id) ? p : { id: p.id, name: p.name, title: p.title, sub: p.sub, price: p.price, from: p.from, stub: 1, colours: (p.colours || []).map((c) => ({ key: c.key, label: c.label, hex: c.hex })) });
+  const pieces = (all.pieces || []).map((x) => ({ slug: x.slug, title: x.title, order: x.order, until: x.until, ai: x.ai, ids: x.ids }));
+  return '<script>window.lxOne=' + JSON.stringify({ on: true, open: true, sample: all.sample, shopUrl: all.shopUrl, products, pieces }).replace(/</g, '\\u003c').replace(/\u2028|\u2029/g, ' ') + '</script>';
+}
+
 export default async function handler(req, res) {
   const asked = new URL(req.url, SITE).searchParams, ask = (k) => String(asked.get(k) || req.query?.[k] || '');
   const slug = ask('slug');
   let s = null;
+  const pictures = everyPicture().catch((e) => { console.error('piece, all pictures:', e.message); return null; });
   try { s = await listOf(); } catch (e) { console.error('piece: the list did not come:', e.message); }
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
   const known = s && Array.isArray(s.pieces) && s.pieces.length;
@@ -56,6 +72,7 @@ export default async function handler(req, res) {
   const share = one ? { ogTitle: one.title + (one.hero ? '' : ' \u00b7 Jesus is the healer'), ogPath: '/shop/' + x.slug + one.query, ogImage: one.image,
     ogDescription: `${one.title}. ${one.from ? 'From ' : ''}US$${one.price % 1 ? one.price.toFixed(2) : one.price}. The code on the back opens a free prayer.` } : {};
   if (one && !/t-shirt|hoodie|crew|jumper|sweatshirt/i.test(one.title)) delete share.ogDescription;
+  const inside = oneOf(await pictures, g);
   res.statusCode = 200;
   res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=600, stale-while-revalidate=86400');
   const shown = own ? { h: g.words || g.kind, w: [g.words ? g.kind : '', g.ref].filter(Boolean).join(' \u00b7 '), image: g.colours[0]?.image || x.image, from: g.variants.some((v) => v.price > cheapest) } : { h: x.title, w: x.words, image: x.image, from: x.from };
@@ -71,7 +88,7 @@ export default async function handler(req, res) {
     description: own ? `${nameOf(g)}. ${shown.from ? 'From ' : ''}US$${money(cheapest)}. ${g.base ? 'The code on the back opens a free prayer.' : 'Clothing and gifts that carry the message: Jesus is the healer.'}` : description,
     sale: { price: one ? one.price : cheapest, out: !!g && g.variants.length > 0 && g.variants.every((v) => v.out) }, type: 'product', closedHidden: true, ...share,
     boxAttr: ` data-piece="${esc(x.slug)}"`,
-    box: `<div class="sh-wide"><nav class="sh-crumbs" aria-label="Where you are"><a href="/">Shop</a></nav><div class="pdp"><div class="pdp-media"><div class="g"><figure class="g-f"><img ${picture} fetchpriority="high" alt="${esc(own ? nameOf(g) : x.alt || x.title)}" width="900" height="1200"></figure></div></div><div class="pdp-info"><h1 class="pdp-t">${esc(shown.h)}</h1><p class="pdp-w">${esc(shown.w)}</p><p class="pdp-price">${shown.from ? 'From ' : ''}${own ? 'US$' + money(cheapest) : price}</p></div></div></div>`,
+    box: `<div class="sh-wide"><nav class="sh-crumbs" aria-label="Where you are"><a href="/">Shop</a></nav><div class="pdp"><div class="pdp-media"><div class="g"><figure class="g-f"><img ${picture} fetchpriority="high" alt="${esc(own ? nameOf(g) : x.alt || x.title)}" width="900" height="1200"></figure></div></div><div class="pdp-info"><h1 class="pdp-t">${esc(shown.h)}</h1><p class="pdp-w">${esc(shown.w)}</p><p class="pdp-price">${shown.from ? 'From ' : ''}${own ? 'US$' + money(cheapest) : price}</p></div></div></div>${inside}`,
     data: g && factsOf(g),
   }));
 }
