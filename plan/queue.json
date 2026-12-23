@@ -1596,10 +1596,7 @@
   "channels": [
    "instagram"
   ],
-  "time_eastern": "12:00",
-  "buffer_draft": {
-   "instagram": "6b2ba835f246ed45ed12a6d7"
-  }
+  "time_eastern": "12:00"
  },
  {
   "id": "story-matthew-10-8-1226",
@@ -2005,10 +2002,7 @@
   "channels": [
    "instagram"
   ],
-  "slot": "12:00 Eastern (second post of the day)",
-  "buffer_draft": {
-   "instagram": "6b2ba835bb9e79a598ea10f4"
-  }
+  "slot": "12:00 Eastern (second post of the day)"
  },
  {
   "id": "paper-four-friends",
@@ -2263,7 +2257,8 @@
     "type": "video",
     "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/button/somebody-14-bumper.mp4",
     "cover_offset_ms": 1500,
-    "seconds": 5
+    "seconds": 5,
+    "buffer_asset": "6b2c029a2ceabc4fb0938e85"
    }
   ],
   "youtube": {
@@ -2274,7 +2269,7 @@
    "madeForKids": false
   },
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files), scene 14; read again before booking",
-  "note": "No day yet. Next in line for a free Short.",
+  "note": "Not on the same US day as this scene on the shop's own channel (15 January).",
   "channels": [
    "youtube"
   ]
@@ -2330,7 +2325,8 @@
     "type": "video",
     "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/button/somebody-08-greeting.mp4",
     "cover_offset_ms": 1500,
-    "seconds": 5
+    "seconds": 5,
+    "buffer_asset": "6b2c029c41b713ff64dd13b0"
    }
   ],
   "caption": "What do I bring her?\n\nYou do not have to know what to say at the door. The code on the card opens a prayer, and you can read it with her.\n\nSend this to her now, and tell her you are coming.\n\nThe card is “Praying for you”. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
@@ -2418,7 +2414,8 @@
     "type": "video",
     "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/button/somebody-14-bumper.mp4",
     "cover_offset_ms": 1500,
-    "seconds": 5
+    "seconds": 5,
+    "buffer_asset": "6b2c029a2ceabc4fb0938e85"
    }
   ],
   "caption": "Who you gonna tell?\n\nThink of one person who needs to hear it today. Then think of a second.\n\nSend it to the first one now.\n\nThe jumper is “Heal the sick”, in pink. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
@@ -5352,7 +5349,8 @@
     "type": "video",
     "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/button/wear-1-what-did-you-say.mp4",
     "cover_offset_ms": 1400,
-    "seconds": 5
+    "seconds": 5,
+    "buffer_asset": "6b2c029d5650448739aba55f"
    }
   ],
   "words_source": "shop-reels/wear/words-and-posts.md (project files); read again before booking",
@@ -6017,5 +6015,137 @@
     "until_then": "https://youtu.be/3oUM_6GyFCk"
    }
   }
+ },
+ {
+  "id": "ig-prayer-hospital",
+  "kind": "picture",
+  "day": null,
+  "series": "prayer-picture",
+  "layout": "feed-picture",
+  "ai": true,
+  "verses": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/30de123217fd14d176ece0ee96b43406b8156218/media/feed-extra/ig-prayer-hospital.png"
+   }
+  ],
+  "caption": "For the chair beside a hospital bed. If you do not know what to say, start here.\n\nType HowToPrayForTheSickAndExpectAMiracle.com into your phone for more prayers.\n\nJesus is the healer. Keep seeing your doctor.\nThe prayer was drafted with the help of artificial intelligence.\n\n#PrayForTheSick #PrayerForHealing #HealingPrayer",
+  "channels": [
+   "instagram"
+  ],
+  "words_source": "plan/posts/pin-pictures/words.md (project files): read again before booking",
+  "held": true,
+  "held_note": "From \"Grow followers and book sales\", 24 December 2026. Waits for the judging on 6 January: still pictures reach 2 people a post here, and more of them would blur the test of the Reels. Then one a day at most, never a prayer and a sale on one day. Before booking, compare the prayer word for word with the page of the 150 approved prayers."
+ },
+ {
+  "id": "ig-prayer-surgery",
+  "kind": "picture",
+  "day": null,
+  "series": "prayer-picture",
+  "layout": "feed-picture",
+  "ai": true,
+  "verses": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/30de123217fd14d176ece0ee96b43406b8156218/media/feed-extra/ig-prayer-surgery.png"
+   }
+  ],
+  "caption": "Is someone you love having surgery this week? Here is a prayer for the night before. Put their name in it, and pray it out loud.\n\nType HowToPrayForTheSickAndExpectAMiracle.com into your phone for more prayers.\n\nJesus is the healer. Keep seeing your doctor.\nThe prayer was drafted with the help of artificial intelligence.\n\n#PrayForTheSick #PrayerForHealing #HealingPrayer",
+  "channels": [
+   "instagram"
+  ],
+  "words_source": "plan/posts/pin-pictures/words.md (project files): read again before booking",
+  "held": true,
+  "held_note": "From \"Grow followers and book sales\", 24 December 2026. Waits for the judging on 6 January: still pictures reach 2 people a post here, and more of them would blur the test of the Reels. Then one a day at most, never a prayer and a sale on one day. Before booking, compare the prayer word for word with the page of the 150 approved prayers."
+ },
+ {
+  "id": "ig-prayer-mom",
+  "kind": "picture",
+  "day": null,
+  "series": "prayer-picture",
+  "layout": "feed-picture",
+  "ai": true,
+  "verses": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/30de123217fd14d176ece0ee96b43406b8156218/media/feed-extra/ig-prayer-mom.png"
+   }
+  ],
+  "caption": "Tag nobody. Just send it to her tonight, or pray it for her.\n\nType HowToPrayForTheSickAndExpectAMiracle.com into your phone for more prayers.\n\nJesus is the healer. Keep seeing your doctor.\nThe prayer was drafted with the help of artificial intelligence.\n\n#PrayForTheSick #PrayerForHealing #HealingPrayer",
+  "channels": [
+   "instagram"
+  ],
+  "words_source": "plan/posts/pin-pictures/words.md (project files): read again before booking",
+  "held": true,
+  "held_note": "From \"Grow followers and book sales\", 24 December 2026. Waits for the judging on 6 January: still pictures reach 2 people a post here, and more of them would blur the test of the Reels. Then one a day at most, never a prayer and a sale on one day. Before booking, compare the prayer word for word with the page of the 150 approved prayers."
+ },
+ {
+  "id": "ig-prayer-friend",
+  "kind": "picture",
+  "day": null,
+  "series": "prayer-picture",
+  "layout": "feed-picture",
+  "ai": true,
+  "verses": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/30de123217fd14d176ece0ee96b43406b8156218/media/feed-extra/ig-prayer-friend.png"
+   }
+  ],
+  "caption": "Send this to a friend who is sick tonight. Or pray it for them, with their name in it.\n\nType HowToPrayForTheSickAndExpectAMiracle.com into your phone for more prayers.\n\nJesus is the healer. Keep seeing your doctor.\nThe prayer was drafted with the help of artificial intelligence.\n\n#PrayForTheSick #PrayerForHealing #HealingPrayer",
+  "channels": [
+   "instagram"
+  ],
+  "words_source": "plan/posts/pin-pictures/words.md (project files): read again before booking",
+  "held": true,
+  "held_note": "From \"Grow followers and book sales\", 24 December 2026. Waits for the judging on 6 January: still pictures reach 2 people a post here, and more of them would blur the test of the Reels. Then one a day at most, never a prayer and a sale on one day. Before booking, compare the prayer word for word with the page of the 150 approved prayers."
+ },
+ {
+  "id": "ig-christian-hoodies",
+  "kind": "picture",
+  "day": null,
+  "series": "clothing",
+  "layout": "feed-picture",
+  "ai": true,
+  "verses": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/30de123217fd14d176ece0ee96b43406b8156218/media/feed-extra/ig-christian-hoodies.png"
+   }
+  ],
+  "caption": "People read the front first. Then you turn around. Four Bible lines, one on each back, and a code that opens a free prayer. Which one would you wear?\n\nTo find them, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\n\n#jesusisthehealer #christianclothing #prayforthesick",
+  "channels": [
+   "instagram"
+  ],
+  "words_source": "plan/posts/pin-pictures/words.md (project files): read again before booking",
+  "held": true,
+  "held_note": "From \"Grow followers and book sales\", 24 December 2026. Waits for the judging on 6 January: still pictures reach 2 people a post here, and more of them would blur the test of the Reels. Then one a day at most, never a prayer and a sale on one day. Before booking, check the verses on the picture against the 30 day rule."
+ },
+ {
+  "id": "ig-christian-t-shirts",
+  "kind": "picture",
+  "day": null,
+  "series": "clothing",
+  "layout": "feed-picture",
+  "ai": true,
+  "verses": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/30de123217fd14d176ece0ee96b43406b8156218/media/feed-extra/ig-christian-t-shirts.png"
+   }
+  ],
+  "caption": "It is finished. I am willing. Greater things than these. It is written. Four T-shirts, four things God said. Which one would you wear?\n\nTo find them, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\n\n#jesusisthehealer #christianclothing #prayforthesick",
+  "channels": [
+   "instagram"
+  ],
+  "words_source": "plan/posts/pin-pictures/words.md (project files): read again before booking",
+  "held": true,
+  "held_note": "From \"Grow followers and book sales\", 24 December 2026. Waits for the judging on 6 January: still pictures reach 2 people a post here, and more of them would blur the test of the Reels. Then one a day at most, never a prayer and a sale on one day. Before booking, check the verses on the picture against the 30 day rule."
  }
 ]
