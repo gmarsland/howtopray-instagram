@@ -21,7 +21,7 @@ const live = () => process.env.VERCEL_ENV === 'production';
 
 // ---- the link ----
 export const orderRef = (sessionId) => 'TP-' + crypto.createHash('sha256').update(sessionId).digest('hex').slice(0, 12).toUpperCase();
-export const cleanName = (s) => String(s || '').replace(/[\u0000-\u001f\u007f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80).trim();
+export const cleanName = (s) => String(s || '').replace(/[\p{Cc}\p{Cf}\p{Zl}\p{Zp}]/gu, ' ').replace(/\s+/g, ' ').trim().slice(0, 80).trim();
 export function makeKey(ref, name) {
   const s = secretFor('church-pack', 'STRIPE_SECRET_KEY');
   if (!s) return null;
