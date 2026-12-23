@@ -775,11 +775,11 @@
   "queue_id": "matthew-8-17-short",
   "channel": "youtube",
   "buffer_post_id": "6b27218c8853afb10bf7bada",
-  "kind": "reel",
-  "slot": "morning",
-  "due_at": "2026-12-23T08:50:00-05:00",
-  "status": "draft",
-  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-23T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); draft, planned for 28 Jan"
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-23T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-23T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); draft, planned for 28 Jan Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
  },
  {
   "queue_id": "story-stand-12",
@@ -1104,5 +1104,125 @@
   "due_at": "2026-12-24T19:00:00-05:00",
   "status": "scheduled",
   "note": "booked by the journal thread 24 Dec 01:22 Melbourne; read back 01:26: three pictures looked at, prayer equal to number 79 on the page Graham approved, Matthew 1:23 is in no other post"
+ },
+ {
+  "queue_id": "hebrews-13-8-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be670371954722007befa",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-24T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "paper-soldier-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6acff3a78fdea5adab9",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-25T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "reel-1-john-5-14-15-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6aeff3a78fdea5adbbc",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-26T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "jeremiah-17-14-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6ae39adc6cc9b6e0666",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-27T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "3-john-1-2-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6afcec113a4e079c1ce",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-28T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "ephesians-3-20-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6af99c01d442d620a9d",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-29T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "psalm-103-3-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b0371954722007ce18",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-30T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "numbers-23-19-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b105e4ac1175106cc9",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-31T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "matthew-14-14-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b1371954722007ce1d",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2027-01-02T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "paper-four-friends",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b239adc6cc9b6e0691",
+  "kind": "short",
+  "slot": "10:50 Eastern",
+  "due_at": "2026-12-31T10:50:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "paper-mother",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b305e4ac1175106dee",
+  "kind": "short",
+  "slot": "11:20 Eastern",
+  "due_at": "2027-01-02T11:20:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "paper-simons-house",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b3cec113a4e079c2f1",
+  "kind": "short",
+  "slot": "12:05 Eastern",
+  "due_at": "2027-01-05T12:05:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
  }
 ]
