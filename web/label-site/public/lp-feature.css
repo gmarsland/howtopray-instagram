@@ -1,0 +1,17 @@
+/* The feature place near the top of the shop. Colours come from site.css and shop.css. */
+.lp { background: var(--warm); border-bottom: 1px solid var(--rule); padding-block: clamp(1.6rem, 4vw, 3.2rem); }
+.lp-in { display: grid; gap: clamp(1.2rem, 3vw, 3rem); align-items: center; }
+.lp-pic { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+.lp-copy { display: grid; gap: 0.85rem; }
+.lp-copy p, .lp-copy h2 { margin: 0; }
+.lp-k { text-transform: uppercase; letter-spacing: 0.16em; font-weight: 700; font-size: 0.9rem; color: var(--gold); }
+.lp-close { border: 2px solid var(--gold); border-radius: 6px; padding: 0.7rem 0.95rem; color: var(--ink); line-height: 1.4; }
+.lp-left { display: block; }
+.lp-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.lp-list li { border-bottom: 1px solid var(--rule); }
+.lp-list a { display: flex; justify-content: space-between; gap: 1rem; align-items: center; min-height: 48px; padding: 0.45rem 0; color: var(--ink); line-height: 1.3; }
+.lp-list b { white-space: nowrap; }
+.lp-small { color: var(--muted); font-size: 0.98rem; line-height: 1.45; }
+.lp-go { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center; }
+.lp-bag { background: var(--mist); border-left: 3px solid var(--gold); padding: 0.6rem 0.8rem; margin: 0.6rem 0; font-size: 1rem; line-height: 1.4; }
+@media (min-width: 56rem) { .lp-in { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } }

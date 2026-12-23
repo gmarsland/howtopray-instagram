@@ -519,6 +519,7 @@
     draw(true);
     wire(box);
     if (!S.sample) facts();
+    if (window.lpPlace) lpPlace(S);
     var back = null;
     try { back = JSON.parse(sessionStorage.getItem('lx-back') || 'null'); } catch (e) { back = null; }
     var nav = performance && performance.getEntriesByType ? (performance.getEntriesByType('navigation')[0] || {}).type : '';
@@ -830,7 +831,7 @@
         '<button type="button" data-q="1" data-i="' + i + '" aria-label="' + esc('One more: ' + l.t) + '"' + (l.q >= 20 ? ' disabled' : '') + '>+</button>' +
         '<button type="button" class="bag-rm" data-rm="' + i + '">Remove<span class="vh"> ' + esc(l.t) + '</span></button></div></div><em>' + money(l.p * l.q) + '</em></div>';
     }).join('') : '<div class="bag-empty">' + EMBLEM + '<p>Your bag is empty.</p><button type="button" class="btn line" data-close>Keep looking</button></div>';
-    $('.bag-ft', BAGD).innerHTML = BAG.length ? '<p class="bag-sub"><span>Subtotal</span><b>' + money(sum) + '</b></p><p class="sh-small">Shipping and taxes are worked out at checkout.</p>' +
+    $('.bag-ft', BAGD).innerHTML = BAG.length ? '<p class="bag-sub"><span>Subtotal</span><b>' + money(sum) + '</b></p>' + (window.lpBag ? lpBag(BAG, S) : '') + '<p class="sh-small">Shipping and taxes are worked out at checkout.</p>' +
       '<button type="button" class="btn navy" data-checkout>Check out</button><button type="button" class="btn line" data-close>Keep shopping</button><p class="sh-small bag-note" role="status"></p>' +
       '<p class="sh-small bag-trust">' + ICONS.lock + 'Secure checkout by Fourthwall</p>' : '';
   }
@@ -855,7 +856,7 @@
     var ok = BAG.length && BAG.every(function (l) { return UUID.test(l.v); }) && S && /^https:\/\//.test(S.shopUrl || '');
     if (!ok) { if (note) note.textContent = 'This test version shows sample products, so the checkout cannot open from here.'; return; }
     // Fourthwall's checkout link: variant ids and quantities only; no key, nothing about the buyer
-    location.href = S.shopUrl.replace(/\/+$/, '') + '/cart/checkout?products=' + BAG.map(function (l) { return l.v + ':' + l.q; }).join(',');
+    location.href = S.shopUrl.replace(/\/+$/, '') + '/cart/checkout?products=' + BAG.map(function (l) { return l.v + ':' + l.q; }).join(',') + (window.lpCoupon ? lpCoupon(BAG, S) : '');
   }
 
   // ---------- the header and footer on the shop's pages ----------

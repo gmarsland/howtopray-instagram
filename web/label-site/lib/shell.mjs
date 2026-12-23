@@ -32,6 +32,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,500;0,700;1,400;1,700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/shop.css">
+<link rel="stylesheet" href="/lp-feature.css">
 <script defer src="/_vercel/insights/script.js"></script>
 ${data ? '<script type="application/ld+json">' + JSON.stringify(data).replace(/</g, '\\u003c') + '</script>\n' : ''}</head>
 <body class="shop-pg">
@@ -57,6 +58,7 @@ ${data ? '<script type="application/ld+json">' + JSON.stringify(data).replace(/<
   <p class="fine">© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia. Scripture quotations from the Berean Standard Bible.</p>
 </div></footer>
 <script src="/site.js" defer></script>
+<script src="/lp-feature.js" defer></script>
 <script src="/shop-ui.js" defer></script>
 </body>
 </html>
