@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Every square is somebody</title>
+<meta name="claude:search" content="A new front page for the website of the book How to Pray for the Sick and Expect a Miracle. The screen is a real code made of people; point at a square and that person wakes, plays and asks a question, and a press makes the camera fall into the next square. Below it: a prayer that takes a name, the book, four pieces of clothing and a code to scan. Deep navy, gold and cream.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1a2e">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&family=Gelasio:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap">
+<link rel="stylesheet" href="front.css">
+</head>
+<body>
+<a class="skip" href="#pray">Skip to the prayer</a>
+<main>
+<section id="wall" aria-label="People in the squares of a code">
+  <canvas id="code" aria-hidden="true"></canvas>
+  <div class="slot" aria-hidden="true"><canvas></canvas><video muted playsinline loop preload="none"></video></div>
+  <div class="slot" aria-hidden="true"><canvas></canvas><video muted playsinline loop preload="none"></video></div>
+  <div id="hint" aria-hidden="true"><p id="hq" class="words"></p><p id="ha" class="words gold"></p></div>
+
+  <div id="hero">
+    <header>
+      <a class="brand" href="https://howtoprayforthesickandexpectamiracle.com/"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></svg><span>How to Pray for the Sick</span></a>
+      <nav><a href="#pray">Pray</a><a href="#book">Book</a><a href="#shop">Shop</a></nav>
+    </header>
+    <div class="top"><h1>Somebody you love is&nbsp;sick.</h1><p>Every square here is somebody. <span class="touch">Touch one.</span><span class="point">Point at one.</span></p></div>
+    <div class="acts"><button id="begin" class="btn">Step inside</button><button class="btn quiet" data-sound="Turn the music on" aria-pressed="false"><i></i><span>Turn the music on</span></button></div>
+    <div id="everyone"></div>
+  </div>
+
+  <div id="say" role="dialog" aria-modal="true" hidden>
+    <button id="close" aria-label="Close, and go back to everybody"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <button id="mute" class="btn quiet" data-sound="Music off" aria-pressed="false"><i></i><span>Music off</span></button>
+    <div class="talk"><p id="q" class="words"></p><p id="a" class="words gold"></p>
+      <div class="then"><p id="line"></p><div class="row"><a id="door" class="btn" href="#"></a><button id="next" class="btn quiet">Next square</button></div><p id="count"></p></div></div>
+  </div>
+</section>
+
+<div id="below">
+<section id="pray">
+  <form id="nameform"><label for="name">Who is it?</label><input id="name" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="24" placeholder="Their name" enterkeyhint="done"><p>Their name stays on this page. It is not sent or saved.</p></form>
+  <div id="words">
+    <p>Father, thank You that You are the LORD who heals. Your Word says that Jesus took up our infirmities and carried our diseases, and that by His stripes we are healed. Your Word says that those who believe will lay their hands on the sick, and they will be made well.</p>
+    <p>So I bring <b class="their">their name</b> to You now. Jesus, when a man asked if You were willing, You said, “I am willing,” and You are the same yesterday and today and forever. I ask You to heal <b class="their">their name</b> completely.</p>
+    <p>In the name of Jesus Christ of Nazareth, I speak to this pain or sickness: go, now.</p>
+    <p>Thank You, Father, that You hear me. I expect You to do what You have said. All the glory goes to Jesus. Amen.</p>
+    <div class="row"><a class="btn" href="https://howtoprayforthesickandexpectamiracle.com/pray#for-them" target="_blank" rel="noopener">See it step by step</a><a class="btn quiet" href="https://howtoprayforthesickandexpectamiracle.com/send" target="_blank" rel="noopener">Send them a prayer</a></div>
+  </div>
+</section>
+
+<section id="book">
+  <a class="tome" data-play href="https://howtoprayforthesickandexpectamiracle.com/buy/paperback" target="_blank" rel="noopener" aria-label="The book. Point at it, and it opens and plays.">
+    <span class="page"><video data-src="v/bookfilm.mp4" data-from="4.6" muted playsinline loop preload="none"></video></span>
+    <span class="cover"><img src="cover.webp" alt="How to Pray for the Sick and Expect a Miracle, by Graham Marsland" width="640" height="1024"></span>
+  </a>
+  <div>
+    <h2>One Monday morning, my phone buzzed.</h2>
+    <p>It was my friend Brian. He had just seen his doctor about a knee that, little more than a week before, he could barely bend.</p>
+    <blockquote><p>Apparently the cartilage was severed from the knee joint, but it appears to have reattached itself, which the doctor said can’t medically happen.</p></blockquote>
+    <p>A week or so before that text, I had prayed for Brian in my car outside a train station. I did nothing clever. I felt nothing special. I simply asked Jesus for a miracle.</p>
+    <p class="small">That is how the book begins. The whole story is in Chapter Twelve.</p>
+    <div class="row"><a class="btn navy" href="https://howtoprayforthesickandexpectamiracle.com/buy/paperback" target="_blank" rel="noopener">Buy the paperback, US$14.99</a><a class="btn line" href="https://howtoprayforthesickandexpectamiracle.com/buy/kindle" target="_blank" rel="noopener">Kindle, US$4.99</a></div>
+    <p><a href="https://howtoprayforthesickandexpectamiracle.com/#listen-free" target="_blank" rel="noopener">Or listen to the whole book free</a>, read by the author.</p>
+  </div>
+</section>
+
+<section id="shop">
+  <h2>The person behind you is&nbsp;reading.</h2>
+  <div class="four">
+    <a data-play href="https://jesusisthehealer.shop/shop/hoodie?g=heavyweight-hoodie--jesus-is-the-healer&c=navy" target="_blank" rel="noopener"><video data-src="v/bench.mp4" poster="v/bench.webp" muted playsinline loop preload="none"></video><span><b>Jesus is the healer</b>Navy hoodie, from US$79</span></a>
+    <a data-play href="https://jesusisthehealer.shop/shop/t-shirt?g=womens-relaxed-t-shirt--jesus-is-the-healer&c=pink" target="_blank" rel="noopener"><video data-src="v/disco.mp4" poster="v/disco.webp" muted playsinline loop preload="none"></video><span><b>Jesus is the healer</b>Pink T-shirt, from US$45</span></a>
+    <a data-play href="https://jesusisthehealer.shop/shop/t-shirt?g=heavyweight-t-shirt--it-is-finished&c=white" target="_blank" rel="noopener"><video data-src="v/laundry.mp4" poster="v/laundry.webp" muted playsinline loop preload="none"></video><span><b>It is finished</b>White T-shirt, from US$49</span></a>
+    <a data-play href="https://jesusisthehealer.shop/shop/premium-crew-jumper?g=premium-crew-jumper--i-am-willing&c=white" target="_blank" rel="noopener"><video data-src="v/falls.mp4" poster="v/falls.webp" muted playsinline loop preload="none"></video><span><b>I am willing</b>White jumper, from US$69</span></a>
+  </div>
+  <p>The front says who heals. The back holds this code, and it opens a free prayer. <a href="https://jesusisthehealer.shop" target="_blank" rel="noopener">See the whole shop</a></p>
+</section>
+
+<section id="tell">
+  <canvas id="whole" role="img" aria-label="A code made of people. A phone camera that reads it opens the free prayer."></canvas>
+  <div>
+    <h2>Every square is somebody. Who is yours?</h2>
+    <p>This code is real. Point a phone at it, and a free prayer opens. Or send them this:</p>
+    <p id="share">I am thinking of you. This is a prayer you can pray tonight, free: https://howtoprayforthesickandexpectamiracle.com/pray</p>
+    <button id="copy" class="btn navy">Copy the message</button>
+  </div>
+</section>
+
+<section id="more">
+  <a href="https://howtoprayforthesickandexpectamiracle.com/night" target="_blank" rel="noopener">Awake in the night?</a>
+  <a href="https://howtoprayforthesickandexpectamiracle.com/crowd" target="_blank" rel="noopener">Where are you in the crowd?</a>
+  <a href="https://howtoprayforthesickandexpectamiracle.com/films" target="_blank" rel="noopener">Watch the films</a>
+  <a href="https://howtoprayforthesickandexpectamiracle.com/podcast" target="_blank" rel="noopener">Hear the podcast</a>
+  <a href="https://howtoprayforthesickandexpectamiracle.com/cards" target="_blank" rel="noopener">Free prayer cards</a>
+  <a href="https://howtoprayforthesickandexpectamiracle.com/church" target="_blank" rel="noopener">For churches</a>
+</section>
+
+<footer>
+  <p class="big">Jesus is the healer.</p>
+  <p>This site, the book and the clothes are not medical advice, and nothing sold here is a promise of healing. Please keep seeing your doctor and following any treatment you have been prescribed. In an emergency, call emergency services first.</p>
+  <p>The people, the places and the song on this page are made with AI. The clothes and their words are the ones in the shop. The book, and what it says about Brian, are real.</p>
+  <p>© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia. <a href="https://howtoprayforthesickandexpectamiracle.com/privacy" target="_blank" rel="noopener">Privacy</a></p>
+</footer>
+</div>
+</main>
+<script src="front.js"></script>
+</body>
+</html>
