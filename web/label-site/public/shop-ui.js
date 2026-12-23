@@ -135,10 +135,28 @@
     if (list.length < 3) return '';
     return '<section class="lx-rise" aria-labelledby="rise-h"><div class="lx-rise-w"><blockquote><h2 id="rise-h">\u201cI tell you, get up, pick up your mat, and go home.\u201d</h2><cite>Jesus, to a man carried in on a mat \u00b7 Mark 2:11</cite></blockquote>' +
       '<ul class="lx-rise-pics">' + list.map(function (x) {
-        return '<li><a href="' + esc(groupHref(x.g, x.c.key)) + '" data-piece-link><span class="card-pic lx-rise-pic">' + img(x.s.src, x.s.alt, { sizes: '(min-width: 760px) 32vw, 84vw', w: 1200 }) + '</span><b>' + esc(title(x.g)) + '</b><i>' + esc(x.g.kind) + ' \u00b7 ' + priceText(x.g) + '</i></a></li>';
+        return '<li><a href="' + esc(groupHref(x.g, x.c.key)) + '" data-piece-link><span class="card-pic lx-rise-pic">' + '<img src="' + esc(x.s.src.replace('/rise/', '/rise/film/').replace('.webp', '-v1.webp')) + '" alt="' + esc(x.s.alt) + '" width="768" height="1344" loading="lazy"></span><b>' + esc(title(x.g)) + '</b><i>' + esc(x.g.kind) + ' \u00b7 ' + priceText(x.g) + '</i></a></li>';
       }).join('') + '</ul>' +
       '<div class="lx-rise-ask"><p><b>Four people carried him there.</b> Who would you carry?</p><a class="btn lx-btn-gold" href="' + BOOK + '/pray?utm_source=label&amp;utm_content=rise">Pray for them now, free</a>' +
       '<p class="lx-ai">The people and places are made with artificial intelligence, and show nobody\u2019s real healing. The designs are the real ones.</p></div></div></section>';
+  }
+  // Each picture plays once when it comes into view, and stops with the person on their feet. Out of view, it is ready to play again.
+  function rise() {
+    if (STILL || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) {
+      var box = e.target, v = $('video', box);
+      if (e.intersectionRatio >= 0.45) {
+        if (!v) {
+          v = liveVideo(''); v.src = $('img', box).getAttribute('src').replace('.webp', '.mp4');
+          v.addEventListener('playing', function () { v.classList.add('on'); }); box.appendChild(v);
+        }
+        if (!v.ended) start(v);
+      } else if (v) { v.pause(); if (!e.isIntersecting) v.currentTime = 0; }
+    }); }, { threshold: [0, 0.45] });
+    $$('.lx-rise-pic').forEach(function (b) {
+      io.observe(b);
+      if (FINE) b.addEventListener('mouseenter', function () { var v = $('video', b); if (v && v.ended) { v.currentTime = 0; start(v); } });
+    });
   }
   // ---------- passing it on ----------
   // The song's other half: whoever was told tells somebody. One press opens the phone's own way of sending; elsewhere the link is copied.
@@ -376,7 +394,8 @@
   function liveOf(g, c) {
     if (g.quiet) return '';
     for (var i = 0; i < SONG.length; i++) if (SONG[i][2] && songGroup(SONG[i]) === g && (!SONG[i][1] || (c && c.key === SONG[i][1]))) return SONG[i][2];
-    var sh = shotOf(g, c), id = sh && /([0-9a-f]{8})\.webp$/.exec(sh.src); return id && ASKS[id[1]] ? ASKS[id[1]] + '-ask' : '';
+    var sh = shotOf(g, c), up = sh && /^\/rise\/([a-z]+)\.webp$/.exec(sh.src); if (up) return 'rise-' + up[1];
+    var id = sh && /([0-9a-f]{8})\.webp$/.exec(sh.src); return id && ASKS[id[1]] ? ASKS[id[1]] + '-ask' : '';
   }
   function picAttrs(g, c, pp) {
     var live = STILL ? '' : liveOf(g, c), ask = /-ask$/.test(live) && !!pp.back, two = ask ? pp.back.src : !live && pp.b && pp.b.src !== pp.a.src ? pp.b.src : '';
@@ -392,7 +411,7 @@
   function light(box) {
     var name = box.getAttribute('data-live'); if (!name || LIT === box) return;
     unlight(); LIT = box;
-    var v = liveVideo(name), li = box.closest('.lx-card'), ask = box.hasAttribute('data-ask'); v.className = 'card-live'; v.loop = FINE && !ask;
+    var v = liveVideo(name), li = box.closest('.lx-card'), ask = box.hasAttribute('data-ask'); v.className = 'card-live'; v.loop = FINE && !ask && name.indexOf('rise-') !== 0; // whoever got up stays up
     if (ask) loadSecond(box);
     v.addEventListener('playing', function () { v.classList.add('on'); });
     v.addEventListener('ended', function () {
@@ -816,7 +835,7 @@
     draw(true);
     wire(box);
     if (!S.sample) facts();
-    song(); heroLive();
+    song(); heroLive(); rise();
     if (window.lpPlace) lpPlace(S);
     var back = null;
     try { back = JSON.parse(sessionStorage.getItem('lx-back') || 'null'); } catch (e) { back = null; }

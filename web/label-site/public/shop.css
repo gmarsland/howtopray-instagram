@@ -668,7 +668,7 @@ body.lx main { overflow-x: clip; }
 .lx-rise cite { display: block; margin-top: 1.1rem; font: 700 1rem/1.4 var(--sans); letter-spacing: 0.04em; color: #f0dca4; }
 .lx-rise-pics { list-style: none; margin: clamp(2rem, 4vw, 3.4rem) 0 0; padding: 0 clamp(16px, 3vw, 48px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.6vw, 28px); }
 .lx-rise-pics a { display: block; color: inherit; text-decoration: none; }
-.lx-rise-pic { position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 6px; background: #1a2b49; }
+.lx-rise-pic { position: relative; display: block; aspect-ratio: 4 / 7; overflow: hidden; border-radius: 6px; background: #1a2b49; }
 .lx-rise-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .lx-rise-pics b { display: block; margin-top: 0.9rem; font: 700 clamp(1.25rem, 1.8vw, 1.6rem)/1.2 var(--serif); }
 .lx-rise-pics i { display: block; margin-top: 0.2rem; font-style: normal; font-size: 1.05rem; color: #f0dca4; }
@@ -687,11 +687,9 @@ body.lx main { overflow-x: clip; }
     .lx-rise-pics li { animation: lx-up linear both; animation-timeline: view(); animation-range: entry 0% cover 38%; }
     .lx-rise-pics li:nth-child(2) { animation-range: entry 0% cover 46%; }
     .lx-rise-pics li:nth-child(3) { animation-range: entry 0% cover 54%; }
-    .lx-rise-pic img { animation: lx-stand linear both; animation-timeline: view(); animation-range: entry 0% cover 60%; }
   }
 }
 @keyframes lx-up { from { transform: translateY(38%) rotate(-1.5deg); } to { transform: none; } }
-@keyframes lx-stand { from { transform: translateY(9%) scale(1.2); } to { transform: none; } }
 
 .lx-song + *, .lx-rise + .lx-song { margin-top: 0; }
 .lx-tell { margin: clamp(2.2rem, 5vw, 4rem) auto 0; padding: clamp(1.8rem, 4vw, 3rem) 16px 0; max-width: 44rem; border-top: 1px solid rgba(214, 182, 104, 0.45); text-align: center; }
@@ -723,3 +721,5 @@ body.lx main { overflow-x: clip; }
   .card-dot { width: 24px; }
   .lx-tiles { gap: 10px; }
 }
+.lx-rise-pic video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+.lx-rise-pic video.on { opacity: 1; }
