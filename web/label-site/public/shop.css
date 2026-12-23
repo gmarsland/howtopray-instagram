@@ -607,3 +607,32 @@ body.lx main { overflow-x: clip; }
   .lx-song-v video { width: auto; max-width: 100%; height: min(72svh, 46rem); margin-inline: auto; }
   .lx-song-go .btn { width: 100%; }
 }
+
+/* ---------- 23 December 2026, night: pictures that come alive ---------- */
+.card-live { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; object-position: 50% 24%; opacity: 0; transition: opacity 0.3s var(--sh-ease); pointer-events: none; }
+.card-live.on { opacity: 1; }
+.lx-pic[data-live]::after { content: ''; position: absolute; left: 0; bottom: 0; z-index: 3; width: 100%; height: 3px; background: #d6b668; transform: scaleX(0); transform-origin: 0 50%; }
+.lx-card.lit .lx-pic[data-live]:has(.card-live.on)::after { transform: scaleX(1); transition: transform 5.1s linear; }
+@media (hover: hover) and (pointer: fine) {
+  .lx-pic { transition: box-shadow 0.45s var(--sh-ease), transform 0.45s var(--sh-ease); }
+  .lx-card { transition: opacity 0.45s var(--sh-ease); }
+  .lx-card.lit { z-index: 2; }
+  .lx-card.lit .lx-pic { transform: translateY(-6px) scale(1.03); box-shadow: 0 26px 60px rgba(9, 20, 40, 0.38); }
+  :is(.lx-start-grid, .lx-four):has(.lx-card.lit) .lx-card:not(.lit) { opacity: 0.55; }
+  /* a piece with no film turns round like a photograph on a table */
+  .lx-pic[data-turn] { perspective: 1400px; overflow: visible; }
+  .lx-pic[data-turn] > img { border-radius: 6px; backface-visibility: hidden; -webkit-backface-visibility: hidden; transition: opacity 0.45s var(--sh-ease), transform 0.8s cubic-bezier(0.3, 0.1, 0.2, 1); }
+  .lx-pic[data-turn] > .card-two { opacity: 1; transform: rotateY(-180deg); }
+  .lx-lk:hover .lx-pic[data-turn]:has(.card-two.ready), .lx-lk:focus-visible .lx-pic[data-turn]:has(.card-two.ready) { background: transparent; }
+  .lx-lk:hover .lx-pic[data-turn]:has(.card-two.ready) > img:not(.card-two), .lx-lk:focus-visible .lx-pic[data-turn]:has(.card-two.ready) > img:not(.card-two) { transform: rotateY(180deg); }
+  .lx-lk:hover .lx-pic[data-turn] > .card-two.ready, .lx-lk:focus-visible .lx-pic[data-turn] > .card-two.ready { transform: rotateY(0deg); }
+}
+.lx-hero-pic video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; opacity: 0; }
+.lx-hero-pic video.on { opacity: 1; }
+.lx-hero-tag { position: absolute; left: 14px; right: 14px; bottom: 14px; z-index: 2; color: #f5f0e4; text-shadow: 0 1px 10px rgba(9, 20, 40, 0.8); line-height: 1.25; }
+.lx-hero-tag[hidden] { display: none; }
+.lx-hero-tag b { display: block; font-family: var(--serif); font-size: clamp(1.1rem, 1.6vw, 1.45rem); }
+.lx-hero-tag i { font-style: normal; font-size: 1rem; color: #f0dca4; }
+.lx-hero-stop { position: absolute; right: 12px; top: 12px; z-index: 3; min-width: 44px; min-height: 44px; padding: 0 0.9rem; border: 0; border-radius: 6px; background: rgba(19, 35, 63, 0.72); color: #f5f0e4; font: 700 0.95rem/1 var(--sans); cursor: pointer; }
+.lx-hero-stop[hidden] { display: none; }
+.lx-hero-pics::after { height: 34%; z-index: 1; }

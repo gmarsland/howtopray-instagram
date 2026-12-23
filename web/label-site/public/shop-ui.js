@@ -236,7 +236,7 @@
   }
   function lead(g, who) {
     if (!who && CARD_LEAD[g.key]) { var o = g.colours.filter(function (k) { return k.key === CARD_LEAD[g.key][0]; })[0]; if (o) return o; }
-    var sh = shotColours(g, who); if (sh.length) return sh[0];
+    var sh = shotColours(g, who); if (sh.length) return sh.filter(function (c) { return liveOf(g, c); })[0] || sh[0]; // a colour whose person moves comes first
     var want = who === 'women' || (!who && g.person === 'women') ? ['pink', 'white', 'navy'] : ['navy', 'white', 'pink'];
     if (g.quiet && !who && g.person !== 'women' && (LINEN[g.lineKey] || 0) % 2) want = ['white', 'navy', 'pink']; // the row shows navy and light in turn
     for (var i = 0; i < want.length; i++) for (var j = 0; j < g.colours.length; j++) if (g.colours[j].key === want[i]) return g.colours[j];
@@ -293,7 +293,7 @@
     var alt = pp.a.shot ? pp.a.alt : title(g) + ', ' + g.kind + (c ? ', ' + c.label : '');
     return '<li class="lx-card' + (o.rise && !REDUCE ? ' rv' : '') + '" data-g="' + esc(g.key) + '">' +
       '<a class="lx-lk" href="' + esc(groupHref(g, c && c.key)) + '" data-piece-link>' +
-      '<span class="card-pic lx-pic"' + (pp.b && pp.b.src !== pp.a.src ? ' data-second="' + esc(pp.b.src) + '"' : '') + '>' +
+      '<span class="card-pic lx-pic"' + picAttrs(g, c, pp).map(function (x) { return x[1] ? ' ' + x[0] + '="' + esc(x[1]) + '"' : ''; }).join('') + '>' +
       img(pp.a.src, alt, { sizes: o.sizes || '(min-width: 1180px) 22vw, (min-width: 760px) 30vw, 46vw', eager: o.eager }) + inset(pp) + badge + '</span>' +
       '<span class="lx-t">' + esc(title(g)) + '</span>' +
       '<span class="lx-m">' + esc(meta(g, o.who)) + '</span>' + (o.why ? '<span class="lx-why">' + esc(o.why) + '</span>' : '') + '</a>' +
@@ -313,9 +313,85 @@
       n.src = opt(src, 640);
     }
     var old = $('.card-two', box); if (old) old.remove();
-    if (pp.b && pp.b.src !== src) { box.setAttribute('data-second', pp.b.src); if (FINE) loadSecond(box); } else box.removeAttribute('data-second');
+    var was = LIT === box; if (was) unlight();
+    picAttrs(g, c, pp).forEach(function (x) { if (x[1]) box.setAttribute(x[0], x[1]); else box.removeAttribute(x[0]); });
+    if (FINE) { loadSecond(box); if (was || li.matches(':hover')) light(box); } else watchLive(li);
     $('.lx-lk', li).setAttribute('href', groupHref(g, key));
     $$('.card-dot', li).forEach(function (d) { d.setAttribute('aria-pressed', d === btn ? 'true' : 'false'); });
+  }
+
+  // ---------- pictures that come alive ----------
+  // Graham, 23 December 2026: "Like maybe on hover it plays the video? the brief is that we are in 2029 and this is the best ad
+  // in the world". A piece whose person was filmed plays that film: on a computer when the pointer rests on it, on a phone when it
+  // comes into view, one card at a time. A piece with no film turns round and shows its back. Nothing moves by itself for a
+  // person who asked for less movement or less data.
+  // The films: /song/live/<name>-v1.mp4, five seconds, no sound and no words. [the photograph of the same person: the film]
+  var LIVE_SHOT = { '178703f4': 'arcade', '3e9623ae': 'pottery', '44aa8c8a': 'stage', '12c6c106': 'listen', '0758b519': 'prayer', '5fd9df5e': 'podcast',
+    'b6890429': 'bounce', '80ebc050': 'falls', '739e378d': 'bumper', '8599ef05': 'book', '10302802': 'finale', 'dbeead3b': 'balls', 'ce8686b2': 'laundry', '2b6d6fb1': 'disco', '04d70c0c': 'roses' };
+  // pieces that lead with another picture than the person in their film
+  var LIVE_PIECE = { 'heavyweight-hoodie--jesus-is-the-healer|navy': 'bench', 'heavyweight-t-shirt--it-is-finished|white': 'laundry', 'womens-relaxed-t-shirt--jesus-is-the-healer|pink': 'disco' };
+  var LIT = null, SLOW = /2g|3g/.test((navigator.connection && navigator.connection.effectiveType) || ''), STILL = REDUCE || SLOW || !!(navigator.connection && navigator.connection.saveData);
+  function liveOf(g, c) {
+    if (g.quiet) return '';
+    var n = LIVE_PIECE[g.key + '|' + (c ? c.key : '')]; if (n) return n;
+    if (g.piece.slug === 'greeting-card') return 'greeting';
+    var sh = shotOf(g, c), id = sh && /([0-9a-f]{8})\.webp$/.exec(sh.src); return (id && LIVE_SHOT[id[1]]) || '';
+  }
+  function picAttrs(g, c, pp) {
+    var live = STILL ? '' : liveOf(g, c), two = !live && pp.b && pp.b.src !== pp.a.src ? pp.b.src : '';
+    return [['data-live', live], ['data-second', two], ['data-turn', two && pp.back && !REDUCE ? '1' : '']];
+  }
+  function liveVideo(name) {
+    var v = document.createElement('video');
+    v.muted = true; v.defaultMuted = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('muted', ''); v.setAttribute('aria-hidden', 'true');
+    v.disablePictureInPicture = true; v.tabIndex = -1; v.preload = 'auto'; v.src = '/song/live/' + name + '-v1.mp4';
+    return v;
+  }
+  function start(v) { var p = v.play(); if (p && p.catch) p.catch(function () { /* the browser keeps the still picture */ }); }
+  function light(box) {
+    var name = box.getAttribute('data-live'); if (!name || LIT === box) return;
+    unlight(); LIT = box;
+    var v = liveVideo(name); v.className = 'card-live'; v.loop = FINE;
+    v.addEventListener('playing', function () { v.classList.add('on'); });
+    if (!FINE) v.addEventListener('ended', function () { if (LIT === box) nextLive(box); });
+    $('img', box).insertAdjacentElement('afterend', v); box.closest('.lx-card').classList.add('lit'); start(v);
+  }
+  function unlight() {
+    if (!LIT) return; var box = LIT; LIT = null;
+    var li = box.closest('.lx-card'); if (li) li.classList.remove('lit');
+    $$('.card-live', box).forEach(function (v) { v.classList.remove('on'); setTimeout(function () { v.pause(); v.removeAttribute('src'); v.load(); v.remove(); }, 450); });
+  }
+  if (FINE && !STILL) {
+    var hoverT = 0;
+    var into = function (ev) {
+      var li = ev.target.closest && ev.target.closest('.lx-card'), box = li && $('.card-pic[data-live]', li);
+      if (box && box === LIT) return; clearTimeout(hoverT);
+      if (box) hoverT = setTimeout(function () { light(box); }, ev.type === 'focusin' ? 0 : 90); else unlight();
+    };
+    document.addEventListener('pointerover', into); document.addEventListener('focusin', into);
+    document.documentElement.addEventListener('pointerleave', function () { clearTimeout(hoverT); unlight(); });
+  }
+  // phones: the cards in view take turns
+  var liveIO = null, inView = [], turnT = 0;
+  function nextLive(last) {
+    clearTimeout(turnT);
+    turnT = setTimeout(function () {
+      inView = inView.filter(function (b) { return document.contains(b); });
+      var box = inView[(inView.indexOf(last) + 1) % (inView.length || 1)]; if (!box) { unlight(); return; }
+      if (box === LIT) { start($('.card-live', box)); return; }
+      light(box);
+    }, last ? 0 : 300);
+  }
+  function watchLive(root) {
+    if (FINE || STILL || !('IntersectionObserver' in window)) return;
+    liveIO = liveIO || new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var at = inView.indexOf(e.target), ok = e.intersectionRatio >= 0.7 && e.target.hasAttribute('data-live');
+        if (ok && at < 0) inView.push(e.target); else if (!ok && at >= 0) { inView.splice(at, 1); if (LIT === e.target) unlight(); }
+      });
+      if (!LIT) nextLive(null);
+    }, { threshold: [0, 0.7] });
+    $$('.card-pic[data-live]', root).forEach(function (b) { liveIO.unobserve(b); liveIO.observe(b); });
   }
 
   // ---------- the second picture on a card (computers only) ----------
@@ -331,7 +407,7 @@
   }
   var seeIO = null, riseIO = null;
   function wire(root) {
-    shown(root);
+    shown(root); watchLive(root);
     if (FINE && 'IntersectionObserver' in window) {
       seeIO = seeIO || new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { seeIO.unobserve(e.target); loadSecond(e.target); } }); }, { rootMargin: '150px' });
       $$('.card-pic[data-second]:not([data-armed])', root).forEach(function (b) { b.setAttribute('data-armed', '1'); seeIO.observe(b); });
@@ -423,8 +499,8 @@
   function opening() {
     var pics3 = '<div class="lx-hero-pics">' + SHOT_HERO.map(function (p, i) {
       return '<a class="lx-hero-pic' + (i === 1 ? ' mid' : '') + '" href="' + esc(shopHref('for=' + p[2], '#shop-all')) + '" data-for="' + p[2] + '" tabindex="-1" aria-hidden="true">' +
-        img('/shop-people/' + p[0] + '.webp', p[1], { eager: true, sizes: '(min-width: 760px) 34vw, 100vw', w: 828 }) + '</a>';
-    }).join('') + '</div>';
+        img('/shop-people/' + p[0] + '.webp', p[1], { eager: true, sizes: '(min-width: 760px) 34vw, 100vw', w: 828 }) + '<span class="lx-hero-tag" hidden></span></a>';
+    }).join('') + '<button type="button" class="lx-hero-stop" data-hero-stop hidden>Pause</button></div>';
     return '<section class="lx-hero' + (pics3 ? '' : ' plain') + '" aria-labelledby="lx-h1">' + pics3 +
       '<div class="lx-hero-copy"><div class="sh-wide">' +
       '<p class="lx-kicker">The label</p>' +
@@ -434,6 +510,44 @@
       '<a class="btn lx-btn-light" href="' + esc(shopHref('for=women', '#shop-all')) + '" data-for="women">Shop women</a>' +
       '<a class="btn lx-btn-ghost" href="' + esc(shopHref('for=kids', '#shop-all')) + '" data-for="kids">Shop kids</a></p>' +
       '</div></div></section>';
+  }
+  // The opening moves: a new person every few seconds, each with the name and the price of what they wear, and the picture leads there.
+  var HERO_LIVE = [['balls', 'laundry', 'arcade'], ['disco', 'bumper', 'bounce'], ['podcast', 'falls', 'prayer']], HERO_PHONE = ['disco', 'laundry', 'bounce', 'arcade', 'bumper'];
+  function wearing(name) {
+    for (var i = 0; i < GROUPS.length; i++) for (var j = 0; j < GROUPS[i].colours.length; j++) if (GROUPS[i].base && liveOf(GROUPS[i], GROUPS[i].colours[j]) === name) return { g: GROUPS[i], c: GROUPS[i].colours[j] };
+    return null;
+  }
+  function heroLive() {
+    var hero = $('.lx-hero-pics'), stop = $('[data-hero-stop]'); if (!hero || STILL || !('IntersectionObserver' in window)) return;
+    var panels = $$('.lx-hero-pic', hero).filter(function (a) { return a.offsetWidth; }), one = panels.length === 1, hold = one ? 2600 : 5000, seen = false, held = false, going = false;
+    var P = panels.map(function (a, i) { return { a: a, list: one ? HERO_PHONE : HERO_LIVE[i], i: 0, v: null, t: 0, wait: i * hold / 3 }; });
+    function next(p) {
+      if (!going || p.busy) return; p.busy = true;
+      var name = p.list[p.i++ % p.list.length], v = liveVideo(name), old = p.v; v.loop = true;
+      v.addEventListener('playing', function () {
+        if (p.v === v) return; p.v = v; p.busy = false; v.classList.add('on');
+        var w = wearing(name), tag = $('.lx-hero-tag', p.a);
+        if (w) { p.a.setAttribute('href', groupHref(w.g, w.c.key)); p.a.removeAttribute('data-for'); tag.innerHTML = '<b>' + esc(title(w.g)) + '</b><i>' + esc(w.g.kind) + ' · ' + priceText(w.g) + '</i>'; }
+        tag.hidden = !w; stop.hidden = false;
+        if (old) setTimeout(function () { old.pause(); old.removeAttribute('src'); old.load(); old.remove(); }, 60);
+        if (going) p.t = setTimeout(function () { next(p); }, hold); else v.pause();
+      });
+      v.addEventListener('error', function () { p.busy = false; v.remove(); });
+      p.a.insertBefore(v, $('.lx-hero-tag', p.a)); start(v);
+    }
+    function set() {
+      var on = seen && !held && !document.hidden; if (on === going) return; going = on;
+      P.forEach(function (p) {
+        clearTimeout(p.t);
+        if (!on) { if (p.v) p.v.pause(); return; }
+        if (p.v) start(p.v); p.t = setTimeout(function () { next(p); }, p.v ? hold : p.wait);
+      });
+    }
+    stop.addEventListener('click', function () { held = !held; stop.textContent = held ? 'Play' : 'Pause'; set(); });
+    document.addEventListener('visibilitychange', set);
+    var io = new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; if (!document.contains(hero)) { seen = false; io.disconnect(); } set(); }, { threshold: 0.2 });
+    var go = function () { setTimeout(function () { io.observe(hero); }, 500); };
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go, { once: true });
   }
   // ---------- the film "Somebody told me" ----------
   // Graham, 23 December 2026: "can we add a video for some of them in the shop? or maybe have that 90 second video play?"
@@ -658,7 +772,7 @@
     draw(true);
     wire(box);
     if (!S.sample) facts();
-    song();
+    song(); heroLive();
     if (window.lpPlace) lpPlace(S);
     var back = null;
     try { back = JSON.parse(sessionStorage.getItem('lx-back') || 'null'); } catch (e) { back = null; }
