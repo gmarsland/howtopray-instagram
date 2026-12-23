@@ -447,7 +447,7 @@ body.lx main { overflow-x: clip; }
 
 /* ---------- how the shop works ---------- */
 .lx-trust { margin-top: clamp(2.6rem, 6vw, 4.8rem); border-top: 1px solid var(--rule); padding-block: clamp(1.8rem, 4vw, 2.6rem) 0; }
-.lx-trust ul { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem 2rem; }
+.lx-trust ul { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem 2rem; }
 .lx-trust li { display: flex; gap: 0.8rem; align-items: flex-start; color: var(--muted); font-size: 0.98rem; line-height: 1.4; }
 .lx-trust li svg { width: 1.7rem; height: 1.7rem; flex: none; color: var(--gold); }
 .lx-trust b { display: block; color: var(--ink); font-size: 1.02rem; }
@@ -822,3 +822,5 @@ body.lx main { overflow-x: clip; }
   .lx-hero-copy .lx-cta { margin: 0; align-self: start; justify-content: flex-start; }
 }
 .lx-cta .btn { gap: 0.28em; }
+.bag-facts { margin: 0.7rem 0 1rem; font-size: 0.93rem; line-height: 1.35; }
+@media (max-height: 640px) { .bag-ft [data-close], .bag-trust { display: none; } } /* a short phone: the cross closes the bag */
