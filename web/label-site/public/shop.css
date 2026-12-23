@@ -248,8 +248,8 @@ dialog.sh-bag.out::backdrop { animation: sh-fadeout 0.28s ease forwards; }
 .bag-li span { display: block; color: var(--muted); font-size: 0.95rem; line-height: 1.35; margin-top: 0.15rem; }
 .bag-li em { font-style: normal; font-weight: 700; font-size: 1.05rem; }
 .bag-q { display: flex; align-items: center; gap: 0.25rem; margin-top: 0.6rem; flex-wrap: wrap; }
-.bag-q button[data-q] { width: 44px; height: 44px; border-radius: 6px; border: 1.5px solid var(--edge); background: transparent; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
-.bag-q button[data-q]:disabled { opacity: 0.4; cursor: default; }
+.bag-q button[data-q], .bag-q button[data-tq] { width: 44px; height: 44px; border-radius: 6px; border: 1.5px solid var(--edge); background: transparent; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
+.bag-q button[data-q]:disabled, .bag-q button[data-tq]:disabled { opacity: 0.4; cursor: default; }
 .bag-q i { font-style: normal; min-width: 1.7rem; text-align: center; font-size: 1rem; }
 .bag-q .bag-rm { margin-left: 0.4rem; min-height: 44px; padding: 0 0.3rem; border: 0; background: none; font: inherit; font-size: 0.95rem; color: var(--ink); cursor: pointer; text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 .bag-ft { padding: 1rem 1.3rem calc(1.3rem + env(safe-area-inset-bottom)); border-top: 1px solid var(--rule); background: var(--mist); }
@@ -824,3 +824,19 @@ body.lx main { overflow-x: clip; }
 .lx-cta .btn { gap: 0.28em; }
 .bag-facts { margin: 0.7rem 0 1rem; font-size: 0.93rem; line-height: 1.35; }
 @media (max-height: 640px) { .bag-ft [data-close], .bag-trust { display: none; } } /* a short phone: the cross closes the bag */
+
+/* one design in many sizes, for a team or a family (shop-ui.js, teamList): quiet and closed until it is asked for */
+.lx-team { margin-top: 0.4rem; }
+.lx-team summary { display: flex; align-items: center; min-height: 48px; cursor: pointer; list-style: none; font-weight: 700; color: var(--ink); text-decoration: underline; text-decoration-color: var(--gold-soft); text-decoration-thickness: 2px; text-underline-offset: 0.25em; }
+.lx-team summary::-webkit-details-marker { display: none; }
+.lx-team summary:focus-visible { outline: 2px solid var(--gold-soft); outline-offset: 2px; }
+.lx-team > div { border: 1px solid var(--rule); border-radius: 8px; padding: 1rem; }
+.lx-team ul { list-style: none; margin: 0.6rem 0 1rem; padding: 0; }
+.lx-team li { display: flex; align-items: center; gap: 0.8rem; min-height: 56px; border-bottom: 1px solid var(--rule); }
+.lx-team li b { min-width: 3.2rem; color: var(--ink); }
+.lx-team li > span { flex: 1; color: var(--muted); }
+.lx-team .bag-q { margin-top: 0; flex-wrap: nowrap; }
+.lx-team .btn { width: 100%; min-height: 3.4rem; }
+.lx-team .btn:disabled { opacity: 0.5; cursor: default; }
+.lx-team .sh-small { margin-top: 0.7rem; }
+.sh-stick.off { display: none; }
