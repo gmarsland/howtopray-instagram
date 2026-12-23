@@ -1,0 +1,66 @@
+diff --git a/web/label-site/api/gifts.mjs b/web/label-site/api/gifts.mjs
+index 3b81efd..6957e54 100644
+--- a/web/label-site/api/gifts.mjs
++++ b/web/label-site/api/gifts.mjs
+@@ -19,7 +19,11 @@ export default async function handler(req, res) {
+   try { s = await (await fetch(BOOK + '/api/shop?view=list', { signal: AbortSignal.timeout(8000) })).json(); } catch (e) { console.error('gifts: the list did not come:', e.message); }
+   const pieces = (s && s.on && s.open !== false && s.pieces) || [];
+   const here = GIFTS.map(([slug, name, why]) => ({ x: pieces.find((p) => p.slug === slug && (!p.until || Date.now() < Date.parse(p.until))), name, why })).filter((g) => g.x);
+-  const cards = here.map(({ x, name, why }) => `<li><a href="/shop/${esc(x.slug)}"><img src="${BOOK}/_vercel/image?url=${encodeURIComponent(x.image)}&amp;w=640&amp;q=75" alt="${esc(x.alt || name)}" width="600" height="800" loading="lazy"><b>${esc(name)}</b></a><p>${esc(why)}</p><p class="gf-price">${x.from ? 'From ' : ''}US$${x.price % 1 ? x.price.toFixed(2) : x.price}</p></li>`).join('\n');
++  // the book is Amazon's to sell, so it is never in the bag: the link goes to the page that shows how to send one as a gift
++  const book = `<li><a href="${go('/give', 'book')}"><img src="${BOOK}/books/paperback.jpg" alt="The paperback, How to Pray for the Sick and Expect a Miracle" width="600" height="800" loading="lazy" style="object-fit:contain"><b>How to Pray for the Sick, the book</b></a><p>For the one who is praying. Fourteen short chapters, and healing Scriptures at the back to read aloud.</p><p class="gf-price">Sold by Amazon, in its own parcel</p></li>`;
++  const list = here.map(({ x, name, why }) => `<li><a href="/shop/${esc(x.slug)}"><img src="${BOOK}/_vercel/image?url=${encodeURIComponent(x.image)}&amp;w=640&amp;q=75" alt="${esc(x.alt || name)}" width="600" height="800" loading="lazy"><b>${esc(name)}</b></a><p>${esc(why)}</p><p class="gf-price">${x.from ? 'From ' : ''}US$${x.price % 1 ? x.price.toFixed(2) : x.price}</p></li>`);
++  list.splice(3, 0, book);
++  const cards = here.length ? list.join('\n') : '';
+   res.statusCode = 200;
+   res.setHeader('Content-Type', 'text/html; charset=utf-8');
+   res.setHeader('Cache-Control', here.length ? 'public, max-age=0, s-maxage=600, stale-while-revalidate=86400' : 'no-store');
+diff --git a/web/label-site/public/shop-ui.js b/web/label-site/public/shop-ui.js
+index 828469d..7e62a73 100644
+--- a/web/label-site/public/shop-ui.js
++++ b/web/label-site/public/shop-ui.js
+@@ -1071,7 +1071,7 @@
+     var media = $('.lx-pd-media'), inf = $('.lx-pd-info');
+     media.innerHTML = gallery(ch); inf.innerHTML = info(ch);
+     var cr = $('#lx-crumb'); if (cr) { cr.textContent = CAT_NAME[g.cat] || 'Shop'; cr.setAttribute('href', shopHref('cat=' + g.cat, '#shop-all')); }
+-    var after = $('.lx-pd-after'); if (after) { after.innerHTML = sameLine(g) + moreLike(g) + leadsOn(); wire(after); }
++    var after = $('.lx-pd-after'); if (after) { after.innerHTML = sameLine(g) + moreLike(g) + leadsOn(g); wire(after); }
+     shown(media); galWatch(); scene(); setPrice(); watchAdd();
+     var sb = $('#sh-stick b'); if (sb) sb.textContent = title(g);
+     try { history.replaceState(history.state, '', groupHref(g, ch.c && ch.c.key)); } catch (e) { /* sandbox */ }
+@@ -1085,9 +1085,23 @@
+     return '<section class="lx-sec" aria-labelledby="same-h"><div class="sh-wide">' + railHead('same-h', '\u201c' + g.words + '\u201d on other pieces', '') + rail(list, 'The same line on other pieces') + '</div></section>';
+   }
+   // from a piece of clothing to the prayer, the audiobook and the book
+-  function leadsOn() {
+-    return '<section class="lx-sec lx-on" aria-labelledby="on-h"><div class="sh-wide"><h2 id="on-h">The clothes came from a book.</h2><p>How to Pray for the Sick and Expect a Miracle, by Graham Marsland. You can hear all of it free. If someone you love is sick, there is a prayer for them now.</p>' +
+-      '<p class="lx-on-go"><a class="btn navy" href="' + BOOK + '/free-copy?utm_source=label&amp;utm_content=piece-foot">Hear the book free</a><a class="btn line" href="' + BOOK + '/pray?utm_source=label&amp;utm_content=piece-foot">Pray the free prayer</a><a class="lx-link" href="' + BOOK + '/?utm_source=label&amp;utm_content=piece-foot#book">See the book</a></p></div></section>';
++  // Where the book opens each line on the clothes: [chapter, its title, how the sentence goes on]. Checked in the book's own text on
++  // 23 December 2026. A line that is not here is not in the book word for word, and keeps the general sentence. Do not add one unchecked.
++  // "Jesus is the healer" is the whole book's subject and not a line in it, so that piece says only how the book begins.
++  var CH = { 1: 'Chapter One, The God Who Heals', 2: 'Chapter Two, By His Stripes', 3: 'Chapter Three, Lay Hands on the Sick', 4: 'Chapter Four, He Sent His Word',
++    9: 'Chapter Nine, In the Name of Jesus Christ of Nazareth', 10: 'Chapter Ten, Moved with Compassion', 12: 'Chapter Twelve, What I Have Seen' };
++  var CHAPTER = { 'Jesus is the healer': 1, 'I am willing': 1, 'Jesus Christ is the same yesterday and today and forever': 1, 'God anointed Jesus of Nazareth': 1,
++    'It is finished': 2, 'By His stripes we are healed': 2, 'Greater things than these': 3, 'Heal the sick': 3,
++    'It is written': 4, 'I am watching over My word': 4, 'Taking Jesus at His word': 4, 'A word from Jesus was enough': 4,
++    'At the name of Jesus every knee should bow': 9, 'Moved with compassion': 10, 'I asked, and Jesus did what He said He would do': 12 };
++  // from a piece of clothing to the chapter behind its line, the audiobook, the printed book and the prayer
++  function leadsOn(g) {
++    var n = g.base && CHAPTER[g.words], from = '?utm_source=label&amp;utm_medium=piece&amp;utm_content=' + (n ? 'line-' + g.lineKey : 'piece-foot');
++    return '<section class="lx-sec lx-on" aria-labelledby="on-h"><div class="sh-wide"><h2 id="on-h">' + (n ? 'Somebody will read your back. Then what?' : 'The clothes came from a book.') + '</h2><p>' +
++      (n ? 'The book shows you what to do next. ' + (g.hero ? 'It begins with ' : '\u201c' + esc(g.words) + '\u201d is in ') + CH[n] + '. ' : '') +
++      'How to Pray for the Sick and Expect a Miracle, by Graham Marsland. You can hear all of it free.</p>' +
++      '<p class="lx-on-go"><a class="btn navy" href="' + BOOK + '/free-copy' + from + '">Hear the book free</a><a class="btn line" href="' + BOOK + '/buy/paperback' + from + '">Buy the paperback on Amazon</a></p>' +
++      '<p>If someone you love is sick, there is a prayer for them now. <a class="lx-link" href="' + BOOK + '/pray' + from + '">Pray the free prayer</a></p></div></section>';
+   }
+   function moreLike(g) {
+     var list = GROUPS.filter(function (h) { return h.cat === g.cat && h.lineKey !== g.lineKey; });
+@@ -1292,7 +1306,7 @@
+       var im = $('.card-pic img', b); if (im && !REDUCE) im.style.viewTransitionName = 'pp-hero';
+       return;
+     }
+-    if ((b = c('a[href^="' + BOOK + '"]'))) { if (/#book|\/(audiobook|free-copy|read)\b/.test(b.href)) count('To the book'); return; }
++    if ((b = c('a[href^="' + BOOK + '"]'))) { if (/#book|\/(audiobook|free-copy|read|buy|give)\b/.test(b.href)) count(/\/buy\/paperback/.test(b.href) ? 'To the book: paperback' : 'To the book'); return; }
+     if (!ST) return;
+     if (c('[data-guide]')) { var sg = $('#lx-sizes'); if (sg) { sg.open = true; sg.scrollIntoView({ block: 'center', behavior: REDUCE ? 'auto' : 'smooth' }); $('summary', sg).focus({ preventScroll: true }); } return; }
+     if (c('[data-add]')) { addToBag(); return; }
