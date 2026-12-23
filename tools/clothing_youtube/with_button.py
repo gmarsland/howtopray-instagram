@@ -5,7 +5,7 @@ S='/mnt/project-files/shop-reels/with-shop-button/'
 D='media/clothing-youtube/somebody-told-me/'
 src={'%02d'%i:glob.glob(S+'scenes-alone/%02d-*.mp4'%i)[0] for i in range(1,19)}
 src.update({f'wear{i}':glob.glob(S+f'wear/scenes-alone/{i}-*.mp4')[0] for i in range(1,7)})
-src.update({'90':S+'somebody-told-me-90-seconds-tall.mp4','30':S+'somebody-told-me-30-seconds-tall.mp4','xmas':S+'whose-birthday-is-it-tall-35s.mp4',
+src.update({'wide':S+'somebody-told-me-90-seconds-wide.mp4','90':S+'somebody-told-me-90-seconds-tall.mp4','30':S+'somebody-told-me-30-seconds-tall.mp4','xmas':S+'whose-birthday-is-it-tall-35s.mp4',
  'wear':S+'wear/what-happens-when-you-wear-it-tall-33s.mp4','wearwide':S+'wear/what-happens-when-you-wear-it-wide-33s.mp4'})
 m=json.load(open(D+'meta.json'))
 for k in sys.argv[1:] or [k for k in src]:
