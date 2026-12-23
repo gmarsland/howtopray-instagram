@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-own>
+<head>
+<meta charset="utf-8">
+<!--HEAD-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://howtoprayforthesickandexpectamiracle.com/films/front-v1/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Somebody you love is sick. A wall of faces, and every square is somebody.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&family=Gelasio:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap">
+<link rel="stylesheet" href="/films/front-v1/front.css">
+<link rel="preload" as="image" href="/films/front-v1/faces.webp">
+<noscript><style>.top,.acts{opacity:1!important;transform:none!important}.acts{display:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#pray">Skip to the prayer</a>
+<main>
+<section id="wall" aria-label="People in the squares of a code">
+  <canvas id="code" aria-hidden="true"></canvas>
+  <div class="slot" aria-hidden="true"><canvas></canvas><video muted playsinline loop preload="none"></video></div>
+  <div class="slot" aria-hidden="true"><canvas></canvas><video muted playsinline loop preload="none"></video></div>
+  <div id="hint" aria-hidden="true"><p id="hq" class="words"></p><p id="ha" class="words gold"></p></div>
+
+  <div id="hero">
+    <header>
+      <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></svg><span>How to Pray for the Sick</span></a>
+      <nav aria-label="Site"><a href="#pray">Pray</a><a href="#listen-free">Listen</a><a href="#book">Book</a><a href="#shop">Shop</a></nav>
+    </header>
+    <div class="top"><h1>Somebody you love is&nbsp;sick.</h1><p>Every square here is somebody. <span class="touch">Touch one.</span><span class="point">Point at one.</span></p></div>
+    <div class="acts"><button id="begin" class="btn">Step inside</button><button class="btn quiet" data-sound="Turn the music on" aria-pressed="false"><i></i><span>Turn the music on</span></button></div>
+    <div id="everyone"></div>
+  </div>
+
+  <div id="say" role="dialog" aria-modal="true" hidden>
+    <button id="close" aria-label="Close, and go back to everybody"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <button id="mute" class="btn quiet" data-sound="Music off" aria-pressed="false"><i></i><span>Music off</span></button>
+    <div class="talk"><p id="q" class="words"></p><p id="a" class="words gold"></p>
+      <div class="then"><p id="line"></p><div class="row"><a id="door" class="btn" href="#"></a><button id="next" class="btn quiet">Next square</button></div><p id="count"></p></div></div>
+  </div>
+</section>
+
+<div id="below">
+<section id="pray">
+  <form id="nameform"><label for="name">Who is it?</label><input id="name" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="24" placeholder="Their name" enterkeyhint="done"><p>Their name stays on this page. It is not sent or saved.</p></form>
+  <div id="words">
+    <p>Father, thank You that You are the LORD who heals. Your Word says that Jesus took up our infirmities and carried our diseases, and that by His stripes we are healed. Your Word says that those who believe will lay their hands on the sick, and they will be made well.</p>
+    <p>So I bring <b class="their">their name</b> to You now. Jesus, when a man asked if You were willing, You said, “I am willing,” and You are the same yesterday and today and forever. I ask You to heal <b class="their">their name</b> completely.</p>
+    <p>In the name of Jesus Christ of Nazareth, I speak to this pain or sickness: go, now.</p>
+    <p>Thank You, Father, that You hear me. I expect You to do what You have said. All the glory goes to Jesus. Amen.</p>
+    <div class="row"><a class="btn" href="/pray#for-them">See it step by step</a><a class="btn quiet" href="/send">Send them a prayer</a></div>
+  </div>
+</section>
+
+<!--LISTEN-->
+
+<section id="book">
+  <a class="tome" data-play href="/buy/paperback" aria-label="The book. Point at it, and it opens and plays.">
+    <span class="page"><video data-src="/films/front-v1/v/bookfilm.mp4" data-from="4.6" muted playsinline loop preload="none"></video></span>
+    <span class="cover"><img src="/films/front-v1/cover.webp" alt="How to Pray for the Sick and Expect a Miracle, by Graham Marsland" width="640" height="1024"></span>
+  </a>
+  <div>
+    <h2>One Monday morning, my phone buzzed.</h2>
+    <p>It was my friend Brian. He had just seen his doctor about a knee that, little more than a week before, he could barely bend.</p>
+    <blockquote><p>Apparently the cartilage was severed from the knee joint, but it appears to have reattached itself, which the doctor said can’t medically happen.</p></blockquote>
+    <p>A week or so before that text, I had prayed for Brian in my car outside a train station. I did nothing clever. I felt nothing special. I simply asked Jesus for a miracle.</p>
+    <p class="small">That is how the book begins. The whole story is in Chapter Twelve.</p>
+    <div class="row"><a class="btn navy" href="/buy/paperback">Buy the paperback, {{PAPER}}</a><a class="btn line" href="/buy/kindle">Kindle<span data-kindle-price>, {{KINDLE}}</span></a></div>
+    <p>There is also a hardcover and an Heirloom edition. <a href="/home#book">See every edition</a>, or <a href="/give">send the book to somebody</a>.</p>
+    <p class="small">Prices on Amazon.com. Your own Amazon store shows its own price.</p>
+  </div>
+</section>
+
+<section id="shop">
+  <h2>The person behind you is&nbsp;reading.</h2>
+  <div class="four">
+    <a data-play href="https://jesusisthehealer.shop/shop/hoodie?g=heavyweight-hoodie--jesus-is-the-healer&c=navy" target="_blank" rel="noopener"><video data-src="/films/front-v1/v/bench.mp4" poster="/films/front-v1/v/bench.webp" muted playsinline loop preload="none"></video><span><b>Jesus is the healer</b>Navy hoodie, from US$79</span></a>
+    <a data-play href="https://jesusisthehealer.shop/shop/t-shirt?g=womens-relaxed-t-shirt--jesus-is-the-healer&c=pink" target="_blank" rel="noopener"><video data-src="/films/front-v1/v/disco.mp4" poster="/films/front-v1/v/disco.webp" muted playsinline loop preload="none"></video><span><b>Jesus is the healer</b>Pink T-shirt, from US$45</span></a>
+    <a data-play href="https://jesusisthehealer.shop/shop/t-shirt?g=heavyweight-t-shirt--it-is-finished&c=white" target="_blank" rel="noopener"><video data-src="/films/front-v1/v/laundry.mp4" poster="/films/front-v1/v/laundry.webp" muted playsinline loop preload="none"></video><span><b>It is finished</b>White T-shirt, from US$49</span></a>
+    <a data-play href="https://jesusisthehealer.shop/shop/premium-crew-jumper?g=premium-crew-jumper--i-am-willing&c=white" target="_blank" rel="noopener"><video data-src="/films/front-v1/v/falls.mp4" poster="/films/front-v1/v/falls.webp" muted playsinline loop preload="none"></video><span><b>I am willing</b>White jumper, from US$69</span></a>
+  </div>
+  <p>The front says who heals. The back holds this code, and it opens a free prayer. <a href="https://jesusisthehealer.shop" target="_blank" rel="noopener">See the whole shop</a></p>
+</section>
+
+<section id="tell">
+  <canvas id="whole" role="img" aria-label="A code made of people. A phone camera that reads it opens the free prayer."></canvas>
+  <div>
+    <h2>Every square is somebody. Who is yours?</h2>
+    <p>This code is real. Point a phone at it, and a free prayer opens. Or send them this:</p>
+    <p id="share">I am thinking of you. This is a prayer you can pray tonight, free: https://howtoprayforthesickandexpectamiracle.com/pray</p>
+    <button id="copy" class="btn navy">Copy the message</button>
+  </div>
+</section>
+
+<section id="more">
+  <a href="/christmas" id="christmas" hidden>Sick this Christmas?</a>
+  <a href="/night">Awake in the night?</a>
+  <a href="/crowd">Where are you in the crowd?</a>
+  <a href="/films">Watch the films</a>
+  <a href="/podcast">Hear the podcast</a>
+  <a href="/cards">Free prayer cards</a>
+  <a href="/40">Forty days of prayer</a>
+  <a href="/church">For churches</a>
+  <a href="/home">Everything on this website</a>
+</section>
+
+<footer>
+  <p class="big">Jesus is the healer.</p>
+  <p>This site, the book and the clothes are not medical advice, and nothing sold here is a promise of healing. Please keep seeing your doctor and following any treatment you have been prescribed. In an emergency, call emergency services first.</p>
+  <p>The people, the places and the song on this page are made with AI. The clothes and their words are the ones in the shop. The book, and what it says about Brian, are real.</p>
+  <!--FOLLOW-->
+  <p>© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia. <a href="/privacy">Privacy</a></p>
+</footer>
+</div>
+</main>
+<script src="/films/front-v1/front.js"></script>
+<script>
+// where this visitor came from, kept for the sign-up, as on every page
+(function () { try { var q = new URLSearchParams(location.search), s = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'ref'].map(function (k) { var v = q.get(k); return v && k.replace('utm_', '') + '=' + v.slice(0, 60); }).filter(Boolean).join('&');
+  if (!s && !sessionStorage.getItem('src') && document.referrer) { var h = new URL(document.referrer).hostname; if (h && h !== location.hostname) s = 'referrer=' + h; }
+  if (s) sessionStorage.setItem('src', s); } catch (e) {} })();
+if (Date.now() < Date.parse('2026-12-27T12:00:00Z')) document.getElementById('christmas').hidden = false;
+if (Date.now() >= Date.parse('{{UNTIL}}')) document.querySelectorAll('[data-kindle-price]').forEach(function (e) { e.hidden = true; });
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]'), m = a && a.pathname.match(/^\/buy\/([a-z]+)/);
+  if (m && window.va) window.va('event', { name: 'Buy: ' + m[1] });
+}, true);
+</script>
+</body>
+</html>

@@ -1,9 +1,9 @@
-:root{color-scheme:dark;--night:#0d1a2e;--navy:#13233f;--panel:#1a2b49;--gold:#d6b668;--light:#f7dc93;--cream:#f5f0e4;--ink:#1f3a63;--gut:max(20px,5vw)}
+:root{color-scheme:dark;--night:#0d1a2e;--navy:#13233f;--panel:#1a2b49;--gold:#d6b668;--light:#f7dc93;--cream:#f5f0e4;--ink:#1f3a63;--gut:max(20px,5vw);--serif:Gelasio,Georgia,serif;--sans:Carlito,Calibri,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--night);color:var(--cream);font:18px/1.55 Carlito,Calibri,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2{font:600 clamp(40px,6.2vw,84px)/1.02 Gelasio,Georgia,serif;letter-spacing:-.015em;margin:0;text-wrap:balance}
-p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}
+p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img,svg{max-width:100%}
 .skip{position:absolute;left:-999px;z-index:20}.skip:focus{left:12px;top:12px;background:var(--cream);color:var(--navy);padding:10px 16px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 24px;border:1.5px solid var(--gold);border-radius:4px;background:var(--gold);color:#13233f;font:700 18px/1.2 Carlito,Calibri,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
 .btn:hover{background:var(--light);border-color:var(--light)}
@@ -17,7 +17,7 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}
 @keyframes bars{to{background-size:3px 90%,3px 35%,3px 100%}}
 
 /* the wall */
-#wall{position:relative;height:100svh;min-height:560px;overflow:hidden;background:var(--night);isolation:isolate}
+#wall{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:var(--night);isolation:isolate}
 #code{position:absolute;inset:0;width:100%;height:100%;display:block}
 .slot{display:none;position:absolute;left:0;top:0;overflow:hidden;background:var(--navy);transform-origin:0 0;will-change:transform,width,height;box-shadow:0 24px 70px #060d1acc}
 .slot canvas{position:absolute;inset:-4%;width:108%;height:108%;opacity:.62}
@@ -45,7 +45,7 @@ nav{display:flex;gap:2px;font-weight:700}nav a{display:grid;place-items:center;m
 .acts{margin-top:auto;padding:0 var(--gut) max(22px,env(safe-area-inset-bottom));display:flex;gap:10px;transition:opacity .8s .4s}
 .acts .btn{flex:1 1 auto;padding-inline:14px;white-space:nowrap}
 .point{display:none}
-@media(max-width:400px){nav a[href='#book']{display:none}}
+@media(max-width:480px){header nav a{padding:0 8px}[data-own] .brand{white-space:normal}[data-own] .brand span{max-width:6.4em}[data-own] header nav a[href='#book']{display:none}}@media(max-width:400px){nav a[href='#book']{display:none}}
 #everyone{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .inside #hero{opacity:0}.inside #hint{visibility:hidden}.inside #hero *{pointer-events:none}
 .inside body{overflow:hidden}
@@ -67,7 +67,7 @@ nav{display:flex;gap:2px;font-weight:700}nav a{display:grid;place-items:center;m
 /* the prayer */
 #pray{display:grid;gap:36px;padding:clamp(72px,10vw,150px) var(--gut);background:var(--navy)}
 #pray form{align-self:start}
-label{display:block;font:600 clamp(40px,6.2vw,84px)/1.02 Gelasio,Georgia,serif;letter-spacing:-.015em}
+#nameform label{display:block;font:600 clamp(40px,6.2vw,84px)/1.02 Gelasio,Georgia,serif;letter-spacing:-.015em}
 #name{display:block;width:100%;margin:14px 0 12px;padding:4px 0 8px;border:0;border-bottom:2px solid var(--gold);border-radius:0;background:none;color:var(--light);font:600 clamp(40px,6.2vw,84px)/1.15 Gelasio,Georgia,serif;letter-spacing:-.015em;outline:0}
 #name::placeholder{color:#d6b66873;opacity:1}#name:focus{border-bottom-width:4px;margin-bottom:10px}
 #pray form p{color:#c9cfdb}
@@ -128,3 +128,9 @@ footer{padding:56px var(--gut) 72px;color:#c9cfdb;font-size:17px}footer p{max-wi
   #tell{grid-template-columns:6fr 5fr;gap:7vw}#more{grid-template-columns:repeat(3,1fr)}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}.words span,.then{animation:none!important;opacity:1;transform:none}}
+
+/* only on the website: the free audiobook, more links, no script */
+.wrap{width:100%;max-width:68rem;margin-inline:auto;padding-inline:var(--gut)}
+.getfree img,.getfree svg{display:block}.getfree{scroll-margin-top:0}
+footer nav{flex-wrap:wrap;gap:0 18px;font-weight:400;margin:0 0 1em}footer nav a{padding:0}
+[hidden]{display:none!important}
