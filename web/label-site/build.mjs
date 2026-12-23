@@ -2,9 +2,10 @@
 // from the book's website, where they were first published. It stops when a picture is missing, so the live site stays as it is.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { page, BOOK } from './lib/shell.mjs';
+import { page, BOOK, SITE } from './lib/shell.mjs';
 import { shotsOf } from './lib/shots.build.mjs';
 import { toldPage, christmasPage } from './lib/told.mjs';
+import { helpPage, HELP } from './lib/help.mjs';
 
 async function get(path, type) {
   for (let n = 1; ; n++) {
@@ -32,8 +33,9 @@ await writeFile('public/index.html', page({ title: 'Christian Clothing and Gifts
   data: { '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebSite', name: 'Jesus is the healer', url: 'https://jesusisthehealer.shop/' },
     { '@type': 'OnlineStore', name: 'Jesus is the healer', url: 'https://jesusisthehealer.shop/', logo: 'https://jesusisthehealer.shop/favicon.svg',
-      hasMerchantReturnPolicy: { '@type': 'MerchantReturnPolicy', merchantReturnLink: 'https://shop.howtoprayforthesickandexpectamiracle.com/pages/returns-faq' } }] } }));
+      hasMerchantReturnPolicy: { '@type': 'MerchantReturnPolicy', merchantReturnLink: SITE + HELP } }] } }));
 await writeFile('public/somebody-told-me.html', toldPage());
 await writeFile('public/christmas.html', christmasPage());
+await writeFile('public/postage-and-returns.html', helpPage(js));
 await writeFile('public/404.html', page({ title: 'Page not found · Jesus is the healer', description: 'This page is not here.', path: '/404', noindex: true }).replace(/<p class="lede">.*?<\/p>/, '<h1>This page is not here.</h1><p class="lede">The whole shop is one step away.</p><p><a class="btn navy" href="/">See the shop</a></p>').replace(/<script src="\/shop-ui\.js" defer><\/script>\n/, ''));
-console.log('label-site: ' + jobs.length + ' files copied, 4 pages written');
+console.log('label-site: ' + jobs.length + ' files copied, 5 pages written');

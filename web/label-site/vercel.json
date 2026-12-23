@@ -12,6 +12,7 @@
     { "source": "/gifts-for-someone-who-is-sick", "destination": "/api/gifts" },
     { "source": "/somebody-told-me", "destination": "/somebody-told-me.html" },
     { "source": "/christmas", "destination": "/christmas.html" },
+    { "source": "/postage-and-returns", "destination": "/postage-and-returns.html" },
     { "source": "/shop/:slug", "destination": "/api/piece?slug=:slug" },
     { "source": "/pic/:piece/:colour/:file", "destination": "/api/pic?piece=:piece&colour=:colour&file=:file" },
     { "source": "/products.xml", "destination": "/api/products" },
