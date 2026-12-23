@@ -40,15 +40,19 @@
 
   // Pictures through Vercel's image service, at the size the screen needs; the original address if that fails.
   var HOSTS = /^https:\/\/(imgproxy\.fourthwall\.(dev|com)|cdn\.fourthwall\.com)\//;
-  var OWN = /^\/(shop-people\/[0-9a-f]{8}|rise\/[a-z]+)\.webp$/;
+  var OWN = /^\/(shop-people\/[0-9a-f]{8}|rise\/[a-z]+|sets\/puzzle-[a-z]+)\.webp$/;
   function opt(src, w) { return OWN.test(src) ? (w > 640 ? src : src.replace('.webp', '-s.webp')) : HOSTS.test(src) ? BOOK + '/_vercel/image?url=' + encodeURIComponent(src) + '&w=' + w + '&q=75' : src; }
   function srcset(src) { return OWN.test(src) ? src.replace('.webp', '-s.webp') + ' 600w, ' + src + ' 1200w' : HOSTS.test(src) ? [384, 640, 828, 1200].map(function (w) { return opt(src, w) + ' ' + w + 'w'; }).join(', ') : ''; }
+  // A plain picture is cut out, with nothing behind it: its own stage set stands there (lib/stage.mjs). The picture itself is not changed.
+  var STAGE = {};
+  function stages(p) { (p.colours || []).forEach(function (c) { (c.photos || []).forEach(function (f) { if (f.dressed) f.src = f.dressed; if (f.set) STAGE[f.src] = f.set; }); }); }
+  function stageCss(src) { return STAGE[src] ? 'background: url(' + STAGE[src] + ') center / cover; padding: 9.333% 7%' : ''; }
   function img(src, alt, o) {
     o = o || {};
     var set = srcset(src);
     return '<img class="fd' + (o.cls ? ' ' + o.cls : '') + '" src="' + esc(opt(src, o.w || 640)) + '"' + (set ? ' srcset="' + esc(set) + '" sizes="' + esc(o.sizes || '50vw') + '"' : '') +
       ' data-raw="' + esc(src) + '" alt="' + esc(alt) + '"' + (o.eager ? ' fetchpriority="high"' : ' loading="lazy"') +
-      ' decoding="async" width="' + (o.width || 900) + '" height="' + (o.height || 1200) + '"' + (o.style ? ' style="' + o.style + '"' : '') + '>';
+      ' decoding="async" width="' + (o.width || 900) + '" height="' + (o.height || 1200) + '"' + (o.style || STAGE[src] ? ' style="' + [o.style, stageCss(src)].filter(Boolean).join('; ') + '"' : '') + '>';
   }
   // pictures fade in as they arrive
   document.addEventListener('load', function (ev) { var t = ev.target; if (t && t.classList && t.classList.contains('fd')) t.classList.add('on'); }, true);
@@ -242,7 +246,7 @@
   }
   function setData(s) {
     S = s; BY = {}; PIECE_OF = {}; GROUPS = []; GKEY = {}; LINES = [];
-    s.products.forEach(function (p) { BY[p.id] = p; enrich(p); });
+    s.products.forEach(function (p) { BY[p.id] = p; stages(p); enrich(p); });
     PIECES = (s.pieces || []).filter(function (x) { return x.ids && x.ids.length; });
     PIECES.forEach(function (x) { x.ids.forEach(function (id) { if (!PIECE_OF[id]) PIECE_OF[id] = x; }); });
     var lineOrder = LINEN = {};
@@ -389,7 +393,7 @@
     if (pp.back) { box.insertAdjacentHTML('beforeend', inset(pp)); shown(box); }
     if (a) a.alt = pp.a.shot ? pp.a.alt : title(g) + ', ' + g.kind + ', ' + c.label;
     if (a && src) {
-      var n = new Image(); n.onload = function () { a.removeAttribute('data-fell'); var set = srcset(src); if (set) a.srcset = set; else a.removeAttribute('srcset'); a.src = opt(src, 640); a.setAttribute('data-raw', src); };
+      var n = new Image(); n.onload = function () { a.removeAttribute('data-fell'); a.style.cssText = stageCss(src); var set = srcset(src); if (set) a.srcset = set; else a.removeAttribute('srcset'); a.src = opt(src, 640); a.setAttribute('data-raw', src); };
       n.src = opt(src, 640);
     }
     var old = $('.card-two', box); if (old) old.remove();
@@ -490,7 +494,7 @@
     two.setAttribute('aria-hidden', 'true'); two.setAttribute('data-raw', src);
     two.addEventListener('load', function () { two.classList.add('ready'); });
     var set = srcset(src); if (set) { two.sizes = '(min-width: 1180px) 22vw, 30vw'; two.srcset = set; }
-    two.src = opt(src, 640);
+    two.style.cssText = stageCss(src); two.src = opt(src, 640);
     box.appendChild(two);
   }
   var seeIO = null, riseIO = null;
@@ -595,6 +599,7 @@
         '<span class="lx-hero-frame">' + img('/shop-people/' + p[0] + '.webp', p[1], { eager: true, sizes: '(min-width: 760px) 34vw, 100vw', w: 828 }) + '</span><span class="lx-hero-tag"></span></a>';
     }).join('') + '<button type="button" class="lx-hero-stop" data-hero-stop hidden>Pause</button></div>';
     return '<section class="lx-hero' + (pics3 ? '' : ' plain') + '" aria-labelledby="lx-h1">' + pics3 +
+      '<p class="lx-hero-say"><button type="button" class="lx-hero-song" data-hero-song>' + SPEAKER + '<path d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.7a7.5 7.5 0 0 1 0 10.6"/></svg>Play the song</button></p>' +
       '<div class="lx-hero-copy"><div class="sh-wide">' +
       '<h1 id="lx-h1" class="lx-lock"><span class="j">JESUS</span> <span class="h">is the healer.</span></h1>' +
       '<p class="lx-lede">Wear it. When somebody asks, pray for them.</p>' +
@@ -723,6 +728,35 @@
       v.addEventListener('play', function () { big.hidden = true; });
       if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { if (!es[es.length - 1].isIntersecting && !v.paused) { v.pause(); v.muted = true; } }).observe(v);
     } else { box.classList.add('on'); playSeen(v); }
+  }
+  // ---------- the song opens the shop ----------
+  // Graham, 24 December 2026: "how can we use that first song the best? I think it's pretty cool to have it open and feature on the shop on the iPhone."
+  // The opening already moves, and its scenes are the song's own. One button on it plays the whole song, with sound, over the page; the clothes stay
+  // where they are underneath. What is on the screen has its name and price below, and a press opens it.
+  function songShow() {
+    var d = document.createElement('dialog'); d.className = 'lx-show'; d.setAttribute('aria-label', 'The song Somebody told me');
+    d.innerHTML = '<div class="lx-show-in"><button type="button" class="lx-show-x" aria-label="Close the song">' + CROSS + '</button>' +
+      '<video playsinline controls controlslist="nodownload" width="720" height="1280" poster="/song/somebody-told-me-v2.webp" src="/song/somebody-told-me-v2.mp4" aria-label="A gospel song in ninety seconds. People in eighteen places ask who told you. The answer comes on the back of the clothes, on a card, or in a free prayer."></video>' +
+      '<a class="lx-song-now" href="#"><span>On screen now</span><b></b><i></i>' + ARROW + '</a></div>';
+    document.body.appendChild(d);
+    var v = $('video', d), a = $('.lx-song-now', d), at = -1;
+    function now() { var n = Math.min(SONG.length - 1, Math.floor(v.currentTime / 5)); if (n === at) return; at = n; var x = songNow(n); a.setAttribute('href', x.href); $('b', a).textContent = x.name; $('i', a).textContent = x.kind; }
+    function shut() { if (d.open) d.close(); }
+    now(); v.addEventListener('timeupdate', now); v.addEventListener('seeked', now);
+    v.addEventListener('ended', function () { count('Song: to the end'); shut(); var st = document.getElementById('start'); if (st) st.scrollIntoView({ behavior: REDUCE ? 'auto' : 'smooth' }); });
+    a.addEventListener('click', function () { count('Song: opened ' + $('b', a).textContent); if (a.getAttribute('href').charAt(0) === '#') shut(); });
+    $('.lx-show-x', d).addEventListener('click', shut); d.addEventListener('click', function (e) { if (e.target === d) shut(); });
+    d.addEventListener('close', function () { v.pause(); v.removeAttribute('src'); v.load(); d.remove(); document.documentElement.classList.remove('lx-still'); var b = $('[data-hero-song]'); if (b) b.focus({ preventScroll: true }); });
+    document.documentElement.classList.add('lx-still');
+    if (d.showModal) d.showModal(); else d.setAttribute('open', '');
+    count('Song: played at the top'); var p = v.play(); if (p && p.catch) p.catch(function () { /* the film's own button is there */ });
+  }
+  // Whoever comes from one of the films has heard the song: the clothes in it come first for them, each with its own scene.
+  var FROM_FILM = /[?&]utm_[a-z]+=[^&]*(somebody|song|film|reel|short|video)/i.test(location.search);
+  function inTheFilm() {
+    var got = {}, list = SONG.filter(function (x) { var g = x[2] && songGroup(x); if (!g || !g.base || got[g.key]) return false; got[g.key] = 1; return true; }); if (list.length < 4) return '';
+    return '<section class="lx-sec" id="in-the-film" aria-labelledby="film-in-h"><div class="sh-wide"><div class="lx-hd"><div><h2 id="film-in-h">The clothes in the film</h2><p class="lx-sub">Each one, in its own scene.</p></div></div>' +
+      '<ul class="lx-start-grid">' + list.map(function (x) { return card(songGroup(x), { colour: x[1], sizes: '(min-width: 760px) 23vw, 46vw' }); }).join('') + '</ul></div></section>';
   }
   function sceneTile(name, i) {
     return '<figure class="lx-gf lx-scene" data-i="' + i + '"><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="/song/' + name + '-v1.webp" src="/song/' + name + '-v1.mp4" aria-label="A five second film of this piece, with a line from the song Somebody told me"></video>' +
@@ -907,12 +941,14 @@
   function shopPage(box) {
     readFilters();
     box.innerHTML = (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') +
-      opening() + doors() + startHere() + people() + getUp() + linesRail() + wornFilm() + catalogue() + sickGift() + thereRail() + puzzlesRail() + giftsRail() + songFilm() + bookFoot() + trust() + verse();
+      opening() + (FROM_FILM ? inTheFilm() + doors() : doors()) + startHere() + people() + getUp() + linesRail() + wornFilm() + catalogue() + sickGift() + thereRail() + puzzlesRail() + giftsRail() + songFilm() + bookFoot() + trust() + verse();
     document.body.classList.add('lx');
     draw(true);
     wire(box);
     if (!S.sample) facts();
     song(); heroLive(); rise(); worn();
+    var hs = $('[data-hero-song]'); if (hs) hs.addEventListener('click', songShow);
+    if (FROM_FILM) once('Front: came from a film');
     // how far down the front page people come: the four pieces, and everything in the shop
     [['#start', 'Front: four pieces seen'], ['#shop-all', 'Front: whole shop seen']].forEach(function (x) {
       var e = $(x[0]); if (!e || !('IntersectionObserver' in window)) return;
@@ -1064,6 +1100,13 @@
     ST.team = {}; ST.teamOpen = false; var d = $('.lx-team'); if (d) d.open = false;
     count('Team: added'); inBag();
   }
+  // Care: the printer's own advice for printed and for embroidered pieces (help.printful.com, Care instructions, read 24 December 2026).
+  // A knitted piece has none there, so nothing is said.
+  function careOf(g) {
+    if (/cap/i.test(g.kind)) return 'Wash it by hand in lukewarm water with a mild detergent. Do not use bleach.';
+    if (/beanie/i.test(g.kind)) return 'Wash it cold and inside out, on a gentle cycle, with a mild detergent. Do not wring it out. Do not steam the embroidery.';
+    return g.base && !/knitted/i.test(g.kind) ? 'Wash it cold and inside out, on a gentle cycle, with a mild detergent and similar colours. Leave out fabric softener. Hang it to dry, or tumble dry on low. Never iron over the print, and do not dry-clean it.' : '';
+  }
   function info(ch) {
     var g = ch.g, p = ch.p, w = p.words || {}, look = p.look || {}, sz = sizesOf(p, ch.c), fits = fitsOf(g), lines = linesOf(g), h = '';
     h += '<p class="lx-pd-kind">' + esc(g.label || g.hero ? g.kind : (CAT_NAME[g.cat] || '')) + (g.hero && g.base ? ' <span class="lx-badge in">The original</span>' : '') + '</p>';
@@ -1100,13 +1143,17 @@
       '<li>' + ICONS.lock + 'Secure checkout by Fourthwall, in US dollars</li>' +
       '<li>' + ICONS.who + '<span>From Graham Marsland in Australia, who wrote the book <i>How to Pray for the Sick and Expect a Miracle</i></span></li></ul>' +
       '<div class="lx-tell one"><button type="button" class="btn line" data-tell="piece">Tell somebody about this one</button><p class="lx-tell-said" role="status"></p></div>';
+    // There are no reviews yet, and none is ever invented: this says so, and says what a buyer can rely on in their place.
+    h += '<div class="lx-true"><p><b>A new shop, and honest about it.</b> There are no reviews here yet, and we will never write our own.' +
+      (p._file ? '' : ' The designs in the pictures are the real ones. The sizes and materials are the maker\u2019s own figures. A faulty piece is replaced or refunded.') + '</p><p><a href="/postage-and-returns">Postage, returns and how to reach us</a></p></div>';
     // Graham's own words as the founder (23 December 2026), on the piece that he bought. Never shown as a customer's review.
     if (g.key === 'heavyweight-hoodie--jesus-is-the-healer' && ch.c && ch.c.key === 'navy') h += '<blockquote class="lx-founder"><p>\u201cI ordered one and it fit and it\u2019s good.\u201d</p><cite>Graham Marsland, who wrote the book and began this label</cite></blockquote>';
     h += '<div class="lx-acc">';
     if (w.gospel || (w.more && w.more.length)) h += '<details open><summary>' + (p._file ? 'About it' : 'The words on it') + '</summary><div>' + (w.gospel ? '<p class="lead">' + esc(w.gospel) + '</p>' : '') +
       (w.more || []).map(function (m) { return '<p>' + esc(m) + '</p>'; }).join('') + '</div></details>';
     h += sizeTable(g);
-    if (w.receive) h += '<details><summary>What you receive</summary><div><p>' + esc(w.receive) + '</p></div></details>';
+    if (w.receive) h += '<details><summary>' + (g.base ? 'Fabric and fit' : 'What you receive') + '</summary><div><p>' + esc(w.receive) + '</p></div></details>';
+    if (careOf(g)) h += '<details><summary>Washing and care</summary><div><p>' + careOf(g) + '</p></div></details>';
     if (g.label) h += '<details><summary>The code on the back</summary><div><p>' + (g.quiet ? 'The line sits small on the back, and lower down is a small code, two inches across.' : 'Under the line on the back is a large code.') + ' Anyone who points a phone at it is taken to a short, free prayer for the sick, at howtoprayforthesickandexpectamiracle.com.</p></div></details>';
     if (g.label || g.hero) h += '<details><summary>When someone asks about it</summary><div><p>Ask them, \u201cCan I pray for you?\u201d Then ask, \u201cWhat would you like Jesus to do for you?\u201d You do not need to be a pastor. <a href="' + BOOK + '/wear?utm_source=label&amp;utm_content=piece#wearing">What to say, step by step</a></p></div></details>';
     if (p._file) h += '<details><summary>Paid for and sent by email</summary><div><p>This is a download. Nothing is sent in the post. Our shop partner Fourthwall takes the payment and emails the files to you. Any tax is worked out at checkout. The checkout is in US dollars, and your bank changes it to your own money.</p></div></details>';
@@ -1128,6 +1175,8 @@
       g = g || gs[0];
     }
     if (!g) { missing(box); return; }
+    // Until 24 December 2026 the cream pieces were called white here. A link in a post from before then shows the cream one, and opens on it.
+    if (sp.get('c') === 'white' && /[?&]utm_/.test(location.search) && !sp.get('s') && g.colours.some(function (c) { return c.key === 'cream'; })) sp.set('c', 'cream');
     ST = { g: g, colour: sp.get('c') || '', size: sp.get('s') || '', all: false, team: {}, teamOpen: false }; // a size in the address comes from a product list (/products.xml)
     if (!g.colours.some(function (c) { return c.key === ST.colour; })) { var c0 = lead(g, g.person === 'women' ? 'women' : ''); ST.colour = c0 ? c0.key : ''; }
     if (ST.size) { var ch0 = chosen(); if (sizesOf(ch0.p, ch0.c).indexOf(ST.size) < 0) ST.size = ''; }
@@ -1458,11 +1507,11 @@
   var soon = $$('[data-shop-closed]'); soon.forEach(function (e) { e.style.visibility = 'hidden'; });
   function settle() { soon.forEach(function (e) { e.style.visibility = ''; }); }
   // the short list has two pictures for each colour; where the back is the third, it comes from /api/backs (never waited for longer than 0.4 seconds)
-  var backs = ON_PIECE ? null : fetch('/api/backs').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
+  var backs = ON_PIECE ? null : fetch('/api/backs?v=2').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
   function withBacks(s) {
     if (!s || !s.products) return s;
     function put(b) {
-      s.products.forEach(function (p) { var x = b[p.id]; if (x) (p.colours || []).forEach(function (c) { if (x[c.key] && c.photos && c.photos.length === 2) c.photos.push({ src: x[c.key], alt: p.name + ', the back', caption: '' }); }); });
+      s.products.forEach(function (p) { var x = b[p.id]; if (x) (p.colours || []).forEach(function (c) { if (x[c.key] && c.photos && c.photos.length === 2) c.photos.push({ src: x[c.key].src, set: x[c.key].set, alt: p.name + ', the back', caption: '' }); stages(p); }); });
       return s;
     }
     // when they come late, the cards already drawn take them up

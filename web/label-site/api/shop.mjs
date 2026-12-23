@@ -3,6 +3,8 @@
 // the whole shop with every picture is 2.3 MB, which is too much for a phone to wait for.
 import { BOOK, SITE } from '../lib/shell.mjs';
 import { withShades } from '../lib/shades.mjs';
+import { withWords } from '../lib/words.mjs';
+import { withSets } from '../lib/stage.mjs';
 
 const read = async (q) => {
   const r = await fetch(BOOK + '/api/shop' + q, { signal: AbortSignal.timeout(9000) });
@@ -19,7 +21,7 @@ export default async function handler(req, res) {
     res.statusCode = 200;
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
     res.setHeader('Cache-Control', state ? 'no-store' : 'public, max-age=0, s-maxage=120, stale-while-revalidate=600');
-    res.end(JSON.stringify(withShades(s)));
+    res.end(JSON.stringify(withSets(withWords(withShades(s)))));
   } catch (e) {
     console.error('shop:', e.message);
     res.statusCode = 502; res.setHeader('Cache-Control', 'no-store'); res.setHeader('Content-Type', 'application/json; charset=utf-8');
