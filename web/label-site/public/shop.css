@@ -540,7 +540,8 @@ body.lx main { overflow-x: clip; }
 @media (min-width: 860px) { .lx-film-in { grid-template-columns: 1.5fr 1fr; } }
 
 /* 23 December 2026: the pieces to begin with, sizes, postage, and the way on to the book */
-.lx-start { padding-top: clamp(1.8rem, 4vw, 3.2rem); }
+.lx-start { padding-block: clamp(1.8rem, 4vw, 3.2rem); }
+.lx-start .lx-ai { margin: 1.4rem 0 0; }
 .lx-start-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.6rem, 3vw, 2.6rem) var(--sh-gap); }
 @media (min-width: 760px) { .lx-start-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .lx-why { display: block; margin-top: 0.3rem; color: var(--ink); font-family: var(--serif); font-style: italic; font-size: 1.04rem; line-height: 1.35; }

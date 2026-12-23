@@ -118,7 +118,7 @@
   function startHere() {
     var list = START.filter(function (x) { return GKEY[x[0]]; }); if (list.length < 3) return '';
     return '<section class="lx-sec lx-start" id="start" aria-labelledby="start-h"><div class="sh-wide"><div class="lx-hd"><div><h2 id="start-h">Start with one of these</h2><p class="lx-sub">JESUS is the healer on the front. A line and a free prayer on the back.</p></div></div>' +
-      '<ul class="lx-start-grid">' + list.map(function (x) { return card(GKEY[x[0]], { colour: x[1], why: x[2], sizes: '(min-width: 760px) 23vw, 46vw' }); }).join('') + '</ul></div></section>';
+      '<ul class="lx-start-grid">' + list.map(function (x) { return card(GKEY[x[0]], { colour: x[1], why: x[2], sizes: '(min-width: 760px) 23vw, 46vw' }); }).join('') + '</ul><p class="lx-ai">The people and places are made with artificial intelligence. The designs are the real ones.</p></div></section>';
   }
 
   // ---------- the data ----------
