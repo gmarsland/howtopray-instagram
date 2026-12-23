@@ -936,8 +936,10 @@
   "kind": "reel",
   "slot": "06:00 Eastern",
   "due_at": "2026-12-23T06:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue"
+  "status": "sent",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue",
+  "sent_at": "2026-12-23T11:00:39Z",
+  "url": "https://www.instagram.com/reel/DhSeGyzI0To/"
  },
  {
   "queue_id": "clothing-film-90-short",
@@ -946,8 +948,10 @@
   "kind": "short",
   "slot": "06:00 Eastern",
   "due_at": "2026-12-23T06:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a59526338327b30db5; words equal to the queue"
+  "status": "sent",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a59526338327b30db5; words equal to the queue; after sending Buffer reads isAiGenerated false, but the YouTube page carries \"Content was made with AI\" (read 11:10 UTC)",
+  "sent_at": "2026-12-23T11:00:06Z",
+  "url": "https://www.youtube.com/shorts/qMGzDrEf9Dw"
  },
  {
   "queue_id": "clothing-disco",
@@ -988,5 +992,25 @@
   "due_at": "2026-12-24T09:05:00-05:00",
   "status": "scheduled",
   "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue"
+ },
+ {
+  "queue_id": "ad-shop",
+  "channel": "instagram",
+  "buffer_post_id": "6b2bac2717fd51e0afd52f2a",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2026-12-26T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "shop film, booked 23 Dec 22:10 Melbourne; isAiGenerated true; asset 6b2b6e5bbd43c3e6cdf82b57; words equal to the queue and to post-words.md"
+ },
+ {
+  "queue_id": "ad-shop",
+  "channel": "youtube",
+  "buffer_post_id": "6b2bac27d2c51bc3825ef0cb",
+  "kind": "short",
+  "slot": "09:35 Eastern",
+  "due_at": "2026-12-26T09:35:00-05:00",
+  "status": "scheduled",
+  "note": "shop film, booked 23 Dec 22:10 Melbourne; isAiGenerated true; asset 6b2b6e5bbd43c3e6cdf82b57; words equal to the queue and to post-words.md"
  }
 ]
