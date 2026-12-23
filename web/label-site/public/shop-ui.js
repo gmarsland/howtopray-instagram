@@ -246,7 +246,7 @@
   function photosOf(g, c) {
     if (g.quiet) return quietPhotos(g, c);
     var ph = realPhotos(g, c), sh = shotOf(g, c); if (!sh) return ph;
-    var b = c.key !== 'navy' && ph.length > 1 ? 1 : 0;
+    var b = backAt(g, c, ph);
     return [sh, ph[b]].concat(ph.filter(function (x, i) { return i !== b; }));
   }
   // A quieter piece shows its back first: the front is the same on every piece. In Fourthwall's order the front is first and the back second.
@@ -260,12 +260,14 @@
     if (p.photos && p.photos.length) return p.photos;
     return [{ src: (c && c.image) || p.image, alt: p.name, caption: '' }];
   }
+  // Where the back is in Fourthwall's order: first on navy, second on white and pink, and third on the white and pink Premium Hoodie.
+  function backAt(g, c, ph) { return c.key === 'navy' || ph.length < 2 ? 0 : g.kind === 'Premium Hoodie' && ph.length > 2 ? 2 : 1; }
   // The card's two pictures. For the label, the back leads (it is where the lines differ) and the front follows: in
   // Graham's Fourthwall order the back is the first picture on navy and the second on white and pink.
   function pics(g, c, who) {
     if (g.quiet) { var qp = quietPhotos(g, c); return { a: qp[0], b: qp[1] || null }; }
     var ph = realPhotos(g, c), a = 0, b = 1, o = CARD_LEAD[g.key], sh = shotOf(g, c);
-    if (g.label && ph.length > 1 && c && c.key !== 'navy') { a = 1; b = 0; }
+    if (g.label && c && backAt(g, c, ph)) { a = backAt(g, c, ph); b = 0; }
     if (o && c && c.key === o[0] && ph.length > o[1]) { a = o[1]; b = a + 1 < ph.length ? a + 1 : 0; }
     if (sh && !(who === 'women' && sh.who !== 'w') && !(who === 'men' && sh.who !== 'm')) return { a: sh, b: ph[a] || ph[0], back: ph[a] || ph[0] };
     return { a: ph[a] || ph[0], b: ph.length > 1 ? ph[b] : null };
@@ -512,7 +514,7 @@
       '</div></div></section>';
   }
   // The opening moves: a new person every few seconds, each with the name and the price of what they wear, and the picture leads there.
-  var HERO_LIVE = [['balls', 'laundry', 'arcade'], ['disco', 'bumper', 'bounce'], ['podcast', 'falls', 'prayer']], HERO_PHONE = ['disco', 'laundry', 'bounce', 'arcade', 'bumper'];
+  var HERO_LIVE = [['balls', 'laundry', 'arcade'], ['disco', 'pottery', 'bounce'], ['podcast', 'falls', 'prayer']], HERO_PHONE = ['disco', 'laundry', 'bounce', 'arcade', 'pottery'];
   function wearing(name) {
     for (var i = 0; i < GROUPS.length; i++) for (var j = 0; j < GROUPS[i].colours.length; j++) if (GROUPS[i].base && liveOf(GROUPS[i], GROUPS[i].colours[j]) === name) return { g: GROUPS[i], c: GROUPS[i].colours[j] };
     return null;
