@@ -83,10 +83,12 @@
   var POST_TO = ['the United States', 'the United Kingdom', 'Canada', 'Australia', 'Germany'];
   var POST = { hoodie: [8, 7, 9, 13, 7], jumper: [8, 7, 9, 13, 7], tee: [4, 4, 7, 8, 5], 'kids-hoodie': [8, 7, 10, 13, 7], 'kids-tee': [5, 5, 7, 8, 5] };
   function postOf(g) { return g.kind === 'Knitted Jumper' || !g.base ? null : POST[(g.person === 'kids' ? 'kids-' : '') + g.base] || null; }
+  // The printed clothes take 2 to 5 working days. The knitted jumper takes 7 to 10 days, as its own description says. Nothing is claimed for the rest.
+  function madeIn(g) { return postOf(g) ? ', in about 2 to 5 working days' : g.kind === 'Knitted Jumper' ? ', in about 7 to 10 days' : ''; }
   // The makers' own size charts, in inches: [size, length, width across the chest]. A kind that is not here has no chart.
   var FLEECE = [['S', 27, 20], ['M', 28, 21], ['L', 29, 23], ['XL', 30, 25], ['2XL', 31, 26.5], ['3XL', 32, 28]];
   var SIZES = {
-    'Heavyweight Hoodie': FLEECE, 'Premium Hoodie': FLEECE, 'Premium Crew Jumper': FLEECE,
+    'Heavyweight Hoodie': FLEECE, 'Premium Hoodie': FLEECE, 'Premium Crew Jumper': FLEECE, 'Heavyweight Crew Sweatshirt': FLEECE,
     'Heavyweight T-Shirt': [['S', 26.625, 18.25], ['M', 28, 20.25], ['L', 29.375, 22], ['XL', 30.75, 24], ['2XL', 31.625, 26], ['3XL', 32.5, 27.75], ['4XL', 33.5, 29.75]],
     "Women's Relaxed T-Shirt": [['S', 25.25, 18.5], ['M', 26, 20], ['L', 26.75, 22], ['XL', 27.5, 24], ['2XL', 28.25, 26], ['3XL', 29, 28]],
     "Kids' Hoodie": [['XS', 19.75, 16], ['S', 21.25, 17], ['M', 22.5, 18], ['L', 24, 19], ['XL', 25.5, 20]]
@@ -706,7 +708,7 @@
     if (look.note && sz.length < 2) h += '<p class="sh-small opt-note">' + esc(look.note) + '</p>';
     h += '<p class="sh-err" id="sh-err" role="alert"></p>';
     h += '<div class="pdp-buy"><button class="btn navy" id="sh-add" type="button" data-add>Add to bag<span></span></button></div>';
-    h += '<ul class="lx-facts"><li>' + ICONS.made + (p._file ? 'Files to print, sent by email when you order' : 'Made for you when you order, in about 2 to 5 working days') + '</li>' +
+    h += '<ul class="lx-facts"><li>' + ICONS.made + (p._file ? 'Files to print, sent by email when you order' : 'Made for you when you order' + madeIn(g)) + '</li>' +
       (p._file ? '' : '<li>' + ICONS.box + '<span>' + (postOf(g) ? 'Postage about US$' + postOf(g)[0] + ' in the United States, US$' + postOf(g)[1] + ' to the United Kingdom, US$' + postOf(g)[3] + ' to Australia' : 'Postage is shown at checkout, before you pay') + '</span></li>') +
       '<li>' + ICONS.lock + 'Secure checkout by Fourthwall, in US dollars</li></ul>';
     // Graham's own words as the founder (23 December 2026), on the piece that he bought. Never shown as a customer's review.
@@ -719,7 +721,7 @@
     if (g.label) h += '<details><summary>The code on the back</summary><div><p>' + (g.quiet ? 'The line sits small on the back, and lower down is a small code, two inches across.' : 'Under the line on the back is a large code.') + ' Anyone who points a phone at it is taken to a short, free prayer for the sick, at howtoprayforthesickandexpectamiracle.com.</p></div></details>';
     if (g.label || g.hero) h += '<details><summary>When someone asks about it</summary><div><p>Ask them, \u201cCan I pray for you?\u201d Then ask, \u201cWhat would you like Jesus to do for you?\u201d You do not need to be a pastor. <a href="' + BOOK + '/wear?utm_source=label&amp;utm_content=piece#wearing">What to say, step by step</a></p></div></details>';
     if (p._file) h += '<details><summary>Paid for and sent by email</summary><div><p>This is a download. Nothing is sent in the post. Our shop partner Fourthwall takes the payment and emails the files to you. Any tax is worked out at checkout. The checkout is in US dollars, and your bank changes it to your own money.</p></div></details>';
-    else h += '<details><summary>Postage and delivery</summary><div>' + postTable(g) + '<p>Making it takes about 2 to 5 working days. After that, delivery takes about 3 to 7 working days inside the United States, and about 2 to 4 weeks to other countries.</p>' +
+    else h += '<details><summary>Postage and delivery</summary><div>' + postTable(g) + '<p>' + (postOf(g) ? 'Making it takes about 2 to 5 working days. After that, delivery takes about 3 to 7 working days inside the United States, and about 2 to 4 weeks to other countries.' : 'It is made for you' + madeIn(g) + ', then posted. The checkout shows the postage to your address before you pay.') + '</p>' +
       '<p>The checkout shows the exact postage and any tax before you pay. Some countries charge import duty, which the buyer pays. The checkout is in US dollars, and your bank changes it to your own money. Our shop partner, Fourthwall, takes the payment and posts your order to you.</p></div></details>' +
       '<details><summary>If something is wrong</summary><div><p>If the print is faulty or the piece is damaged, tell us within 30 days of receiving it, with a clear photograph. Fourthwall replaces it or refunds it.</p><p>Each piece is made for you, so it cannot be sent back because of its size' + (chartOf(g) ? '. Please look at the size guide first' : '') + '. Your rights under the law where you live stay the same.</p><p><a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/pages/returns-faq">The full returns page</a></p></div></details>';
     h += '</div>';
