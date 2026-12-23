@@ -1456,41 +1456,33 @@
   ]
  },
  {
-  "id": "matthew-10-8",
+  "id": "ad-shop",
   "kind": "reel",
-  "slot": "morning",
-  "topic": "When you are sent",
-  "layout": "headline",
+  "day": "2026-12-26",
+  "series": "advertisement",
+  "layout": "shop-advertisement",
+  "ai": true,
+  "verses": [
+   "John 19:30"
+  ],
   "media": [
    {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-10-8_headline_1080x1920.mp4",
     "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-10-8_headline_cover_1080x1920.jpg",
-    "cover_offset_ms": 8140,
-    "seconds": 11.64,
-    "alt": "When you are sent. Graham Marsland reads Matthew 10:8: Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give. Jesus is the healer."
+    "buffer_asset": "6b2aad213acf0e4fb4cc4e8e",
+    "cover_offset_ms": 1200,
+    "seconds": 26
    }
   ],
-  "caption": "When you are sent.\n\n“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.” (Matthew 10:8)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PrayForTheSick #Discipleship",
-  "series": "verse",
-  "ai": false,
+  "caption": "You are waiting for a coffee, and someone is reading your back.\n\nYou did not say a word. They point a phone at the code, and a free prayer opens, for them or for someone they love. No email needed.\n\nThen you turn around, and you ask, \"Can I pray for you?\"\n\nHoodies, jumpers and T-shirts. JESUS is the healer on the front, a line on the back, and a free prayer in the code: JesusIsTheHealer.shop\n\nWhat line would you wear on your back?\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\n\nDrawings and music made with AI. The designs are the real ones.\n\n#HowToPrayForTheSick #JesusIsTheHealer #ChristianClothing #FaithWear #ChristianHoodie",
   "youtube": {
-   "title": "When you are sent | Matthew 10:8 | Healing Scripture read aloud",
-   "description": "“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.” (Matthew 10:8)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "title": "Someone is reading your back",
+   "description": "You did not say a word. They scan the code on your hoodie, and a free prayer opens. Then you turn around, and you ask, \"Can I pray for you?\"\n\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube&utm_campaign=shop-advertisement\n\nThe free prayer in the code: https://howtoprayforthesickandexpectamiracle.com/wear\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\n\nDrawings and music made with AI. The designs are the real ones.\n\n#JesusIsTheHealer #ChristianClothing #FaithWear",
    "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)",
-     "Full length: Why Do Christians Pray 'in Jesus' Name'?"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
+   "isAiGenerated": true,
+   "madeForKids": false
   },
-  "day": "2026-12-26",
-  "verses": [
-   "Matthew 10:8"
-  ]
+  "words_source": "plan/shop-advertisement/post-words.md (project files): read again before booking",
+  "note": "Moved from 15 January to 26 December on 23 December 2026 (the clothing leads: plan/growth-plan.md). Shop address now JesusIsTheHealer.shop."
  },
  {
   "id": "film-clip-i-am-willing-a",
@@ -2238,32 +2230,40 @@
   "words_source": "plan/story-films/posts.json (project files): read again before booking"
  },
  {
-  "id": "ad-shop",
+  "id": "stand-02",
   "kind": "reel",
-  "day": "2027-01-15",
-  "series": "advertisement",
-  "layout": "shop-advertisement",
-  "ai": true,
+  "series": "stand",
+  "layout": "split",
+  "ai": false,
   "verses": [
-   "John 19:30"
+   "1 Peter 2:24"
   ],
+  "topic": "By His Stripes",
   "media": [
    {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-02_split_1080x1920.mp4",
     "type": "video",
-    "buffer_asset": "6b2aad213acf0e4fb4cc4e8e",
-    "cover_offset_ms": 1200,
-    "seconds": 26
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-02_split_cover_1080x1920.jpg",
+    "cover_offset_ms": 24433,
+    "seconds": 27.93
    }
   ],
-  "caption": "You are waiting for a coffee, and someone is reading your back.\n\nYou did not say a word. They point a phone at the code, and a free prayer opens, for them or for someone they love. No email needed.\n\nThen you turn around, and you ask, \"Can I pray for you?\"\n\nHoodies, jumpers and T-shirts. JESUS is the healer on the front, a line on the back, and a free prayer in the code: HowToPrayForTheSickAndExpectAMiracle.com/shop\n\nWhat line would you wear on your back?\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\n\nDrawings and music made with AI. The designs are the real ones.\n\n#HowToPrayForTheSick #JesusIsTheHealer #ChristianClothing #FaithWear #ChristianHoodie",
+  "caption": "By His Stripes.\n\nHealing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed.\n\n“He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”” (1 Peter 2:24)\n\nFrom Chapter Two of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #ByHisStripes",
   "youtube": {
-   "title": "Someone is reading your back",
-   "description": "You did not say a word. They scan the code on your hoodie, and a free prayer opens. Then you turn around, and you ask, \"Can I pray for you?\"\n\nThe clothes: https://howtoprayforthesickandexpectamiracle.com/shop?utm_source=youtube&utm_campaign=shop-advertisement\n\nThe free prayer in the code: https://howtoprayforthesickandexpectamiracle.com/wear\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\n\nDrawings and music made with AI. The designs are the real ones.\n\n#JesusIsTheHealer #ChristianClothing #FaithWear",
+   "title": "Stand on this: By His Stripes | Chapter Two | Read by the author",
+   "description": "Healing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed.\n\n“He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”” (1 Peter 2:24)\n\nFrom Chapter Two of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
    "categoryId": "22",
-   "isAiGenerated": true,
-   "madeForKids": false
+   "isAiGenerated": false,
+   "related": {
+    "best": [
+     "Full length: What Did Jesus Carry for Us?",
+     "Film 5: Carried"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
   },
-  "words_source": "plan/shop-advertisement/post-words.md (project files): read again before booking"
+  "day": "2027-01-15",
+  "note": "Back in the plan on 23 December 2026, in the place the shop film left."
  },
  {
   "id": "episode-someone-i-love",
@@ -2750,6 +2750,44 @@
   "words_source": "plan/episode-pictures/posts.json (project files)"
  },
  {
+  "id": "matthew-10-8",
+  "kind": "reel",
+  "slot": "morning",
+  "topic": "When you are sent",
+  "layout": "headline",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-10-8_headline_1080x1920.mp4",
+    "type": "video",
+    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/reel-matthew-10-8_headline_cover_1080x1920.jpg",
+    "cover_offset_ms": 8140,
+    "seconds": 11.64,
+    "alt": "When you are sent. Graham Marsland reads Matthew 10:8: Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give. Jesus is the healer."
+   }
+  ],
+  "caption": "When you are sent.\n\n“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.” (Matthew 10:8)\n\nListen, then read it aloud yourself. It is what God has said.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #HealingScripture #BibleVerse #PrayForTheSick #Discipleship",
+  "series": "verse",
+  "ai": false,
+  "youtube": {
+   "title": "When you are sent | Matthew 10:8 | Healing Scripture read aloud",
+   "description": "“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.” (Matthew 10:8)\n\nListen, then read it aloud yourself. It is what God has said.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#HealingScripture #BibleVerse #JesusHeals",
+   "categoryId": "22",
+   "isAiGenerated": false,
+   "related": {
+    "best": [
+     "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)",
+     "Full length: Why Do Christians Pray 'in Jesus' Name'?"
+    ],
+    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
+   }
+  },
+  "day": "2027-01-29",
+  "verses": [
+   "Matthew 10:8"
+  ],
+  "note": "Moved from 26 December for the shop film, 23 December 2026. Not 15 January: the Matthew 10:8 Story is booked for 26 December, so the verse is free again from 25 January."
+ },
+ {
   "id": "episode-keep-asking",
   "kind": "carousel",
   "channels": [
@@ -3119,43 +3157,6 @@
   ],
   "held": true,
   "held_note": "daily task 23 Dec 11:21 Melbourne: no new Instagram Stories (this week's orders)",
-  "was_day": "2026-12-31"
- },
- {
-  "id": "stand-02",
-  "kind": "reel",
-  "series": "stand",
-  "layout": "split",
-  "ai": false,
-  "verses": [
-   "1 Peter 2:24"
-  ],
-  "topic": "By His Stripes",
-  "media": [
-   {
-    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-02_split_1080x1920.mp4",
-    "type": "video",
-    "cover": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/reels/stand-02_split_cover_1080x1920.jpg",
-    "cover_offset_ms": 24433,
-    "seconds": 27.93
-   }
-  ],
-  "caption": "By His Stripes.\n\nHealing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed.\n\n“He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”” (1 Peter 2:24)\n\nFrom Chapter Two of my book, How to Pray for the Sick and Expect a Miracle, read by me. Listen, then read it aloud yourself.\n\nThere is a free prayer for tonight at the link in my profile. Keep seeing your doctor.\n\n#HowToPrayForTheSick #StandOnThis #HealingScripture #JesusHeals #ByHisStripes",
-  "youtube": {
-   "title": "Stand on this: By His Stripes | Chapter Two | Read by the author",
-   "description": "Healing is not an extra you talk God into. It was bought at the cross. By His stripes we are healed.\n\n“He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”” (1 Peter 2:24)\n\nFrom Chapter Two of How to Pray for the Sick and Expect a Miracle, read by Graham Marsland from the audiobook.\n\nJesus is the healer.\nKeep seeing your doctor.\n\nHowToPrayForTheSickAndExpectAMiracle.com\n\n#StandOnThis #HealingScripture #JesusHeals",
-   "categoryId": "22",
-   "isAiGenerated": false,
-   "related": {
-    "best": [
-     "Full length: What Did Jesus Carry for Us?",
-     "Film 5: Carried"
-    ],
-    "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
-   }
-  },
-  "held": true,
-  "held_note": "daily task 23 Dec 11:21 Melbourne: the story film of the four friends has 31 December",
   "was_day": "2026-12-31"
  },
  {
