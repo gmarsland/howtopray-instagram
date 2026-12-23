@@ -1,5 +1,0 @@
-# Podcast episode pages: a change waiting for the branch podcast-src
-
-`build-py.patch` and `words/` are the change to `build.py` on the branch `podcast-src` that made the live episode pages of 23 December 2026 (every word to read, the chapters and verses, the Apple, Spotify and YouTube buttons, the church kit, the visitor counter). The live build itself is commit 45ae834.
-
-At the next episode release, in a clone of `podcast-src` and before `release_next.py`: `git apply` the patch if build.py does not contain "Read the whole conversation", copy `words/` into the clone, and commit both. Without this, a release takes the new pages down.
