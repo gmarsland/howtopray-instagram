@@ -1334,7 +1334,7 @@
   function watchAdd() {
     var add = $('#sh-add'), bar = $('#sh-stick'); if (!add || !bar || !('IntersectionObserver' in window)) return;
     if (addIO) addIO.disconnect();
-    addIO = new IntersectionObserver(function (es) { bar.classList.toggle('show', !es[0].isIntersecting && es[0].boundingClientRect.top < 0); });
+    addIO = new IntersectionObserver(function (es) { bar.classList.toggle('show', !es[0].isIntersecting); }); // from the first screen: the button itself is far below the picture
     addIO.observe(add);
   }
   function switchGroup(h, focusSel) {
@@ -1390,7 +1390,8 @@
   // what a stranger wants to know before the pay page, in three short lines
   function bagFacts() {
     var posts = BAG.map(function (l) { var t = GKEY[l.g] && postOf(GKEY[l.g]); return t ? (HERE >= 0 ? t[HERE] : Math.min.apply(null, t)) : 0; }), most = Math.max.apply(null, posts);
-    return '<ul class="lx-facts bag-facts"><li>' + ICONS.box + '<span>' + (most ? 'Postage begins at about US$' + most + (HERE >= 0 ? ' to ' + POST_TO[HERE] : '') + (bagCount() > 1 ? ' for one piece, and more pieces add to it' : '') + '. You see it, and any tax, before you pay.' : 'You see the postage and any tax before you pay.') + '</span></li>' +
+    var files = BAG.length && BAG.every(function (l) { var g = GKEY[l.g]; return g && g.items[0]._file; }); // only things to print at home
+    return '<ul class="lx-facts bag-facts"><li>' + ICONS.box + '<span>' + (files ? 'No postage. The files come to you by email. You see any tax before you pay.' : most ? 'Postage begins at about US$' + most + (HERE >= 0 ? ' to ' + POST_TO[HERE] : '') + (bagCount() > 1 ? ' for one piece, and more pieces add to it' : '') + '. You see it, and any tax, before you pay.' : 'You see the postage and any tax before you pay.') + '</span></li>' +
       (most ? '<li>' + ICONS.made + '<span>Clothes: made in about 2 to 5 working days, ' + arrives() + '.</span></li>' : '') +
       '<li>' + ICONS.back + '<span>Faulty or damaged? Tell us within 30 days, and it is replaced or refunded.</span></li></ul>';
   }
