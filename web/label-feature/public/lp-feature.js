@@ -3,7 +3,7 @@
 // shop-ui.js asks two things of it: lpCoupon(bag, shop) for the checkout link, and lpBag(bag, shop) for a line in the bag.
 (function () {
   'use strict';
-  var O = null, T = 0, SHOP = null;
+  var O = null, T = 0, SHOP = null, TELL = null;
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function left() { return O && O.open ? O.left - (performance.now() - T) : 0; }
   function usd(n) { return 'US$' + (n % 1 ? n.toFixed(2) : n); }
@@ -33,8 +33,32 @@
   function pieceOf(id) { return ((SHOP && SHOP.pieces) || []).filter(function (p) { return (p.ids || []).indexOf(id) > -1; })[0]; }
   function link(p) { return '/shop/' + encodeURIComponent(p.slug); }
   function price(p) { return (p.from ? 'From ' : '') + usd(p.price); }
+  // The form for people who want to hear about the next offer. It is made once and moved, so that a drawing of the place never clears what somebody typed.
+  // The book's website sends one email with one button, and only that button puts a person on the list.
+  function tell() {
+    if (TELL) return TELL;
+    TELL = document.createElement('form');
+    TELL.className = 'sh-wide lp-tell'; TELL.noValidate = true;
+    TELL.innerHTML = '<div><h3 id="lp-tell-h">Now and then, an offer opens here.</h3><p id="lp-tell-p">It is open for less than a day, and we do not say when. Leave your email, and we will write when the next one opens.</p></div>' +
+      '<div><label for="lp-email">Your email</label><div class="lp-row"><input id="lp-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="lp-msg">' +
+      '<button type="submit" class="btn line">Tell me when the next one opens</button></div><p class="hp" aria-hidden="true"><label>Leave this empty<input name="company" tabindex="-1" autocomplete="off"></label></p>' +
+      '<p id="lp-msg" class="lp-msg" role="status"></p>' +
+      '<p class="lp-small">First look in your email, and press the button there. Then you are on the list. Every offer email has a link that stops them. <a href="/privacy">Privacy</a></p></div>';
+    TELL.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = TELL.elements, b = TELL.querySelector('button'), m = TELL.querySelector('.lp-msg'), sorry = 'That did not go through. Please try again in a few minutes.';
+      if (b.disabled) return;
+      function say(t, bad) { m.textContent = t; m.classList.toggle('lp-bad', bad); f.email.setAttribute('aria-invalid', bad ? 'true' : 'false'); }
+      if (!f.email.value.trim()) { say('Please enter your email address.', true); f.email.focus(); return; }
+      b.disabled = true; say('One moment.', false);
+      fetch('https://howtoprayforthesickandexpectamiracle.com/api/offers', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: f.email.value.trim(), company: f.company.value }) })
+        .then(function (r) { return r.json(); }).then(function (j) { say(j.message || sorry, !j.ok); if (j.ok) f.email.value = ''; }, function () { say(sorry, true); })
+        .then(function () { b.disabled = false; });
+    });
+    return TELL;
+  }
   function draw() {
-    var old = document.getElementById('lp-place'), hero = document.querySelector('.lx-hero');
+    var old = document.getElementById('lp-place'), hero = document.querySelector(O && O.open ? '.lx-hero' : '.lx-start') || document.querySelector('.lx-hero'); // an offer comes first; a weekly piece follows the pieces to begin with
     if (!hero || !O) { if (old) old.remove(); return; }
     var f = O.open ? O : O.feature, one = !O.open && f ? pieceOf(f.id) : null, some = O.open ? O.pieces.map(pieceOf).filter(Boolean) : [];
     if (!f || (O.open ? !some.length : !one)) { if (old) old.remove(); return; }
@@ -47,7 +71,7 @@
         return '<li><a href="' + esc(link(p)) + '"><span>' + esc(p.title + (p.words && p.words !== 'Jesus is the healer' ? ': ' + p.words : '')) + '</span><b>' + esc(price(p)) + '</b></a></li>'; }).join('') + '</ul>' +
         '<p class="lp-small">Put three or more in your bag. The saving comes off at checkout: 34 percent off these pieces, which is never less than the cheapest one free. Postage is extra. When it closes, it closes.</p><p class="lp-go">' + share + '</p>'
         : '<p class="lp-go"><a class="btn navy" href="' + esc(link(one)) + '">See it, ' + esc(price(one).replace('From', 'from')) + '</a>' + share + '</p>') + '</div></div>';
-    if (old) old.replaceWith(s); else hero.insertAdjacentElement('afterend', s);
+    if (old) old.remove(); s.appendChild(tell()); hero.insertAdjacentElement('afterend', s);
     s.querySelector('.lp-share').addEventListener('click', function () {
       var say = s.querySelector('.lp-said'), url = location.origin + (O.open ? '/' : link(one)) + '?utm_source=share&utm_medium=friend&utm_content=' + (O.open ? 'offer-' + O.id : 'feature');
       var text = f.share + (O.open ? ' ' + closing() : '');
@@ -61,9 +85,15 @@
     if (left() <= 0) { O = { open: false }; draw(); load(); return; }
     var e = document.querySelector('.lp-left'); if (e) e.textContent = 'That is ' + span(left()) + ' from now.';
   }
+  function key(o) { return o.open ? o.id + ' ' + o.closes : 'week ' + ((o.feature && o.feature.id) || ''); }
   function load() {
     var q = /[?&]at=([^&#]+)/.exec(location.search);
-    fetch('/api/offer' + (q ? '?at=' + q[1] : ''), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j) { O = j; T = performance.now(); draw(); } }).catch(function () { /* the shop works without it */ });
+    fetch('/api/offer' + (q ? '?at=' + q[1] : ''), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j) return;
+      var same = O && document.getElementById('lp-place') && key(j) === key(O);
+      O = j; T = performance.now();
+      if (same) tick(); else draw();
+    }).catch(function () { /* the shop works without it */ });
   }
   // shop-ui.js calls this once the shop is drawn
   window.lpPlace = function (shop) { SHOP = shop; if (O) draw(); };
