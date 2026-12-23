@@ -779,7 +779,7 @@ body.lx main { overflow-x: clip; }
   .lx-people { display: none; }
   /* the first screen: a film, the name and the three ways in, on every phone, whatever its height */
   .lx-hero-pics { width: 100%; padding-top: 10px; display: flex; justify-content: center; overflow: hidden; }
-  .lx-hero-pic, .lx-hero-pic.mid { --hh: clamp(160px, calc(100svh - var(--sh-hd) - var(--strip, 0px) - 316px), 600px); display: block; flex: none; width: min(100vw, calc(var(--hh) * 0.75)); }
+  .lx-hero-pic, .lx-hero-pic.mid { --hh: clamp(160px, calc(100svh - var(--sh-hd) - var(--strip, 0px) - 338px), 600px); display: block; flex: none; width: min(100vw, calc(var(--hh) * 0.75)); }
   .lx-hero-pic:not(.mid) { margin-inline: 10px; opacity: 0.45; }
   .lx-hero-pic.mid .lx-hero-frame { border-radius: 10px; }
   .lx-hero-pic:not(.mid) .lx-hero-frame { border-radius: 10px; }
@@ -850,7 +850,13 @@ body.lx main { overflow-x: clip; }
 
 /* the song opens the shop (24 December 2026) */
 .lx-hero-say { margin: 0; text-align: center; }
-@media (max-width: 759px) { .lx-hero-copy .sh-wide { display: flex; flex-direction: column; } .lx-hero-say { order: -1; margin: 0.1rem 0 0.9rem; } }
+@media (max-width: 759px) { .lx-hero-copy .sh-wide { display: flex; flex-direction: column; } .lx-hero-say { position: relative; z-index: 2; order: -1; margin: calc(-2.1rem - 0.4rem - 54px) 0 calc(2.1rem + 8px); } /* the song's button stands on the picture */
+  .lx-hero-pic.mid .lx-hero-tag, .lx-hero-tag { min-height: 2.1rem; }
+  .lx-hero-tag b { display: none; }
+  .lx-hero-song { min-height: 44px; padding: 0 1.1rem; font-size: 1.02rem; }
+  .lx-start { padding-block: 1rem 1.8rem; }
+  .lx-start .lx-hd { margin-bottom: 0.7rem; }
+  .lx-start .lx-sub { display: none; } }
 .lx-hero-song { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 46px; padding: 0 1.3rem; border: 0; border-radius: 999px; background: #d6b668; color: #13233f; font: 700 1.1rem/1 var(--sans, Carlito, Calibri, sans-serif); white-space: nowrap; cursor: pointer; box-shadow: 0 10px 30px rgba(9, 20, 40, 0.45); }
 .lx-hero-song:hover { background: #e2c47e; }
 .lx-hero-song svg { width: 24px; height: 24px; }

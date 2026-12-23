@@ -958,13 +958,20 @@
   }
 
   // The order of the front page (Graham, 23 December 2026: "Think about how the shop displays on mobile and what's the best sequence
-  // for everyone", "never confusing or hard", "without being distracting"). First the way into the clothes, then a door for whoever came
-  // for something else, four pieces, the story, everything, gifts, the song, the book. Nothing is said twice.
+  // for everyone", "never confusing or hard", "without being distracting"). First the way into the clothes, then four pieces (on a phone their
+  // tops stand on the first screen: of the first 12 phones only one came as far as them), a door for whoever came for something else, the story, everything, gifts, the song, the book. Nothing is said twice.
   function shopPage(box) {
     readFilters();
+    var early = $$('.lx-start .lx-card', box).map(function (li) { return [li.querySelector('a').getAttribute('href'), $('.card-pic img', li)]; });
     var hero = $('.lx-hero', box); while (hero.nextSibling) hero.nextSibling.remove();
     heroTags();
-    hero.insertAdjacentHTML('afterend', (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') + (FROM_FILM ? inTheFilm() + doors() : doors()) + startHere() + people() + getUp() + linesRail() + catalogue() + sickGift() + thereRail() + puzzlesRail() + giftsRail() + wornFilm() + songFilm() + bookFoot() + trust() + verse());
+    hero.insertAdjacentHTML('afterend', (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') + (FROM_FILM ? inTheFilm() + doors() + startHere() : startHere() + doors()) + people() + getUp() + linesRail() + catalogue() + sickGift() + thereRail() + puzzlesRail() + giftsRail() + wornFilm() + songFilm() + bookFoot() + trust() + verse());
+    // the first four stand on the page already (lib/front.mjs): the same pictures stay, so nothing goes blank when the list comes
+    $$('#start .lx-card').forEach(function (li) {
+      var now = $('.card-pic img', li), was = early.filter(function (e) { return e[0] === $('.lx-lk', li).getAttribute('href'); })[0];
+      if (!was || !now) return;
+      was[1].alt = now.alt; was[1].setAttribute('data-raw', now.getAttribute('data-raw')); now.replaceWith(was[1]);
+    });
     document.body.classList.add('lx');
     draw(true);
     wire(box);
@@ -972,6 +979,7 @@
     song(); heroLive(); rise(); worn();
     var hs = $('[data-hero-song]'); if (hs) hs.addEventListener('click', songShow);
     if (FROM_FILM) once('Front: came from a film');
+    window.addEventListener('scroll', function down() { if (window.scrollY > 150) { window.removeEventListener('scroll', down); once('Front: moved down'); } }, { passive: true });
     // how far down the front page people come: the four pieces, and everything in the shop
     [['#start', 'Front: four pieces seen'], ['#shop-all', 'Front: whole shop seen']].forEach(function (x) {
       var e = $(x[0]); if (!e || !('IntersectionObserver' in window)) return;
