@@ -1,5 +1,5 @@
 diff --git a/build.py b/build.py
-index d9f7b9a..55f8c39 100644
+index d9f7b9a..731dbd1 100644
 --- a/build.py
 +++ b/build.py
 @@ -98,6 +98,20 @@ STYLE = """
@@ -180,16 +180,27 @@ index d9f7b9a..55f8c39 100644
      out.append(FOOT)
      return '\n'.join(out)
  
-@@ -355,7 +457,7 @@ SHOW_DESCRIPTION = (
+@@ -349,14 +451,17 @@ def episode_page(e):
+ # The podcast feed for Apple Podcasts, Spotify and YouTube (2 December 2026). One feed; the apps read it.
+ FEED_URL = SITE + '/podcast/feed.xml'
+ OWNER_EMAIL = 'graham@howtoprayforthesickandexpectamiracle.com'   # Graham, 2 December 2026: the book's address
++# The audiobook on Spotify, on sale since 3 December 2026 (its page read on 24 December). Say no price, and not that it
++# is free or included there. It stays beside the free copy, so that nobody pays without knowing of that.
++SPOTIFY_BOOK = 'https://open.spotify.com/show/790OirnWwm9Nc6jfLx2PYZ'
+ SHOW_DESCRIPTION = (
+     'One question at a time, from the book How to Pray for the Sick and Expect a Miracle by Graham Marsland. '
+     'Each episode is for someone in particular: the one who is sick, a frightened parent, a tired carer, someone who has '
      'never prayed for anyone, someone still waiting, someone not sure God still heals, someone who leads others, someone '
      'getting to know Jesus. Graham opens and closes every episode. The two voices in between are made with artificial '
      'intelligence from the text of the book: they talk it through from the book and the Bible, and end with a prayer you '
 -    'can pray aloud. Jesus is the healer. Keep seeing your doctor. A free prayer, and the first chapter of the book free: '
+-    'https://howtoprayforthesickandexpectamiracle.com')
 +    'can pray aloud. Jesus is the healer. Keep seeing your doctor. A free prayer, and the whole audiobook free: '
-     'https://howtoprayforthesickandexpectamiracle.com')
++    'https://howtoprayforthesickandexpectamiracle.com The whole book, read by Graham, is on Spotify too: ' + SPOTIFY_BOOK)
  AI_LINE = ('Each episode opens and closes with Graham Marsland. The two voices in between are made with artificial '
             'intelligence from the text of the book How to Pray for the Sick and Expect a Miracle. They are not Graham, and '
-@@ -399,11 +501,12 @@ def feed():
+            'they have no stories of their own.')
+@@ -399,11 +504,13 @@ def feed():
          page = SITE + '/podcast/' + e['slug']
          text = (f"{e['description']}\n\nStand on this: {e['scripture']}. From the book: {book_parts(e['fromTheBook'])}.\n\n"
                  f"{AI_LINE}\n\nJesus is the healer. If you are still sick, you are not to blame, and you are not forgotten. "
@@ -198,10 +209,11 @@ index d9f7b9a..55f8c39 100644
 -        rich = ''.join('<p>' + x(par) + '</p>' for par in text.split('\n\n')[:-1]) + \
 -            '<p>A free prayer to pray tonight, and the first chapter of the book free: ' \
 -            '<a href="https://howtoprayforthesickandexpectamiracle.com">HowToPrayForTheSickAndExpectAMiracle.com</a></p>' \
-+                f"Keep seeing your doctor.\n\nThe whole book, read by Graham, free: {SITE}/free-copy\n\nA free prayer to pray tonight: {SITE}/pray\n\n"
++                f"Keep seeing your doctor.\n\nThe whole book, read by Graham, free: {SITE}/free-copy\n\nIt is on Spotify too: {SPOTIFY_BOOK}\n\nA free prayer to pray tonight: {SITE}/pray\n\n"
 +                f"Have you read the book? An honest rating on Goodreads helps the next person find it: {GOODREADS}")
-+        rich = ''.join('<p>' + x(par) + '</p>' for par in text.split('\n\n')[:-3]) + \
++        rich = ''.join('<p>' + x(par) + '</p>' for par in text.split('\n\n')[:-4]) + \
 +            f'<p>The whole book, read by Graham, free: <a href="{SITE}/free-copy">HowToPrayForTheSickAndExpectAMiracle.com/free-copy</a></p>' \
++            f'<p>It is on Spotify too: <a href="{SPOTIFY_BOOK}">the whole book on Spotify</a></p>' \
 +            f'<p>A free prayer to pray tonight: <a href="{SITE}/pray">HowToPrayForTheSickAndExpectAMiracle.com/pray</a></p>' \
 +            f'<p>Have you read the book? An honest rating on Goodreads helps the next person find it: <a href="{GOODREADS}">the book on Goodreads</a></p>' \
              f'<p>This episode on the website: <a href="{page}">{x(page)}</a></p>'
