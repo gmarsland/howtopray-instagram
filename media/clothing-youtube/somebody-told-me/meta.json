@@ -648,7 +648,7 @@
   "comment": "What was the first prayer you ever prayed? (A free prayer is the third link on our channel. Tap our name.)",
   "et_day": "2027-01-18",
   "melbourne": "Jan 18, 2027 11:50 PM",
-  "size": 8317331
+  "size": 8315818
  },
  "p-taxi": {
   "title": "What if nobody moves? | Find another way",
@@ -661,7 +661,7 @@
   "comment": "Who has never given up on you? (A free prayer is the third link on our channel. Tap our name.)",
   "et_day": "2027-01-04",
   "melbourne": "Jan 5, 2027 2:30 PM",
-  "size": 8979579
+  "size": 8977873
  },
  "p-ceiling": {
   "title": "What did the Lord see there? | Watch the ceiling",
@@ -674,7 +674,7 @@
   "comment": "Name one friend who would go through a roof for you. (A free prayer is the third link on our channel. Tap our name.)",
   "et_day": "2027-01-05",
   "melbourne": "Jan 6, 2027 4:00 AM",
-  "size": 5177588
+  "size": 5177774
  },
  "p-late": {
   "title": "Am I too old to help? | Watch the clock",
@@ -685,7 +685,7 @@
   "list": "Hoodies and jumpers",
   "cover": "p-late.jpg",
   "comment": "Who is the oldest person who ever prayed for you? (The shop is the first link on our channel. Tap our name.)",
-  "size": 10194941,
+  "size": 10194528,
   "et_day": "2027-01-14",
   "melbourne": "Jan 15, 2027 4:00 AM"
  },
@@ -698,7 +698,7 @@
   "list": "Learn to pray for someone who is sick",
   "cover": "p-stone.jpg",
   "comment": "What are you ready to put down today? (The shop is the first link on our channel. Tap our name.)",
-  "size": 7832894,
+  "size": 7832670,
   "et_day": "2027-01-02",
   "melbourne": "Jan 3, 2027 4:00 AM"
  },
@@ -711,9 +711,9 @@
   "list": "Learn to pray for someone who is sick",
   "cover": "p-tower.jpg",
   "comment": "Who is at the bottom of your tower, holding you up? (The shop is the first link on our channel. Tap our name.)",
-  "size": 11946824,
-  "et_day": "2027-01-03",
-  "melbourne": "Jan 4, 2027 4:00 AM"
+  "size": 11945521,
+  "et_day": "2027-01-22",
+  "melbourne": "Jan 22, 2027 11:50 PM"
  },
  "p-steps": {
   "title": "What if the door is shut? | Watch the wall",
@@ -724,7 +724,7 @@
   "list": "Learn to pray for someone who is sick",
   "cover": "p-steps.jpg",
   "comment": "Which door was shut, and how did you get in? (The shop is the first link on our channel. Tap our name.)",
-  "size": 6389352,
+  "size": 6388348,
   "et_day": "2027-01-04",
   "melbourne": "Jan 5, 2027 4:00 AM"
  },
@@ -1299,5 +1299,14 @@
   "comment": "Who stayed with you? (The shop is the first link on our channel. Tap our name.)",
   "melbourne": "Jan 21, 2027 4:00 AM",
   "et_day": "2027-01-20"
+ },
+ "whopays96": {
+  "title": "Who pays for your miracle? | Everybody gets a bill",
+  "desc": "Everybody gets a bill: the man in hospital, the nurse on her night shift, the one who broke the whole shelf. See who pays it. Eighteen questions, one answer, and a gospel song to sing with it.\n\n\"It is finished!\" John 19:30\n\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\nThe shop: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=who-pays\n\nTo open the shop, tap our name and then the first link.\n\nSend this to somebody who thinks that they still owe God.\n\nIf you are still sick, you are not to blame. Jesus is the healer. This is not a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI.\n\n#jesusisthehealer #gospelmusic #jesuspaiditall #itisfinished",
+  "list": "Learn to pray for someone who is sick",
+  "cover": "whopays96.jpg",
+  "comment": "Which of the eighteen questions is yours?",
+  "et_day": "2027-01-03",
+  "melbourne": "Jan 4, 2027 4:00 AM"
  }
 }
