@@ -37,6 +37,15 @@
     panes.forEach((p, i) => p.addEventListener('click', () => { put(i); big.showModal(); count('Course: window ' + p.dataset.film.slice(-6)); }));
     $('#bign')[0].hidden = panes.length < 2; $('#bign')[0].addEventListener('click', () => put(at + 1)); $('#bigc')[0].addEventListener('click', () => big.close());
     big.addEventListener('click', e => e.target === big && big.close()); big.addEventListener('close', () => { v.pause(); panes[at].focus({ preventScroll: true }); }); }
+  // The fawn waits until somebody presses. It plays once, without sound, and rests on its last picture. With motion off, only the last picture shows.
+  const fawn = document.querySelector('#fawn'), risen = document.querySelector('#risen');
+  if (calm) { fawn.hidden = true; risen.hidden = false; }
+  else { let v; const make = load => v || (v = Object.assign(document.createElement('video'), { muted: true, playsInline: true, preload: load, src: '/films/course-v1/deer-school-v1.mp4' }));
+    if (!thin && 'IntersectionObserver' in window) { const o = new IntersectionObserver(([x]) => { if (x.isIntersecting) { make('auto'); o.disconnect(); } }); o.observe(fawn); }
+    const word = fawn.querySelector('span'), end = () => { fawn.classList.remove('run'); word.textContent = 'See it again'; };
+    fawn.addEventListener('click', () => { if (fawn.classList.contains('run')) return; make('auto'); if (!v.isConnected) { v.setAttribute('aria-hidden', 'true'); v.addEventListener('ended', end);
+        v.addEventListener('playing', () => fawn.querySelector('img').src = risen.src, { once: true }); fawn.querySelector('img').after(v); count('Course: the fawn'); }
+      fawn.classList.add('run'); v.currentTime = 0; v.play().catch(() => { v.remove(); fawn.querySelector('img').src = risen.src; fawn.classList.remove('run'); word.hidden = true; }); }); }
   // The street moves only for those who want it to.
   const s = document.querySelector('.scene');
   if (s && !calm && !thin) { const v = Object.assign(document.createElement('video'), { muted: true, loop: true, playsInline: true, src: '/films/course-v1/rain.mp4' }); v.style.opacity = 0;

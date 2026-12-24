@@ -44,6 +44,12 @@
 #key ol{list-style:none;margin:0;padding:0;font:600 clamp(48px,14.5vw,136px)/1 var(--serif);letter-spacing:-.02em}
 #key li span{display:block;font:400 19px/1.4 var(--sans);letter-spacing:0;color:#dfe3ea;margin:10px auto 34px;max-width:22em}
 #key li:last-child span{margin-bottom:0}#key li{color:var(--cream)}#key li:nth-child(2){color:#ecd9a4}#key li:nth-child(3){color:var(--light)}
+/* the hall */
+#hall{background:#13233f}#hall .wrap{padding-top:0;display:grid;gap:26px;align-items:center;justify-items:center}#hall figure{margin:0;position:relative;width:min(100%,440px)}
+#fawn{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:pointer}#hall figure img,#fawn video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 58%;border-radius:8px}#fawn video{position:absolute;inset:0;height:100%}
+#fawn span{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);background:#0d1a2ee6;color:var(--cream);border:1.5px solid var(--gold);border-radius:4px;padding:11px 20px;font:700 19px/1.2 var(--sans);white-space:nowrap;transition:opacity .3s}#fawn.run span{opacity:0}
+#hall blockquote{margin:0;text-align:center}#hall blockquote p{font:italic 600 clamp(30px,7.6vw,38px)/1.15 var(--serif);margin:0 0 10px;text-wrap:balance}#hall cite{font:700 18px var(--sans);color:var(--light)}
+@media(min-width:900px){#hall .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px}#hall figure{order:2}#hall blockquote{text-align:left}#hall blockquote p{font-size:clamp(44px,4.6vw,64px)}}
 /* the house */
 #house{position:relative;background:#1b1418 url(/films/front-v3/brick-night.webp) 50% 0/270px;padding-top:0}
 .cornice{height:120px;margin-top:-34px;position:relative;z-index:1;background:url(/films/front-v3/cornice-night.webp) 50% 0/auto 100%;pointer-events:none}
@@ -111,6 +117,12 @@ form.again{max-width:760px;margin-top:40px}form.again label{display:block;font-w
     <li>Ask<span>Him to do what He said.</span></li>
     <li>Expect<span>Him to do it.</span></li>
   </ol>
+</div></section>
+<section id="hall"><div class="wrap">
+  <figure><button type="button" id="fawn"><img src="/films/course-v1/deer-school-v1-first.webp" alt="" width="720" height="1280" loading="lazy"><span>Press, and wait</span><b class="heard">, a short film without sound</b></button>
+  <img id="risen" hidden src="/films/course-v1/deer-school-v1-last.webp" alt="" width="720" height="1280" loading="lazy">
+  <span class="heard">A fawn lies on the floor of a hall while people sit in a circle. It stands up on its own legs and leaps out, and everybody rises with their hands to their faces.</span></figure>
+  <blockquote><p>“Strengthen the limp hands and steady the feeble knees!”</p><cite>Isaiah 35:3</cite></blockquote>
 </div></section>
 <section id="house"><div class="cornice" aria-hidden="true"></div><div class="wrap">
   <div class="say"><h2>Two windows open each Friday</h2>
