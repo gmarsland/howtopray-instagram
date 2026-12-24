@@ -95,10 +95,17 @@
     best.forEach(function (b) { if (alive.indexOf(b) < 0 && wake(b)) alive.push(b); });
   }
   function later() { if (!soon) soon = setTimeout(choose, 260); }
-  // a slow phone keeps the light and loses the small things
+  // A phone that stumbles keeps the light and loses the small things: one picture in ten that comes late, in two seconds out of two.
+  // A steady 30 a second is not stumbling: an iPhone that saves its battery draws so. The first seconds belong to the page itself.
   function measure() {
-    var n = 0, t0 = 0;
-    requestAnimationFrame(function f(t) { if (!t0) t0 = t; n++; if (t - t0 < 1000) requestAnimationFrame(f); else if (n / (t - t0) * 1000 < 45 && !D.hidden) H.classList.add('lv-low'); });
+    var bad = 0, go = function (then) {
+      var n = 0, late = 0, t0 = 0, last = 0;
+      requestAnimationFrame(function f(t) {
+        if (D.hidden) return; if (!t0) t0 = last = t; n++; if (t - last > 50) late++; last = t;
+        if (t - t0 < 1000) requestAnimationFrame(f); else { if (late > n / 10) bad++; then(); }
+      });
+    };
+    setTimeout(function () { go(function () { setTimeout(function () { go(function () { if (bad === 2) H.classList.add('lv-low'); }); }, 2000); }); }, 2500);
   }
 
   var io = new IntersectionObserver(function (es) {

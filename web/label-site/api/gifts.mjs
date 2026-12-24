@@ -2,6 +2,7 @@
 // The free prayer comes first. A gift that is not on sale leaves the page by itself. No line may say or hint that a thing heals.
 import { page, esc, SITE, BOOK } from '../lib/shell.mjs';
 import { listOf } from '../lib/groups.mjs';
+import { withSets } from '../lib/stage.mjs';
 
 const PATH = '/gifts-for-someone-who-is-sick';
 const GIFTS = [
@@ -15,14 +16,19 @@ const GIFTS = [
 ];
 const go = (path, place) => `${BOOK}${path}?utm_source=label&amp;utm_medium=gifts&amp;utm_content=${place}`;
 
+const picture = (x, name, f) => `<span class="card-pic"><img src="${f && f.dressed ? esc(f.dressed) : `${BOOK}/_vercel/image?url=${encodeURIComponent(x.image)}&amp;w=640&amp;q=75`}" alt="${esc(x.alt || name)}" width="600" height="800" loading="lazy"${f && f.set && !f.dressed ? ` style="background:url(${esc(f.set)}) center/cover;padding:9.333% 7%"` : ''}></span>`;
+
 export default async function handler(req, res) {
   let s = null;
   try { s = await listOf(); } catch (e) { console.error('gifts: the list did not come:', e.message); }
+  // each gift stands in front of its own stage set, as it does in the shop
+  const look = new Map();
+  for (const p of (s && withSets(s).products) || []) for (const c of p.colours || []) for (const f of c.photos || []) if (f.set || f.dressed) look.set(f.src, f);
   const pieces = (s && s.on && s.open !== false && s.pieces) || [];
   const here = GIFTS.map(([slug, name, why]) => ({ x: pieces.find((p) => p.slug === slug && (!p.until || Date.now() < Date.parse(p.until))), name, why })).filter((g) => g.x);
   // the book is Amazon's to sell, so it is never in the bag: the link goes to the page that shows how to send one as a gift
   const book = `<li><a href="${go('/give', 'book')}"><img src="${BOOK}/books/paperback.jpg" alt="The paperback, How to Pray for the Sick and Expect a Miracle" width="600" height="800" loading="lazy" style="object-fit:contain"><b>How to Pray for the Sick, the book</b></a><p>For the one who is praying. Fourteen short chapters, and healing Scriptures at the back to read aloud.</p><p class="gf-price">Sold by Amazon, in its own parcel</p></li>`;
-  const list = here.map(({ x, name, why }) => `<li><a href="/shop/${esc(x.slug)}"><img src="${BOOK}/_vercel/image?url=${encodeURIComponent(x.image)}&amp;w=640&amp;q=75" alt="${esc(x.alt || name)}" width="600" height="800" loading="lazy"><b>${esc(name)}</b></a><p>${esc(why)}</p><p class="gf-price">${x.from ? 'From ' : ''}US$${x.price % 1 ? x.price.toFixed(2) : x.price}</p></li>`);
+  const list = here.map(({ x, name, why }) => `<li><a href="/shop/${esc(x.slug)}">${picture(x, name, look.get(x.image))}<b>${esc(name)}</b></a><p>${esc(why)}</p><p class="gf-price">${x.from ? 'From ' : ''}US$${x.price % 1 ? x.price.toFixed(2) : x.price}</p></li>`);
   list.splice(3, 0, book);
   const cards = here.length ? list.join('\n') : '';
   res.statusCode = 200;
