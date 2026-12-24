@@ -1,7 +1,7 @@
 // The course: reads its pages, pictures and functions from one fixed commit, checks each one, and puts them on the site.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/daf3b5df6f0b10f9aa701d9dd3d905c58f87ce4b/web/course/';
+const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/19db027f506563a6b9b79cd3af25fb68f1b4e6f3/web/course/';
 for (const d of ['public/films/course-v1', 'public/course', 'api/course', 'lib', 'scripts/course']) mkdirSync(d, { recursive: true });
 await Promise.all([
   ['lib/course.js', 'lib/course.js', 'b041e768ec96156dc7c275cf478d0a26bf6c33b4'],
@@ -9,7 +9,7 @@ await Promise.all([
   ['api/open.js', 'api/course/open.js', '09daef0f935cfc04f4fff1db2dedaafb81f07a8e'],
   ['api/send-link.js', 'api/course/send-link.js', '8bb456ae92602f2ef400343bb4ce1fdd32359904'],
   ['api/status.js', 'api/course/status.js', '81d4ddaa70ebc19ff01320ed3c81d3a868935521'],
-  ['step.mjs', 'scripts/course/step.mjs', '1cf89334549f5d905b3b4237f45fadb59c48ab54'],
+  ['step.mjs', 'scripts/course/step.mjs', '711f00a3d66fd28348ed506271aba4eca4e09a46'],
   ['films.json', 'scripts/course/films.json', '5df00a15160e0ce6cb9f3eac2788fecbf1de6f27'],
   ['film.json', 'scripts/course/film.json', '3f1009bc5f1308aad60dc329a21621a7e6e2ecc3'],
   ['hall.html', 'scripts/course/hall.html', 'eb6764bbecac79dba3618b375fd9410f9c3493e9'],
