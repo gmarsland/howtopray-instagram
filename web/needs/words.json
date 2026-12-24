@@ -1,0 +1,475 @@
+{
+ "about": "Every prayer is a translation of the prayer on the English page named first in each entry, approved by Graham on 23 December 2026. Verses word for word: Spanish Reina-Valera 1909 (public domain) with accents of today; Portuguese Biblia Livre (CC BY 3.0 Brazil). Read at ebible.org on 25 December 2026. Order in a need: English page, address, title, h1, first line, verse, reference, prayer, what to do, words to send. NAME stands for the name.",
+ "es": {
+  "lang": "es",
+  "locale": "es_419",
+  "home": "es",
+  "picture": "oracion-por-un-enfermo.jpg",
+  "kicker": "Jesús es el sanador",
+  "nameLabel": "¿Por quién oras? Basta el nombre",
+  "namePlace": "Por ejemplo, María",
+  "blank": "su nombre",
+  "nameNote": "El nombre se queda en esta pantalla. No se envía ni se guarda.",
+  "self": "¿Oras por ti? Di «mí» o «me» donde está el nombre.",
+  "copy": "Copiar esta oración",
+  "copied": "Copiada",
+  "pick": "Ahora pulsa copiar",
+  "prayed": "Hoy hice esta oración",
+  "thanks": "Gracias por orar. Jesús es el sanador. Sigue pidiendo, y sigue viendo a tu médico.",
+  "thanksDone": "Gracias. Toda la gloria es para Jesús. Sigue viendo a tu médico.",
+  "counted": "Solo contamos el toque. No preguntamos quién eres ni por quién oraste.",
+  "prayId": "oracion",
+  "sendId": "enviar",
+  "toPray": "Orar ahora",
+  "toSend": "Enviarla a alguien",
+  "doH": "Lo que puedes hacer ahora",
+  "sendH": "Envíasela a alguien",
+  "wa": "Enviar por WhatsApp",
+  "copyWords": "Copiar el mensaje",
+  "moreH": "Más oraciones por los enfermos",
+  "all": "Oración por un enfermo, y cómo orar paso a paso",
+  "listH": "Una oración para cada necesidad",
+  "listP": "Elige la que más se parece a lo que estás viviendo hoy.",
+  "care": "Sigue viendo a tu médico y sigue el tratamiento que te han indicado. En una emergencia, llama primero a los servicios de emergencia.",
+  "needs": {
+   "operation": [
+    "prayer/before-an-operation",
+    "oracion-antes-de-una-operacion",
+    "Oración antes de una operación o cirugía · Isaías 41:10",
+    "Oración antes de una operación",
+    "La noche anterior suele ser la parte más larga. Hagan esta oración juntos esta noche, en el auto, o en la puerta del hospital.",
+    "No temas, que yo soy contigo; no desmayes, que yo soy tu Dios que te esfuerzo: siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia.",
+    "Isaías 41:10",
+    [
+     "Padre, acompaña a NAME en ese quirófano. Entra Tú primero, y quédate a su lado hasta que despierte.",
+     "Guía al cirujano, y dales a todos los que estén allí una mano firme y una mente clara.",
+     "Sostén a NAME con Tu mano derecha. Llévalo todo a buen fin, y dale sanidad, en el nombre de Jesucristo de Nazaret. Amén."
+    ],
+    [
+     "Pregunta antes de tomarle la mano, y di su nombre cuando ores.",
+     "Si ya está en el quirófano, ora donde estés. No tienes que estar en el mismo lugar.",
+     "Escribe el versículo en un papel pequeño para que lo lleve en su bolso."
+    ],
+    "Estoy orando por ti antes de tu operación. «No temas, que yo soy contigo»."
+   ],
+   "hospital": [
+    "prayer/beside-a-hospital-bed",
+    "oracion-por-un-enfermo-en-el-hospital",
+    "Oración por un enfermo en el hospital · Salmo 41:3",
+    "Oración por un enfermo en el hospital",
+    "Las máquinas suenan y la gente entra y sale. Aun así puedes orar, en voz baja, en menos de un minuto.",
+    "Jehová lo sustentará sobre el lecho del dolor: mullirás toda su cama en su enfermedad.",
+    "Salmo 41:3",
+    [
+     "Padre, Tú estás aquí, en esta habitación. Sostén a NAME en esta cama, cada hora del día y de la noche.",
+     "Bendice a los médicos y a los enfermeros que le cuidan.",
+     "Devuélvele la salud, y que salga de aquí caminando y bien, en el nombre de Jesucristo de Nazaret. Amén."
+    ],
+    [
+     "Pregunta primero: «¿Puedo orar por ti?» Si dice que no, quédate y hazle compañía.",
+     "Habla en voz baja, y detente si un enfermero necesita trabajar.",
+     "Si está durmiendo, ora sin despertarle. Deja el versículo junto a la cama."
+    ],
+    "Estoy orando por ti en esa habitación del hospital, y por todos los que te cuidan."
+   ],
+   "child": [
+    "prayer-for-my-sick-child",
+    "oracion-por-mi-hijo-enfermo",
+    "Oración por mi hijo enfermo o mi hija enferma · Marcos 9:24",
+    "Oración por mi hijo enfermo",
+    "Para una mamá o un papá. Puedes orar con sinceridad, aunque tengas miedo. Si te faltan las palabras, usa estas.",
+    "Y Jesús le dijo: Si puedes creer, al que cree todo es posible. Y luego el padre del muchacho dijo clamando: Creo, ayuda mi incredulidad.",
+    "Marcos 9:23-24",
+    [
+     "Padre, Tú amas a NAME aún más que yo. Tengo miedo, y te traigo a NAME.",
+     "Jesús, un padre clamó a Ti por su hijo: «Creo, ayuda mi incredulidad». Tú no lo rechazaste. Esa es también mi oración.",
+     "Te pido que sanes a NAME por completo. Quita el dolor. Dale descanso esta noche, y da sabiduría a los médicos y a los enfermeros.",
+     "En el nombre de Jesucristo de Nazaret, le hablo a esta enfermedad: vete.",
+     "Gracias, Padre, porque me escuchas. Toda la gloria es para Jesús. Amén."
+    ],
+    [
+     "Si tu hijo necesita ayuda urgente, llama primero a los servicios de emergencia. Luego ora.",
+     "Pregúntale, si ya puede responder: «¿Puedo orar por ti? ¿Qué quieres que Jesús haga por ti?»",
+     "Si has orado y todavía esperas, tú no tienes la culpa, y tu hijo tampoco. Sigue pidiendo, y sigue yendo al médico."
+    ],
+    "Mi familia necesita oración por un niño enfermo. Esta es una oración que todos podemos hacer hoy."
+   ],
+   "sleep": [
+    "prayer/when-you-cannot-sleep",
+    "oracion-para-dormir-cuando-alguien-esta-enfermo",
+    "Oración para dormir cuando alguien que amas está enfermo · Salmo 4:8",
+    "Oración cuando no puedes dormir porque alguien está enfermo",
+    "Es tarde, y todos duermen. Dios está despierto. Puedes entregarle lo que no puedes resolver antes de la mañana.",
+    "En paz me acostaré, y asimismo dormiré; porque solo tú, Jehová, me harás estar confiado.",
+    "Salmo 4:8",
+    [
+     "Padre, la noche es larga, y mis pensamientos hacen mucho ruido. Tú estás despierto, así que yo no tengo que estarlo.",
+     "Te entrego lo que no puedo resolver antes de la mañana.",
+     "Dale a NAME un sueño profundo que le haga bien esta noche. Cuida de NAME, y dale la salud, en el nombre de Jesucristo de Nazaret. Amén."
+    ],
+    [
+     "Ora despacio, con la luz apagada.",
+     "Luego repite solo el versículo, una y otra vez, hasta descansar.",
+     "Si la noche es difícil por el dolor, díselo al médico o al enfermero. Pueden ayudar."
+    ],
+    "Si esta noche no puedes dormir, estoy orando por ti. «En paz me acostaré, y asimismo dormiré»."
+   ],
+   "far": [
+    "prayer/for-someone-far-away",
+    "oracion-por-un-enfermo-que-esta-lejos",
+    "Oración por un enfermo que está lejos · Mateo 8:8",
+    "Oración por un enfermo que está lejos",
+    "Hoy no puedes sentarte a su lado. El centurión no le pidió a Jesús que fuera a su casa. Solo le pidió una palabra.",
+    "Señor, no soy digno de que entres debajo de mi techado; mas solamente di la palabra, y mi mozo sanará.",
+    "Mateo 8:8",
+    [
+     "Señor Jesús, hoy no puedo estar con NAME, pero para Ti ninguna distancia es grande.",
+     "El centurión solo pidió una palabra, y Tú te maravillaste de su fe.",
+     "Di la palabra sobre NAME, allí donde está, y dale sanidad, en el nombre de Jesucristo de Nazaret. Amén."
+    ],
+    [
+     "Acuerden una hora, y oren al mismo tiempo.",
+     "O llama por teléfono, pregunta si puedes orar, y haz la oración en la llamada.",
+     "Cuéntale que oraste, y cuándo volverás a orar."
+    ],
+    "Quisiera estar a tu lado. He orado por ti desde aquí, y esta noche oraré otra vez."
+   ],
+   "results": [
+    "prayer/while-you-wait-for-results",
+    "oracion-por-los-resultados-medicos",
+    "Oración por los resultados médicos, mientras esperas · Filipenses 4:6-7",
+    "Oración mientras esperas los resultados médicos",
+    "Miras el teléfono otra vez, y no hay noticias. Puedes darle la espera a Dios, una hora a la vez.",
+    "Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias. Y la paz de Dios, que sobrepuja todo entendimiento, guardará vuestros corazones y vuestros entendimientos en Cristo Jesús.",
+    "Filipenses 4:6-7",
+    [
+     "Padre, la espera es difícil. No sé qué van a decir, pero Tú ya lo sabes, y no le tienes miedo.",
+     "Te pido buenas noticias para NAME.",
+     "Mientras esperamos, rodea con Tu paz nuestro corazón y nuestra mente, en el nombre de Jesucristo de Nazaret. Amén."
+    ],
+    [
+     "Haz esta oración al despertar, antes de mirar el teléfono.",
+     "Dile a una persona qué día llegan los resultados, y pídele que ore contigo esa mañana.",
+     "Ve a la cita. Si puedes, lleva a alguien contigo, y anota lo que diga el médico."
+    ],
+    "Sé que esperas tus resultados. Le estoy pidiendo a Dios buenas noticias para ti."
+   ],
+   "pain": [
+    "prayer/when-you-are-in-pain",
+    "oracion-para-aliviar-el-dolor",
+    "Oración para aliviar el dolor, tuyo o de alguien que amas · Salmo 6:2",
+    "Oración por alguien que tiene dolor",
+    "El dolor no deja mucho lugar para las palabras. Esta oración es corta a propósito.",
+    "Ten misericordia de mí, oh Jehová, porque yo estoy debilitado: sáname, oh Jehová, porque mis huesos están conmovidos.",
+    "Salmo 6:2",
+    [
+     "Señor, duele. Hoy no tengo muchas palabras, y David tampoco tenía muchas. Ten misericordia.",
+     "Tú ves el dolor que tiene NAME.",
+     "Te pido que lo quites y que sanes lo que lo causa, en el nombre de Jesucristo de Nazaret. Amén."
+    ],
+    [
+     "Ora una línea a la vez, y detente a respirar.",
+     "Si oras por otra persona, pregúntale dónde le duele, y pídele a Dios por eso.",
+     "Después pregunta si algo ha cambiado. Si todavía hay dolor, ora otra vez. Si es nuevo o empeora, llama al médico."
+    ],
+    "Sé que hoy te duele. Le he pedido a Dios que quite el dolor, y esta noche se lo pediré otra vez."
+   ],
+   "afraid": [
+    "prayer/when-you-are-afraid",
+    "oracion-cuando-tengo-miedo-de-la-enfermedad",
+    "Oración cuando tienes miedo de la enfermedad · Salmo 56:3",
+    "Oración cuando tienes miedo de la enfermedad",
+    "El miedo muchas veces vuelve. David no le escondió el suyo a Dios, y tú tampoco tienes que esconderlo.",
+    "En el día que temo, yo en ti confío.",
+    "Salmo 56:3",
+    [
+     "Padre, tengo miedo. Tú ya lo sabes, así que te lo digo con claridad.",
+     "Pongo mi confianza en Ti, y cuando el miedo vuelva, lo haré otra vez.",
+     "Cuida de NAME. Dale sanidad, y calma nuestro corazón, en el nombre de Jesucristo de Nazaret. Amén."
+    ],
+    [
+     "Di el versículo en voz alta. Es tan corto que se aprende en un minuto.",
+     "Cuando vuelva el miedo, dilo otra vez. Eso no es fallar. Eso es confiar.",
+     "Si tienes miedo porque te sientes peor, llama a tu médico o a los servicios de emergencia."
+    ],
+    "Si hoy tienes miedo, di estas palabras conmigo: «En el día que temo, yo en ti confío»."
+   ],
+   "treatment": [
+    "prayer/when-the-treatment-is-long",
+    "oracion-durante-la-quimioterapia",
+    "Oración durante la quimioterapia o un tratamiento largo · Isaías 40:31",
+    "Oración durante un tratamiento largo",
+    "Hay muchas citas en el calendario, y fuerzas para un solo día a la vez. Pide las de hoy.",
+    "Mas los que esperan a Jehová tendrán nuevas fuerzas; levantarán las alas como águilas; correrán, y no se cansarán; caminarán, y no se fatigarán.",
+    "Isaías 40:31",
+    [
+     "Padre, todavía queda un largo camino, y NAME ya siente cansancio. Dale nuevas fuerzas para hoy.",
+     "Que el tratamiento le haga bien, y no daño.",
+     "Y haz lo que ningún tratamiento puede hacer: dale sanidad completa, en el nombre de Jesucristo de Nazaret. Amén."
+    ],
+    [
+     "Haz esta oración camino a cada cita.",
+     "Sigue yendo al tratamiento, y sigue tomando la medicina. Puedes pedirle a Dios que sane y darle gracias por los médicos.",
+     "Haz una marca en el calendario cada vez que ores. Verás cuántos días te ha sostenido."
+    ],
+    "Hoy oro por ti en tu tratamiento. Nuevas fuerzas para este día."
+   ],
+   "thanks": [
+    "prayer/thank-you-for-healing",
+    "oracion-de-gracias-por-la-sanidad",
+    "Oración para dar gracias a Dios por la sanidad · Lucas 17:15",
+    "Oración para dar gracias a Dios por la sanidad",
+    "Diez fueron sanados, y uno volvió para dar las gracias. Esta oración es para el que vuelve.",
+    "Entonces uno de ellos, como se vio que estaba limpio, volvió, glorificando a Dios a gran voz.",
+    "Lucas 17:15",
+    [
+     "Señor Jesús, diez fueron sanados, y uno volvió. Yo quiero ser el que vuelve.",
+     "Gracias por lo que has hecho por NAME.",
+     "Cuando vaya al médico para confirmarlo, que todos los que lo oigan sepan que fuiste Tú. Toda la gloria es Tuya. Amén."
+    ],
+    [
+     "Haz la oración en voz alta, con las personas que oraron contigo.",
+     "Deja que el médico lo confirme, y sigue tomando la medicina hasta que el médico te diga que pares.",
+     "Cuéntale a una persona lo que Dios ha hecho, pero solo con el permiso de quien estaba enfermo."
+    ],
+    "Hoy doy gracias a Dios contigo. Toda la gloria es para Jesús."
+   ]
+  }
+ },
+ "pt": {
+  "lang": "pt-BR",
+  "locale": "pt_BR",
+  "home": "pt",
+  "picture": "oracao-por-um-enfermo.jpg",
+  "kicker": "Jesus é quem cura",
+  "nameLabel": "Por quem você ora? Basta o nome",
+  "namePlace": "Por exemplo, Maria",
+  "blank": "nome da pessoa",
+  "nameNote": "O nome fica só nesta tela. Ele não é enviado nem guardado.",
+  "self": "Está orando por você? Diga “mim” ou “me” onde está o nome.",
+  "copy": "Copiar esta oração",
+  "copied": "Copiada",
+  "pick": "Agora toque em copiar",
+  "prayed": "Hoje eu fiz esta oração",
+  "thanks": "Obrigado por orar. Jesus é quem cura. Continue pedindo, e continue indo ao médico.",
+  "thanksDone": "Obrigado. Toda a glória é de Jesus. Continue indo ao médico.",
+  "counted": "Só contamos o toque. Não perguntamos quem você é, nem por quem orou.",
+  "prayId": "oracao",
+  "sendId": "enviar",
+  "toPray": "Orar agora",
+  "toSend": "Enviar para alguém",
+  "doH": "O que você pode fazer agora",
+  "sendH": "Envie para alguém",
+  "wa": "Enviar pelo WhatsApp",
+  "copyWords": "Copiar a mensagem",
+  "moreH": "Mais orações pelos enfermos",
+  "all": "Oração por um enfermo, e como orar passo a passo",
+  "listH": "Uma oração para cada necessidade",
+  "listP": "Escolha a que mais se parece com o que você está vivendo hoje.",
+  "care": "Continue indo ao médico e siga o tratamento que foi indicado. Em uma emergência, ligue primeiro para os serviços de emergência.",
+  "needs": {
+   "operation": [
+    "prayer/before-an-operation",
+    "oracao-antes-de-uma-cirurgia",
+    "Oração antes de uma cirurgia ou operação · Isaías 41:10",
+    "Oração antes de uma cirurgia",
+    "A noite anterior costuma ser a parte mais longa. Façam esta oração juntos hoje à noite, no carro, ou na porta do hospital.",
+    "Não temas, porque eu estou contigo; não te assombres, porque eu sou teu Deus. Eu te fortaleço, te ajudo, e te sustento com a minha mão direita de justiça.",
+    "Isaías 41:10",
+    [
+     "Pai, acompanha NAME naquela sala de cirurgia. Entra Tu primeiro, e fica ao seu lado até que acorde.",
+     "Guia o cirurgião, e dá a todos os que estiverem ali uma mão firme e uma mente clara.",
+     "Segura NAME com a Tua mão direita. Leva tudo a bom fim, e cura NAME, em nome de Jesus Cristo de Nazaré. Amém."
+    ],
+    [
+     "Pergunte antes de segurar a mão, e diga o nome da pessoa quando orar.",
+     "Se ela já está na sala de cirurgia, ore onde você estiver. Você não precisa estar no mesmo lugar.",
+     "Escreva o versículo em um papel pequeno para ela levar na bolsa."
+    ],
+    "Estou orando por você antes da sua cirurgia. “Não temas, porque eu estou contigo.”"
+   ],
+   "hospital": [
+    "prayer/beside-a-hospital-bed",
+    "oracao-por-um-enfermo-no-hospital",
+    "Oração por um enfermo no hospital · Salmo 41:3",
+    "Oração por um enfermo no hospital",
+    "As máquinas apitam e as pessoas entram e saem. Mesmo assim você pode orar, em voz baixa, em menos de um minuto.",
+    "O SENHOR o sustenta no leito de enfermidade; estando doente de cama, tu o restauras.",
+    "Salmo 41:3",
+    [
+     "Pai, Tu estás aqui, neste quarto. Sustenta NAME nesta cama, em cada hora do dia e da noite.",
+     "Abençoa os médicos e os enfermeiros que cuidam de NAME.",
+     "Restaura a sua saúde, e que NAME saia daqui andando e bem, em nome de Jesus Cristo de Nazaré. Amém."
+    ],
+    [
+     "Pergunte primeiro: “Posso orar por você?” Se a pessoa disser que não, fique e faça companhia.",
+     "Fale baixo, e pare se um enfermeiro precisar trabalhar.",
+     "Se a pessoa estiver dormindo, ore sem acordá-la. Deixe o versículo ao lado da cama."
+    ],
+    "Estou orando por você nesse quarto de hospital, e por todos os que cuidam de você."
+   ],
+   "child": [
+    "prayer-for-my-sick-child",
+    "oracao-pelo-meu-filho-doente",
+    "Oração pelo meu filho doente ou minha filha doente · Marcos 9:24",
+    "Oração pelo meu filho doente",
+    "Para uma mãe ou um pai. Você pode orar com sinceridade, mesmo com medo. Se faltarem palavras, use estas.",
+    "E Jesus lhe disse: “Se podes crer, tudo é possível ao que crê”. Logo o pai do menino, clamando com lágrimas, disse: “Creio, Senhor! Ajuda minha incredulidade”.",
+    "Marcos 9:23-24",
+    [
+     "Pai, Tu amas NAME ainda mais do que eu. Estou com medo, e trago NAME a Ti.",
+     "Jesus, um pai clamou a Ti pelo filho: “Creio, Senhor! Ajuda minha incredulidade”. Tu não o mandaste embora. Essa também é a minha oração.",
+     "Eu Te peço que cures NAME por completo. Tira a dor. Dá descanso a NAME esta noite, e dá sabedoria aos médicos e aos enfermeiros.",
+     "Em nome de Jesus Cristo de Nazaré, eu falo a esta enfermidade: vai embora.",
+     "Eu Te agradeço, Pai, porque Tu me ouves. Toda a glória é de Jesus. Amém."
+    ],
+    [
+     "Se o seu filho precisa de ajuda urgente, ligue primeiro para os serviços de emergência. Depois ore.",
+     "Pergunte, se ele já souber responder: “Posso orar por você? O que você quer que Jesus faça por você?”",
+     "Se você orou e ainda está esperando, a culpa não é sua, nem do seu filho. Continue pedindo, e continue indo ao médico."
+    ],
+    "Uma família precisa de oração por uma criança doente. Esta é uma oração que todos podemos fazer hoje."
+   ],
+   "sleep": [
+    "prayer/when-you-cannot-sleep",
+    "oracao-para-dormir-quando-alguem-esta-doente",
+    "Oração para dormir quando alguém que você ama está doente · Salmo 4:8",
+    "Oração quando você não consegue dormir porque alguém está doente",
+    "É tarde, e todos dormem. Deus está acordado. Você pode entregar a Ele o que não consegue resolver antes da manhã.",
+    "Em paz me deito e durmo; porque só tu, SENHOR, me fazes habitar seguro.",
+    "Salmo 4:8",
+    [
+     "Pai, a noite é longa, e os meus pensamentos fazem muito barulho. Tu estás acordado, então eu não preciso estar.",
+     "Eu Te entrego o que não consigo resolver antes da manhã.",
+     "Dá a NAME um sono profundo, que faça bem, esta noite. Cuida de NAME, e dá-lhe saúde, em nome de Jesus Cristo de Nazaré. Amém."
+    ],
+    [
+     "Ore devagar, com a luz apagada.",
+     "Depois repita só o versículo, várias vezes, até descansar.",
+     "Se a noite é difícil por causa da dor, avise o médico ou o enfermeiro. Eles podem ajudar."
+    ],
+    "Se você está sem dormir esta noite, estou orando por você. “Em paz me deito e durmo.”"
+   ],
+   "far": [
+    "prayer/for-someone-far-away",
+    "oracao-por-um-enfermo-que-esta-longe",
+    "Oração por um enfermo que está longe · Mateus 8:8",
+    "Oração por um enfermo que está longe",
+    "Hoje você não pode sentar ao lado dessa pessoa. O centurião não pediu que Jesus fosse à sua casa. Pediu só uma palavra.",
+    "Senhor, não sou digno de que entres sob meu telhado; mas dize somente uma palavra, e meu servo será curado.",
+    "Mateus 8:8",
+    [
+     "Senhor Jesus, hoje não posso estar com NAME, mas para Ti nenhuma distância é grande.",
+     "O centurião pediu só uma palavra, e Tu Te maravilhaste com a fé dele.",
+     "Dize a palavra sobre NAME, ali onde está, e cura NAME, em nome de Jesus Cristo de Nazaré. Amém."
+    ],
+    [
+     "Combinem uma hora, e orem ao mesmo tempo.",
+     "Ou telefone, pergunte se pode orar, e faça a oração na ligação.",
+     "Conte que você orou, e quando vai orar de novo."
+    ],
+    "Eu queria estar ao seu lado. Orei por você daqui, e hoje à noite vou orar de novo."
+   ],
+   "results": [
+    "prayer/while-you-wait-for-results",
+    "oracao-pelo-resultado-dos-exames",
+    "Oração pelo resultado dos exames, enquanto você espera · Filipenses 4:6-7",
+    "Oração enquanto você espera o resultado dos exames",
+    "Você olha o celular de novo, e não há notícias. Você pode entregar a espera a Deus, uma hora de cada vez.",
+    "Não estejais ansiosos por coisa alguma; mas em tudo, por meio de orações e súplicas com ações de gratidão, sejam os vossos pedidos conhecidos por Deus; e a paz de Deus, que excede todo entendimento, guardará os vossos corações e as vossas mentes em Cristo Jesus.",
+    "Filipenses 4:6-7",
+    [
+     "Pai, esperar é difícil. Eu não sei o que vão dizer, mas Tu já sabes, e não tens medo disso.",
+     "Eu Te peço boas notícias para NAME.",
+     "Enquanto esperamos, cerca com a Tua paz o nosso coração e a nossa mente, em nome de Jesus Cristo de Nazaré. Amém."
+    ],
+    [
+     "Faça esta oração ao acordar, antes de olhar o celular.",
+     "Diga a uma pessoa em que dia sai o resultado, e peça que ela ore com você naquela manhã.",
+     "Vá à consulta. Se puder, leve alguém com você, e anote o que o médico disser."
+    ],
+    "Sei que você está esperando o resultado dos exames. Estou pedindo a Deus boas notícias para você."
+   ],
+   "pain": [
+    "prayer/when-you-are-in-pain",
+    "oracao-para-aliviar-a-dor",
+    "Oração para aliviar a dor, sua ou de alguém que você ama · Salmo 6:2",
+    "Oração por alguém que está com dor",
+    "A dor não deixa muito espaço para palavras. Esta oração é curta de propósito.",
+    "Tem misericórdia de mim, SENHOR, porque estou fraco; cura-me, SENHOR, porque meus ossos estão perturbados.",
+    "Salmo 6:2",
+    [
+     "Senhor, dói. Hoje eu não tenho muitas palavras, e Davi também não tinha. Tem misericórdia.",
+     "Tu vês a dor de NAME.",
+     "Eu Te peço que a tires e que cures o que a causa, em nome de Jesus Cristo de Nazaré. Amém."
+    ],
+    [
+     "Ore uma linha de cada vez, e pare para respirar.",
+     "Se você ora por outra pessoa, pergunte onde dói, e peça a Deus por isso.",
+     "Depois pergunte se algo mudou. Se ainda há dor, ore de novo. Se a dor é nova ou está piorando, ligue para o médico."
+    ],
+    "Sei que hoje dói. Pedi a Deus que tire a dor, e hoje à noite vou pedir de novo."
+   ],
+   "afraid": [
+    "prayer/when-you-are-afraid",
+    "oracao-quando-tenho-medo-da-doenca",
+    "Oração quando você tem medo da doença · Salmo 56:3",
+    "Oração quando você tem medo da doença",
+    "O medo muitas vezes volta. Davi não escondeu o dele de Deus, e você também não precisa esconder o seu.",
+    "Quando eu temer, confiarei em ti.",
+    "Salmo 56:3",
+    [
+     "Pai, estou com medo. Tu já sabes, por isso eu digo com clareza.",
+     "Eu ponho a minha confiança em Ti, e quando o medo voltar, farei isso de novo.",
+     "Cuida de NAME. Cura NAME, e acalma o nosso coração, em nome de Jesus Cristo de Nazaré. Amém."
+    ],
+    [
+     "Diga o versículo em voz alta. É tão curto que se aprende em um minuto.",
+     "Quando o medo voltar, diga de novo. Isso não é falhar. Isso é confiar.",
+     "Se você está com medo porque se sente pior, ligue para o seu médico ou para os serviços de emergência."
+    ],
+    "Se hoje você está com medo, diga estas palavras comigo: “Quando eu temer, confiarei em ti.”"
+   ],
+   "treatment": [
+    "prayer/when-the-treatment-is-long",
+    "oracao-durante-a-quimioterapia",
+    "Oração durante a quimioterapia ou um tratamento longo · Isaías 40:31",
+    "Oração durante um tratamento longo",
+    "Há muitas consultas no calendário, e forças para um dia de cada vez. Peça as de hoje.",
+    "Mas os que confiam no SENHOR renovarão as forças, subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão.",
+    "Isaías 40:31",
+    [
+     "Pai, ainda há um longo caminho, e NAME já sente cansaço. Dá a NAME novas forças para hoje.",
+     "Que o tratamento faça bem, e não mal.",
+     "E faz o que nenhum tratamento pode fazer: cura NAME por completo, em nome de Jesus Cristo de Nazaré. Amém."
+    ],
+    [
+     "Faça esta oração a caminho de cada consulta.",
+     "Continue indo ao tratamento, e continue tomando o remédio. Você pode pedir a Deus que cure e agradecer a Ele pelos médicos.",
+     "Faça uma marca no calendário cada vez que orar. Você vai ver quantos dias Ele sustentou você."
+    ],
+    "Hoje oro por você no seu tratamento. Novas forças para este dia."
+   ],
+   "thanks": [
+    "prayer/thank-you-for-healing",
+    "oracao-de-agradecimento-pela-cura",
+    "Oração de agradecimento a Deus pela cura · Lucas 17:15",
+    "Oração de agradecimento a Deus pela cura",
+    "Dez foram curados, e um voltou para agradecer. Esta oração é para quem volta.",
+    "E um deles, vendo que estava curado, voltou, glorificando a Deus a alta voz.",
+    "Lucas 17:15",
+    [
+     "Senhor Jesus, dez foram curados, e um voltou. Eu quero ser aquele que volta.",
+     "Eu Te agradeço pelo que fizeste por NAME.",
+     "Quando for ao médico para confirmar, que todos os que ouvirem saibam que foste Tu. Toda a glória é Tua. Amém."
+    ],
+    [
+     "Faça a oração em voz alta, com as pessoas que oraram com você.",
+     "Deixe o médico confirmar, e continue tomando o remédio até o médico dizer que pode parar.",
+     "Conte a uma pessoa o que Deus fez, mas só com a permissão de quem estava doente."
+    ],
+    "Hoje agradeço a Deus com você. Toda a glória é de Jesus."
+   ]
+  }
+ }
+}
