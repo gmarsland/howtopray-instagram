@@ -97,7 +97,8 @@ ${doors(door('/free?utm_source=about', 'Hear the whole book, free', 'Read by Gra
 <li><div><b>Is it the same?</b> Ask if you may pray again. Never blame them, and do not blame yourself.</div></li>
 <li><div><b>Tell them you have not forgotten.</b> “I am still praying for you.”</div></li>
 </ol>
-${doors(door('/send?utm_source=next', 'Send them a prayer', 'It takes less than a minute.'), door('/pray?utm_source=next#not-yet', 'I do not see it yet', 'Words for when you are still waiting.'), door('/40?utm_source=next', 'Keep praying, for forty days', 'From 10 February to Easter. One short prayer each morning. Free.'))}`, { id: 'prayed' }),
+${doors(door('/send?utm_source=next', 'Send them a prayer', 'It takes less than a minute.'), door('/pray?utm_source=next#not-yet', 'I do not see it yet', 'Words for when you are still waiting.'), door('/40?utm_source=next', 'Keep praying, for forty days', 'From 10 February to Easter. One short prayer each morning. Free.'))}
+<p class='center'><a href='/prayed?utm_source=next'>Tap once, and your prayer is counted.</a> No names.</p>`, { id: 'prayed' }),
     band(`<h2>I listened to the book</h2>
 ${doors(door('/free-copy?utm_source=next', 'Give it to one person', 'Somebody you know is praying for someone sick. The whole audiobook is free for them too.'), door('/course?utm_source=next', 'Learn it one step at a time', `The course: a welcome and fourteen lessons, from 1 January. Each ends with one thing to do that week. ${COURSE}`), door('/church/kit?utm_source=next', 'Do it with your church this Sunday', 'A free kit: the words, the slides and the cards.'))}`, { mist: 1, id: 'listened' }),
     band(`<h2>I want to pray with other people</h2>
@@ -190,7 +191,7 @@ ${copy('bio', 'Graham Marsland lives in Melbourne, Australia, and spent more tha
 <p><button class='btn line' type='button' data-copy='say'>Copy the address</button></p>
 <p class='hint'>It opens the sign-up page for the free audiobook. It asks for a first name and an email address.</p>`),
     band(`<h2>For you, before the show</h2>
-${doors(door('/free?utm_source=hosts', 'Hear the whole book, free', 'A little under four hours, in fourteen chapters.'), door('/podcast', 'Our own podcast', 'Conversations that come from the book.'), door('/audiobook-cover.webp', 'The cover picture', 'Open it, and save it for your page.'))}`, { mist: 1 }),
+${doors(door('/free?utm_source=hosts', 'Hear the whole book, free', 'A little under four hours, in fourteen chapters.'), door('/podcast', 'Our own podcast', 'Conversations that come from the book.'), door('/about', 'Who is Graham?', 'The longer answer, from the book.'), door('/audiobook-cover.webp', 'The cover picture', 'Open it, and save it for your page.'))}`, { mist: 1 }),
     band(`<h2>Invite Graham</h2>
 <p>Tell us the name of your show, who listens, and which question you would begin with. Graham is in Melbourne, so please say which country you are in, and we will look for a time that suits you both.</p>
 <p><a class='btn gold' href='mailto:${MAIL}?subject=An%20invitation%20to%20our%20show&amp;body=The%20name%20of%20our%20show%3A%0AWho%20listens%3A%0AOur%20country%3A%0AThe%20question%20we%20would%20begin%20with%3A%0A'>Write the invitation</a></p>

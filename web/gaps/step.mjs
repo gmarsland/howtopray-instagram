@@ -28,6 +28,7 @@ const WAYS = {
   '/films': ['/jesus', 'Who is Jesus?'], '/christmas': ['/jesus', 'Who is Jesus, and how do I begin with Him?'],
   '/is-it-gods-will-to-heal-me': ['/jesus', 'I am only beginning with Jesus. Where do I start?'],
   '/how-to-pray-for-a-sick-friend': ['/next', 'I have prayed for my friend. What now?'],
+  '/40/easter': ['/next', 'The forty days are done. What now?'],
 };
 /* Pages that had no way to pass them on. The button is the one other pages have, and site.js makes it work. */
 const SEND = ['/jesus', '/next', '/about', '/crowd', '/healing-scriptures', '/give', '/prayed', '/quizzes', '/start', '/prayer-for-my-sick-child'];
@@ -71,6 +72,7 @@ export default async (get, root = './', words = './pages.mjs', open = false) => 
   writeFileSync(at('/pray'), swap(y, "<p>Coming soon to Kickstarter: <a href='/app'>help build the free prayer app</a>.</p>\n", '', 'the line at the foot of /pray'));
   writeFileSync(at('/home'), swap(swap(read('/home'), OLD, app, 'the app on /home'), '"/app?utm_source=home&amp;utm_content=app-link"', '"/the-app?utm_source=home&amp;utm_content=app-link"', 'the link to the app on /home'));
   writeFileSync(at('/wear'), swap(read('/wear'), '<a class="get door" href="/app"><h3>The prayer app</h3><p>We are building an app where the sick can ask for prayer, face to face. You can help.</p>', `<a class="get door" href="/the-app"><h3>The free prayer app</h3><p>Ask for prayer, face to face, and pray for others. ${DAY[+open]}</p>`, 'the app on /wear'));
+  writeFileSync(at('/course'), swap(read('/course'), 'The prayer app is free for every person. <a href="/the-app">', `The prayer app is free. ${DAY[+open]} <a href="/the-app">`, 'the app on /course'));
   if (open) {
     writeFileSync(at('/next'), swap(read('/next'), DAY[0], DAY[1], 'the app on /next'));
     writeFileSync(at('/help'), swap(read('/help'), HELP[0], HELP[1], 'the app on /help'));
@@ -79,6 +81,8 @@ export default async (get, root = './', words = './pages.mjs', open = false) => 
   /* 3. one line onward, before the foot */
   for (const [p, [href, label]] of Object.entries(WAYS)) writeFileSync(at(p), swap(read(p), '</main>', way(href, label) + '</main>', 'the end of ' + p));
   writeFileSync(at('/healings'), swap(read('/healings'), 'pray with me at 2 am</a>.</p>', 'pray with me at 2 am</a>.</p>\n  <p><a href="/jesus?utm_source=healings">Who is Jesus, who did all this?</a></p>', 'the end of /healings'));
+  /* a person who grieves is not offered a prayer for a sick child */
+  writeFileSync(at('/prayer/for-someone-who-is-grieving'), swap(read('/prayer/for-someone-who-is-grieving'), '<li><a href="/prayer-for-my-sick-child">A prayer for my sick child</a></li>', '<li><a href="/night">Awake in the night? A quiet page, with people you can call</a></li>', 'the list on the page for grief'));
   /* 4. the end of the audiobook */
   writeFileSync(at('/audiobook/listen'), swap(read('/audiobook/listen'), '<p>Would you like a copy to underline, or to give to a friend?', '<p><b><a href="/next?utm_source=listen">What now? Choose one next step.</a></b></p>\n      <p>Would you like a copy to underline, or to give to a friend?', 'the end of the audiobook'));
   /* 5. the foot of every page that has one */
