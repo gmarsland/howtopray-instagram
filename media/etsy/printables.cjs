@@ -31,7 +31,7 @@ function pictures(k) {
     .map(([n, h, t], i) => `<div class=a style="left:${130 + i * 600}px;top:440px;width:540px;height:760px;background:#1a2b49;border:3px solid #d6b668;border-radius:26px;padding:60px 50px;text-align:center"><div style="font:600 150px/1 Gelasio;color:#d6b668">${n}</div><div style="font:600 62px/1.15 Gelasio;margin:50px 0 34px">${h}</div><p style="font-size:42px">${t}</p></div>`).join('')}
    <div class="a lb" style="left:0;right:0;bottom:120px;text-align:center">Print as many as you need for your own home</div>`);
   if (s.journal) {
-    o['1'] = doc('dk', `<div class=a style="left:120px;top:250px;width:800px">${EM('#d6b668', 130)}<h1 style="margin-top:34px;font-size:112px">40 days of praying for the sick</h1><p style="color:#d6b668;margin-top:34px">One verse, one prayer and one person, each day.</p><div class=lb style="margin-top:60px;color:#f5f0e4;border-top:3px solid #d6b668;padding-top:30px;display:inline-block">A prayer journal to print</div></div>${at(page(1), 1050, 130, 820, 2)}`);
+    o['1'] = doc('dk', `<div class=a style="left:260px;right:260px;top:70px;text-align:center"><h1 style="font-size:104px">40 days, one page a day</h1><div class=lb style="margin-top:24px;font-size:38px">A prayer journal to print</div></div>${at(page(11), 1040, 340, 690, 5)}${at(page(1), 290, 300, 780, -3)}`);
     const spread = (h, a, b, l) => doc('lt', `<div class=a style="left:0;right:0;top:80px;text-align:center"><h1 style="font-size:84px">${h}</h1><div class=lb style="margin-top:22px">${l}</div></div>${at(page(a), 215, 330, 770)}${at(page(b), 1015, 330, 770)}`);
     o['2'] = spread('A page to read, and a page to write', 11, 12, 'Every day for forty days');
     o['3'] = spread('A day of rest, each week', 17, 18, 'Look back, and write what you saw God do');
@@ -40,8 +40,9 @@ function pictures(k) {
     return o;
   }
   const C = n => card(k, n);
-  o['1'] = doc('dk', `<div class=a style="left:110px;top:230px;width:800px">${EM('#d6b668', 130)}<h1 style="margin-top:34px;font-size:116px">${s.name}</h1><p style="color:#d6b668;margin-top:34px">${s.sub}</p><div class=lb style="margin-top:60px;color:#f5f0e4;border-top:3px solid #d6b668;padding-top:30px;display:inline-block">Print them at home today</div></div>
-    ${at(C(s.show[1]), 930, 90, 500, -8)}${at(C(s.show[2]), 1430, 120, 500, 8)}${at(C(s.show[0]), 1110, 500, 640, -1)}`);
+  // Etsy shows the middle square of this one: everything stays between 260 and 1740.
+  o['1'] = doc('dk', `<div class=a style="left:200px;right:200px;top:66px;text-align:center"><h1 style="font-size:106px;white-space:nowrap">${s.name.replace('prayer cards for care', 'cards for care')}</h1><div class=lb style="margin-top:22px;font-size:40px">Print them at home today</div></div>
+    ${at(C(s.show[1]), 285, 440, 560, -7)}${at(C(s.show[2]), 1155, 440, 560, 7)}${at(C(s.show[0]), 640, 340, 720, 0)}`);
   o['2'] = doc('lt', `${at(C(s.close), 130, 130, 910, -2)}<div class=a style="left:1150px;top:190px;width:740px"><h1>Words, when you have none</h1>
     ${[['A real moment', 'Each card is for one kind of day.'], ['A verse from the Bible', 'Berean Standard Bible.'], ['A short prayer', 'With a gap, so you can say the name.']].map(([a, b]) => `<div style="border-top:3px solid #d9c48f;margin-top:46px;padding-top:36px"><div style="font:600 56px Gelasio;color:#1f3a63">${a}</div><p style="font-size:42px;margin-top:12px">${b}</p></div>`).join('')}</div>`);
   o['4'] = doc('lt', `<div class=a style="left:120px;top:250px;width:800px">${EM('#a98431', 120)}<h1 style="margin-top:34px">Leave one behind</h1><p style="margin-top:40px">These say “I prayed for you today”, with lines for your own words.</p><p style="margin-top:34px">For a bedside table, a letterbox, or a coat pocket.</p></div>${at(C(s.give + 1), 1250, 110, 620, 7)}${at(C(s.give), 1010, 400, 740, -4)}`);
