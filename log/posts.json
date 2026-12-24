@@ -1185,7 +1185,7 @@
  {
   "key": "m-04",
   "channel": "youtube",
-  "due_at": "2026-12-26T14:35Z",
+  "due_at": "2027-01-19T14:35Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd41ea67e7d5caa7d25a0",
   "asset": "6b2ccea22b17905d139dc6ba",
@@ -2648,7 +2648,7 @@
  {
   "key": "n-up",
   "channel": "youtube",
-  "due_at": "2026-12-30T02:35Z",
+  "due_at": "2027-01-04T03:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cff0fa67e7d5caa8a8dcd",
   "asset": "6b2d3edfe100abe51483a6d5",
@@ -2906,12 +2906,12 @@
  {
   "key": "cboard",
   "channel": "youtube",
-  "due_at": "2026-12-30T20:20Z",
+  "due_at": "2027-01-03T02:55Z",
   "status": "scheduled",
   "buffer_post_id": "6b2be6af99c01d442d620a9d",
   "asset": "6b2ca600a058d7495b46324f",
   "film": "5 seconds",
-  "caption": "For your church: https://howtoprayforthesickandexpectamiracle.com/church?utm_source=youtube&utm_medium=short&utm_content=church-board\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nSunday at ten is a good time. So is Tuesday at two in the morning.\n\nPut this in your church chat and ask: who needs prayer tonight?\n\nThis is from the prayer app we are building for churches. It opens soon.\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#PrayForTheSick #Church #Jesus",
+  "caption": "For your church: https://howtoprayforthesickandexpectamiracle.com/church?utm_source=youtube&utm_medium=short&utm_content=church-board\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nSunday at ten is a good time. So is Tuesday at two in the morning.\n\nPut this in your church chat and ask: who needs prayer tonight?\n\nThis is from the prayer app we are building for churches. It opens first to people who are invited.\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#PrayForTheSick #Church #Jesus",
   "hashtags": [
    "#PrayForTheSick",
    "#Church",
@@ -4250,7 +4250,7 @@
  {
   "key": "cloak",
   "channel": "youtube",
-  "due_at": "2027-01-03T02:55Z",
+  "due_at": "2026-12-30T02:35Z",
   "status": "scheduled",
   "buffer_post_id": "6b2be6aeff3a78fdea5adbbc",
   "asset": "6b2c8912a2e584b19b54d6d7",
@@ -4425,7 +4425,7 @@
   "buffer_post_id": "6b2a6c987e85aa5318d39fd4",
   "asset": "6b2ca605e38776fb6ffd48be",
   "film": "5 seconds",
-  "caption": "For your church: https://howtoprayforthesickandexpectamiracle.com/church?utm_source=youtube&utm_medium=short&utm_content=church-roster\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nJoan did the flowers. Bill did the tea. One name never comes off.\n\n“If Jesus healed yesterday, He heals today.” From Chapter One of my book, read by me.\n\nSend this to everybody on a roster at your church.\n\nThis is from the prayer app we are building for churches. It opens soon.\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI. The voice is mine.\n\n#PrayForTheSick #Church #Jesus",
+  "caption": "For your church: https://howtoprayforthesickandexpectamiracle.com/church?utm_source=youtube&utm_medium=short&utm_content=church-roster\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nJoan did the flowers. Bill did the tea. One name never comes off.\n\n“If Jesus healed yesterday, He heals today.” From Chapter One of my book, read by me.\n\nSend this to everybody on a roster at your church.\n\nThis is from the prayer app we are building for churches. It opens first to people who are invited.\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The people, places and song are made with AI. The voice is mine.\n\n#PrayForTheSick #Church #Jesus",
   "hashtags": [
    "#PrayForTheSick",
    "#Church",
@@ -4650,7 +4650,7 @@
  {
   "key": "does",
   "channel": "youtube",
-  "due_at": "2027-01-04T03:00Z",
+  "due_at": "2026-12-30T20:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2a7197567320170e7926c2",
   "asset": "6b2cc181a2e584b19b55132e",
@@ -5217,7 +5217,7 @@
   "buffer_post_id": "6b2ca681a67e7d5caa6f5fdf",
   "asset": "6b2d0d2a2b17905d139e1eae",
   "film": "5 seconds",
-  "caption": "For your church: https://howtoprayforthesickandexpectamiracle.com/church?utm_source=youtube&utm_medium=short&utm_content=church-duel\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nOne minister is quick. The other one is quicker.\n\nSend this to the church across the road, and to your own pastor.\n\nThis is from the prayer app we are building for churches. It opens soon.\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#PrayForTheSick #Church #Jesus",
+  "caption": "For your church: https://howtoprayforthesickandexpectamiracle.com/church?utm_source=youtube&utm_medium=short&utm_content=church-duel\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nOne minister is quick. The other one is quicker.\n\nSend this to the church across the road, and to your own pastor.\n\nThis is from the prayer app we are building for churches. It opens first to people who are invited.\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#PrayForTheSick #Church #Jesus",
   "hashtags": [
    "#PrayForTheSick",
    "#Church",
@@ -8735,7 +8735,7 @@
  {
   "key": "SF-story",
   "channel": "youtube",
-  "due_at": "2027-01-19T11:30Z",
+  "due_at": "2026-12-26T14:35Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27b4b187c1e57cc73835",
   "asset": "6b2d25f8a8521f015f9b8085",
