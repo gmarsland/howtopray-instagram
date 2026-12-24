@@ -10,7 +10,7 @@
   var FIRST = ['A free prayer for tonight', 'The whole shop', 'The audiobook, free', 'The book, every edition', 'The podcast, free', 'For your church', 'Where is my order?', 'Who is Jesus?'];
   // words of fear and grief: the prayer comes first, and nothing that is sold is shown
   var HARD = /\b(afraid|scared|terrified|fright\w*|panic\w*|anxi\w*|dying|die|died|dead|death|funeral|grie\w*|widow\w*|passed away|miscarr\w*|stillb\w*|terminal|palliative|hospice|cancer|tumou?r|chemo\w*|icu|intensive care|coma|stroke|hopeless|no hope|lonely|alone|depress\w*|despair|suicid\w*|kill myself|end it|end my life|self.?harm|hurt myself|want to die|give up|help me|abuse\w*|emergency)\b/i;
-  var DANGER = /suicid|kill myself|end it all|end my life|self.?harm|hurt myself|want to die|don.?t want to live|(cut|cutting) myself|better off dead|no reason to live|overdose/i;
+  var DANGER = /suicid|(kill|killing|hurt|hurting|harm|harming|cut|cutting) my ?self|(end|ending) it all|(end|ending|take|taking) my (own )?life|self.?harm|(want to|wanna|ready to) die|wish (i|that i) (was|were) dead|better off dead|(don.?t|do not) want to (live|be alive|be here|wake up)|(can.?t|cannot) go on|no reason to live|overdose|quiero morir|no quiero vivir|matarme|quitarme la vida|quero morrer|n[a\u00e3]o quero (mais )?viver|me matar|tirar a minha vida/i, going = null;
   // somebody has died: words for the person who is left, never a page about somebody who is sick
   var GONE = /\b(died|dead|death|funeral|burial|buried|cremat\w*|grie[fv]\w*|mourn\w*|widow\w*|passed (away|on)|miscarr\w*|stillb\w*|lost (my|our|her|his|a|the) (\w+ )?(mum|mom|mother|dad|father|wife|husband|son|daughter|child|baby|brother|sister|friend|partner|gran\w*|nan\w*|uncle|aunt\w*|cousin|twins?))\b/i, FORGONE = ['Somebody I love has died', 'For someone who is grieving', 'Awake in the night', 'For a broken heart', 'When you feel alone'], FORDANGER = ['A free prayer for tonight', 'Awake in the night', 'When you feel alone', 'In the darkest valley'];
   var SMALL = /^(a|an|the|i|is|my|me|to|for|of|on|in|and|do|does|how|what|where|can|you|your|with|it|am|are|have|need|want|get|some|who|has|had|have|been|there|this|that|we|he|she)$/;
@@ -31,6 +31,7 @@
   }
   function hit(t, words) { var best = 0; for (var i = 0; i < words.length; i++) { var w = words[i], v = w === t ? 3 : (t.length > 1 && w.indexOf(t) === 0) || (w.length > 3 && t === w + 's') ? 2 : near(t, w) ? 1 : 0; if (v > best) best = v; } return best; }
   function search(q) {
+    if (!LIST) { var bad = DANGER.test(q.replace(/\u2019/g, "'")), low = bad || HARD.test(q) || ILL.test(q), at = 'https://howtoprayforthesickandexpectamiracle.com/'; return { list: low ? [['A free prayer for tonight', at + 'pray#tonight', 'pray'], ['Awake in the night', at + 'night', 'pray']] : [], hard: low, danger: bad }; }
     var named = function (l) { return l.map(function (n) { return LIST.filter(function (x) { return x[0] === n; })[0]; }).filter(Boolean); };
     var all = plain(q).split(' ').filter(Boolean), ts = all.filter(function (t) { return !SMALL.test(t); }); if (!ts.length) ts = all;
     var danger = DANGER.test(q.replace(/\u2019/g, "'")), gone = !danger && GONE.test(q) && !/dead sea|(raises?|raised|raising|from) the dead|dead to life/i.test(q), thing = THING.test(q), hard = danger || HARD.test(q) || (ILL.test(q) && !thing), hits = [];
@@ -66,10 +67,10 @@
     if (note.querySelector('.fd-t')) return;
     note.classList.add('fd-help'); if (!document.getElementById('fd-card')) { var st = document.createElement('style'); st.id = 'fd-card'; st.textContent = CARD; document.head.appendChild(st); }
     var at = home(), line = function (c) { return '<p class="fd-c">' + c[0] + '</p><p class="fd-t"><a href="tel:' + c[2].replace(/ /g, '') + '">' + c[1] + ' ' + c[2] + '</a><a class="fd-sos" href="tel:' + c[3] + '">In danger: ' + c[3] + '</a></p>'; };
-    note.innerHTML = '<p>You matter to God. Please talk to a person now. They listen at any hour, and they will not be shocked.</p>' + (at < 0 ? '' : line(LISTEN[at])) + '<details' + (at < 0 ? ' open' : '') + '><summary>' + (at < 0 ? 'Choose your country' : 'Another country') + '</summary>' + LISTEN.filter(function (c, i) { return i !== at; }).map(line).join('') + '<p class="fd-t"><a href="https://findahelpline.com" rel="noopener">Every other country</a></p></details>';
+    note.innerHTML = '<p>You matter to God. Please talk to a person now. They listen at any hour, and they will not be shocked.</p>' + (at < 0 ? '' : line(LISTEN[at])) + '<details' + (at < 0 ? ' open' : '') + '><summary>' + (at < 0 ? 'Choose your country' : 'Another country') + '</summary>' + LISTEN.filter(function (c, i) { return i !== at; }).map(line).join('') + '<p class="fd-t" style="margin-top:.8rem"><a href="https://findahelpline.com" rel="noopener">Every other country</a></p></details>';
   }
   function show() {
-    if (!LIST) return; var q = input.value.trim(), r, note = box.querySelector('.fd-note'); note.hidden = true;
+    if (!LIST && !search(input.value).danger) return; var q = input.value.trim(), r, note = box.querySelector('.fd-note'); note.hidden = true;
     if (!q) r = { list: FIRST.map(function (n) { return LIST.filter(function (x) { return x[0] === n; })[0]; }).filter(Boolean) };
     else r = search(q);
     if (r.danger) { note.hidden = false; listen(note); }
@@ -103,12 +104,12 @@
     box.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); var n = box.querySelector('.fd-note'), a = n.hidden ? out.querySelector('a') : null; if (!n.hidden) { n.querySelector('a').focus(); return; } if (a && input.value.trim()) a.click(); });
   }
   function load() {
-    if (LIST) return Promise.resolve(LIST);
-    return fetch(FROM + '/find.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { LIST = d.map(function (x) { x.n = plain(x[0]).split(' '); x.w = plain(x[3] || '').split(' '); return x; }); if (box) show(); return LIST; }, function () { if (box) box.querySelector('.fd-h').textContent = 'The list did not come. Please try again.'; });
+    if (LIST || going) return going || Promise.resolve(LIST);
+    return going = fetch(FROM + '/find.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { going = null; LIST = d.map(function (x) { x.n = plain(x[0]).split(' '); x.w = plain(x[3] || '').split(' '); return x; }); if (box) show(); return LIST; }).catch(function () { going = null; if (box && !search(input.value).danger) box.querySelector('.fd-h').textContent = 'The list did not come. Please try again.'; });
   }
   function open(from) { if (!box) build(); before = from || document.activeElement; if (!box.open) box.showModal(); input.focus(); if (LIST) show(); else load(); count('Search: opened'); }
   // for a page that draws its own box: lpFind.load().then(function () { lpFind.search('my son is sick').list }) gives rows of [name, address, kind, words]
-  window.lpFind = { load: load, search: search, open: open, mark: mark, kinds: KIND, listen: listen };
+  window.lpFind = { load: load, search: search, open: open, mark: mark, kinds: KIND, listen: listen, ready: function () { return !!LIST; } };
   document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-find-open]'); if (b) { e.preventDefault(); open(b); } });
   document.addEventListener('keydown', function (e) { if (window.findKey === false || e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable || document.querySelector('dialog[open]')) return; e.preventDefault(); open(); });
 }());

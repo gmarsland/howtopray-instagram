@@ -92,7 +92,7 @@ ${tonight(path, book)}<footer class="ft"><svg class="ft-hill" viewBox="0 0 1200 
 <script src="/lp-feature.js" defer></script>
 <script src="/shop-ui.js" defer></script>
 <script src="/living.js" defer></script>
-<script src="/find.js" defer></script>
+<script src="/find.js?5" defer></script>
 </body>
 </html>
 `;
