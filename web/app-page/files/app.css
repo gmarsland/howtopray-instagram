@@ -208,7 +208,7 @@ summary::after { content:''; position:absolute; right:10px; top:50%; width:12px;
 details[open] summary::after { transform:rotate(225deg); margin-top:-3px; }
 details > p { padding:0 0 22px; max-width:44rem; } details > p + p { margin-top:-8px; }
 #questions .head2 { margin-bottom:28px; }
-#now a.door { text-decoration:none; display:block; color:var(--ink); } #now a.door:hover { border-color:var(--navy); } #now a.door u { font-weight:700; color:var(--navy); display:inline-block; }
+#now .onward { margin-top:34px; max-width:46rem; } #now a.door { text-decoration:none; display:block; color:var(--ink); } #now a.door:hover { border-color:var(--navy); } #now a.door u { font-weight:700; color:var(--navy); display:inline-block; }
 #send { background:var(--navy); color:var(--cream); text-align:center; } #send .wrap > * + * { margin-top:18px; } #send .row { justify-content:center; }
 #send .bubble { max-width:34rem; margin-inline:auto; padding:22px 26px; border-radius:28px 28px 28px 8px; background:var(--panel); text-align:left; }
 footer { background:var(--night); color:var(--dim); padding:60px 0 120px; text-align:center; }

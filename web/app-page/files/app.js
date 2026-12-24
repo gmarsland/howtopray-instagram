@@ -145,7 +145,7 @@
         if (!j.ok) { say(j.message || 'That did not go through. Please check your email address and try again.', true); return; }
         try { sessionStorage.setItem('firstName', first); if (j.key) { localStorage.setItem('abKey', j.key); localStorage.setItem('gfName', first); } } catch (x) {}
         say(''); form.reset(); form.hidden = true;
-        var t = $('.thanks'); $('.thanks [data-name]').textContent = first; $('[data-mailed]').hidden = !j.emailed; t.hidden = false; t.focus(); count('App page: will be told');
+        var t = $('.thanks'); $('.thanks [data-name]').textContent = first; $('[data-mailed]').hidden = !j.emailed; t.hidden = false; t.focus(); if ($('#pill')) $('#pill').remove(); count('App page: will be told');
       }).catch(function () { go.disabled = false; say('The connection dropped. Please try again.', true); });
   });
 
