@@ -13,7 +13,6 @@
   var MONEY = { au: 'A$', nz: 'NZ$', us: 'US$' }, ENDS = { au: '7 pm on Friday 1 January, Melbourne time', nz: '9 pm on Friday 1 January, New Zealand time', us: 'the end of December 31' };
   function show() {
     var c = chosen('country').value, n = count(), full = price(n), p = early ? full * 0.75 : full, au = c === 'au', sign = MONEY[c], first = early ? 'for the first year' : 'for the year';
-    $('input[name="country-top"][value="' + c + '"]').checked = true;
     all('[data-cur]').forEach(function (e) { e.textContent = sign; });
     all('[data-for]').forEach(function (e) { e.hidden = e.getAttribute('data-for') !== c; });
     all('[data-low]').forEach(function (e) { e.hidden = !early; });
@@ -21,14 +20,21 @@
     all('[data-order]').forEach(function (e) { e.href = '/church/order?c=' + c + (n ? '&n=' + n : ''); });
     $('[data-total]').textContent = n ? sign + money(p) : 'How many people?';
     $('[data-rest]').textContent = !n ? 'Please enter a number, up to 20,000.' : au ? first + ', plus GST. A$' + money(p * 1.1) + ' with GST.' : first + '.';
+    $('[data-total2]').textContent = $('[data-total]').textContent; $('[data-rest2]').textContent = $('[data-rest]').textContent;
+    printed(c, n);
     // The paper roll shows how the sum is made.
     var line = function (a, b) { return '<div><dt>' + a + '</dt><dd>' + b + '</dd></div>'; };
     $('[data-lines]').innerHTML = !n ? '' : (n < 25 ? line('The smallest price, for 25 people', sign + money(full)) : line(money(Math.min(n, 250)) + ' people × ' + sign + '50', sign + money(50 * Math.min(n, 250))) + (n > 250 ? line(money(n - 250) + ' more × ' + sign + '25', sign + money(25 * (n - 250))) : '')) + (early ? line('25% less, first year', '−' + sign + money(full - p)) : '');
     $('[data-size]').textContent = n ? money(n) + (n === 1 ? ' person' : ' people') : 'Your number of people';
     $('[data-cost]').textContent = !n ? 'Please enter it above' : sign + money(p) + ' ' + first + (au ? ', A$' + money(p * 1.1) + ' with GST' : '');
   }
+  // The page to print for a meeting. Country, size and name stand after #, so they reach no website.
+  function printed(c, n) {
+    var name = ''; try { name = sessionStorage.getItem('church') || ''; } catch (e) {}
+    $('[data-print]').href = '/church/leaders#c=' + c + (n ? '&n=' + n : '') + (name ? '&for=' + encodeURIComponent(name) : '');
+  }
   function choose(c) { $('input[name="country"][value="' + c + '"]').checked = true; show(); }
-  all('input[name="country"], input[name="country-top"]').forEach(function (i) { i.addEventListener('change', function () { choose(i.value); }); });
+  all('input[name="country"]').forEach(function (i) { i.addEventListener('change', function () { choose(i.value); }); });
   people.addEventListener('input', show);
   // Each church sees its own country's dollars first. A link can say so (?c=us, ?c=nz, ?c=au); if not, the clock's own place does. They can always choose.
   var asked = (location.search.match(/[?&]c=(us|au|nz)\b/) || [])[1], zone = '';
@@ -160,6 +166,36 @@
     $('[data-press]').hidden = false;
   })();
 
+  // A walk through the app, over the page. It is loaded when it is asked for, and it carries the name on the sign.
+  var walk = $('[data-walk]');
+  if (walk.showModal) all('[data-try-app]').forEach(function (b) { b.addEventListener('click', function () {
+    var frame = $('iframe', walk); if (!frame.getAttribute('src')) frame.src = '/church/app/try.html#inside';
+    walk.showModal(); document.documentElement.classList.add('hushed');
+    if (window.va) window.va('event', { name: 'Church: opened the walk through the app' });
+  }); });
+  else all('[data-try-app]').forEach(function (b) { b.addEventListener('click', function () { location.href = '/church/app/try.html'; }); });
+  $('[data-walk-shut]').addEventListener('click', function () { walk.close(); });
+  walk.addEventListener('close', function () { document.documentElement.classList.remove('hushed'); });
+
+  // Graham's own free sample. It is asked for only when somebody presses.
+  var hear = $('[data-hear]'), heard = $('[data-heard]'), voice;
+  hear.hidden = !window.Audio;
+  hear.addEventListener('click', function () {
+    if (voice) { if (voice.paused) voice.play(); else voice.pause(); return; }
+    voice = new Audio(); hear.disabled = true; heard.textContent = 'One moment.';
+    function no() { voice = null; hear.disabled = false; hear.textContent = 'Hear me read'; heard.textContent = 'It did not play. Please try again.'; }
+    voice.addEventListener('playing', function () { hear.disabled = false; hear.textContent = 'Pause'; heard.textContent = 'The beginning of the book.'; });
+    voice.addEventListener('pause', function () { hear.textContent = 'Go on'; });
+    voice.addEventListener('error', no);
+    fetch('/api/audiobook/status').then(function (r) { return r.json(); }).then(function (j) { if (!j.sampleUrl) throw new Error('sample'); voice.src = j.sampleUrl; return voice.play(); }).catch(no);
+    if (window.va) window.va('event', { name: 'Church: heard the book' });
+  });
+
+  // A link to a part that is folded away opens it.
+  function unfold() { var e = /^#[a-z]+$/.test(location.hash) && $(location.hash); if (e && e.tagName === 'DETAILS' && !e.open) { e.open = true; e.scrollIntoView(); } }
+  window.addEventListener('hashchange', unfold); unfold();
+  all('a[href="#mine"]').forEach(function (a) { a.addEventListener('click', function () { $('#mine').open = true; }); });
+
   // Words to pass on. The visitor sends them from their own phone; nothing is sent from here.
   all('[data-pass]').forEach(function (box) {
     var bubble = $('.bubble', box), did = $('.did', box), send = $('[data-send]', box), kind = box.getAttribute('data-pass');
@@ -203,6 +239,7 @@
     forPastor(name);
     if (!quiet) said.textContent = name ? 'The sign now says: ' + name + ' prays at 2 AM.' : '';
     try { sessionStorage.setItem('church', name); } catch (e) {}
+    show();
     if (sign.src && name) { sign.done = false; sign.currentTime = 0; run(sign); }
     if (name && !quiet && window.va && !called.counted) { called.counted = 1; window.va('event', { name: 'Church: put a name on the sign' }); }
   }

@@ -69,7 +69,7 @@ export function readOrder(body, key) {
 // ---- the pay page ----
 const API = { version: '2025-09-30.clover' };
 const LOOK = { display_name: 'How to Pray for the Sick', background_color: '#f5f0e4', button_color: '#13233f', font_family: 'lora', border_style: 'rectangular' };
-export const SELLER = 'Infinite Intelligence Pty Ltd', ABN = '24 684 260 366';
+export const SELLER = 'Infinite Intelligence Pty Ltd', ABN = '24 684 260 366', SEAT = 'Level 23, 727 Collins Street, Melbourne, Victoria 3008, Australia';
 async function gstRate() {
   const all = await stripe('GET', '/tax_rates', { active: 'true', inclusive: 'false', limit: 100 }, API);
   if (!all.ok) throw new Error('the tax rates could not be read: ' + all.data?.error?.message);
@@ -184,7 +184,7 @@ function part(x) {
 }
 const partText = (x) => (x.button ? `${x.button}: ${x.to}` : x.head ? x.head.toUpperCase() : x.code ? x.code : x.rows ? x.rows.map(([a, b]) => `${a}: ${inText(b)}`).join('\n') : inText(x));
 export function letter(subject, parts, foot, small = []) {
-  const under = [...foot, process.env.POSTAL_ADDRESS].filter(Boolean);
+  const under = [...foot, SEAT];
   return {
     subject,
     html: `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0;background:#f5f0e4;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border-top:4px solid #a98431;"><tr><td style="padding:30px 28px 10px;font:17px/1.6 ${FONT};color:#262a31;">${parts.map(part).join('')}</td></tr>${small.length ? `<tr><td style="padding:6px 28px 20px;font:13px/1.55 Arial,sans-serif;color:#444b57;">${small.map(([h, lines]) => `<p style="margin:14px 0 4px;"><b>${esc(h)}</b></p>${lines.map((l) => `<p style="margin:0 0 6px;">${esc(l)}</p>`).join('')}`).join('')}</td></tr>` : ''}<tr><td style="padding:0 28px 28px;font:13px/1.5 Arial,sans-serif;color:#5a6371;">${under.map(esc).join('<br>')}</td></tr></table></td></tr></table></body></html>`,
@@ -238,7 +238,7 @@ export function agreedEmail(r, cents, link) {
   ], WHY);
 }
 export const orderRows = (p) => [
-  ['Who sells', `${SELLER}, ABN ${ABN}`],
+  ['Who sells', `${SELLER}, ABN ${ABN}, ${SEAT}`],
   ['Who buys', `${p.legal}, ${p.town}, ${LANDS[p.land].name}`],
   ['For', `${p.church}, ${people(p.size)} on a usual Sunday`],
   ['Accepted by', `${p.name}, ${p.role}, on ${new Date(p.accepted).toLocaleString('en-AU', { timeZone: 'Australia/Melbourne', day: 'numeric', month: 'long', year: 'numeric', hour: 'numeric', minute: '2-digit' })}, Melbourne time`],

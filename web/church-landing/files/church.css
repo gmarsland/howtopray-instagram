@@ -209,3 +209,15 @@ body:has(.stage.playing) > .top { visibility: hidden; }
 .days { list-style: none; margin: 0; padding: 0; } .days li { position: relative; padding: 0 0 1.4rem 2.1rem; display: grid; gap: 0.15rem; } .days li:last-child { padding-bottom: 0; }
 .days li::before { content: ""; position: absolute; left: 0.1rem; top: 0.32rem; width: 1rem; height: 1rem; border-radius: 50%; border: 2px solid #a98431; background: #f5f0e4; z-index: 1; } .days li.now::before { background: #a98431; box-shadow: 0 0 0 5px rgba(169, 132, 49, 0.2); } .days li.wait::before { border-style: dashed; } .days li:not(:last-child)::after { content: ""; position: absolute; left: 0.57rem; top: 0.9rem; bottom: -0.4rem; width: 2px; background: #d9c48f; }
 .days b:first-child { color: #80611c; font-size: 1rem; letter-spacing: 0.02em; } .days strong { color: #13233f; }
+
+/* ---- 25 December 2026: a year of learning first, less to scroll. ---- */
+.jump { display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; } .jump a { padding: 0.45rem 0; }
+.week .what { font-family: var(--serif); font-size: clamp(1.2rem, 3.4vw, 1.6rem); line-height: 1.4; text-align: center; max-width: 36rem; margin: 1rem auto 0; text-wrap: balance; } .mid { text-align: center; justify-content: center !important; margin-inline: auto; } .week .acts.mid { margin-top: 2.2rem; } .week .mid + .small.mid { margin-top: 0.7rem; }
+.tastes { list-style: none; padding: 0; display: grid; gap: 1.6rem; } .tastes > li { padding-left: 1rem; border-left: 3px solid #a98431; min-width: 0; } .tastes h3 { font-size: 1.35rem; margin: 0 0 0.3rem; } .tastes p + p { margin-top: 0.7rem; } .tastes .btn { min-height: 2.9rem; padding: 0.5rem 1.1rem; } .tastes .did:empty { display: none; }
+.live { border-left: 3px solid #a98431; padding-left: 1rem; } .live b { display: block; font: 700 2.3rem/1.15 var(--serif); color: #13233f; font-variant-numeric: tabular-nums; }
+.who-pays { font-family: var(--serif); font-size: 1.15rem; color: #13233f; }
+.fold { border-top: 1px solid #d9c48f; } .fold > summary { cursor: pointer; font: 700 1.3rem/1.3 var(--serif); color: #13233f; padding: 0.95rem 0; } .fold > *:not(summary) { margin-bottom: 1rem; } .fold > .its { margin-top: 0.2rem; } #share .fold { margin-top: -0.4rem; }
+.small-step { margin-top: 2.8rem; padding: 1.6rem 1.3rem; background: #fffdf6; border: 1.5px solid #d9c48f; border-radius: 10px; } .small-step h2 { font-size: clamp(1.5rem, 5vw, 2rem); } .small-step p { margin-top: 0.7rem; }
+@media (min-width: 60rem) { #yes > .wrap:has(> .small-step) { display: block; max-width: 46rem; } }
+.walk { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #13233f; overflow: hidden; } .walk::backdrop { background: #0a0d14; } .walk iframe { display: block; width: 100%; height: 100%; border: 0; } .walk .shut { z-index: 2; background: #0b1424; border: 1px solid #d6b668; }
+.leaf .fold > summary { padding: 0.95rem 1.1rem; } .leaf .fold > *:not(summary) { padding-inline: 1.1rem; } .leaf .fold[open] { padding-bottom: 0.5rem; } #yes .fold, .fold + .fold { margin-top: 0.7rem; }

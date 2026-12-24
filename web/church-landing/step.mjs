@@ -51,7 +51,7 @@ export default function (get) {
   <button type="button" class="hold" data-hold aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ii" d="M8 5v14M16 5v14"/><path class="go" d="M8 5l11 7-11 7z"/></svg><span class="vh">Pause the moving pictures</span></button>
 </div>${film ? `<details class="words"><summary>Read the words of the film</summary><p>${film.words.join('<br>')}</p></details>` : ''}</section>`;
   let main = get('files/main.html').toString();
-  for (const [mark, to] of [['<!--SIZES-->', rows.join('\n')], ['<!--TELL-->', tell[0]], ['<!--FILM-->', shown]]) main = once(main, mark, to);
+  for (const [mark, to] of [['<!--SIZES-->', rows.join('\n')], ['<!--TELL-->', tell[0]], ['<!--FILM-->', shown], ['<!--FILMS-->', '']]) main = once(main, mark, to);
 
   const begin = page.indexOf('<main id="main">'), end = page.indexOf('</main>');
   if (begin < 0 || end < begin) fail('the middle of /church was not found');
@@ -100,6 +100,18 @@ export default function (get) {
   alter(/<meta property="og:description" content="[^"]*">/g, '<meta property="og:description" content="What is ready, what is not open yet, the price and the terms.">');
   alter(/<\/style>/g, get('files/order.css') + '</style>');
   writeFileSync(`${ROOT}/church/order.html`, orderPage);
+
+  // One page to print for a leaders' meeting. Price, name and size are filled in by the visitor's own browser.
+  let print = page.slice(0, page.indexOf('<main id="main">')) + '<main id="main">\n' + get('files/leaders.html') + page.slice(page.indexOf('</main>'));
+  const turnTo = (re, to) => { if ((print.match(re) || []).length !== 1) fail('expected once for /church/leaders: ' + re); print = print.replace(re, () => to); };
+  turnTo(/<title>[^<]*<\/title>/g, '<title>One page for your leaders</title>\n<meta name="robots" content="noindex">');
+  turnTo(/<meta name="description" content="[^"]*">/g, '<meta name="description" content="A year of learning to pray for the sick, on one page for a leaders’ meeting: what a church receives, the price, and what is not known yet.">');
+  turnTo(/<link rel="canonical" href="[^"]*">\n/g, '');
+  turnTo(/<meta property="og:url" content="[^"]*">/g, '<meta property="og:url" content="https://howtoprayforthesickandexpectamiracle.com/church/leaders">');
+  turnTo(/<meta property="og:title" content="[^"]*">/g, '<meta property="og:title" content="One page for your leaders">');
+  turnTo(/<meta property="og:description" content="[^"]*">/g, '<meta property="og:description" content="What a church receives, the price, and what is not known yet.">');
+  turnTo(/<\/style>/g, get('files/leaders.css') + '</style>');
+  writeFileSync(`${ROOT}/church/leaders.html`, print);
 
   mkdirSync(`${ROOT}/church/app/scenes`, { recursive: true });
   for (const f of [...FILES, ...SCENES.map((f) => 'scenes/' + f)]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));

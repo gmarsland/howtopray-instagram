@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" class="inside">
+<head>
+<meta charset="utf-8">
+<title>A walk through the prayer app</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400&family=Carlito:wght@400;700&display=swap">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f5f0e4;--panel:#fff;--title:#13233f;--text:#262a31;--soft:#545b67;--rule:#d9c48f;--gold:#7d5f16;--btn:#13233f;--btnt:#f5f0e4;--field:#fff;--fieldb:#8b8571;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#13233f;--panel:#1a2b49;--title:#f5f0e4;--text:#e9e6dd;--soft:#c0c6d2;--rule:#55603f;--rule:#6b6547;--gold:#d6b668;--btn:#d6b668;--btnt:#13233f;--field:#13233f;--fieldb:#8d96a8;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#13233f;--panel:#1a2b49;--title:#f5f0e4;--text:#e9e6dd;--soft:#c0c6d2;--rule:#6b6547;--gold:#d6b668;--btn:#d6b668;--btnt:#13233f;--field:#13233f;--fieldb:#8d96a8;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.5 Carlito,Calibri,"Segoe UI",sans-serif}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Gelasio,Georgia,serif;color:var(--title);line-height:1.18;text-wrap:balance}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid #d6b668;outline-offset:2px}
+.cap{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{background:#13233f;color:#f5f0e4;padding:22px 0 40px}
+.brand{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:700;letter-spacing:.12em;line-height:1.35}
+.brand svg{width:38px;height:38px;flex:none}
+.top h1{color:#f5f0e4;font-size:clamp(32px,6vw,52px);margin:34px 0 14px;max-width:16em}
+.top p{font-size:20px;max-width:34em;color:#e4e1d8}
+.flag{display:inline-block;margin-top:20px;border:1px solid #d6b668;color:#d6b668;border-radius:99px;padding:7px 16px;font-size:16px}
+/* stage */
+.stage{padding:34px 0 44px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 392px;gap:28px 64px;align-items:start}
+.yours{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--rule)}
+.yours label{font-weight:700;color:var(--title)}
+.yours input{flex:1 1 220px;max-width:380px;min-width:0;min-height:48px;border-radius:10px;border:1px solid var(--fieldb);background:var(--field);padding:0 14px;font-size:18px}
+.yours span{color:var(--soft);font-size:16px}
+.say{padding-top:6px}
+.chs{display:flex;flex-direction:column;margin:0 0 26px;padding:0;list-style:none}
+.chs button{display:grid;grid-template-columns:34px 1fr auto;align-items:center;width:100%;min-height:46px;text-align:left;border-bottom:1px solid var(--rule);color:var(--soft);padding:4px 0}
+.chs b{font-family:Gelasio,Georgia,serif;font-size:18px;color:var(--gold);font-weight:400}
+.chs button[aria-current=step]{color:var(--title);font-weight:700}
+.chs i{font-style:normal;font-size:15px;font-weight:400;color:var(--soft)}
+.say h2{font-size:clamp(25px,3.2vw,34px);margin:8px 0 10px}
+.say .t{font-size:20px;min-height:7.5em;max-width:30em}
+.nav{display:flex;gap:12px;margin-top:18px}
+.nav button{min-height:52px;padding:0 26px;border-radius:99px;font-weight:700;font-size:18px}
+.nav .n{background:var(--btn);color:var(--btnt);min-width:150px}
+.nav .b{border:1px solid var(--fieldb);color:var(--title)}
+.nav button:disabled{opacity:.4;cursor:default}
+.tip{margin-top:16px;font-size:16px;color:var(--soft)}
+/* phone */
+.phone{width:100%;max-width:392px;justify-self:center;border:9px solid #0b1424;border-radius:52px;background:#0b1424;box-shadow:0 0 0 1px #3a4b69,0 22px 50px rgba(11,20,36,.28)}
+.scr{position:relative;height:min(780px,max(640px,calc(100vh - 70px)));border-radius:43px;overflow:hidden;background:#13233f;color:#f5f0e4;isolation:isolate}
+.scr>.pg,.scr>.toast{animation:in .32s ease-out}
+@keyframes in{from{opacity:0}to{opacity:1}}
+.pg{position:absolute;inset:0;overflow:auto;padding:26px 20px 24px;display:flex;flex-direction:column}
+.white{background:#fff;color:#262a31}
+.white h3,.sheet h3{color:#13233f}
+.night{background:#13233f;color:#f5f0e4}
+.pg.night h3,.cam h3{color:#f5f0e4}
+.pg h3{font-size:32px;margin:18px 0 10px;overflow-wrap:anywhere}
+.longn .pg h3{font-size:25px}
+.pg p{font-size:17px;line-height:1.45}
+.mut{color:#5a6371;font-size:15.5px!important}
+.pill{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;border-radius:99px;font-weight:700;font-size:18px;padding:8px 18px;line-height:1.2;text-align:center}
+.pill svg{width:22px;height:22px;flex:none}
+.navy{background:#13233f;color:#fff}.goldp{background:#d6b668;color:#13233f}.line{border:1px solid #1f3a63;color:#1f3a63;background:#fff}.red{border:1px solid #dca9a9;color:#9b2c2c;background:#fff}.quiet{color:#1f3a63}.night .quiet{color:#f5f0e4}
+.stack{display:flex;flex-direction:column;gap:12px;margin-top:auto;padding-top:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.two .pill{font-size:16px;padding:6px 8px}
+.rb{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#f3f5f9;color:#13233f;flex:none}
+.rb svg{width:22px;height:22px}
+.dk{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.lab{font-size:13px;letter-spacing:.1em;font-weight:700;text-transform:uppercase;color:#1f3a63}
+.night .lab{color:#fff}
+.opt{display:block;width:100%;text-align:left;background:#f3f5f9;border-radius:18px;padding:16px 18px;color:#13233f;margin-top:12px}
+.opt b{display:block;font-size:19px}.opt span{color:#5a6371;font-size:16px}
+.box{border:1.5px solid #1f3a63;border-radius:14px;min-height:56px;padding:14px 16px;font-size:20px;color:#13233f;margin-top:6px}
+.video{position:absolute;inset:0;background:linear-gradient(180deg,#16294a,#2a4a72 45%,#13233f)}
+.video.g{background:linear-gradient(180deg,#5b471b,#a98431 42%,#2b2617)}
+.video.s{background:linear-gradient(180deg,#1c3542,#3d6474 45%,#13233f)}
+.sil{position:absolute;left:0;right:0;top:19%;text-align:center;color:rgba(245,240,228,.72)}
+.sil svg{width:52%;max-width:190px}
+.sil div{font-size:13px;letter-spacing:.2em;font-weight:700}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,20,36,.5),transparent 24%,transparent 50%,rgba(11,20,36,.86))}
+.tabs{position:absolute;top:22px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:16px}
+.tabs span{white-space:nowrap;opacity:.75;padding:8px 0;position:relative}.tabs span.on{opacity:1}.tabs span.on:after{content:"";position:absolute;left:50%;bottom:0;width:26px;height:3px;margin-left:-13px;border-radius:2px;background:#d6b668}
+.who{position:absolute;left:20px;right:92px;bottom:100px}
+.chip{display:inline-block;border:1px solid rgba(255,255,255,.35);background:rgba(11,20,36,.45);border-radius:99px;padding:4px 13px;font-size:14px;font-weight:700}
+.who h3{font-size:31px;color:#fff;margin:8px 0 2px}.who p{font-size:16px;line-height:1.35;color:#fff}
+.side{position:absolute;right:14px;bottom:104px;display:flex;flex-direction:column;align-items:center;gap:12px;font-size:14px;font-weight:700;color:#fff}
+.side button{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:56px;min-height:44px;color:#fff;font-size:14px;font-weight:700}
+.rnd{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35)}
+.rnd svg{width:26px;height:26px}.rnd.big{width:62px;height:62px}.rnd.big svg{width:32px;height:32px}.rnd.on{background:#d6b668;color:#13233f;border-color:#d6b668}
+.ask{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:rgba(19,35,63,.85);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:8px 24px 8px 10px;font-weight:700;font-size:18px;white-space:nowrap;color:#fff}
+.ask i{width:40px;height:40px;border-radius:50%;background:#d6b668;color:#13233f;display:grid;place-items:center}.ask svg{width:22px;height:22px}
+.prog{position:absolute;left:0;bottom:0;height:3px;background:#d6b668;width:100%;transform-origin:left;animation:pr 14s linear infinite}
+@keyframes pr{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.toast{position:absolute;top:82px;left:20px;right:20px;background:rgba(11,20,36,.93);border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:20px;padding:13px 18px;text-align:center;font-weight:700;font-size:16px;line-height:1.35;overflow-wrap:anywhere}
+.dim{position:absolute;inset:0;background:rgba(11,20,36,.62)}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:92%;overflow:auto;background:#fff;color:#262a31;border-radius:30px 30px 0 0;padding:26px 22px 24px;display:flex;flex-direction:column;gap:12px;animation:up .34s cubic-bezier(.2,.8,.2,1)}
+.sheet:before{content:"";position:absolute;top:10px;left:50%;width:40px;height:5px;margin-left:-20px;border-radius:9px;background:#c9cfdb}
+@keyframes up{from{transform:translateY(60px)}to{transform:none;opacity:1}}
+.sheet h3{font-size:26px}.sheet p{font-size:17px;line-height:1.42}
+.green{align-self:flex-start;background:#e8f1ec;color:#1f6b45;font-weight:700;font-size:15px;border-radius:99px;padding:5px 14px}
+.count{display:flex;align-items:center;gap:14px}.count b{font:700 54px/1 Gelasio,Georgia,serif;color:#13233f}.count span{font-size:17px;line-height:1.3}.count small{display:block;color:#5a6371;font-size:15px}
+.sw{display:flex;align-items:center;gap:14px;border-top:1px solid #e3e6ec;padding-top:14px;width:100%;text-align:left;color:#13233f}
+.sw>span{flex:1}.sw b{display:block;font-size:17px;line-height:1.25}.sw small{color:#5a6371;font-size:15px;line-height:1.3;display:block}
+.sw i{width:54px;height:32px;border-radius:99px;background:#aeb5c2;position:relative;flex:none;transition:background .2s}.sw i:after{content:"";position:absolute;width:26px;height:26px;border-radius:50%;background:#fff;top:3px;left:3px;transition:left .2s}.sw[aria-checked=true] i{background:#13233f}.sw[aria-checked=true] i:after{left:25px}
+.rep{background:#f3f5f9;border-radius:16px;padding:12px 16px;font-size:17px}.rep b{display:block;color:#13233f}
+.inp{display:flex;gap:10px}.inp input{flex:1;min-width:0;border:1.5px solid #1f3a63;border-radius:14px;min-height:52px;padding:0 14px;font-size:17px;color:#13233f;background:#fff}
+.inp button{background:#13233f;color:#fff;border-radius:99px;font-weight:700;padding:0 22px}
+.cam{position:absolute;inset:0;background:linear-gradient(180deg,#22334f,#4b6385 45%,#1a2b49)}
+.recd{display:inline-flex;align-items:center;gap:8px;background:rgba(11,20,36,.6);border-radius:99px;padding:6px 16px;font-weight:700;font-variant-numeric:tabular-nums}
+.recd:before{content:"";width:11px;height:11px;border-radius:50%;background:#e5584b}
+.shut{width:88px;height:88px;border-radius:50%;border:5px solid #fff;display:grid;place-items:center}.shut i{width:66px;height:66px;border-radius:50%;background:#e5584b;transition:.2s}.shut.on i{width:34px;height:34px;border-radius:8px}
+.mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.emb{width:84px;height:84px}
+.qr{display:block;background:#fff;border-radius:16px;padding:14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#f3f5f9;padding:15px 18px;font-weight:700;color:#13233f;min-height:56px;font-size:17px;width:100%;text-align:left}
+.row+.row{border-top:2px solid #fff}.row:first-child{border-radius:18px 18px 0 0}.row:last-child{border-radius:0 0 18px 18px}.row:only-child{border-radius:18px}.row small{font-weight:400;color:#5a6371;font-size:15px}
+.go{position:relative}
+.go:after{content:"";position:absolute;inset:-6px;border:3px solid #d6b668;border-radius:inherit;pointer-events:none;animation:pu 1.5s ease-in-out infinite}
+.pill.go:after,.ask.go:after{border-radius:99px}.goldp.go:after{border-color:#a98431}.night .goldp.go:after{border-color:#f5f0e4}.opt.go:after{border-radius:22px}.row.go:after{inset:-2px;border-radius:18px}.rnd.go:after,.shut.go:after{border-radius:50%}
+@keyframes pu{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.025)}}
+/* church part */
+.part{padding:52px 0;border-top:1px solid var(--rule)}
+.part h2{font-size:clamp(28px,4.6vw,40px);margin:8px 0 14px}
+.part .lead{font-size:20px;max-width:36em}
+.yr{width:100%;max-width:640px;border-collapse:collapse;margin-top:24px;font-variant-numeric:lining-nums tabular-nums}.yr caption{text-align:left;font-weight:700;color:var(--title);padding-bottom:10px}.yr th,.yr td{text-align:left;padding:11px 10px 11px 0;border-top:1px solid var(--rule);vertical-align:top}.yr thead th{font-size:16px;color:var(--gold)}.yr tbody th{font-weight:400}.yr td{font-weight:700;color:var(--title)}
+.gets{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px;margin-top:26px}
+.gets div{border-top:1px solid var(--rule);padding:18px 0 22px}
+.gets h3{font-size:22px;margin-bottom:6px}
+.pack{background:#13233f;color:#f5f0e4}.pack h2{color:#f5f0e4}.pack .cap{color:#d6b668}.pack p{max-width:36em;font-size:20px}.safe{margin:20px 0 26px;padding-left:22px;font-size:19px;max-width:36em}.safe li{margin-top:8px}.gob{display:inline-flex;align-items:center;min-height:52px;padding:8px 26px;border-radius:99px;background:#d6b668;color:#13233f;text-decoration:none}
+.pack{border-top:0}
+details{border-bottom:1px solid var(--rule)}summary{cursor:pointer;font-weight:700;color:var(--title);font-size:20px;padding:16px 0;min-height:44px}details p{padding:0 0 20px;max-width:38em}
+a{color:var(--gold);font-weight:700}
+.verse{font:italic 24px/1.4 Gelasio,Georgia,serif;color:var(--title);max-width:24em}
+.inside header.top,.inside .after{display:none}.inside .stage{padding:18px 0 22px}.inside .scr{height:700px}
+@media(max-width:860px){
+ .wrap{padding:0 16px}
+ .grid{grid-template-columns:minmax(0,1fr);gap:16px}
+ .say{position:sticky;top:0;z-index:5;background:var(--bg);margin:0 -16px;padding:10px 16px 12px;border-bottom:1px solid var(--rule)}
+ .inside .say{position:static}
+ .chs{flex-direction:row;gap:6px;margin:0 0 8px}.chs li{flex:1}
+ .chs button{display:flex;justify-content:center;min-height:44px;border:0;border-bottom:3px solid var(--rule);padding:0}
+ .chs button span,.chs button i{display:none}.chs b{font-size:19px}
+ .chs button[aria-current=step]{border-color:var(--gold)}.chs button[aria-current=step] b{font-weight:700}
+ .say h2{font-size:23px;margin:2px 0 4px}.say .t{font-size:17px;line-height:1.4;min-height:5.6em}
+ .nav{margin-top:10px}.nav button{min-height:46px}.nav .n{flex:1}
+ .tip{display:none}
+ .scr{height:650px}.tabs{font-size:15px;left:10px;right:10px}
+ .gets{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+.inside .stage{padding:14px 0 26px}.made{color:var(--soft);font-size:16px;margin:0;padding:6px 60px 10px 0}h1.made{font-family:inherit;font-weight:400}
+@media(max-width:860px){.inside .say{position:sticky}.inside .scr{height:min(650px,max(480px,calc(100svh - 268px)))}.yours{padding-bottom:12px}.yours span{display:none}.yours label{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+<section class="stage" aria-label="The demo"><div class="wrap grid">
+ <h1 class="made" style="grid-column:1/-1">A walk through the app. Tap the gold ring, or press Next. The people are made up.</h1><div class="yours"><label for="cn">Your church’s name</label><input id="cn" maxlength="44" autocomplete="off" placeholder="Grace Chapel"><span>The demo then shows your church. Nothing you type is kept.</span></div>
+ <div class="say">
+  <ol class="chs" id="chs"></ol>
+  <div aria-live="polite"><div class="cap" id="ph"></div><h2 id="ti"></h2><p class="t" id="tx"></p></div>
+  <div class="nav"><button class="b" id="back">Back</button><button class="n" id="next">Next</button></div>
+  <p class="tip">The left and right arrow keys work too.</p>
+ </div>
+ <div class="phone"><div class="scr" id="scr" role="group" aria-label="The phone"></div></div>
+</div></section>
+</main>
+<script>
+(function(){
+
+var $=function(i){return document.getElementById(i)};
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})};
+var QR='33|M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM12 0h1v1h-1zM14 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM29 0h1v1h-1zM30 0h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM17 1h1v1h-1zM18 1h1v1h-1zM21 1h1v1h-1zM22 1h1v1h-1zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM13 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM23 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM15 3h1v1h-1zM17 3h1v1h-1zM21 3h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM10 4h1v1h-1zM15 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM18 7h1v1h-1zM20 7h1v1h-1zM0 8h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM26 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM31 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM8 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM23 9h1v1h-1zM28 9h1v1h-1zM29 9h1v1h-1zM30 9h1v1h-1zM1 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM9 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM0 11h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM8 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM14 11h1v1h-1zM19 11h1v1h-1zM22 11h1v1h-1zM25 11h1v1h-1zM27 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM30 11h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM19 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM0 13h1v1h-1zM2 13h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM31 13h1v1h-1zM32 13h1v1h-1zM1 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM13 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM29 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM0 15h1v1h-1zM1 15h1v1h-1zM5 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM20 15h1v1h-1zM22 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM29 15h1v1h-1zM30 15h1v1h-1zM32 15h1v1h-1zM1 16h1v1h-1zM3 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM32 16h1v1h-1zM0 17h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM26 17h1v1h-1zM29 17h1v1h-1zM30 17h1v1h-1zM31 17h1v1h-1zM32 17h1v1h-1zM1 18h1v1h-1zM6 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM26 18h1v1h-1zM27 18h1v1h-1zM29 18h1v1h-1zM30 18h1v1h-1zM32 18h1v1h-1zM0 19h1v1h-1zM4 19h1v1h-1zM11 19h1v1h-1zM12 19h1v1h-1zM13 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM26 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM30 19h1v1h-1zM1 20h1v1h-1zM2 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM22 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM29 20h1v1h-1zM32 20h1v1h-1zM0 21h1v1h-1zM1 21h1v1h-1zM5 21h1v1h-1zM7 21h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM16 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM30 21h1v1h-1zM0 22h1v1h-1zM3 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM11 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM26 22h1v1h-1zM29 22h1v1h-1zM31 22h1v1h-1zM0 23h1v1h-1zM2 23h1v1h-1zM3 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM19 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM29 23h1v1h-1zM30 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM0 24h1v1h-1zM1 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM13 24h1v1h-1zM14 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM32 24h1v1h-1zM8 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM32 25h1v1h-1zM0 26h1v1h-1zM1 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM13 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM18 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM30 26h1v1h-1zM31 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM18 27h1v1h-1zM19 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM30 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM0 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM9 28h1v1h-1zM15 28h1v1h-1zM18 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM29 28h1v1h-1zM31 28h1v1h-1zM0 29h1v1h-1zM2 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM9 29h1v1h-1zM10 29h1v1h-1zM13 29h1v1h-1zM14 29h1v1h-1zM16 29h1v1h-1zM17 29h1v1h-1zM18 29h1v1h-1zM19 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM27 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM0 30h1v1h-1zM2 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM9 30h1v1h-1zM12 30h1v1h-1zM13 30h1v1h-1zM14 30h1v1h-1zM16 30h1v1h-1zM17 30h1v1h-1zM18 30h1v1h-1zM19 30h1v1h-1zM21 30h1v1h-1zM22 30h1v1h-1zM25 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM31 30h1v1h-1zM32 30h1v1h-1zM0 31h1v1h-1zM6 31h1v1h-1zM9 31h1v1h-1zM13 31h1v1h-1zM15 31h1v1h-1zM16 31h1v1h-1zM19 31h1v1h-1zM20 31h1v1h-1zM22 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM29 31h1v1h-1zM30 31h1v1h-1zM0 32h1v1h-1zM1 32h1v1h-1zM2 32h1v1h-1zM3 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM8 32h1v1h-1zM10 32h1v1h-1zM13 32h1v1h-1zM14 32h1v1h-1zM17 32h1v1h-1zM19 32h1v1h-1zM22 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM27 32h1v1h-1zM31 32h1v1h-1z'.split('|');
+var qr=function(w){return '<svg class="qr" role="img" aria-label="Sample code" width="'+w+'" height="'+w+'" viewBox="-1 -1 '+(+QR[0]+2)+' '+(+QR[0]+2)+'" shape-rendering="crispEdges"><path fill="#13233f" d="'+QR[1]+'"/></svg>'};
+var ic=function(p,w){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+(w||1.8)+'" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>'};
+var I={hands:ic('<path d="M11.4 2.8C9.2 5.6 7.4 9.2 7 12.8l-.5 3.6 4.9 2.6z"/><path d="M12.6 2.8c2.2 2.8 4 6.4 4.4 10l.5 3.6-4.9 2.6z"/><path d="M5.2 17.6l5.4 3.2M18.8 17.6l-5.4 3.2"/>'),
+talk:ic('<path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4 3.5V17H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/>'),
+share:ic('<path d="M12 4v11M8 8l4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>'),
+back:ic('<path d="M14.5 5.5L8 12l6.5 6.5"/>',2),x:ic('<path d="M6 6l12 12M18 6L6 18"/>',2),
+me:ic('<circle cx="12" cy="8.5" r="3.5"/><path d="M5.5 19c.8-3.6 3.3-5.3 6.5-5.3s5.700 1.700 6.500 5.300"/>'),
+snd:ic('<path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/>'),
+cam:ic('<rect x="3" y="7" width="12" height="10" rx="2.500"/><path d="M15 11l5-3v8l-5-3"/>'),
+dots:'<svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26" aria-hidden="true"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.900"/><circle cx="19" cy="12" r="1.900"/></svg>'};
+var EMB='<svg class="emb" viewBox="0 0 64 64" fill="none" stroke="#d6b668" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></svg>';
+var SIL='<div class="sil"><svg viewBox="0 0 120 108" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="60" cy="44" r="19"/><path d="M22 106c4-22 19-33 38-33s34 11 38 33"/></svg><div>SAMPLE VIDEO</div></div>';
+var church=function(){return esc(($('cn').value||'').trim()||'Grace Chapel')};
+var N='data-n ',S={};
+var pill=function(c,t,go,icon,act){return '<button class="pill '+c+(go?' go':'')+'" '+(go?N:(act?'data-a="'+act+'"':''))+'>'+(icon||'')+'<span>'+t+'</span></button>'};
+function feed(o){return '<div class="video '+(o.c||'')+'">'+SIL+'</div><div class="shade"></div>'+
+'<div class="tabs"><i class="rb dk">'+I.snd+'</i><span class="'+(o.tab==='t'?'on':'')+'">Testimonies</span><span class="'+(o.tab==='t'?'':'on')+'">Prayer requests</span><i class="rb dk">'+I.me+'</i></div>'+
+'<div class="who">'+(o.chip?'<span class="chip">'+o.chip+'</span>':'')+'<h3>'+o.name+'</h3><p>'+o.line+'</p></div>'+
+'<div class="side"><button '+(o.go==='pray'?N:'data-a="pray"')+'><span class="rnd big '+(o.on?'on ':'')+(o.go==='pray'?'go':'')+'">'+I.hands+'</span>'+(o.word||'Pray')+'</button>'+
+'<button aria-label="Words of encouragement" '+(o.go==='talk'?N:'')+'><span class="rnd '+(o.go==='talk'?'go':'')+'">'+I.talk+'</span></button>'+
+'<button aria-label="More choices for this video" '+(o.go==='dots'?N:'')+'><span class="'+(o.go==='dots'?'rnd go':'')+'">'+I.dots+'</span></button></div>'+
+'<div class="ask"><i>'+I.cam+'</i>Ask for prayer</div><div class="prog"></div>'}
+var toast=function(t){return '<div class="toast" role="status">'+t+'</div>'};
+var link=function(){return '<button class="sw" role="switch" aria-checked="'+(S.link!==false)+'" data-a="link"><span><b>Anyone with my link can watch</b><small>Only this one video, and only while it is up.</small></span><i></i></button>'};
+var ruth={name:'Ruth',line:'Day 1 · new today'};
+function mine(o){return feed(ruth)+'<div class="dim"></div><div class="sheet"><h3>Your prayer request</h3><span class="green">Showing for '+o.days+' more days</span>'+
+(o.n?'<div class="count"><b>'+o.n+'</b><span>people have prayed for you<small>Only you can see it.</small></span></div>':'<p>Ask your family and your church to pray with you.</p>')+
+(o.words?'<div class="rep"><b>Anna</b>'+esc(S.reply||'We are praying with you, Ruth.')+'</div>':'')+
+pill('navy','Ask people to pray with me',o.go==='ask',I.share)+pill('goldp','Jesus has answered my prayer',o.go==='ans')+
+'<div class="two">'+pill('line','Record an update')+pill('red','Take it down')+'</div>'+link()+'</div>'}
+function camera(on){return '<div class="cam">'+SIL+'</div><div class="shade"></div><div class="pg" style="align-items:center;text-align:center"><i class="rb dk" style="align-self:flex-start">'+I.x+'</i><p style="font:italic 23px/1.35 Gelasio,Georgia,serif;margin-top:6px">Tell us what you need Jesus to do.</p>'+
+(on?'<p style="margin-top:12px"><span class="recd" id="clock">0:01</span></p>':'<p style="margin-top:10px">Hold your phone upright. Up to 60 seconds.</p>')+
+'<div style="margin-top:auto"><button class="shut go '+(on?'on':'')+'" '+N+'aria-label="'+(on?'Stop recording':'Start recording')+'"><i></i></button></div></div>'}
+var CH=['Someone asks','People pray','A week later','Keeping it safe','Your church joins'];
+var R='Ruth’s phone',A='Anna’s phone',L='Your screen on Sunday',Y='Your phone';
+var steps=[
+{c:0,p:R,t:'Ruth is sick, at home.',x:'She opens the app and taps Ask for prayer. She can ask for herself, or for someone she loves who has said yes.',
+ v:function(){return '<div class="pg white"><i class="rb">'+I.back+'</i><h3>Who is this prayer for?</h3><button class="opt go" '+N+'><b>For me</b><span>I need Jesus to heal me</span></button><button class="opt" '+N+'><b>For someone I love</b><span>Film yourself, and ask them first</span></button><div class="stack"><p class="mut">If this is an emergency, call your local emergency number now. If you need a doctor, see your doctor. We will still pray with you.</p></div></div>'}},
+{c:0,p:R,t:'She talks to her phone.',x:'She has up to 60 seconds. There is nothing to type, and she can do it from bed.',v:function(){return camera(false)}},
+{c:0,p:R,t:'She says it in her own words.',x:'The red light shows that the phone is recording. She taps once to stop.',v:function(){return camera(true)},rec:1},
+{c:0,p:R,t:'She watches it first.',x:'Nothing goes up until she says so. A computer then checks the video before anyone else sees it.',
+ v:function(){return '<div class="pg night"><i class="rb dk">'+I.back+'</i><h3>Watch it back.</h3><div style="position:relative;flex:1;min-height:230px;border-radius:22px;overflow:hidden;border:1px solid #42587c"><div class="video"></div>'+SIL+'<div class="prog"></div></div><div class="stack">'+pill('goldp','Post my prayer request',1)+pill('quiet','Record it again',0,'','back')+'</div></div>'}},
+{c:0,p:R,t:'Her request is up.',x:'It stays up for seven days. She can send her own link to her family and to people in her church.',
+ v:function(){return '<div class="pg night"><div class="mid">'+EMB+'<h3>Your request is up.</h3><p>Ask your family and your church to pray with you, Ruth.</p></div><div class="stack">'+pill('goldp','Ask people to pray with me',1,I.share)+pill('quiet','Not now',0,'','next')+'</div></div>'}},
+{c:0,p:R,t:'Who can watch it?',x:'Every member of the app, and a person Ruth sends her link to. Nobody else can pass it on. She can switch her link off, or take the video down, at any time.',
+ v:function(){return mine({days:7,go:'ask'})}},
+{c:1,p:A,t:'Anna sees Ruth’s request.',x:'Anna is in the same church. She sees and hears Ruth, and she prays for her. Then she taps the praying hands.',
+ v:function(){return feed({name:'Ruth',line:'Day 1 · new today',go:'pray'})}},
+{c:1,p:A,t:'Ruth will know.',x:'One tap tells Ruth that somebody prayed. Anna can also write her a few kind words.',
+ v:function(){return feed({name:'Ruth',line:'Day 1 · new today',on:1,word:'Prayed',go:'talk'})+toast('You prayed for Ruth. They will know.')}},
+{c:1,p:A,t:'A word of encouragement.',x:'Change the words if you like, then press Send. Web links and phone numbers are refused, so nobody can sell anything to a sick person.',
+ v:function(){return feed({name:'Ruth',line:'Day 1 · new today',on:1,word:'Prayed'})+'<div class="dim"></div><div class="sheet"><h3>Words for Ruth</h3><p class="mut">Everything here is said in love. Anything else is removed.</p><p>Be the first to say a word of encouragement.</p><div class="inp"><input id="rp" maxlength="90" aria-label="Your reply" value="'+esc(S.reply||'We are praying with you, Ruth.')+'"><button class="go" '+N+'>Send</button></div></div>'}},
+{c:1,p:R,t:'Ruth is not alone.',x:'She sees how many people have prayed, and what Anna wrote. Only Ruth can see the number, so nobody can compare one person with another.',
+ v:function(){return mine({days:7,n:18,words:1,go:'ask'})}},
+{c:2,p:R,t:'A week passes. Nothing has changed yet.',x:'The app asks one gentle question. It never asks why, and it never blames her. One tap keeps people praying.',
+ v:function(){return feed({name:'Ruth',line:'Day 7'})+'<div class="dim"></div><div class="sheet"><h3>A week has passed</h3><p>Are you still asking for this? We are still praying with you.</p>'+pill('navy','Yes, keep it up another week',1)+pill('goldp','Jesus has answered my prayer',0,'','next')+pill('red','Take it down')+'</div>'}},
+{c:2,p:R,t:'Later, Ruth has good news.',x:'Some people will come to this moment, and some will still be asking. When there is an answer, she taps the gold button and records what happened.',
+ v:function(){return mine({days:5,n:31,go:'ans'})}},
+{c:2,p:R,t:'She chooses who may watch.',x:'She can keep it for members only. She can say that a doctor has confirmed it, but only if that is true. The app tells everyone to keep seeing their doctor.',
+ v:function(){var s=function(k,t,l){return '<button class="sw" role="switch" aria-checked="'+!!S[k]+'" data-a="'+k+'"><span><b>'+t+'</b><small>'+l+'</small></span><i></i></button>'};return '<div class="pg white"><i class="rb">'+I.back+'</i><h3>Two choices, then it goes up.</h3>'+s('any','Anyone may watch my testimony','On the website, and when people pass it on. Off means members only.')+'<div style="height:14px"></div>'+s('doc','A doctor has confirmed this','Only if it is true. It is shown as your own word.')+'<div class="stack"><p class="mut">Keep seeing your doctor. Jesus sent the man to be examined (Mark 1:44).</p>'+pill('navy','Post my testimony',1)+'</div></div>'}},
+{c:2,p:R,t:'Everyone who prayed is told.',x:'The people who prayed for Ruth are the first to hear.',
+ v:function(){return '<div class="pg night"><div class="mid">'+EMB+'<h3>Praise God.</h3><p>Everyone who prayed for you is being told. Tell anyone else you would like to.</p></div><div class="stack">'+pill('goldp','Tell people what Jesus has done',1,I.share)+pill('quiet','Not now',0,'','next')+'</div></div>'}},
+{c:2,p:A,t:'Anna gets the message.',x:'She prayed for a person, and now she hears what happened.',
+ v:function(){return '<div class="pg white"><i class="rb">'+I.back+'</i><h3>Messages</h3><button class="row go" '+N+'><span>A prayer you prayed has been answered.<br><small>Today</small></span></button></div>'}},
+{c:2,p:A,t:'The answer and the prayer stay together.',x:'Anna watches what Ruth says, in Ruth’s own words. She can also go back to the prayer it answers.',
+ v:function(){return feed({c:'g',tab:'t',name:'Ruth',chip:S.doc?'Ruth says a doctor has confirmed this':'',line:'Asked 12 days ago · see Ruth’s prayer',word:S.pr?'Praised':'Praise',on:S.pr,go:'pray'})}},
+{c:3,p:A,t:'What if a video is wrong?',x:'Every video has three dots. Anna taps them.',
+ v:function(){return feed({c:'s',name:'Sam',line:'Day 2',go:'dots'})}},
+{c:3,p:A,t:'She can report it, or hide the person.',x:'Both take one tap. A reported video is not shown to her again.',
+ v:function(){return feed({c:'s',name:'Sam',line:'Day 2'})+'<div class="dim"></div><div class="sheet"><h3>More choices</h3>'+pill('red','Report this video',1)+pill('line','Do not show me this person again',0,'','next')+pill('quiet','Cancel',0,'','back')+'</div>'}},
+{c:3,p:A,t:'It is dealt with quickly.',x:'When two members report a video, it comes down at once and is settled within 24 hours. You do not have to do anything.',
+ v:function(){return feed({c:'s',name:'Sam',line:'Day 2'})+'<div class="dim"></div><div class="sheet"><h3>Thank you for telling us.</h3><p>You will not see this video again. If others report it too, it comes down by itself.</p>'+pill('navy','Done',1)+'</div>'}},
+{c:3,p:A,t:'Everyone makes the same promise.',x:'Members are 18 or older. Only a first name is shown. There are no followers and no private messages.',
+ v:function(){return '<div class="pg white"><i class="rb">'+I.back+'</i><h3>Our promise to each other</h3><p style="font:italic 23px/1.5 Gelasio,Georgia,serif;color:#13233f;margin-top:10px">I will speak with love.</p><p style="font:italic 23px/1.5 Gelasio,Georgia,serif;color:#13233f;margin-top:14px">I will tell the truth, in my own video.</p><p style="font:italic 23px/1.5 Gelasio,Georgia,serif;color:#13233f;margin-top:14px">I will keep seeing my doctor.</p><div class="stack">'+pill('navy','Continue',1)+'</div></div>'}},
+{c:4,p:L,t:'Show your code on Sunday.',x:'Your church has its own link and its own code. Put the code on the screen, and people point their phones at it.',
+ v:function(){return '<div class="pg white"><h3>'+church()+' is praying for the sick</h3><div class="mid"><button class="go" style="border-radius:20px;padding:0" '+N+'aria-label="Scan the sample code">'+qr(250)+'</button></div><p>Whoever joins through this link joins with '+church()+'.</p></div>'}},
+{c:4,p:'A phone in the third row',t:'This is what they see.',x:'Your church’s name is on the first page. Each person joins free, and it takes a minute.',
+ v:function(){return '<div class="pg night"><div class="mid" style="align-items:flex-start;text-align:left;justify-content:flex-end">'+EMB+'<h3>'+church()+' is praying for the sick</h3><p>Whoever joins through this link joins with '+church()+'.</p></div><div class="stack">'+pill('goldp','Join to pray',1)+'<p style="text-align:center">Free. It takes a minute.</p></div></div>'}},
+{c:4,p:'A phone in the third row',t:'Joining is short.',x:'They give their year of birth, their mobile number and their first name. There is no password to remember.',
+ v:function(){return '<div class="pg white"><div class="lab">How to pray for the sick<br>and expect a miracle</div><h3 style="font-size:29px">We stand together in the name of Jesus.</h3><p>Ask for prayer with a short video. Pray for others. Then come back and tell what Jesus has done.</p><div class="lab" style="margin-top:20px">Your mobile number</div><div class="box">Sample number</div><div class="stack">'+pill('navy','Text me a code',1)+'<p class="mut">No password. We text you a code each time you sign in. You must be 18 or older.</p></div></div>'}},
+{c:4,p:'A phone in the third row',t:'They can pray straight away.',x:'They see one person at a time, and pray.',
+ v:function(){return feed({name:'Ruth',line:'Day 1 · new today',go:'pray'})+toast('You are joining with '+church()+'.')}},
+{c:4,p:Y,t:'You see how many, never who.',x:'This page is for the leader. The number is for your eyes only. The number here is a sample.',
+ v:function(){return '<div class="pg white"><i class="rb">'+I.back+'</i><h3 style="margin-top:12px">'+church()+'</h3><p style="font:700 22px/1.3 Gelasio,Georgia,serif;color:#13233f">44 people have joined</p><p class="mut">Only you can see it.</p><div class="mid" style="padding:10px 0">'+qr(170)+'</div><div><button class="row"><span>The link and its code</span><small>Share</small></button><button class="row go" '+N+'>Show on a screen</button></div></div>'}},
+{c:4,p:A,t:'Praying as one church.',x:'Each member chooses whose prayers to see. With My church, Anna sees the people in her own church who are asking today.',end:1,
+ v:function(){var w=S.whose||'My church';return feed({name:'Ruth',line:'Day 1 · new today'})+'<div class="dim"></div><div class="sheet"><h3>Whose prayers I see</h3>'+['Everyone','My language','My country','My church'].map(function(k){return pill(k===w?'navy':'quiet',k,0,'','w:'+k)}).join('')+'</div>'}}
+];
+var i=0,timer;
+function draw(){var s=steps[i],inPhone=$('scr').contains(document.activeElement);clearInterval(timer);
+ $('scr').innerHTML=s.v();$('scr').classList.toggle('longn',s.c===4&&$('cn').value.trim().length>20);$('ph').textContent=s.p;$('ti').textContent=s.t;$('tx').textContent=s.x;
+ $('back').disabled=i===0;$('next').textContent=s.end?'Start again':'Next';
+ [].forEach.call($('chs').querySelectorAll('button'),function(b,k){if(k===s.c)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
+ if(inPhone){var f=$('scr').querySelector('[data-n]')||$('next');f.focus({preventScroll:true})}
+ if(s.rec){var n=1;timer=setInterval(function(){n++;var c=$('clock');if(!c||n>42)return clearInterval(timer);c.textContent='0:'+(n<10?'0':'')+n},400)}
+ size()}
+function size(){try{if(parent!==window)parent.postMessage({demoHeight:Math.ceil(document.body.getBoundingClientRect().height)},'*')}catch(e){}}
+function to(k){var r=$('rp');if(r)S.reply=r.value.trim();if(k>=steps.length){k=0;S={}}i=Math.max(0,k);draw()}
+$('chs').innerHTML=CH.map(function(c,k){var n=steps.filter(function(s){return s.c===k}).length;return '<li><button data-c="'+k+'" aria-label="Part '+(k+1)+': '+c+'"><b>'+(k+1)+'</b><span>'+c+'</span><i>'+n+' screens</i></button></li>'}).join('');
+$('chs').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;to(steps.findIndex(function(s){return s.c===+b.dataset.c}))});
+$('next').addEventListener('click',function(){to(i+1)});$('back').addEventListener('click',function(){to(i-1)});
+$('scr').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+ if(b.hasAttribute('data-n'))return to(i+1);
+ var a=b.dataset.a;if(!a)return;
+ if(a==='next')return to(i+1);if(a==='back')return to(i-1);
+ if(a==='link'){S.link=S.link===false;return b.setAttribute('aria-checked',S.link)}
+ if(a==='any'||a==='doc'){S[a]=!S[a];return b.setAttribute('aria-checked',!!S[a])}
+ if(a.slice(0,2)==='w:'){S.whose=a.slice(2);draw()}});
+$('scr').addEventListener('keydown',function(e){if(e.target.id==='rp'&&e.key==='Enter')to(i+1)});
+document.addEventListener('keydown',function(e){if(/INPUT|TEXTAREA|SUMMARY/.test(e.target.tagName))return;if(e.key==='ArrowRight')to(i+1);if(e.key==='ArrowLeft'&&i)to(i-1)});
+try{$('cn').value=sessionStorage.getItem('church')||''}catch(e){}
+$('cn').addEventListener('input',draw);
+window.addEventListener('resize',size);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(size);
+draw();
+})();
+</script>
+</body></html>
