@@ -25,6 +25,23 @@
   if (asked === 'us' || (!asked && /^(America|US)\/|^Pacific\/Honolulu$/.test(zone))) $('input[name="country"][value="us"]').checked = true;
   show();
 
+  // The church of 100: press Pray, and the lights come on, one person after another.
+  var lights = $('.lights'), pray = $('[data-pray]'), told = $('[data-tell]');
+  function count100(n) { told.innerHTML = '<b>' + n + '</b> ' + (n === 1 ? 'person has' : 'people have') + ' prayed for Lois.'; }
+  pray.addEventListener('click', function () {
+    var seats = all('.lights .p'), still = window.matchMedia('(prefers-reduced-motion: reduce)').matches, n = 0;
+    pray.disabled = true; pray.textContent = 'You prayed for Lois';
+    if (window.va) window.va('event', { name: 'Church: pressed Pray' });
+    lights.classList.add('lit');
+    function end() { told.innerHTML = '<b>99</b> people prayed for Lois. She sees the number, and she knows.'; }
+    if (still) { seats.forEach(function (e) { e.classList.add('on'); }); end(); return; }
+    told.parentNode.setAttribute('aria-live', 'off');
+    (function next() {
+      seats[n].classList.add('on'); n += 1; count100(n);
+      if (n < seats.length) setTimeout(next, n === 1 ? 1100 : Math.max(26, 420 * Math.pow(0.86, n))); else setTimeout(function () { told.parentNode.setAttribute('aria-live', 'polite'); end(); }, 700);
+    })();
+  });
+
   function sayer(f) { var m = $('.msg', f); return function (t, bad) { m.textContent = t; m.classList.toggle('err', !!bad); }; }
   function post(url, data) {
     return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) }).then(function (r) { return r.json(); });
