@@ -10,7 +10,7 @@ window.waitFor=async(f,ms=30000)=>{const t=Date.now();while(Date.now()-t<ms){con
 window.btn=re=>deep('ytcp-button,button,ytcp-text-menu tp-yt-paper-item').filter(vis).find(b=>re.test((b.textContent.trim()||b.getAttribute('aria-label')||'').trim()));
 window.setT=async(el,t)=>{el.focus();const s=getSelection();s.selectAllChildren(el);document.execCommand('insertText',false,t);await zz(400)};
 window.put=(inp,file)=>{const d=new DataTransfer();d.items.add(file);inp.files=d.files;inp.dispatchEvent(new Event('change',{bubbles:true}))};
-window.B='https://raw.githubusercontent.com/gmarsland/howtopray-instagram/a8fc0c44778d029dee01f4f8652f1dc629c3dfe4/media/clothing-youtube/somebody-told-me/';
+window.B='https://raw.githubusercontent.com/gmarsland/howtopray-instagram/19bdae7661f6920e3825a9da14762f491aec9f17/media/clothing-youtube/somebody-told-me/';
 window.OC=HTMLInputElement.prototype.click;HTMLInputElement.prototype.click=function(){if(this.type==='file'){window.CAUGHT=this;return}return OC.call(this)};
 window.LINKS=JSON.parse(sessionStorage.getItem('cl')||'{}');
 window.lk=()=>{const l=deep('a').filter(vis).filter(a=>/youtu\.be|youtube\.com\/(shorts|video)/.test(a.href)).map(a=>a.href)[0];if(l&&window.N&&!LINKS[N]){LINKS[N]=l;sessionStorage.setItem('cl',JSON.stringify(LINKS))}return l};
