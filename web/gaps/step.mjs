@@ -96,7 +96,7 @@ export default async (get, root = './', words = './pages.mjs', open = false) => 
   /* 4. the end of the audiobook */
   writeFileSync(at('/audiobook/listen'), swap(read('/audiobook/listen'), '<p>Would you like a copy to underline, or to give to a friend?', '<p><b><a href="/next?utm_source=listen">What now? Choose one next step.</a></b></p>\n      <p>Would you like a copy to underline, or to give to a friend?', 'the end of the audiobook'));
   /* the sign-ups */
-  for (const [p, before] of Object.entries(FOUR)) writeFileSync(at(p), swap(read(p), before, FULL + before, 'the sign-up on ' + p));
+  for (const [p, before] of Object.entries(FOUR)) writeFileSync(at(p), swap(read(p), before, FULL + before, 'the sign-up on ' + p).replace('</head>', () => `<style>.seven-in { font-size: 1.05rem; line-height: 1.5; margin: .9rem 0 .6rem; } .seven-in b { font-family: Gelasio, Georgia, serif; font-size: 1.15rem; } .seven-in a { color: inherit; font-weight: 700; display: inline-block; padding: .35rem 0; }</style>\n</head>`));
   /* 5. the foot of every page that has one */
   const all = []; const walk = (d) => { for (const f of readdirSync(root + 'public' + d, { withFileTypes: true })) { if (f.isDirectory()) { if (!/^\/(films|fonts|shop|books|podcast)/.test(d + '/' + f.name)) walk(d + '/' + f.name); } else if (f.name.endsWith('.html')) all.push(d + '/' + f.name.slice(0, -5)); } }; walk('');
   let n = 0, k = 0, sent = 0, named = 0;
@@ -112,7 +112,7 @@ export default async (get, root = './', words = './pages.mjs', open = false) => 
       t = t.slice(0, f) + foot.replace(row[0], () => `${row[0]}\n<nav class="gp-more" aria-label="More on this site">${OWN[p].map(([h, l]) => `<a href="${h}">${l}</a>`).join(' ')}</nav>`); k++;
     } else if (a < 0) without.push(p); else { const nav = longer(t.slice(a, b)); if (!nav) fail('the foot of ' + p); t = t.slice(0, a) + (SEND.includes(p) ? BUTTON : '') + nav + t.slice(b); n++; }
     if (SEND.includes(p)) { if (t.split('data-send-page').length !== 2 || !t.includes('src="/site.js')) fail('the send button of ' + p); sent++; }
-    if (WAYS[p] || OWN[p] || FOUR[p] || pages.some((x) => x.path === p)) t = t.replace('</head>', () => link);
+    if (WAYS[p] || OWN[p] || pages.some((x) => x.path === p)) t = t.replace('</head>', () => link);
     if (pages.some((x) => x.path === p)) t = t.replace('</body>', () => js);
     writeFileSync(root + 'public' + p + '.html', t);
   }
