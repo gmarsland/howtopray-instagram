@@ -666,8 +666,8 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-28T10:05:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 16 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b21d9268abd92cf22b58513, same day; asset 6b21d91d18bd5a2ca3bfb443; description and title equal to the queue; ERROR in Buffer at its due time, 13:00 UTC on 19 Dec, exactly: \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" Not retried (its only slot, 08:00 Eastern on 19 Dec, has passed; 20 Dec has its own Short; at most one Short a day); left in Buffer as it is (daily task 20 Dec 11:21 Melbourne); rebooked by another thread on 22 Dec for 10:05 Eastern on 28 Dec, its one retry; its old error text still shows, status is scheduled; do not rebook"
+  "status": "draft",
+  "note": "daily task 16 Dec 11:17 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b21d9268abd92cf22b58513, same day; asset 6b21d91d18bd5a2ca3bfb443; description and title equal to the queue; ERROR in Buffer at its due time, 13:00 UTC on 19 Dec, exactly: \"The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.\" Not retried (its only slot, 08:00 Eastern on 19 Dec, has passed; 20 Dec has its own Short; at most one Short a day); left in Buffer as it is (daily task 20 Dec 11:21 Melbourne); rebooked by another thread on 22 Dec for 10:05 Eastern on 28 Dec, its one retry; its old error text still shows, status is scheduled; do not rebook; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "story-stand-09",
@@ -777,7 +777,7 @@
   "buffer_post_id": "6b27218c8853afb10bf7bada",
   "kind": "short",
   "slot": "asked for by Graham",
-  "due_at": "2026-12-23T22:10:00-05:00",
+  "due_at": "2026-12-24T03:10:00+00:00",
   "status": "sent",
   "note": "24 Dec 13:53 Melbourne: this booked post was given the new film, new words and AI mark in place of matthew-8-17-short; asset 6b2c890fa2e584b19b54d6d3; read back, equal to the queue; sent 03:10 UTC, https://www.youtube.com/shorts/yDElvFFgUeI; 24 Dec 17:01 Melbourne: the public page shows \"Made with AI\"; 54 views, 5 likes after about 3 hours"
  },
@@ -798,8 +798,8 @@
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2026-12-27T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02); to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue Repaired video, new words, AI mark; draft given its date."
+  "status": "draft",
+  "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02); to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue Repaired video, new words, AI mark; draft given its date.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "real-recording-2-short",
@@ -807,7 +807,7 @@
   "buffer_post_id": "6b2871cc1ade8fa540d3cb23",
   "kind": "short",
   "slot": "morning",
-  "due_at": "2026-12-30T10:35:00-05:00",
+  "due_at": "2026-12-30T15:35:00+00:00",
   "status": "scheduled",
   "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files; in place of stand-12-short"
  },
@@ -828,8 +828,8 @@
   "kind": "reel",
   "slot": "18:00 Eastern",
   "due_at": "2027-01-02T18:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 22 Dec 09:35 Melbourne; Reel, isAiGenerated false, thumbnailOffset 90133; Matthew 17:20 (on screen: The disciples. “Because you have so little faith,” He told them. Matthew 17:20.) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/17-20.htm (“Because you have so little faith,” He answered. ...; the quoted words match exactly; “He told them” is Graham's own reading, outside the quotation marks); cover and a sheet of frames looked at (arch layout): never blame the sick, no promise, nothing against treatment (“Never suggest they stop their treatment to prove their faith.”); video committed on main, 1080 x 1920, H.264 and AAC, 93.63 s, uploaded to Buffer as asset 6b29aa522c2725a38c571fd0; goes with story-book-is-it-my-fault (6b2871cd544619e1604b4f03) and its Short 6b29aa66de49ca2bc5fe21c1, same day; caption equal to the queue; one of the videos Graham was asked to look at before it goes out (claude/status-instagram-2026-12-02.md; no answer found); repaired 23 Dec 23:48 Melbourne: the 19 second \"Never blame the sick\" (6b2bc3067ed41666992291fd) and new caption, isAiGenerated true, thumbnailOffset 500, read back; moved to 17:00 UTC for the Christmas film"
+  "status": "draft",
+  "note": "daily task 22 Dec 09:35 Melbourne; Reel, isAiGenerated false, thumbnailOffset 90133; Matthew 17:20 (on screen: The disciples. “Because you have so little faith,” He told them. Matthew 17:20.) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/17-20.htm (“Because you have so little faith,” He answered. ...; the quoted words match exactly; “He told them” is Graham's own reading, outside the quotation marks); cover and a sheet of frames looked at (arch layout): never blame the sick, no promise, nothing against treatment (“Never suggest they stop their treatment to prove their faith.”); video committed on main, 1080 x 1920, H.264 and AAC, 93.63 s, uploaded to Buffer as asset 6b29aa522c2725a38c571fd0; goes with story-book-is-it-my-fault (6b2871cd544619e1604b4f03) and its Short 6b29aa66de49ca2bc5fe21c1, same day; caption equal to the queue; one of the videos Graham was asked to look at before it goes out (claude/status-instagram-2026-12-02.md; no answer found); repaired 23 Dec 23:48 Melbourne: the 19 second \"Never blame the sick\" (6b2bc3067ed41666992291fd) and new caption, isAiGenerated true, thumbnailOffset 500, read back; moved to 17:00 UTC for the Christmas film; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "film-what-do-you-want",
@@ -837,7 +837,7 @@
   "buffer_post_id": "6b29aa66de49ca2bc5fe21c1",
   "kind": "short",
   "slot": "asked for by Graham",
-  "due_at": "2026-12-25T09:20:00-05:00",
+  "due_at": "2026-12-30T20:20:00+00:00",
   "status": "scheduled",
   "note": "24 Dec 13:53 Melbourne: this booked post was given the new film, new words and AI mark in place of book-is-it-my-fault; asset 6b2c8910e38776fb6ffd2aaf; read back, equal to the queue"
  },
@@ -856,7 +856,7 @@
   "buffer_post_id": "6b2a7196567320170e7926c0",
   "kind": "short",
   "slot": "09:50 Eastern",
-  "due_at": "2026-12-27T09:50:00-05:00",
+  "due_at": "2026-12-27T14:50:00+00:00",
   "status": "scheduled",
   "channel": "youtube",
   "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files; in place of film-clip-i-am-willing-a"
@@ -866,7 +866,7 @@
   "buffer_post_id": "6b2a7197567320170e7926c2",
   "kind": "short",
   "slot": "11:35 Eastern",
-  "due_at": "2027-01-03T11:35:00-05:00",
+  "due_at": "2027-01-03T16:35:00+00:00",
   "status": "scheduled",
   "channel": "youtube",
   "note": "the older film \"I am willing\" was in this post until 24 December"
@@ -887,16 +887,16 @@
   "kind": "short",
   "slot": "10:20 Eastern",
   "due_at": "2026-12-29T10:20:00-05:00",
-  "status": "scheduled",
+  "status": "draft",
   "channel": "youtube",
-  "note": "24 Dec 16:10 Melbourne: this booked post was given paper-soldier-short in place of film-short-i-am-willing; time unchanged; words, film and AI mark read back, equal to the queue"
+  "note": "24 Dec 16:10 Melbourne: this booked post was given paper-soldier-short in place of film-short-i-am-willing; time unchanged; words, film and AI mark read back, equal to the queue; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "church-roster-short",
   "buffer_post_id": "6b2a6c987e85aa5318d39fd4",
   "kind": "short",
   "slot": "asked for by Graham",
-  "due_at": "2027-01-01T11:05:00-05:00",
+  "due_at": "2027-01-01T16:05:00+00:00",
   "status": "scheduled",
   "channel": "youtube",
   "note": "24 Dec 17:33 Melbourne: this booked post was given church-roster-short in place of film-it-is-all-free-70; read back"
@@ -928,8 +928,8 @@
   "kind": "carousel",
   "slot": "18:00 Eastern",
   "due_at": "2026-12-26T18:00:00-05:00",
-  "status": "scheduled",
-  "note": "the weekly book post, five pictures, booked by another thread on 22 Dec; an extra post that day; do not delete; recorded by daily task 23 Dec 11:21 Melbourne"
+  "status": "draft",
+  "note": "the weekly book post, five pictures, booked by another thread on 22 Dec; an extra post that day; do not delete; recorded by daily task 23 Dec 11:21 Melbourne; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "clothing-bench",
@@ -973,8 +973,8 @@
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2026-12-30T12:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd218e1a24f9fd67a9cc6; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on"
+  "status": "draft",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd218e1a24f9fd67a9cc6; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "clothing-prayer",
@@ -1023,7 +1023,7 @@
   "kind": "reel",
   "slot": "03:12 Eastern",
   "due_at": "2026-12-24T03:12:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "note": "24 Dec 16:10 Melbourne: this booked post was given somebody-new-90 in place of clothing-roses; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
@@ -1043,8 +1043,8 @@
   "kind": "still",
   "slot": "09:00 Eastern",
   "due_at": "2026-12-24T09:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked 23 Dec 23:35 Melbourne; the page /christmas was open (200) just before; words equal to the queue; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
+  "status": "draft",
+  "note": "booked 23 Dec 23:35 Melbourne; the page /christmas was open (200) just before; words equal to the queue; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "christmas-card",
@@ -1053,8 +1053,8 @@
   "kind": "still",
   "slot": "17:00 Eastern",
   "due_at": "2026-12-24T17:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked 23 Dec 23:35 Melbourne; the page /christmas was open (200) just before; words equal to the queue; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
+  "status": "draft",
+  "note": "booked 23 Dec 23:35 Melbourne; the page /christmas was open (200) just before; words equal to the queue; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "christmas-film-short",
@@ -1062,7 +1062,7 @@
   "buffer_post_id": "6b2bc578cdc497646c7cee53",
   "kind": "short",
   "slot": "morning",
-  "due_at": "2026-12-24T09:05:00-05:00",
+  "due_at": "2026-12-24T14:05:00+00:00",
   "status": "scheduled",
   "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:41 Melbourne: the video with the shop's button, asset 6b2bcf49e1a24f9fd67a980b"
  },
@@ -1072,7 +1072,7 @@
   "buffer_post_id": "6b2bc578eabbcce40bd3fa1e",
   "kind": "reel",
   "slot": "morning",
-  "due_at": "2026-12-25T07:00:00-05:00",
+  "due_at": "2026-12-25T12:00:00+00:00",
   "status": "scheduled",
   "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); thumbnailOffset 4200; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:41 Melbourne: the video with the shop's button, asset 6b2bcf49e1a24f9fd67a980b; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
  },
@@ -1082,7 +1082,7 @@
   "buffer_post_id": "6b2bcc813d29d26256e52f77",
   "kind": "short",
   "slot": "09:35 Eastern",
-  "due_at": "2026-12-26T09:35:00-05:00",
+  "due_at": "2026-12-26T19:40:00+00:00",
   "status": "scheduled",
   "note": "booked 24 Dec 00:28 Melbourne after Graham's yes; isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; words equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21373a2d20aa6ce1e26"
  },
@@ -1092,7 +1092,7 @@
   "buffer_post_id": "6b2bcc810425e4b2e9324c8a",
   "kind": "reel",
   "slot": "03:22 Eastern",
-  "due_at": "2026-12-24T03:22:00-05:00",
+  "due_at": "2026-12-26T02:10:00+00:00",
   "status": "scheduled",
   "note": "draft 24 Dec 00:28 Melbourne, because Instagram has ten waiting; schedule it for its time as soon as a place opens (daily run of 24 December); isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21373a2d20aa6ce1e26 Draft given its date.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
  },
@@ -1103,8 +1103,8 @@
   "kind": "carousel",
   "slot": "19:00 Eastern",
   "due_at": "2026-12-24T19:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked by the journal thread 24 Dec 01:22 Melbourne; read back 01:26: three pictures looked at, prayer equal to number 79 on the page Graham approved, Matthew 1:23 is in no other post"
+  "status": "draft",
+  "note": "booked by the journal thread 24 Dec 01:22 Melbourne; read back 01:26: three pictures looked at, prayer equal to number 79 on the page Graham approved, Matthew 1:23 is in no other post; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "film-it-is-all-free-30",
@@ -1112,7 +1112,7 @@
   "buffer_post_id": "6b2be670371954722007befa",
   "kind": "short",
   "slot": "asked for by Graham",
-  "due_at": "2026-12-24T21:20:00-05:00",
+  "due_at": "2026-12-25T02:20:00+00:00",
   "status": "scheduled",
   "note": "24 Dec 14:30 Melbourne: this booked post was given the new film, new words and AI mark in place of hebrews-13-8-short; asset 6b2c914fa757e353b427401a; read back, equal to the queue; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
@@ -1122,7 +1122,7 @@
   "buffer_post_id": "6b2be6acff3a78fdea5adab9",
   "kind": "short",
   "slot": "21:00 Eastern",
-  "due_at": "2026-12-25T21:00:00-05:00",
+  "due_at": "2026-12-26T02:00:00+00:00",
   "status": "scheduled",
   "note": "24 Dec 16:10 Melbourne: this booked post was given somebody-new-90-short in place of paper-soldier-short; time unchanged; words, film and AI mark read back, equal to the queue"
  },
@@ -1132,7 +1132,7 @@
   "buffer_post_id": "6b2be6aeff3a78fdea5adbbc",
   "kind": "short",
   "slot": "asked for by Graham",
-  "due_at": "2026-12-26T21:00:00-05:00",
+  "due_at": "2026-12-27T02:05:00+00:00",
   "status": "scheduled",
   "note": "24 Dec 13:53 Melbourne: this booked post was given the new film, new words and AI mark in place of reel-1-john-5-14-15-short; asset 6b2c8912a2e584b19b54d6d7; read back, equal to the queue"
  },
@@ -1143,8 +1143,8 @@
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2027-01-06T21:00:00-05:00",
-  "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "status": "draft",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "3-john-1-2-short",
@@ -1153,8 +1153,8 @@
   "kind": "short",
   "slot": "21:20 Eastern",
   "due_at": "2026-12-28T21:20:00-05:00",
-  "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne. Moved 20 minutes later on 24 Dec 08:50 Melbourne: \"Call him\" goes out at 16:00, and Buffer lets three out in any 24 hours."
+  "status": "draft",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne. Moved 20 minutes later on 24 Dec 08:50 Melbourne: \"Call him\" goes out at 16:00, and Buffer lets three out in any 24 hours.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "church-board-short",
@@ -1162,7 +1162,7 @@
   "buffer_post_id": "6b2be6af99c01d442d620a9d",
   "kind": "short",
   "slot": "21:00 Eastern",
-  "due_at": "2027-01-07T21:00:00-05:00",
+  "due_at": "2027-01-08T02:00:00+00:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue; this booked post was ephesians-3-20-short before"
  },
@@ -1173,8 +1173,8 @@
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2026-12-30T21:00:00-05:00",
-  "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "status": "draft",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "numbers-23-19-short",
@@ -1183,8 +1183,8 @@
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2026-12-31T21:00:00-05:00",
-  "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "status": "draft",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "matthew-14-14-short",
@@ -1193,8 +1193,8 @@
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2027-01-02T21:00:00-05:00",
-  "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "status": "draft",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "paper-four-friends",
@@ -1213,8 +1213,8 @@
   "kind": "short",
   "slot": "11:20 Eastern",
   "due_at": "2027-01-02T11:20:00-05:00",
-  "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "status": "draft",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "paper-simons-house",
@@ -1223,8 +1223,8 @@
   "kind": "short",
   "slot": "12:05 Eastern",
   "due_at": "2027-01-05T12:05:00-05:00",
-  "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "status": "draft",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "on-spotify",
@@ -1233,8 +1233,8 @@
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2027-01-06T12:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 02:25 Melbourne and read back."
+  "status": "draft",
+  "note": "Booked 24 Dec 02:25 Melbourne and read back.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "on-spotify-short",
@@ -1243,8 +1243,8 @@
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2027-01-01T21:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 02:25 Melbourne and read back."
+  "status": "draft",
+  "note": "Booked 24 Dec 02:25 Melbourne and read back.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "3-john-1-2",
@@ -1253,8 +1253,8 @@
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2026-12-28T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 02:25 Melbourne and read back."
+  "status": "draft",
+  "note": "Booked 24 Dec 02:25 Melbourne and read back.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "clothing-falls",
@@ -1283,8 +1283,8 @@
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2026-12-30T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "status": "draft",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "ad-book",
@@ -1293,8 +1293,8 @@
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2026-12-30T12:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on"
+  "status": "draft",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "paper-four-friends",
@@ -1313,8 +1313,8 @@
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2027-01-02T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "status": "draft",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "film-what-do-you-want-reel",
@@ -1323,7 +1323,7 @@
   "kind": "reel",
   "slot": "02:22 Eastern",
   "due_at": "2026-12-24T02:22:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "note": "24 Dec 17:34 Melbourne: this booked post was given the film in place of clothing-arcade; read back"
  },
  {
@@ -1333,8 +1333,8 @@
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2027-01-03T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "status": "draft",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "clothing-roses",
@@ -1353,8 +1353,8 @@
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2027-01-05T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "status": "draft",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "wear-scene-1",
@@ -1393,8 +1393,8 @@
   "kind": "short",
   "slot": "12:20 Eastern",
   "due_at": "2027-01-06T12:20:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on"
+  "status": "draft",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "film-my-friend-is-sick",
@@ -1432,7 +1432,7 @@
   "buffer_post_id": "6b2c78113bd26f9f130fc2ca",
   "kind": "reel",
   "slot": "asked for by Graham",
-  "due_at": "2026-12-23T20:52:00-05:00",
+  "due_at": "2026-12-24T01:52:00+00:00",
   "status": "sent",
   "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:41 Melbourne at Graham's word (the new laundromat clip everywhere today). That thread owns it. Asset 6b2c77f2a757e353b42723e0."
  },
@@ -1442,7 +1442,7 @@
   "buffer_post_id": "6b2c7824cf4001168b4831c1",
   "kind": "short",
   "slot": "asked for by Graham",
-  "due_at": "2026-12-23T20:56:00-05:00",
+  "due_at": "2026-12-24T01:56:00+00:00",
   "status": "sent",
   "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:41 Melbourne at Graham's word (the new laundromat clip everywhere today). That thread owns it. Asset 6b2c77f2a757e353b42723e0."
  },
@@ -1453,8 +1453,8 @@
   "kind": "carousel",
   "slot": "12:00 Eastern (second post of the day)",
   "due_at": "2027-01-03T12:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:43 Melbourne, moved forward from 9 January; words read back here, equal to the queue."
+  "status": "draft",
+  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:43 Melbourne, moved forward from 9 January; words read back here, equal to the queue.; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "church-board",
@@ -1462,7 +1462,7 @@
   "buffer_post_id": "6b2ca67fa67e7d5caa6f5fde",
   "kind": "reel",
   "slot": "05:32 Eastern",
-  "due_at": "2026-12-24T05:32:00-05:00",
+  "due_at": "2026-12-27T20:20:00+00:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
  },
@@ -1472,7 +1472,7 @@
   "buffer_post_id": "6b2ca67ffbf01ead73eec562",
   "kind": "reel",
   "slot": "05:42 Eastern",
-  "due_at": "2026-12-24T05:42:00-05:00",
+  "due_at": "2026-12-24T09:10:00+00:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
  },
@@ -1482,7 +1482,7 @@
   "buffer_post_id": "6b2ca67f19ced2050a920a84",
   "kind": "reel",
   "slot": "06:02 Eastern",
-  "due_at": "2026-12-24T06:02:00-05:00",
+  "due_at": "2026-12-24T11:49:00+00:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue; 24 Dec 18:13 Melbourne: film with mended sound"
  },
@@ -1492,7 +1492,7 @@
   "buffer_post_id": "6b2ca6802880381f19353ffd",
   "kind": "reel",
   "slot": "06:52 Eastern",
-  "due_at": "2026-12-24T06:52:00-05:00",
+  "due_at": "2026-12-25T17:48:00+00:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
@@ -1502,7 +1502,7 @@
   "buffer_post_id": "6b2ca680b187c1e57c9b91ea",
   "kind": "reel",
   "slot": "06:12 Eastern",
-  "due_at": "2026-12-24T06:12:00-05:00",
+  "due_at": "2026-12-28T04:33:00+00:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
  },
@@ -1512,7 +1512,7 @@
   "buffer_post_id": "6b2ca681a67e7d5caa6f5fdf",
   "kind": "short",
   "slot": "21:00 Eastern",
-  "due_at": "2027-01-03T21:00:00-05:00",
+  "due_at": "2027-01-04T03:00:00+00:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
  },
@@ -1523,8 +1523,8 @@
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2027-01-04T21:00:00-05:00",
-  "status": "scheduled",
-  "note": "moved here on 24 Dec from 29 Dec 21:00 Eastern (new booking); words, film and AI mark read back, equal to the queue"
+  "status": "draft",
+  "note": "moved here on 24 Dec from 29 Dec 21:00 Eastern (new booking); words, film and AI mark read back, equal to the queue; 24 December: made a draft, to give its place to the new films"
  },
  {
   "queue_id": "church-turn-short",
@@ -1532,7 +1532,7 @@
   "buffer_post_id": "6b2ca681f3f624c49fbb28ea",
   "kind": "short",
   "slot": "21:00 Eastern",
-  "due_at": "2027-01-05T21:00:00-05:00",
+  "due_at": "2027-01-06T03:10:00+00:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue; 24 Dec 18:13 Melbourne: film with mended sound"
  },
@@ -1542,7 +1542,7 @@
   "buffer_post_id": "6b2ca932a67e7d5caa70628e",
   "kind": "reel",
   "slot": "12:00 Eastern",
-  "due_at": "2026-12-26T12:00:00-05:00",
+  "due_at": "2026-12-26T17:00:00+00:00",
   "status": "scheduled",
   "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files"
  },
@@ -1552,7 +1552,7 @@
   "buffer_post_id": "6b2ca933a67e7d5caa70628f",
   "kind": "reel",
   "slot": "16:00 Eastern",
-  "due_at": "2026-12-29T16:00:00-05:00",
+  "due_at": "2026-12-29T21:00:00+00:00",
   "status": "scheduled",
   "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files"
  },
@@ -1622,7 +1622,7 @@
   "buffer_post_id": "6b2cb920fbf01ead73f44a1c",
   "kind": "reel",
   "slot": "07:42 Eastern",
-  "due_at": "2026-12-24T07:42:00-05:00",
+  "due_at": "2026-12-28T01:30:00+00:00",
   "status": "scheduled",
   "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
@@ -1632,7 +1632,7 @@
   "buffer_post_id": "6b2cb939fbf01ead73f44f98",
   "kind": "short",
   "slot": "16:00 Eastern",
-  "due_at": "2027-01-02T16:00:00-05:00",
+  "due_at": "2027-01-02T21:00:00+00:00",
   "status": "scheduled",
   "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; Look Again and Ask Him Now changed places, so that Look Again is not on both channels on one US day; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
@@ -1643,7 +1643,7 @@
   "kind": "reel",
   "slot": "02:12 Eastern",
   "due_at": "2026-12-24T02:12:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
  },
  {
@@ -1652,7 +1652,7 @@
   "buffer_post_id": "6b2cb939f3f624c49fc0e1c4",
   "kind": "short",
   "slot": "16:00 Eastern",
-  "due_at": "2027-01-05T16:00:00-05:00",
+  "due_at": "2027-01-05T21:15:00+00:00",
   "status": "scheduled",
   "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
  },
@@ -1673,7 +1673,7 @@
   "kind": "reel",
   "slot": "02:02 Eastern",
   "due_at": "2026-12-24T02:02:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "note": "24 Dec Melbourne: booked here at 17:24, in the place of on-spotify, which moved to 6 January"
  },
  {
@@ -1682,7 +1682,7 @@
   "buffer_post_id": "6b2cba82f4651c6202dbc986",
   "kind": "reel",
   "slot": "07:52 Eastern",
-  "due_at": "2026-12-24T07:52:00-05:00",
+  "due_at": "2026-12-24T10:50:00+00:00",
   "status": "scheduled",
   "note": "24 Dec Melbourne: booked here at 17:24. The film says that the app is coming: if the app has opened, back to draft; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
@@ -1692,7 +1692,7 @@
   "buffer_post_id": "6b2cbdeda67e7d5caa760092",
   "kind": "image",
   "slot": "12:00 Eastern",
-  "due_at": "2026-12-28T12:00:00-05:00",
+  "due_at": "2026-12-30T17:00:00+00:00",
   "status": "scheduled",
   "note": "the course is on pre-order; picture media/course/course-question.jpg, no price on it; the price words are true until 1 January 2027, 08:00 UTC"
  },
@@ -1712,7 +1712,7 @@
   "buffer_post_id": "6b2cc1c9fbf01ead73f69479",
   "kind": "reel",
   "slot": "03:32 Eastern",
-  "due_at": "2026-12-24T03:32:00-05:00",
+  "due_at": "2026-12-25T14:18:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word"
  },
@@ -1722,7 +1722,7 @@
   "buffer_post_id": "6b2cc1c919ced2050a9a539f",
   "kind": "reel",
   "slot": "03:42 Eastern",
-  "due_at": "2026-12-24T03:42:00-05:00",
+  "due_at": "2026-12-26T21:57:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word"
  },
@@ -1732,7 +1732,7 @@
   "buffer_post_id": "6b2cc1ca19ced2050a9a542c",
   "kind": "reel",
   "slot": "03:52 Eastern",
-  "due_at": "2026-12-24T03:52:00-05:00",
+  "due_at": "2026-12-24T23:51:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word"
  },
@@ -1742,7 +1742,7 @@
   "buffer_post_id": "6b2cc1cab187c1e57ca3b26b",
   "kind": "reel",
   "slot": "04:02 Eastern",
-  "due_at": "2026-12-24T04:02:00-05:00",
+  "due_at": "2026-12-24T16:15:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word"
  },
@@ -1752,7 +1752,7 @@
   "buffer_post_id": "6b2cc1ca2880381f193d0979",
   "kind": "reel",
   "slot": "04:12 Eastern",
-  "due_at": "2026-12-24T04:12:00-05:00",
+  "due_at": "2026-12-24T18:57:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word"
  },
@@ -1763,7 +1763,7 @@
   "kind": "reel",
   "slot": "04:22 Eastern",
   "due_at": "2026-12-24T04:22:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "note": "released on 24 December at his word"
  },
  {
@@ -1772,7 +1772,7 @@
   "buffer_post_id": "6b2cc1cbf4651c6202ddf435",
   "kind": "reel",
   "slot": "04:32 Eastern",
-  "due_at": "2026-12-24T04:32:00-05:00",
+  "due_at": "2026-12-25T03:53:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word"
  },
@@ -1782,7 +1782,7 @@
   "buffer_post_id": "6b2cc1cba67e7d5caa7736bc",
   "kind": "reel",
   "slot": "04:42 Eastern",
-  "due_at": "2026-12-24T04:42:00-05:00",
+  "due_at": "2026-12-25T06:08:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word"
  },
@@ -1792,7 +1792,7 @@
   "buffer_post_id": "6b2cc1cc2880381f193d097a",
   "kind": "reel",
   "slot": "04:52 Eastern",
-  "due_at": "2026-12-24T04:52:00-05:00",
+  "due_at": "2026-12-28T02:31:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word"
  },
@@ -1802,7 +1802,7 @@
   "buffer_post_id": "6b2cc1ccf3f624c49fc38b3d",
   "kind": "reel",
   "slot": "05:02 Eastern",
-  "due_at": "2026-12-24T05:02:00-05:00",
+  "due_at": "2026-12-24T11:06:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word"
  },
@@ -1812,7 +1812,7 @@
   "buffer_post_id": "6b2cc1cdf4651c6202ddf438",
   "kind": "reel",
   "slot": "05:12 Eastern",
-  "due_at": "2026-12-24T05:12:00-05:00",
+  "due_at": "2026-12-26T18:49:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word"
  },
@@ -1822,7 +1822,7 @@
   "buffer_post_id": "6b2cc1cda67e7d5caa7736bd",
   "kind": "reel",
   "slot": "05:22 Eastern",
-  "due_at": "2026-12-24T05:22:00-05:00",
+  "due_at": "2026-12-25T21:29:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word"
  },
@@ -1843,7 +1843,7 @@
   "kind": "reel",
   "slot": "02:42 Eastern",
   "due_at": "2026-12-24T02:42:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "note": "released on 24 December at his word"
  },
  {
@@ -1853,7 +1853,7 @@
   "kind": "reel",
   "slot": "03:02 Eastern",
   "due_at": "2026-12-24T03:02:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "note": "released on 24 December at his word"
  },
  {
@@ -1862,7 +1862,7 @@
   "buffer_post_id": "6b2cc24fb187c1e57ca3d522",
   "kind": "reel",
   "slot": "07:02 Eastern",
-  "due_at": "2026-12-24T07:02:00-05:00",
+  "due_at": "2026-12-28T07:13:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word; says the app opens soon; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
@@ -1872,7 +1872,7 @@
   "buffer_post_id": "6b2cc24f2880381f193d1dda",
   "kind": "reel",
   "slot": "05:52 Eastern",
-  "due_at": "2026-12-24T05:52:00-05:00",
+  "due_at": "2026-12-27T22:45:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word; says the app opens soon"
  },
@@ -1882,7 +1882,7 @@
   "buffer_post_id": "6b2cc250f3f624c49fc3b24b",
   "kind": "reel",
   "slot": "07:12 Eastern",
-  "due_at": "2026-12-24T07:12:00-05:00",
+  "due_at": "2026-12-25T01:59:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word; says the app opens soon; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
@@ -1892,7 +1892,7 @@
   "buffer_post_id": "6b2cc2502880381f193d1ddb",
   "kind": "reel",
   "slot": "06:22 Eastern",
-  "due_at": "2026-12-24T06:22:00-05:00",
+  "due_at": "2026-12-26T20:16:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word; says the app opens soon"
  },
@@ -1902,7 +1902,7 @@
   "buffer_post_id": "6b2cc25119ced2050a9a736c",
   "kind": "reel",
   "slot": "06:32 Eastern",
-  "due_at": "2026-12-24T06:32:00-05:00",
+  "due_at": "2026-12-26T03:13:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word; says the app opens soon"
  },
@@ -1912,7 +1912,7 @@
   "buffer_post_id": "6b2cc251cf4001168b5dcbc7",
   "kind": "reel",
   "slot": "07:22 Eastern",
-  "due_at": "2026-12-24T07:22:00-05:00",
+  "due_at": "2026-12-27T07:04:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word; says the app opens soon; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
@@ -1922,7 +1922,7 @@
   "buffer_post_id": "6b2cc251b187c1e57ca3d70e",
   "kind": "reel",
   "slot": "07:32 Eastern",
-  "due_at": "2026-12-24T07:32:00-05:00",
+  "due_at": "2026-12-24T19:35:00+00:00",
   "status": "scheduled",
   "note": "released on 24 December at his word; says the app opens soon; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
@@ -1932,8 +1932,1588 @@
   "buffer_post_id": "6b2cc2e0f3f624c49fc3ca9c",
   "kind": "short",
   "slot": "21:00 Eastern",
-  "due_at": "2026-12-27T21:00:00-05:00",
+  "due_at": "2026-12-28T02:20:00+00:00",
   "status": "scheduled",
   "note": "in the free place of the evening of 27 December"
+ },
+ {
+  "queue_id": "p-late",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cca33a67e7d5caa7a3265",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T09:55:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-03",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf86b187c1e57ca7e9d7",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T12:38:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-believe",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf86b187c1e57ca7e9d8",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T13:32:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-steps",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cca35a67e7d5caa7a327c",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T14:23:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-01",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf86b187c1e57ca7e9d9",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T15:37:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-crowd",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf8719ced2050a9e6b94",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T17:05:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-tears",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf87a67e7d5caa7b928c",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T17:48:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-knit",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf88f3f624c49fc83594",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T20:14:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-20",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf882880381f1941377c",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T20:57:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-gold",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf89cf4001168b61bf27",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T21:27:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "h-25",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf89a67e7d5caa7b928d",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T21:57:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-rain",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cca3419ced2050a9d1913",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T22:46:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-late",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf89f3f624c49fc83595",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-24T23:30:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-land",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf8a19ced2050a9e6b9b",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T00:41:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "BOOK90",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfd719ced2050a9e8197",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T01:20:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-crumbs",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf8acf4001168b61bf28",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T01:36:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-chair",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccf8bfbf01ead73fae427",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T02:35:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-name",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfd8f3f624c49fc843ce",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T03:20:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-snow",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfd9cf4001168b61d3f5",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T04:28:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-sick",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfd9f4651c6202e2160f",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T05:17:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-hands",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfdafbf01ead73faf4d6",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T07:10:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-cake",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfdaa67e7d5caa7ba394",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T07:58:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-04",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfdbfbf01ead73faf4d7",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T08:54:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "h-24",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfdbfbf01ead73faf4da",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T09:46:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-line",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfdccf4001168b61d443",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T10:46:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-02",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfdccf4001168b61d444",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T11:41:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-coat",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfdda67e7d5caa7ba3a8",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T12:32:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-far",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfdd19ced2050a9e81b0",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T13:29:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "XMAS90",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd3c2b187c1e57ca9b58e",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-25T14:20:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-disco2",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfdea67e7d5caa7ba3aa",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T15:33:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-cold",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfde2880381f19415628",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T16:20:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "XMAS90",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfd8fbf01ead73faf4b5",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T17:00:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-14",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfdfcf4001168b61d44d",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T17:17:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-get",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfdfa67e7d5caa7ba3b8",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T18:42:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-lion",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cca33cf4001168b605b8a",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T19:15:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-mustard",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfe0a67e7d5caa7ba3b9",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T20:22:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-awake",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfe0f4651c6202e21734",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T20:58:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-stairs",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfe12880381f1941562d",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T22:11:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-own",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfe1f4651c6202e21736",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T22:47:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-hall",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfe119ced2050a9e82c5",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T23:11:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-rugby",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ccfe2fbf01ead73faf4f6",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-25T23:51:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-wall",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd090fbf01ead73fb117d",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T00:42:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-train",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd09019ced2050a9ea23d",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T01:09:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-33",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd091b187c1e57ca84bd3",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T01:39:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-allfor",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd091fbf01ead73fb11a8",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T02:37:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-17",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd0912880381f194180c0",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T03:32:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "x-book",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd092cf4001168b61fae4",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T04:39:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-roses",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cca35f3f624c49fc69dc1",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T05:13:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-open",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd092f3f624c49fc86ebb",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T06:25:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "n-up",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd093a67e7d5caa7bcaed",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T07:05:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "h-27",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1292880381f1941db02",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T07:53:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-bird",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd129f3f624c49fc8e1c6",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T08:46:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-stone",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cca36fbf01ead73f97bcf",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T09:51:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-19",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1362880381f1941e676",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T10:43:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-board",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cca37f3f624c49fc69dc7",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T11:35:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-coin",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1382880381f1941e6c0",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T12:27:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "w-6",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd13af3f624c49fc8ebbf",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T13:44:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "LEARN90",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd3c319ced2050a9ff55f",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-26T14:35:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-knee",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd09319ced2050a9ea24f",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T14:40:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-name",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cca3419ced2050a9d1912",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T15:31:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-18",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd094f3f624c49fc86f17",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T16:28:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "n-birds",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd094b187c1e57ca84cfc",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T17:16:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-breath",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd095fbf01ead73fb13d1",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T17:47:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "h-16",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd095b187c1e57ca84cfd",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T19:31:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "n-bus",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd096cf4001168b61fb39",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T20:34:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "HOW35",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd0972880381f194180fd",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T21:30:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-stripes",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd097fbf01ead73fb13d5",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T21:46:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "n-sea",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd098f3f624c49fc8707b",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T22:49:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-mat",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd099f4651c6202e25105",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T23:23:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "LEARN90",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e1fbf01ead73fc1051",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-26T23:44:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-stone",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd13cb187c1e57ca8c416",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T00:07:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "w-4",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd13db187c1e57ca8c431",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T00:32:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-sheet",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd13eb187c1e57ca8c56c",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T01:19:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-arcade2",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd141fbf01ead73fb7497",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T01:54:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "h-22",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd144cf4001168b624ac3",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T02:33:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-church",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd147a67e7d5caa7c0d87",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T02:54:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-taxi",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cca3719ced2050a9d191a",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T03:44:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "w-5",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd149a67e7d5caa7c0d9e",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T04:22:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-fault",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd14cb187c1e57ca8ca09",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T05:09:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-lift",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e219ced2050a9f873b",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T05:45:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-tower",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd14ef3f624c49fc8f170",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T06:18:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-28",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd15019ced2050a9ef831",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T08:14:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-balls2",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd153f3f624c49fc8f216",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T08:43:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-peter",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e3f4651c6202e33911",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T09:21:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-dawn",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd15519ced2050a9ef888",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T10:02:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "w-1",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1572880381f1941ecfa",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T10:31:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-lift",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd158cf4001168b6253cd",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T11:34:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-motel",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e419ced2050a9f8828",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T12:20:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "w-2",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd159f3f624c49fc8f720",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T13:33:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-21",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd15acf4001168b625542",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T14:37:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "n-letters",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd15bf4651c6202e2ac5e",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T15:16:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-gloves",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e4f3f624c49fc98f95",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T15:49:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "h-23",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd15ccf4001168b625562",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T16:23:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "NY30",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd15dfbf01ead73fb838e",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T17:00:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-card",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1cfcf4001168b627421",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T17:16:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-steps",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d0f4651c6202e2d234",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T17:46:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-gate",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e5a67e7d5caa7cab48",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T18:30:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-seasons",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d1a67e7d5caa7c478f",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T19:10:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "BOOK90",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd3c4cf4001168b63313a",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-27T19:50:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-13",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d1f3f624c49fc92310",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T20:38:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-police",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e6fbf01ead73fc1071",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T21:18:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "n-year",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d219ced2050a9f2515",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T22:09:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-stare",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d32880381f1942128e",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T23:08:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "h-15",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d42880381f1942128f",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-27T23:41:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-exam",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e7cf4001168b62e507",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T00:34:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-ceiling",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d5f3f624c49fc925c4",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T01:07:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "w-3",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d519ced2050a9f2579",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T01:46:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-cranes",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d6f4651c6202e2d2ad",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T03:14:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-32",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d6fbf01ead73fba2b5",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T03:31:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-carpark",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e7fbf01ead73fc1075",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T04:02:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-seed",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d7a67e7d5caa7c4aec",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T05:32:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-fall",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d7b187c1e57ca903bc",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T06:00:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-boards",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e8f3f624c49fc98f9d",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T06:36:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-bell",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d8b187c1e57ca903bd",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T07:51:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-moses",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e919ced2050a9f889e",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T08:31:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "l-listen2",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d9cf4001168b62777a",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T09:08:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-30",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d919ced2050a9f25a3",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T09:34:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-waterfall",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2e9fbf01ead73fc107a",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T10:12:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-rail",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1dafbf01ead73fba2b8",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T10:48:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-mountain",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2eaa67e7d5caa7cad7a",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T12:06:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "p-home",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd159cf4001168b625534",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T13:21:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-trees",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2ebcf4001168b62e51b",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T14:52:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "NY30",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd3c4f3f624c49fc9f7d1",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-28T14:55:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-31",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d0cf4001168b627422",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T16:20:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-lazarus",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2ebb187c1e57ca967cc",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T17:24:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-stairs",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2ecf4651c6202e33b4b",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T18:33:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "b-again",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d2fbf01ead73fba1cb",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T19:48:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-02",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd41df4651c6202e3b09e",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-28T20:00:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-theatre",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2edb187c1e57ca96889",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T21:02:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-29",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd1d419ced2050a9f256b",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T22:21:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-tea",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2edf4651c6202e33b4e",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-28T23:12:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-last",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd2eef4651c6202e33b4f",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-29T00:40:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "RISE33",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd88af4651c6202e54062",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-29T02:14:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-29",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd41df3f624c49fca127d",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-29T02:30:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "r-miners",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd88af3f624c49fcb8b7f",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-29T06:38:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "r-skater",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd88bb187c1e57cab4c17",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-29T12:05:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-04",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd41ea67e7d5caa7d25a0",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-29T15:10:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "r-cave",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd88b2880381f19447eb6",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-29T17:41:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-moses",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd41fcf4001168b634591",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-29T20:10:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "r-tomb",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd88c19ced2050aa17698",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-30T00:52:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "HOW35",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd420b187c1e57ca9c8b6",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-30T02:35:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "r-mosaic",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd88d2880381f19447eb8",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-30T12:20:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "r-wheel",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cd88efbf01ead73fe2be7",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2026-12-30T22:33:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "e-gate",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd420f3f624c49fca1280",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-31T02:40:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-18",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd421cf4001168b634634",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-31T15:40:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-19",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd421a67e7d5caa7d25b6",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2026-12-31T20:30:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-30",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd421f4651c6202e3b177",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-01T02:45:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-21",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd4222880381f1943152d",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-01T20:35:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-20",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd423a67e7d5caa7d25b7",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-02T02:50:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "RISE33",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd89a19ced2050aa17814",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-02T16:20:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-03",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd4232880381f19431530",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-03T02:55:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-31",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd423f3f624c49fca1285",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-03T21:05:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-01",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd424cf4001168b634665",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-04T16:45:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-32",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd42419ced2050aa00c01",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-04T21:10:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-14",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd425f4651c6202e3b179",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-05T03:05:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-33",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd425b187c1e57ca9cdb8",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-05T17:05:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "m-28",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd43e19ced2050aa017bf",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-06T17:20:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
+ },
+ {
+  "queue_id": "r-skater",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cd89bcf4001168b65019f",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-06T21:30:00+00:00",
+  "status": "scheduled",
+  "note": "four day mix of 24 December; words in log/posts.json"
  }
 ]
