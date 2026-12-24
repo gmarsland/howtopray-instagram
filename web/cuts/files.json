@@ -2,9 +2,11 @@
  "files/a-new-year-v2-first.mp4": "6cf9c8e95da698028438b48bfb373fa43cd82758",
  "files/a-new-year-v2.mp4": "97b3aaa1625bdef0a88312ce0af135ccf5e4b5c8",
  "files/a-new-year-v2.webp": "8255e4a2ec5a5ee58137087f211b62c2564d3bd0",
+ "files/a-new-year-v3.mp4": "4534769a3b78d25093ac2d3fabea08d2b56f12c8",
  "files/ask-him-now-v2-first.mp4": "a95090d44f29ec823373618b1225f36dbaba61d2",
  "files/ask-him-now-v2.mp4": "17c7f557849661b571e4f68f51afcf9286f28bc1",
  "files/ask-him-now-v2.webp": "3f81e33adff8534ed7b964e89b04a357594ecf7f",
+ "files/ask-him-now-v3.mp4": "c5ddc2f99a764d8305d4475de8a30b9ed42d0ff2",
  "files/downhill-v3-first.mp4": "f55e989ba86c59d004e9a3aa67d98eb77a3fc6fe",
  "files/downhill-v3.mp4": "cf83c8866951e7b0554fd584cd2c3125e2425428",
  "files/how-do-i-pray-for-them-v2-first.mp4": "01147669021e2254958b66c26c19264f9a15a42f",
@@ -14,9 +16,12 @@
  "files/one-two-three-pray-v4-first.mp4": "d7be837a51f9f8c5fa7f449fb889589387b792eb",
  "files/one-two-three-pray-v4.mp4": "01189f7694dc54d9605829de96aef68c3b067ffd",
  "files/one-two-three-pray-v4.webp": "76852e9028af15c82dc64d6ff2e4e485affaa061",
+ "files/open-the-book-v2.mp4": "9360e89f49f476f81352554e4f94a804726b7f2a",
+ "files/press-play-v2.mp4": "ef5899579d1507b02fe5596a422b308ac99527fc",
  "files/rise-up-v2-first.mp4": "f73548ed54e511618b32a08fc5086a2b2c3154ba",
  "files/rise-up-v2.mp4": "5e350cdb567b8b2bddaa1ba0607b73b2569de347",
  "files/rise-up-v2.webp": "39898ae8e5078db5bf9819ace5f21a52e49377a5",
+ "files/rise-up-v3.mp4": "08da218b5a8b9765340acbec24224ff4da240ea2",
  "files/what-do-i-bring-v3-first.mp4": "d5de258288cc22b72efe1aca3020c08b78c32b67",
  "files/what-do-i-bring-v3.mp4": "b166835e3478a2fe45a755d216cb3728ff088657",
  "files/what-do-i-bring-v3.vtt": "01c137ce433b94f90ea9dafd61789c7e1018e516",
@@ -30,5 +35,5 @@
  "files/who-pays-v3.vtt": "9e1cc4f6646b096c359054e5e2da83dfcb6f7992",
  "files/who-pays-v3.webp": "c2b2e94e33cfa84a01e4fbb73b6cbafb2c28c59d",
  "make.py": "d33907a917cdec4d85d079fde8e7c483ca28784d",
- "step.mjs": "d9dc1fcb2bad1c7136fadcce1163d026477277b6"
+ "step.mjs": "dab13edc9171c58aba7f795c1a6049814645552f"
 }
