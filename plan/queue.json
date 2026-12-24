@@ -1412,7 +1412,7 @@
  {
   "id": "clothing-bench-short",
   "kind": "short",
-  "day": "2027-01-11",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -1438,7 +1438,10 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day. Moved from 24 December for the Christmas film.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-11",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "christmas-52-prayers",
@@ -1577,7 +1580,7 @@
  {
   "id": "clothing-prayer",
   "kind": "reel",
-  "day": "2026-12-29",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -1598,7 +1601,10 @@
   "channels": [
    "instagram"
   ],
-  "time_eastern": "12:00"
+  "time_eastern": "12:00",
+  "held": true,
+  "was_day": "2026-12-29",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "story-matthew-10-8-1226",
@@ -1661,7 +1667,7 @@
  {
   "id": "clothing-roses",
   "kind": "reel",
-  "day": "2027-01-04",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -1681,7 +1687,10 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. Moved from 30 to 26 December in place of the drawn shop film. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\"). Moved on 24 December 2026 from 26 December to 4 January, for the new 90 second film.",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-04",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "clothing-disco-short",
@@ -1863,7 +1872,7 @@
  {
   "id": "clothing-falls",
   "kind": "reel",
-  "day": "2026-12-28",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -1884,7 +1893,10 @@
   "channels": [
    "instagram"
   ],
-  "slot": "12:00 Eastern (second post of the day)"
+  "slot": "12:00 Eastern (second post of the day)",
+  "held": true,
+  "was_day": "2026-12-28",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "film-i-am-willing",
@@ -2179,7 +2191,7 @@
  {
   "id": "clothing-arcade",
   "kind": "reel",
-  "day": "2027-01-02",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2200,7 +2212,10 @@
   "channels": [
    "instagram"
   ],
-  "slot": "12:00 Eastern (second post of the day)"
+  "slot": "12:00 Eastern (second post of the day)",
+  "held": true,
+  "was_day": "2027-01-02",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "film-clip-i-am-willing-b",
@@ -2289,7 +2304,7 @@
  {
   "id": "clothing-bumper-short",
   "kind": "short",
-  "day": "2027-01-04",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2315,7 +2330,10 @@
   "note": "Not on the same US day as this scene on the shop's own channel (15 January).",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-04",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "paper-simons-house",
@@ -2357,7 +2375,7 @@
  {
   "id": "clothing-greeting",
   "kind": "reel",
-  "day": "2027-01-06",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2377,7 +2395,10 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-06",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "clothing-laundry-short",
@@ -2449,7 +2470,7 @@
  {
   "id": "clothing-bumper",
   "kind": "reel",
-  "day": "2027-01-08",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2469,12 +2490,15 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-08",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "clothing-falls-short",
   "kind": "short",
-  "day": "2027-01-08",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2500,7 +2524,10 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-08",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "stand-10",
@@ -2574,7 +2601,7 @@
  {
   "id": "clothing-stage",
   "kind": "reel",
-  "day": "2027-01-10",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2593,12 +2620,15 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-10",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "clothing-prayer-short",
   "kind": "short",
-  "day": "2027-01-10",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2624,7 +2654,10 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-10",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "question-hardest",
@@ -2687,7 +2720,7 @@
  {
   "id": "clothing-candle",
   "kind": "reel",
-  "day": "2027-01-13",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2707,12 +2740,15 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. Never the candle alone: the answer comes with the card (24 December 2026).",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-13",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "clothing-roses-short",
   "kind": "short",
-  "day": "2027-01-13",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2738,7 +2774,10 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-13",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "paper-soldier",
@@ -2770,7 +2809,7 @@
  {
   "id": "clothing-balls",
   "kind": "reel",
-  "day": "2027-01-15",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2789,12 +2828,15 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-15",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "clothing-film-30-short",
   "kind": "short",
-  "day": "2027-01-15",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2820,7 +2862,10 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-15",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "episode-someone-i-love",
@@ -2938,7 +2983,7 @@
  {
   "id": "clothing-listen",
   "kind": "reel",
-  "day": "2027-01-18",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2957,12 +3002,15 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-18",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "clothing-arcade-short",
   "kind": "short",
-  "day": "2027-01-18",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2988,7 +3036,10 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-18",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "paper-blind-man",
@@ -3212,7 +3263,7 @@
  {
   "id": "clothing-pottery",
   "kind": "reel",
-  "day": "2027-01-24",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -3231,12 +3282,15 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-24",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "clothing-greeting-short",
   "kind": "short",
-  "day": "2027-01-24",
+  "day": null,
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -3261,7 +3315,10 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-24",
+  "held_note": "Graham, 24 December 2026: \"I need everything updated to the new style\" (3.55 pm Melbourne) and \"let's have less repeats\" (5.26 pm). The older clip says the same line as a scene of the new 90 second \"Somebody Told Me\" (26 December). Use a new clip instead."
  },
  {
   "id": "story-reel-luke-17-14",
@@ -7402,6 +7459,33 @@
   ],
   "slot": "12:00 Eastern",
   "caption": "What does a prayer cost me? What if I can’t sleep now? What do I send to her?\n\nA prayer, a page for the night, prayer cards to send and the whole audiobook are on our website, free. The link is in our profile.\n\nWho paid for all of this? “It is finished.” (From John 19:30)\n\nPut this where everybody will see it, and ask them: who needs a prayer today?\n\nThe people, places and song are made with AI. This is not a promise of healing. If you are still sick, you are not to blame. Jesus is the healer. Keep seeing your doctor.\n\n#jesus #gospelmusic #prayforthesick #healingprayer #jesusisthehealer",
+  "note": "Graham, 24 December 2026, 5.12 pm Melbourne: \"start putting things online and scheduling things, we have lots of content now\". The film was already approved for YouTube.",
+  "channels": [
+   "instagram"
+  ]
+ },
+ {
+  "id": "film-what-do-you-want-reel",
+  "kind": "reel",
+  "day": "2027-01-02",
+  "series": "film",
+  "layout": "film-what-do-you-want-reel",
+  "ai": true,
+  "verses": [
+   "Mark 10:51",
+   "Hebrews 13:8"
+  ],
+  "topic": "What do you want Me to do for you?",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/what-do-you-want-me-to-do-for-you-30s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c8910e38776fb6ffd2aaf",
+    "seconds": 30
+   }
+  ],
+  "slot": "12:00 Eastern",
+  "caption": "Imagine you cannot see. Then you hear Him ask you: “What do you want Me to do for you?” (Mark 10:51)\n\n“Jesus Christ is the same yesterday and today and forever.” (Hebrews 13:8) He is still asking.\n\nWhat would you say to Him? Ask everybody at your table the same question.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle. The people, the pictures and the music are made with AI. The words are from the Bible (Berean Standard Bible).\n\nIf you are still sick, you are not to blame. Jesus is the healer. Keep seeing your doctor.\n\n#jesus #biblestory #prayforthesick #healingprayer #jesusisthehealer",
   "note": "Graham, 24 December 2026, 5.12 pm Melbourne: \"start putting things online and scheduling things, we have lots of content now\". The film was already approved for YouTube.",
   "channels": [
    "instagram"

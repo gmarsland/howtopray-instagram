@@ -993,8 +993,8 @@
   "kind": "short",
   "slot": "09:05 Eastern",
   "due_at": "2027-01-11T08:15:00-05:00",
-  "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue; moved 23 Dec 23:58 Melbourne from 24 December 09:05 Eastern for the Christmas film; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93563eb98980ef48d5d; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21573a2d20aa6ce1e2a"
+  "status": "draft",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue; moved 23 Dec 23:58 Melbourne from 24 December 09:05 Eastern for the Christmas film; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93563eb98980ef48d5d; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21573a2d20aa6ce1e2a; 24 Dec 17:34 Melbourne: moved to draft, older version of a scene in the new 90 seconds"
  },
  {
   "queue_id": "ad-shop",
@@ -1263,8 +1263,8 @@
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2026-12-28T12:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
+  "status": "draft",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged; 24 Dec 17:34 Melbourne: moved to draft, older version of a scene in the new 90 seconds"
  },
  {
   "queue_id": "clothing-prayer",
@@ -1273,8 +1273,8 @@
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2026-12-29T12:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "status": "draft",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 17:34 Melbourne: moved to draft, older version of a scene in the new 90 seconds"
  },
  {
   "queue_id": "numbers-23-19",
@@ -1317,14 +1317,14 @@
   "note": "Booked 24 Dec 04:20 Melbourne and read back."
  },
  {
-  "queue_id": "clothing-arcade",
+  "queue_id": "film-what-do-you-want-reel",
   "channel": "instagram",
   "buffer_post_id": "6b2c02cbfed5c1156864a079",
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2027-01-02T12:00:00-05:00",
   "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
+  "note": "24 Dec 17:34 Melbourne: this booked post was given the film in place of clothing-arcade; read back"
  },
  {
   "queue_id": "reel-1-john-5-14-15",
@@ -1343,8 +1343,8 @@
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2027-01-04T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "24 Dec 16:10 Melbourne: this booked post was given clothing-roses in place of clothing-film-30; time unchanged; words, film and AI mark read back, equal to the queue"
+  "status": "draft",
+  "note": "24 Dec 16:10 Melbourne: this booked post was given clothing-roses in place of clothing-film-30; time unchanged; words, film and AI mark read back, equal to the queue; 24 Dec 17:34 Melbourne: moved to draft, older version of a scene in the new 90 seconds"
  },
  {
   "queue_id": "paper-simons-house",
@@ -1373,8 +1373,8 @@
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2027-01-06T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "status": "draft",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 17:34 Melbourne: moved to draft, older version of a scene in the new 90 seconds"
  },
  {
   "queue_id": "clothing-bumper-short",
@@ -1383,8 +1383,8 @@
   "kind": "short",
   "slot": "11:50 Eastern",
   "due_at": "2027-01-04T11:50:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "status": "draft",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 17:34 Melbourne: moved to draft, older version of a scene in the new 90 seconds"
  },
  {
   "queue_id": "ad-book",
