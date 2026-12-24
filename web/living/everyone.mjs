@@ -25,7 +25,7 @@ export default function everyone(dir, fail) {
     writeFileSync(file, t);
   };
   // a link that is chosen says so in the way a link may
-  for (const name of ['pray', 'podcast']) page(name, [['aria-pressed', 'aria-current', 1]]);
+  page('pray', [['aria-pressed', 'aria-current', 1]]);   // the podcast pages are made elsewhere (tools of the podcast), and only read site.css from here
   // the first screen of these pages is a named place, not loose words
   page('night', [['<div class="room" id="room">', '<div class="room" id="room" role="region" aria-label="How to Pray for the Sick, in the night">']]);
   page('hand', [['<div class="room" id="room">', '<div class="room" id="room" role="region" aria-label="Pray for them by name">']]);

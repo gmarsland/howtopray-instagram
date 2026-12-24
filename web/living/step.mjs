@@ -92,7 +92,6 @@ export default function step(read, dir = 'public') {
   head('40', '<section class="pagehead">', 'dawn', { ...open, low: 1 });
   // the forty days: the sun behind the title stands a little higher each morning
   for (let day = 1; day <= 41; day++) page(day > 40 ? '40/easter' : '40/' + day, (swap) => swap('<section class="pagehead">', `<section class="pagehead lv lv-day"><i class="lv-rise" style="left:${(8 + day * 1.05).toFixed(1)}%;top:${(104 - day * 2.3).toFixed(1)}%" aria-hidden="true"></i>`));
-  for (const name of ['podcast', ...read('podcast.txt').toString().trim().split('\n').map((e) => 'podcast/' + e)]) page(name, gleam(/<img src="\/podcast\/media\/covers\/1000\/[^>]+>/));
   page('home', gleam(/<img class="gf-cover"[^>]+>/));
   // the front page: people warm in the wall (front.js), light on the two covers, and the town asleep at the end of the page
   page('index', (swap, text) => {

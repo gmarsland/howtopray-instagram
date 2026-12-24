@@ -1,7 +1,7 @@
 # writes the list of files with their marks (commit it), or the build step for one commit:  sh load.sh list > files.json   sh load.sh COMMIT > living-load.mjs
 cd "$(dirname "$0")"
 if [ "$1" = list ]; then
-  echo '{'; for f in step.mjs everyone.mjs podcast.txt files/*.* files2/* front/*; do echo "\"$f\": \"$(sha1sum "$f" | cut -d' ' -f1)\","; done | sed '$ s/,$//'; echo '}'; exit
+  echo '{'; for f in step.mjs everyone.mjs files/*.* files2/* front/*; do echo "\"$f\": \"$(sha1sum "$f" | cut -d' ' -f1)\","; done | sed '$ s/,$//'; echo '}'; exit
 fi
 cat <<J
 // 24 December 2026: reads the small living details of the main pages, and the mending for everyone, from one fixed commit, checks each file, and puts them on the site. Leave this step out to take them all away.
