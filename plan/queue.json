@@ -5746,7 +5746,6 @@
     "until_then": "https://youtu.be/3oUM_6GyFCk"
    }
   },
-  "day": "2026-12-24",
   "verses": [
    "Hebrews 13:8"
   ],
@@ -5754,7 +5753,10 @@
    "youtube"
   ],
   "repaired": true,
-  "note": "New on 24 December 2026 for the evening place (two Shorts a day to 6 January; README)."
+  "note": "New on 24 December 2026 for the evening place (two Shorts a day to 6 January; README).",
+  "was_day": "2026-12-24",
+  "held": true,
+  "held_note": "24 December 2026: gave its place to film-it-is-all-free-30; film-what-do-you-want carries the same verse on 25 December."
  },
  {
   "id": "jeremiah-17-14-short",
@@ -6344,5 +6346,36 @@
    "madeForKids": false
   },
   "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). The shop's channel shows it on 24 December US; that channel leaves 28 December US free of it. Took the place of film-call-him-short."
+ },
+ {
+  "id": "film-it-is-all-free-30",
+  "kind": "short",
+  "day": "2026-12-24",
+  "series": "living-film",
+  "layout": "living-film",
+  "ai": true,
+  "topic": "What does a prayer cost me?",
+  "verses": [
+   "From John 19:30"
+  ],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/it-is-all-free-30s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c914fa757e353b427401a",
+    "seconds": 31.5
+   }
+  ],
+  "youtube": {
+   "title": "What does a prayer cost me?",
+   "description": "A prayer for tonight, and it costs nothing: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=it-is-all-free\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nWhat does a prayer cost me? What if I can’t sleep now? What do I send to her?\n\nA prayer, a page for the night, prayer cards to send and the whole audiobook are on our website, free.\n\nWho paid for all of this? “It is finished.” (From John 19:30)\n\nPut this where everybody will see it, and ask them: who needs a prayer today?\n\nThe people, places and song are made with AI.\n\nIf you are still sick, you are not to blame. This is not a promise of healing.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#Jesus #GospelMusic #PrayForTheSick",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). Last version, said by \"Make 5 second ministry ads\" at 14:27 Melbourne. YouTube only until he says otherwise. The 70 seconds takes the place of film-short-daughter on 1 January once its last version is ready. When the app opens, this film needs a new cut (it says that the app is coming)."
  }
 ]
