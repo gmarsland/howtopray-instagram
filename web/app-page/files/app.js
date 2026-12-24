@@ -86,6 +86,19 @@
   lines.forEach(function (b, i) { b.addEventListener('click', function () { answer(i, true); }); });
   $('[data-next]').addEventListener('click', function () { answer((shown + 1) % lines.length); });
 
+  // The dark phone. It waits until somebody touches it. Where motion is not welcome, the pool is there from the start.
+  var table = $('#table'), pool = $('.pool'), touch = $('[data-touch]'), water = $('video', pool);
+  if (!calm) {
+    pool.classList.add('wait'); table.classList.add('asks'); touch.hidden = false;
+    var dry = function () { pool.classList.remove('wait'); };
+    water.addEventListener('playing', function () { water.classList.add('on'); dry(); });
+    touch.addEventListener('click', function () {
+      touch.hidden = true; table.classList.remove('asks'); $('.wet').focus({ preventScroll: true }); count('App page: touched the phone');
+      if (held) { dry(); return; }
+      water.src = water.getAttribute(pool.clientWidth * (window.devicePixelRatio || 1) > 420 ? 'data-src' : 'data-small'); var p = water.play(); if (p) p.catch(dry); setTimeout(function () { if (!water.classList.contains('on')) dry(); }, 3000);
+    });
+  }
+
   // One press. The hills fill with people, the sky grows light, and on Ruth's own phone the number climbs.
   var press = $('#press'), pray = $('#pray'), number = $('[data-n]'), come = $('video.come'), LAST = 214;
   number.textContent = '0';

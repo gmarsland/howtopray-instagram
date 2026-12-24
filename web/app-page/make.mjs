@@ -141,6 +141,14 @@ ${first.map(([scene, low, words, now, more, to, go]) => `        <li><button typ
   </div>
 </section>
 
+<section id="table">
+  <div class="wrap">
+    <div class="by" data-in><h2>What good can a phone do?</h2><p class="lede" data-ask>Touch his, and see.</p></div>
+    <div class="pool" data-in><img src="${F}deer-pool-v1-last.webp" width="720" height="1280" loading="lazy" decoding="async" alt="A kitchen table has become a pool with water lilies. A deer stands beside it, and a tired man laughs. A phone lies in the water, full of light."><img class="dry" src="${F}deer-pool-v1-first.webp" alt="" loading="lazy" decoding="async"><video data-src="${F}deer-pool-v1.mp4" data-small="${F}deer-pool-v1s.mp4" muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video><button type="button" data-touch aria-label="Touch the dark phone on the table" hidden><i></i></button></div>
+    <div class="wet" tabindex="-1"><p class="lede"><q>The parched ground will become a pool, the thirsty land springs of water.</q></p><p class="ref">Isaiah 35:7</p><p>The phone is only the door. Jesus is the healer.</p></div>
+  </div>
+</section>
+
 <section id="answer" data-in-view>
   <div class="scene">${film('tell', { small: 'tell-s', once: true })}</div>
   <p class="told">${sun}<span>A prayer you prayed has been answered.</span></p>
@@ -195,7 +203,7 @@ ${four.map(card).join('\n')}
     <div data-in><h2>Where it stands today</h2><p>Most of the app is built, and it is running on a test system. The film shows the real app. It opens soon, on the web first, so there is nothing to download. Apps for iPhone and Android come after.</p><p>A Kickstarter campaign is coming too. A pledge helps build the app, so that every person can use it free. It is not open yet.</p></div>
     <div data-in><h2>What I do not promise</h2><p>I do not promise that anyone will be healed, and nobody who is still sick is to blame. This app is not medical advice. Keep seeing your doctor, and keep taking what your doctor gives you. In an emergency, call emergency services first.</p><p>Jesus is the healer.</p></div>
     <div data-in><h2>Prayer is not for sale</h2><p>I pray for everyone who asks, whether they give or not. You never need to pay to be prayed for.</p><p>Graham Marsland</p></div>
-    <div data-in><h2>How this page was made</h2><p>The moving pictures and the song were made with AI. The people in them are made up. The screens of the app are real.</p></div>
+    <div data-in><h2>How this page was made</h2><p>The moving pictures and the song were made with AI. The people and the places in them are made up. The screens of the app are real.</p></div>
   </div>
 </section>
 
