@@ -5,6 +5,7 @@
 > - **`log/posts.json` is the one file** for these posts: film or clip, picture file, words, hashtags, time (UTC), Buffer id, state, and the numbers after 48 hours and 7 days (`numbers`). Fill the numbers in there. `log/scheduled.json` only holds the ids.
 > - **Instagram is full until 31 December, 9.33 am Melbourne; YouTube until 6 January (one more on 8 January).** Until then the daily run books nothing from `plan/queue.json`: it checks that posts went out, reads the numbers, and repairs what failed. Items marked `held` with a note of 24 December stay out.
 > - **Not above three Shorts in 24 hours, or 50 Instagram posts in 24 hours.** The same film never on both of our YouTube channels within two days.
+> - **The website says "A new film most days."** (on /pray and /films, since 24 December). If either channel is about to slow down, tell the thread "Make the website more interesting" first, so that it can change the line.
 > - **When the clips run out**, tell the coordinator, and use only new films with Graham's yes. By 6 January leave at most ten waiting posts on each channel, because Buffer's trial ends about 7 January.
 > - **Who pays? Jesus.** Any caption or film that asks who pays (for the app, the audiobook, the first chapter) answers: Jesus paid for it all; He gives through His church.
 > - **After 1 January, 7 pm Melbourne**, no public words may still say US$25: the course film, `e-moses` and `e-gate` on YouTube then say "The course opens in weekly parts."
