@@ -1,0 +1,42 @@
+/* The five weakest pages, made again on the street of the front page (street.css holds the windows). */
+/* a window that waits for somebody to do something */
+.b-dark>.s-in::before{opacity:.93}
+/* /prayed: the light comes on when the button is pressed */
+.b-asked .s-w{--u:clamp(112px,min(34vw,18svh),150px)}
+.b-asked .s-w:not(.s-their){--u:clamp(84px,min(23vw,13svh),118px)}
+.b-asked.st .prayed-t{border-color:#d6b668}.b-asked.st .btn{min-width:min(15rem,100%)}.b-asked.st .prayed-t a{color:#f7dc93}
+/* /give: two rooms, one page */
+.b-pair .s-row{gap:calc(var(--u)*.2)}
+.b-page{position:absolute;z-index:6;left:50%;bottom:calc(var(--u)*.24);width:calc(var(--u)*.56);aspect-ratio:1/.72;transform:translateX(-50%);perspective:calc(var(--u)*3);filter:drop-shadow(0 calc(var(--u)*.05) calc(var(--u)*.05) #0009)}
+.b-page i{position:absolute;top:0;bottom:0;left:50%;width:50%;border-radius:0 2px 2px 0;transform-origin:0 50%;background:repeating-linear-gradient(#0000 0 8%,#6f624a66 8% 10.5%,#0000 10.5% 15%) 50% 60%/72% 74% no-repeat,linear-gradient(90deg,#d8c79f,#fbf3df 22%)}
+.b-page i:nth-child(1){transform:scaleX(-1)}
+.b-page img{position:absolute;top:0;left:50%;width:50%;height:100%;object-fit:cover;border-radius:0 2px 2px 0;transform-origin:0 50%;backface-visibility:hidden}
+.b-page img{transform:rotateY(-180deg);opacity:0}
+.s-go .b-page i:nth-child(1){opacity:0;transition:opacity .1s 1.05s}.s-go .b-page img{opacity:1;transform:none;transition:transform 1.4s cubic-bezier(.5,0,.3,1),opacity .1s 1.3s}
+.s-go .on>.b-page i:nth-child(1){opacity:1}.s-go .on>.b-page img{transform:rotateY(-180deg);opacity:0}
+.b-price{white-space:nowrap}
+/* /free-copy: the form stands in the first screen, as on /free */
+.b-form{padding-top:1.6rem}.b-form .signup{margin:0 auto}
+/* /wear: he wears it, you read it, somebody else hears it */
+.b-wear.st h1{font-size:clamp(min(2.3rem,12vw),10.4vw,4.6rem)}.b-wear .wr-told{color:#f0d690!important}
+.b-wear .wr-near{color:#f5f0e4}.b-wear.st .wr-go .btn{min-width:min(15rem,100%)}
+.wr-tell.wr-tell{position:relative;isolation:isolate;overflow:hidden;--u:clamp(112px,30vw,150px);--t:calc(var(--u)*1.8);background:#1b1418 url(/films/front-v3/brick-night.webp) 50% 0/var(--t);padding-block:2.4rem 0}
+.wr-tell::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0b142bd9,#0b142b80 60%,#0b142b26)}
+.wr-tell h2,.wr-tell p{text-shadow:0 2px 12px #060d1a,0 0 3px #060d1a}.wr-tell .btn{text-shadow:none}
+.wr-tell .s-row{padding-top:.4rem}
+.wr-tell .wr-send:focus-visible{outline:3px solid #f7dc93;outline-offset:3px}
+@media(min-width:861px){
+  .wr-tell.wr-tell{--u:clamp(120px,11vw,170px);display:grid;grid-template:"w s" auto "b b" auto/minmax(0,1fr) auto;align-items:center;text-align:left}
+  .wr-tell>.wrap{grid-area:w;margin:0;max-width:none;width:auto;padding-left:max(5vw,calc(50vw - 34rem + 16px))}
+  .b-asked .s-w{--u:clamp(120px,min(10.6vw,23svh),190px)}.b-asked .s-w:not(.s-their){--u:clamp(84px,min(7.4vw,16svh),132px)}
+}
+@media(max-width:480px){.b-wear .btn,.b-asked.st .btn{width:100%;max-width:22rem}}
+@media(prefers-reduced-motion:reduce){.wr-tell *,.wr-tell *::before{transition:none!important}}
+/* the words of these heads keep their distance */
+.b-pair [data-side]>*+*,.b-asked [data-side]>*+*{margin-top:.8rem}.b-pair .btn,.b-asked .btn{margin-top:.2rem}.st-side .hello+h1{margin-top:.2rem}
+@media(min-width:861px){.b-wear .wr-go{justify-content:flex-start}}
+.wr-tell>.wrap{position:relative;z-index:3}.wr-tell .btn.wr-send{min-width:min(15rem,100%)}
+.b-pair h1,.b-asked h1{font-size:clamp(min(2.1rem,11vw),7.5vw,3.4rem)}
+/* on a phone the window stands over the question: the light comes on where the thumb is */
+@media(max-width:860px){.b-asked.st{display:flex;flex-direction:column}.b-asked .s-row{order:-1;padding-top:1.1rem}.b-asked .s-w{--u:clamp(70px,min(24vw,13.5svh),108px)}.b-asked .s-w:not(.s-their){--u:clamp(56px,min(19vw,10.5svh),86px)}.b-asked>.wrap{padding-top:.6rem}}
+.b-pair~.band h2{font-size:clamp(min(1.7rem,9.5vw),4.6vw,2.4rem)}
