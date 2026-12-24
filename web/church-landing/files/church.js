@@ -2,6 +2,7 @@
 (function () {
   'use strict';
   var $ = function (s, e) { return (e || document).querySelector(s); }, all = function (s) { return [].slice.call(document.querySelectorAll(s)); };
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches || !!(navigator.connection || {}).saveData;
   var form = $('#reserve'), tell = $('#tell'), people = $('#people');
   function src() { try { return sessionStorage.getItem('src') || ''; } catch (e) { return ''; } }
   function chosen(name) { return $('input[name="' + name + '"]:checked'); }
@@ -35,32 +36,105 @@
     all('[data-lv]').forEach(function (e) { seen.observe(e); });
   }
 
-  // The film: one large button, and the player's own controls once it plays.
-  var film = $('[data-film]');
-  if (film) {
-    var movie = $('video', film), play = $('.play', film);
-    movie.controls = false;
-    play.addEventListener('click', function () { play.hidden = true; movie.controls = true; movie.play().catch(function () {}); movie.focus(); });
-    movie.addEventListener('play', function () { play.hidden = true; movie.controls = true; if (window.va && !movie.dataset.counted) { movie.dataset.counted = 1; window.va('event', { name: 'Church: played the film' }); } });
-    movie.addEventListener('ended', function () { if (window.va) window.va('event', { name: 'Church: film to the end' }); movie.controls = false; movie.load(); play.hidden = false; });
+  // The film: a press opens it full screen, with sound. At its end, or when it is closed, the page comes back.
+  var stage = $('[data-film]'), play = $('.play', stage), film = $('.movie', stage);
+  if (film && play) {
+    var movie = $('video', film), glow = $('canvas', film), paint = glow.getContext('2d'), ticking, wide = window.matchMedia('(min-width: 60rem)');
+    var whole = function () { return document.fullscreenElement || document.webkitFullscreenElement; };
+    var leave = function () { if (whole()) (document.exitFullscreen || document.webkitExitFullscreen).call(document); if (movie.webkitDisplayingFullscreen) movie.webkitExitFullscreen(); };
+    var shut = function () {
+      if (film.hidden) return;
+      movie.pause(); clearInterval(ticking); film.hidden = true; stage.classList.remove('playing'); leave();
+      $('[data-play]').textContent = movie.ended ? 'Play it again' : 'Go on with the film';
+      setTimeout(function () { play.focus({ preventScroll: true }); }, 120);
+    };
+    play.addEventListener('click', function () {
+      film.hidden = false; stage.classList.add('playing');
+      if (movie.ended) movie.currentTime = 0;
+      var go = movie.play(); if (go) go.catch(function () {});
+      var ask = film.requestFullscreen || film.webkitRequestFullscreen;
+      if (ask) { var p = ask.call(film); if (p && p.catch) p.catch(function () {}); }
+      else if (movie.webkitEnterFullscreen) { if (movie.readyState > 0) movie.webkitEnterFullscreen(); else movie.addEventListener('loadedmetadata', function () { try { movie.webkitEnterFullscreen(); } catch (e) {} }, { once: true }); }
+      movie.focus({ preventScroll: true });
+      // On a wide screen the light of the film falls on both sides of it.
+      if (wide.matches && !calm) ticking = setInterval(function () { try { paint.drawImage(movie, 0, 0, 48, 27); } catch (e) {} }, 120);
+    });
+    $('.shut', film).addEventListener('click', shut);
+    movie.addEventListener('ended', shut);
+    movie.addEventListener('webkitendfullscreen', shut);
+    ['fullscreenchange', 'webkitfullscreenchange'].forEach(function (n) { document.addEventListener(n, function () { if (!whole() && !film.hidden) shut(); }); });
+    film.addEventListener('keydown', function (e) { if (e.key === 'Escape') shut(); });
+    movie.addEventListener('play', function () { if (window.va && !movie.dataset.counted) { movie.dataset.counted = 1; window.va('event', { name: 'Church: played the film' }); } });
+    movie.addEventListener('ended', function () { if (window.va) window.va('event', { name: 'Church: film to the end' }); });
   }
 
-  // The church of 100: press Pray, and the lights come on, one person after another.
-  var lights = $('.lights'), pray = $('[data-pray]'), told = $('[data-tell]');
-  function count100(n) { told.innerHTML = '<b>' + n + '</b> ' + (n === 1 ? 'person has' : 'people have') + ' prayed for Lois.'; }
+  // The filmed scenes. They have no sound, and they play only while they are on the screen. Where motion is not welcome, the still picture stays.
+  var held = false, hold = $('[data-hold]');
+  var scenes = all('video[data-src]');
+  function load(v) { if (!v.getAttribute('src')) { v.src = v.hasAttribute('data-wide') && window.matchMedia('(min-width: 60rem)').matches ? v.getAttribute('data-wide') : v.getAttribute('data-src'); v.addEventListener('playing', function () { v.classList.add('on'); }); } }
+  function run(v) { if (calm || held || !v.wanted || v.done) return; load(v); var p = v.play(); if (p) p.catch(function () {}); }
+  scenes.forEach(function (v) { v.muted = true; if (v.hasAttribute('data-once')) v.addEventListener('ended', function () { v.done = true; }); });
+  if (!calm && window.IntersectionObserver) {
+    var near = new IntersectionObserver(function (list) { list.forEach(function (e) { var v = e.target; v.wanted = e.isIntersecting && !v.hasAttribute('data-wait'); if (v.wanted) run(v); else v.pause(); }); }, { threshold: 0.25 });
+    var start = function () { scenes.forEach(function (v) { near.observe(v); }); };
+    if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
+    hold.hidden = false;
+    hold.addEventListener('click', function () {
+      held = !held; hold.setAttribute('aria-pressed', String(held)); document.documentElement.classList.toggle('held', held);
+      scenes.forEach(function (v) { if (held) v.pause(); else run(v); });
+    });
+  }
+
+  // Tuesday, 2.04 am. Press Pray, and her church fills, from the seats around her outwards.
+  var open = $('[data-open]'), pray = $('[data-pray]'), told = $('[data-tell]'), next = $('[data-next]'), full = $('.with video', open);
+  full.setAttribute('data-wait', '');
+  if (!calm) window.addEventListener('load', function () { setTimeout(function () { load(full); full.preload = 'auto'; }, 1500); });
+  full.addEventListener('ended', function () { full.currentTime = 5.6; if (!held && full.wanted) full.play(); });
+  function known(n) { told.innerHTML = '<b>' + n + '</b> ' + (n === 1 ? 'person in her church is praying' : 'people in her church are praying') + ' for Lois.'; }
   pray.addEventListener('click', function () {
-    var seats = all('.lights .p'), still = window.matchMedia('(prefers-reduced-motion: reduce)').matches, n = 0;
-    pray.disabled = true; pray.textContent = 'You prayed for Lois';
+    var n = 0, most = 99, box = told.parentNode;
     if (window.va) window.va('event', { name: 'Church: pressed Pray' });
-    lights.classList.add('lit');
-    function end() { told.innerHTML = '<b>99</b> people prayed for Lois. She sees the number, and she knows.'; }
-    if (still) { seats.forEach(function (e) { e.classList.add('on'); }); end(); return; }
-    told.parentNode.setAttribute('aria-live', 'off');
-    (function next() {
-      seats[n].classList.add('on'); n += 1; count100(n);
-      if (n < seats.length) setTimeout(next, n === 1 ? 1100 : Math.max(26, 420 * Math.pow(0.86, n))); else setTimeout(function () { told.parentNode.setAttribute('aria-live', 'polite'); end(); }, 700);
-    })();
+    open.classList.add('known'); pray.disabled = true; pray.textContent = 'You prayed for Lois';
+    full.removeAttribute('data-wait'); full.wanted = true; run(full);
+    function end() { told.innerHTML = '<b>99</b> people in her church are praying for Lois. She sees the number. Now she knows.'; box.setAttribute('aria-live', 'polite'); next.hidden = false; pray.hidden = true; if (document.activeElement === document.body) next.focus({ preventScroll: true }); }
+    if (calm) { end(); return; }
+    box.setAttribute('aria-live', 'off');
+    (function on() { n += 1; known(n); if (n < most) setTimeout(on, n === 1 ? 900 : Math.max(24, 380 * Math.pow(0.86, n))); else setTimeout(end, 900); })();
   });
+
+  // Your church's name goes up on the sign, one letter after another, and then through the page. It is sent nowhere until the form is sent.
+  var called = $('#called'), board = $('[data-letters]'), sign = $('#sign video'), said = $('[data-said]'), rc = $('#rc'), typed = false, waiting;
+  function clean(s) { return String(s).replace(/[^\p{L}\p{M}\p{N} .,&'’()\-]/gu, '').replace(/\s+/g, ' ').slice(0, 40); }
+  function rows(name) {
+    var words = name.toUpperCase().split(' '), best = [name.toUpperCase()], most = best[0].length;
+    if (most > 13) for (var i = 1; i < words.length; i++) { var a = words.slice(0, i).join(' '), b = words.slice(i).join(' '), m = Math.max(a.length, b.length); if (m < most) { most = m; best = [a, b]; } }
+    return best;
+  }
+  function put(name, drop) {
+    var list = rows(name || 'Your church').concat('PRAYS AT 2 AM'), k = 0;
+    board.textContent = ''; board.style.setProperty('--n', Math.max.apply(null, list.map(function (r) { return r.length; }))); board.style.setProperty('--r', list.length);
+    list.forEach(function (r) { var line = document.createElement('span'); r.split('').forEach(function (c) { var l = document.createElement('i'); l.textContent = c === ' ' ? '\u00a0' : c; l.style.setProperty('--t', ((k * 47) % 9 - 4) * 0.35 + 'deg'); l.style.setProperty('--d', k * 38 + 'ms'); k++; line.appendChild(l); }); board.appendChild(line); });
+    board.classList.toggle('drop', !!drop && !calm);
+    board.setAttribute('aria-label', 'The sign says: ' + (name || 'Your church') + ' prays at 2 AM.');
+  }
+  function sayName(quiet) {
+    var name = clean(called.value).trim();
+    put(name, true);
+    all('[data-church]').forEach(function (e) { e.textContent = name || e.getAttribute('data-was') || (e.setAttribute('data-was', e.textContent), e.textContent); });
+    $('[data-signed]').hidden = !name;
+    if (!typed) rc.value = name;
+    if (!quiet) said.textContent = name ? 'The sign now says: ' + name + ' prays at 2 AM.' : '';
+    try { sessionStorage.setItem('church', name); } catch (e) {}
+    if (sign.src && name) { sign.done = false; sign.currentTime = 0; run(sign); }
+    if (name && !quiet && window.va && !called.counted) { called.counted = 1; window.va('event', { name: 'Church: put a name on the sign' }); }
+  }
+  all('[data-church]').forEach(function (e) { e.setAttribute('data-was', e.textContent); });
+  rc.addEventListener('input', function () { typed = true; });
+  called.addEventListener('input', function () { clearTimeout(waiting); waiting = setTimeout(sayName, 420); });
+  // A letter can carry the name: /church#for=St%20Mark%27s . What stands after # is never sent to a website.
+  var given = (location.hash.match(/^#for=([^&]{1,120})/) || [])[1] || '';
+  try { given = given ? decodeURIComponent(given.replace(/\+/g, ' ')) : sessionStorage.getItem('church') || ''; } catch (e) { given = ''; }
+  if (clean(given).trim()) { called.value = clean(given).trim(); sayName(true); } else put('', false);
 
   function sayer(f) { var m = $('.msg', f); return function (t, bad) { m.textContent = t; m.classList.toggle('err', !!bad); }; }
   function post(url, data) {

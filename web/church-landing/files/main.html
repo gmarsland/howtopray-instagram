@@ -1,27 +1,47 @@
-<section class="night" id="see" data-lv><i class="lv-light" aria-hidden="true"></i><div class="wrap">
-  <div class="say">
+<!--FILM-->
+<section class="open" id="see" data-open>
+  <div class="scene" aria-hidden="true">
+    <div class="alone"><img src="/church/app/scenes/alone.webp" width="768" height="1240" alt="" fetchpriority="high"><video muted loop playsinline preload="none" tabindex="-1" data-src="/church/app/scenes/alone.mp4"></video></div>
+    <div class="with"><img src="/church/app/scenes/together.webp" width="768" height="1240" alt=""><video muted playsinline preload="none" tabindex="-1" data-src="/church/app/scenes/together.mp4"></video></div>
+    <i class="pane"></i>
+  </div>
+  <div class="over">
+    <div class="first"><p class="clock">Tuesday, 2.04 am</p>
+      <h2 class="big">This is Lois. She has told nobody.</h2></div>
+    <div class="then">
+      <p class="tell" role="status" aria-live="polite"><span data-tell>Her church would pray for her. It does not know.</span></p>
+      <p class="press"><button type="button" class="btn" data-pray>Pray for Lois</button><a class="btn" href="#sign" data-next hidden>Now see your church do it</a></p>
+      <p class="made">A story, to show how it works. Lois is made up.</p>
+    </div>
+  </div>
+</section>
+<section class="sign" id="sign"><div class="plate">
+  <div class="scene"><img src="/church/app/scenes/board.webp" width="768" height="1000" alt="A man with a box of black letters stands at the white sign outside a brick church, and looks up at it." loading="lazy"><video muted playsinline preload="none" tabindex="-1" aria-hidden="true" data-src="/church/app/scenes/board.mp4" data-once></video>
+    <p class="letters" data-letters role="img" aria-label="The sign says: Your church prays at 2 AM."><span>YOUR CHURCH</span><span>PRAYS AT 2 AM</span></p></div>
+  <div class="beside"><h2>The building is locked. The church is awake.</h2>
+    <p>One person asks from a bed. One prays from a kitchen. One could not sleep anyway.</p>
+    <div class="naming"><label for="called">What is your church called?</label>
+      <input id="called" type="text" maxlength="40" autocomplete="organization" autocapitalize="words" spellcheck="false" enterkeyhint="done"></div>
+    <p class="small muted">Only you can see it. It stays on your own phone or computer, until you reserve a place.</p>
+    <p class="vh" role="status" aria-live="polite" data-said></p>
+    <p class="acts" data-signed hidden><a class="btn" href="#yes">Reserve a place for <span data-church>our church</span></a></p>
+  </div>
+</div></section>
+<section class="night offered"><div class="wrap">
+  <p class="what">Give them a place where they can ask, and the whole church can pray. In an app, on the phone they already hold.</p>
+  <div class="ask">
     <p class="eyebrow" id="where-top">For churches in</p>
     <div class="lands" role="radiogroup" aria-labelledby="where-top">
       <label><input type="radio" name="country-top" value="au" checked><span>Australia</span></label>
       <label><input type="radio" name="country-top" value="nz"><span>New Zealand</span></label>
       <label><input type="radio" name="country-top" value="us"><span>United States</span></label>
     </div>
-    <h1>Someone in your church is sick tonight.</h1>
-    <p class="lede">Give them a place where they can ask, and the whole church can pray. In an app, on the phone they already hold.</p>
-  </div>
-  <div class="lights">
-    <!--CHURCH-->
-    <p class="count" role="status" aria-live="polite"><span data-tell>This is a church of 100. The gold light is Lois. Today she asked for prayer.</span></p>
-    <p class="press"><button type="button" class="btn" data-pray>Pray for Lois</button></p>
-  </div>
-  <div class="ask">
     <p class="price"><span><b><span data-cur>A$</span>5,000 a year</b> <span data-for="au">plus GST, </span>for a church of 100.</span> <span>About a dollar a week for each person. Each of them also has the book and the course.</span></p>
     <p class="free">Your church’s year helps pay for the app, so that every person can use it free.</p>
     <p class="acts"><a class="btn" href="#yes">Reserve our place</a><a class="btn line" href="#price">Find our price</a></p>
-    <p class="small quiet">It is not open yet, and reserving costs nothing. Lois is made up. Looking for the <a href="/church/kit">free kit for Sunday</a>?</p>
+    <p class="small quiet">It is not open yet, and reserving costs nothing. Looking for the <a href="/church/kit">free kit for Sunday</a>?</p>
   </div>
 </div></section>
-<!--FILM-->
 <section class="band"><div class="wrap narrow stack">
   <h2>Who knows, on Monday?</h2>
   <p>Some people tell the pastor. Many tell nobody. And the people who would gladly pray do not know who to pray for.</p>

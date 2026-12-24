@@ -3,6 +3,7 @@
 // Runs last, on the finished files. The build stops if something it needs is not there.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { priceOf } from '../api/church-year.js';
+const SCENES = ['first-tall', 'first-wide', 'alone', 'together', 'board'].flatMap((n) => [n + '.mp4', n + '.webp']);
 const ROOT = process.env.SITE_DIR || 'public';
 const fail = (m) => { console.error('Church landing: ' + m); process.exit(1); };
 const once = (text, from, to) => { if (text.split(from).length !== 2) fail('expected once: ' + String(from).slice(0, 70)); return text.replace(from, () => to); };
@@ -40,14 +41,16 @@ export default function (get) {
   const night = `<svg class="far" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 158Q600 34 1200 158" fill="none" stroke="#d6b668" stroke-opacity=".28"/><g>${stars.map(dot).join('')}</g>${towns.map(dot).join('')}</svg>`;
   // The church film goes under the first screen once files/film.json is there: { "mp4", "poster", "says", "words": [...] }, with files/church-film.mp4 and .webp.
   const f = get('files/film.json'), film = f ? JSON.parse(f) : null;
-  const shown = film ? `<section class="film" id="film"><div class="wrap">
-  <figure data-film><video controls playsinline preload="none" width="720" height="1280" poster="${film.poster}" src="${film.mp4}" aria-label="${film.says}"></video><button type="button" class="play" aria-label="Play the film, with sound"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31"/><path d="M26 20v24l19-12z"/></svg></button></figure>
-  <div class="beside"><h2>${film.says}.</h2><p>Turn your sound on. Then send it to the person in your church who would want this.</p><p class="acts"><a class="btn" href="#yes">Reserve our place</a></p>
-  <details><summary>Read the words of the film</summary><p>${film.words.join('<br>')}</p></details></div>
-</div></section>
-` : '';
+  if (!film) console.log('Church landing: the film is not here, so /church opens with the scenes and no Play button.');
+  const shown = `<section class="begin" id="film"><div class="stage" data-film>
+  <div class="scene" aria-hidden="true"><picture><source media="(min-width: 60rem)" srcset="/church/app/scenes/first-wide.webp"><img src="/church/app/scenes/first-tall.webp" width="608" height="1000" alt="" fetchpriority="high"></picture><video muted loop playsinline preload="none" tabindex="-1" data-src="/church/app/scenes/first-tall.mp4" data-wide="/church/app/scenes/first-wide.mp4"></video></div>
+  <div class="title"><h1>Someone in your church is sick tonight.</h1>
+    <p class="acts">${film ? '<button type="button" class="btn play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-play>Play the film</span></button>' : ''}<a class="down" href="#see">${film ? '81 seconds, with sound. <span>Or go in now</span>' : '<span>Go in</span>'}</a></p></div>
+  ${film ? `<div class="movie" hidden><canvas width="48" height="27" aria-hidden="true"></canvas><video controls playsinline preload="none" width="720" height="1280" poster="${film.poster}" src="${film.mp4}" aria-label="${film.says}"></video><button type="button" class="shut" aria-label="Close the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>` : ''}
+  <button type="button" class="hold" data-hold aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ii" d="M8 5v14M16 5v14"/><path class="go" d="M8 5l11 7-11 7z"/></svg><span class="vh">Pause the moving pictures</span></button>
+</div>${film ? `<details class="words"><summary>Read the words of the film</summary><p>${film.words.join('<br>')}</p></details>` : ''}</section>`;
   let main = get('files/main.html').toString();
-  for (const [mark, to] of [['<!--SIZES-->', rows.join('\n')], ['<!--TELL-->', tell[0]], ['<!--CHURCH-->', church], ['<!--FAR-->', night], ['<!--FILM-->', shown]]) main = once(main, mark, to);
+  for (const [mark, to] of [['<!--SIZES-->', rows.join('\n')], ['<!--TELL-->', tell[0]], ['<!--FAR-->', night], ['<!--FILM-->', shown]]) main = once(main, mark, to);
 
   const begin = page.indexOf('<main id="main">'), end = page.indexOf('</main>');
   if (begin < 0 || end < begin) fail('the middle of /church was not found');
@@ -83,8 +86,8 @@ export default function (get) {
   mkdirSync(`${ROOT}/church`, { recursive: true });
   writeFileSync(`${ROOT}/church/gift.html`, own);
 
-  mkdirSync(`${ROOT}/church/app`, { recursive: true });
-  for (const f of ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js', 'gift.js', 'gifts.json', ...(film ? ['church-film.mp4', 'church-film.webp'] : [])]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
+  mkdirSync(`${ROOT}/church/app/scenes`, { recursive: true });
+  for (const f of ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js', 'gift.js', 'gifts.json', ...SCENES.map((f) => 'scenes/' + f), ...(film ? ['church-film.mp4', 'church-film.webp'] : [])]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
 
   // The slides: a title for people who hear the page, and a list that fits a phone with large letters.
   if (existsSync(`${ROOT}/church/slides.html`)) {
