@@ -73,3 +73,14 @@
   t.classList.add('wait');
   new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { t.classList.remove('wait'); o.disconnect(); } }, { threshold: 0.6 }).observe(t.querySelector('.tn-st'));
 })();
+
+// A link to a place in a page (such as /postage-and-returns#hp-order) lands there also where the browser forgot it: only while the page
+// still stands at its top and nobody has touched it. The front page and the pieces find their own places (shop-ui.js).
+(function () {
+  var id = location.hash.slice(1), moved = false;
+  if (!id || /^(song-h|shop-all|in-the-film)$/.test(id)) return;
+  ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (e) { addEventListener(e, function () { moved = true; }, { once: true, passive: true }); });
+  function land() { var t = document.getElementById(id); if (t && !moved && window.scrollY < 2 && t.getBoundingClientRect().top > window.innerHeight * 0.4) t.scrollIntoView({ behavior: 'instant', block: 'start' }); }
+  addEventListener('load', function () { land(); setTimeout(land, 400); setTimeout(land, 1500); });
+  addEventListener('pageshow', function () { setTimeout(land, 50); });
+}());

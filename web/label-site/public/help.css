@@ -14,7 +14,7 @@
 .hp-ans div:not(.wide) dd { font-size: clamp(1.5rem, 5vw, 2.3rem); color: #f0d896; }
 .help-pg section > p + p { margin-top: 0.9rem; }
 .help-pg table { max-width: 42rem; margin-bottom: 1rem; }
-.help-pg h2 { scroll-margin-top: 6rem; }
+.help-pg h2 { scroll-margin-top: 0; }
 .hp-main { min-width: 0; max-width: 46rem; }
 .hp-nav { display: flex; flex-wrap: wrap; gap: 0 1.3rem; padding-block: 0.8rem; border-bottom: 1px solid var(--rule); }
 .hp-nav a { display: inline-block; padding: 0.55rem 0; color: var(--ink); text-underline-offset: 0.25em; text-decoration-color: var(--gold, #d9c48f); }
