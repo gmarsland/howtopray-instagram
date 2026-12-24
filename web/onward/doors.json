@@ -78,6 +78,10 @@
   ]
  },
  "next": {
+  "seven": [
+   "/pray#them",
+   "Pray for them today"
+  ],
   "start": [
    "/pray",
    "Pray with me now"

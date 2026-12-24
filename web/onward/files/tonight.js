@@ -84,14 +84,14 @@ if (T.slow && window.HTMLDialogElement && !document.querySelector('.room,.pn-top
   for (const ol of document.querySelectorAll('main .steps2')) if (T.steps) button(T.steps, ol, ol.previousElementSibling?.matches('h2') ? ol.previousElementSibling.textContent.trim() : document.title, () => [...ol.children].map((x) => bold(x.firstElementChild || x)), true);
 }
 
-/* on a phone the words fold away while you read on and come back when you look up; in the chapter the flame goes too, so that nothing stands on the text */
-if (pill) { let y = scrollY, big = pill.dataset.first !== 'small'; const read = location.pathname === '/read', others = [...document.querySelectorAll('.dock,#pill,.bk-bar')];
+/* it stands on no word of the first screen: only the small flame, and not even that while the page's own way to the prayer can be seen. Its words come back when you look up. In the chapter the flame goes too. */
+if (pill) { let y = scrollY, big = false; const own1 = [...document.querySelectorAll('.mn-pray,#house #light')], read = location.pathname === '/read', others = [...document.querySelectorAll('.dock,#pill,.bk-bar')];
   const busy = () => document.activeElement?.matches?.('input:not([type=checkbox],[type=radio],[type=button],[type=submit]),textarea,select');
-  const set = () => { const n = scrollY, end = n + innerHeight > document.documentElement.scrollHeight - 900; pill.classList.toggle('small', !big); pill.classList.toggle('gone', read && !big && n > 600 && !end);
+  const set = () => { const n = scrollY, end = n + innerHeight > document.documentElement.scrollHeight - 900; pill.classList.toggle('small', !big); const seen = own1.some((o) => { const r = o.getBoundingClientRect(); return r.height && r.bottom > 0 && r.top < innerHeight - 20 && r.right > 0; }); pill.classList.toggle('gone', seen || (covers && n < 60) || (read && !big && n > 600 && !end));
     let up = 0; for (const o of others) { const r = o.getBoundingClientRect(); if (r.height && !o.matches('.off,[hidden]') && getComputedStyle(o).visibility !== 'hidden' && r.top < innerHeight - 8 && r.bottom > innerHeight - 40) up = Math.max(up, innerHeight - r.top); } pill.style.setProperty('--up', -Math.round(up) + 'px'); };
-  // it never stands on a page's own button in the first screen
-  const mine = pill.getBoundingClientRect(); if (scrollY < 60 && [...document.querySelectorAll('main button,main .btn,main .fh-b,main [type=submit]')].some((b) => { const r = b.getBoundingClientRect(); return r.width && r.right > mine.left + 8 && r.left < mine.right - 60 && Math.min(r.bottom, mine.bottom) - Math.max(r.top, mine.top) > 10; })) { big = false; pill.dataset.first = 'small'; }
-  set(); let due = 0; addEventListener('scroll', () => { const n = scrollY; if (Math.abs(n - y) > 13) { big = n < y || (n < 60 && pill.dataset.first !== 'small'); y = n; } if (!due) due = setTimeout(() => { due = 0; set(); }, 120); }, { passive: true });
+  // where words stand under the flame in the first screen it waits until you move
+  const r0 = pill.getBoundingClientRect(), covers = [[8, 25], [25, 8], [25, 42], [40, 12], [12, 40]].some(([a, b]) => document.elementsFromPoint(r0.right - a, r0.bottom - b).some((e) => !pill.contains(e) && [...e.childNodes].some((c) => { if (c.nodeType !== 3 || !c.data.trim()) return false; const g = document.createRange(); g.selectNodeContents(c); return [...g.getClientRects()].some((q) => q.right > r0.right - 50 && q.left < r0.right && q.bottom > r0.bottom - 50 && q.top < r0.bottom); }) || (!pill.contains(e) && e.matches('button,a,input'))));
+  set(); let due = 0; addEventListener('scroll', () => { const n = scrollY; if (Math.abs(n - y) > 13) { big = n < y && n > innerHeight * .7; y = n; } if (!due) due = setTimeout(() => { due = 0; set(); }, 120); }, { passive: true });
   // the keyboard is up: the candle steps aside
   for (const e of ['focusin', 'focusout']) addEventListener(e, () => setTimeout(() => pill.classList.toggle('away', !!busy() && !d?.open), 60)); }
 }
