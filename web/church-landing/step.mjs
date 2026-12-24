@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { priceFor, money } from '../lib/church-order.js';
 import { TERMS } from '../lib/church-terms.js';
-const SCENES = ['first-tall', 'first-wide', 'alone', 'together', 'board', 'qr', 'kitchen', 'hospital', 'get', 'money', 'turn', 'duel', 'lock'].flatMap((n) => [n + '.mp4', n + '.webp']).concat('still.mp4', 'still-s.mp4', 'still.webp', 'still-last.webp');
+import { SCENES, FILES } from './church-landing-names.mjs';
 const ROOT = process.env.SITE_DIR || 'public';
 const fail = (m) => { console.error('Church landing: ' + m); process.exit(1); };
 const once = (text, from, to) => { if (text.split(from).length !== 2) fail('expected once: ' + String(from).slice(0, 70)); return text.replace(from, () => to); };
@@ -102,7 +102,7 @@ export default function (get) {
   writeFileSync(`${ROOT}/church/order.html`, orderPage);
 
   mkdirSync(`${ROOT}/church/app/scenes`, { recursive: true });
-  for (const f of ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js', 'order.js', 'gift.js', 'gifts.json', ...SCENES.map((f) => 'scenes/' + f), ...(film ? ['church-film.mp4', 'church-film.webp'] : [])]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
+  for (const f of [...FILES, ...SCENES.map((f) => 'scenes/' + f), ...(film ? ['church-film.mp4', 'church-film.webp'] : [])]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
 
   // The slides: a title for people who hear the page, and a list that fits a phone with large letters.
   if (existsSync(`${ROOT}/church/slides.html`)) {
