@@ -1157,14 +1157,14 @@
   "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne. Moved 20 minutes later on 24 Dec 08:50 Melbourne: \"Call him\" goes out at 16:00, and Buffer lets three out in any 24 hours."
  },
  {
-  "queue_id": "ephesians-3-20-short",
+  "queue_id": "church-board-short",
   "channel": "youtube",
   "buffer_post_id": "6b2be6af99c01d442d620a9d",
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2026-12-29T21:00:00-05:00",
   "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue; this booked post was ephesians-3-20-short before"
  },
  {
   "queue_id": "psalm-103-3-short",
@@ -1455,5 +1455,85 @@
   "due_at": "2027-01-03T12:00:00-05:00",
   "status": "scheduled",
   "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:43 Melbourne, moved forward from 9 January; words read back here, equal to the queue."
+ },
+ {
+  "queue_id": "church-board",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca67fa67e7d5caa6f5fde",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2026-12-28T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-duel",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca67ffbf01ead73eec562",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2026-12-30T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-turn",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca67f19ced2050a920a84",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2027-01-01T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-chair",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca6802880381f19353ffd",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2027-01-03T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-roster",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca680b187c1e57c9b91ea",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2027-01-05T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-duel-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2ca681a67e7d5caa6f5fdf",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2027-01-03T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "ephesians-3-20-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2ca681f3f624c49fbb28e8",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2027-01-04T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "moved here on 24 Dec from 29 Dec 21:00 Eastern (new booking); words, film and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-turn-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2ca681f3f624c49fbb28ea",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2027-01-05T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
  }
 ]
