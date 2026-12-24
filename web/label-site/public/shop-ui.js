@@ -1626,7 +1626,7 @@
       if ((b = c('[data-who]'))) { setF('who', b.getAttribute('data-who')); return; }
       if ((b = c('.lx-chip'))) { setF('cat', b.getAttribute('data-cat')); return; }
       if ((b = c('[data-cat-go]'))) { ev.preventDefault(); F.who = ''; F.line = ''; setF('cat', b.getAttribute('data-cat-go'), true); return; }
-      if ((b = c('.lx-line'))) { F.who = ''; F.cat = ''; setF('line', b.getAttribute('data-line'), true); return; }
+      if ((b = c('[data-line]'))) { F.who = ''; F.cat = ''; setF('line', b.getAttribute('data-line'), true); return; }
       if (c('.lx-clear')) { F.who = ''; F.cat = ''; setF('line', ''); return; }
       if (c('[data-more]')) { F.n += STEP; draw(true); return; }
     }
