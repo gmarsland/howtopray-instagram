@@ -1,0 +1,74 @@
+// Fills the gaps between the parts: five new pages, the course, the shop, Jesus, Graham and help in the foot of every page,
+// three doors on /start that led to the wrong page, and one line onward from five pages.
+// This step runs last, because it borrows the finished shell of /start (switch, follow buttons, foot). If a place it looks for is gone, the build stops.
+// To take it away: take gaps-load.mjs out of patch-last.mjs, and its redirects out of vercel.json.
+import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
+const NEW = '/films/gaps-v1/', V = '1', SITE = 'https://howtoprayforthesickandexpectamiracle.com';
+const SHOP = 'https://jesusisthehealer.shop/?utm_source=book-site&amp;utm_medium=foot';
+const fail = (m) => { console.error('Gaps: ' + m); process.exit(1); };
+const swap = (t, a, b, what) => { if (t.split(a).length !== 2) fail(what); return t.replace(a, () => b); };
+/* /free is only for signing up. /podcast comes from another project. */
+const NOT = /^\/(free|free-copy|home|404)$/;
+const LINKS = [['/course', 'The course', '/audiobook'], [SHOP, 'The shop', '/course'], ['/jesus', 'Who is Jesus?', '/pray'], ['/next', 'What now?', '/church'], ['/about', 'Who is Graham?', '/next'], ['/help', 'Help', '/about']];
+const longer = (nav) => {
+  for (const [href, label, after] of LINKS) {
+    if (nav.includes(`>${label}</a>`)) continue;
+    const at = nav.match(new RegExp(`<a href="${after}">[^<]*</a>`)); if (!at) return null;
+    nav = nav.replace(at[0], () => `${at[0]}<a href="${href}">${label}</a>`);
+  }
+  return nav;
+};
+const way = (href, words) => `<section class="band gp-way"><div class="wrap narrow"><p><a href="${href}">${words}</a></p></div></section>\n`;
+const WAYS = {
+  '/films': ['/jesus', 'Who is Jesus?'], '/christmas': ['/jesus', 'Who is Jesus, and how do I begin with Him?'],
+  '/is-it-gods-will-to-heal-me': ['/jesus', 'I am only beginning with Jesus. Where do I start?'],
+  '/how-to-pray-for-a-sick-friend': ['/next', 'I have prayed for my friend. What now?'],
+};
+export default async (get, root = './', words = './pages.mjs') => {
+  const { pages } = await import(words);
+  const at = (p) => root + 'public' + (p === '/' ? '/index' : p) + '.html';
+  const read = (p) => { try { return readFileSync(at(p), 'utf8'); } catch { return fail('the page ' + p); } };
+  /* 1. /start */
+  let s = read('/start');
+  s = swap(s, "<a href='/prayer-for-healing?utm_source=start&amp;utm_content=door-2'>", "<a href='/prayer-for-my-sick-child?utm_source=start&amp;utm_content=door-2'>", 'the door for a sick child on /start');
+  s = swap(s, "<a href='/free?utm_source=start&amp;utm_content=door-8'><b>I lead a church, a group or a team</b><span>Read the first chapter of the book, free.</span>", "<a href='/church?utm_source=start&amp;utm_content=door-8'><b>I lead a church, a group or a team</b><span>See how your people can pray for the sick together.</span>", 'the door for a church on /start');
+  s = swap(s, "<a href='/films?utm_source=start&amp;utm_content=door-9'><b>I am getting to know Jesus</b><span>Watch the short films of people who met Him.</span>", "<a href='/jesus?utm_source=start&amp;utm_content=door-9'><b>I am getting to know Jesus</b><span>Who He is, and how to begin with Him today.</span>", 'the door to Jesus on /start');
+  writeFileSync(at('/start'), s);
+  /* 2. the new pages, in the shell of /start */
+  const m0 = s.indexOf('<main id="main">'), m1 = s.indexOf('</main>'); if (m0 < 0 || m1 < 0) fail('the middle of /start');
+  const head = s.slice(0, m0), tail = s.slice(m1), row = s.match(/<div class="s-row">[\s\S]*?<div class="s-band" aria-hidden="true"><\/div>/); if (!row) fail('the windows of /start');
+  const esc = (x) => x.replace(/&/g, '&amp;').replace(/'/g, '&#39;').replace(/</g, '&lt;');
+  for (const p of pages) {
+    let h = head, k = 0;
+    h = h.replace(/<title>[^<]*<\/title>/, () => { k++; return `<title>${esc(p.title)} · How to Pray for the Sick and Expect a Miracle</title>`; });
+    for (const [re, v] of [[/(<meta name='description' content=')[^']*/, p.description], [/(<meta property='og:title' content=')[^']*/, p.title], [/(<meta property='og:description' content=')[^']*/, p.description]]) h = h.replace(re, (m, a) => { k++; return a + esc(v); });
+    for (const re of [/(<link rel='canonical' href=')[^']*/, /(<meta property='og:url' content=')[^']*/]) h = h.replace(re, (m, a) => { k++; return a + SITE + p.path; });
+    h = h.replace('<a href="/start" aria-current="true">', () => { k++; return `<a href="${p.path}" aria-current="true">`; });
+    if (k !== 7) fail('the head of /start');
+    let i = 0; const ids = [...row[0].matchAll(/data-id="([a-z]+)"/g)].map((x) => x[1]); if (ids.length !== 3) fail('the three windows of /start');
+    const win = !p.windows ? row[0].slice(row[0].indexOf('<div class="s-band"')) : ids.reduce((r, id) => { const to = p.windows[i++]; return r.replace(`data-id="${id}"`, `data-id="@${to}"`).replace(`/w/${id}.webp`, `/w/@${to}.webp`); }, row[0]).replace(/@/g, '');
+    writeFileSync(at(p.path), `${h}<main id="main" class="gp">\n<section class='ph st '><div class='wrap'>\n<p class='kicker'>${p.kicker}</p>\n<h1>${p.h1}</h1>\n<p class='lede'>${p.lede}</p>\n</div>${win}</section>\n${p.main.join('\n')}\n${tail}`);
+  }
+  /* 3. one line onward, before the foot */
+  for (const [p, [href, label]] of Object.entries(WAYS)) writeFileSync(at(p), swap(read(p), '</main>', way(href, label) + '</main>', 'the end of ' + p));
+  writeFileSync(at('/healings'), swap(read('/healings'), 'pray with me at 2 am</a>.</p>', 'pray with me at 2 am</a>.</p>\n  <p><a href="/jesus?utm_source=healings">Who is Jesus, who did all this?</a></p>', 'the end of /healings'));
+  /* 4. the end of the audiobook */
+  writeFileSync(at('/audiobook/listen'), swap(read('/audiobook/listen'), '<p>Would you like a copy to underline, or to give to a friend?', '<p><b><a href="/next?utm_source=listen">What now? Choose one next step.</a></b></p>\n      <p>Would you like a copy to underline, or to give to a friend?', 'the end of the audiobook'));
+  /* 5. the foot of every page that has one */
+  const all = []; const walk = (d) => { for (const f of readdirSync(root + 'public' + d, { withFileTypes: true })) { if (f.isDirectory()) { if (!/^\/(films|fonts|shop|books|podcast)/.test(d + '/' + f.name)) walk(d + '/' + f.name); } else if (f.name.endsWith('.html')) all.push(d + '/' + f.name.slice(0, -5)); } }; walk('');
+  let n = 0; const without = [], link = `<link rel="stylesheet" href="${NEW}gaps.css?${V}">\n</head>`, js = `<script src="${NEW}gaps.js?${V}" defer></script>\n</body>`;
+  for (const p of all) {
+    if (NOT.test(p)) continue;
+    let t = readFileSync(root + 'public' + p + '.html', 'utf8'); const a = t.lastIndexOf('<nav aria-label="Footer">'), b = t.indexOf('</nav>', a);
+    if (a < 0) without.push(p); else { const nav = longer(t.slice(a, b)); if (!nav) fail('the foot of ' + p); t = t.slice(0, a) + nav + t.slice(b); n++; }
+    if (WAYS[p] || pages.some((x) => x.path === p)) t = t.replace('</head>', () => link);
+    if (pages.some((x) => x.path === p)) t = t.replace('</body>', () => js);
+    writeFileSync(root + 'public' + p + '.html', t);
+  }
+  if (n < Number(process.env.GAPS_MIN || 100)) fail('the foot: only ' + n + ' pages have it');
+  /* 6. the list for search engines */
+  const map = root + 'public/sitemap.xml'; writeFileSync(map, swap(readFileSync(map, 'utf8'), '</urlset>', pages.map((p) => `  <url><loc>${SITE}${p.path}</loc></url>\n`).join('') + '</urlset>', 'the sitemap'));
+  mkdirSync(root + 'public' + NEW, { recursive: true });
+  for (const f of ['gaps.css', 'gaps.js']) writeFileSync(root + 'public' + NEW + f, get(f));
+  console.log(`Gaps: ${pages.length} new pages, ${Object.keys(WAYS).length + 2} lines onward, the longer foot on ${n} pages. Without this foot: ${without.join(' ')}`);
+};
