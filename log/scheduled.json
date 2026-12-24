@@ -1142,7 +1142,7 @@
   "buffer_post_id": "6b2be6ae39adc6cc9b6e0666",
   "kind": "short",
   "slot": "21:00 Eastern",
-  "due_at": "2026-12-27T21:00:00-05:00",
+  "due_at": "2027-01-06T21:00:00-05:00",
   "status": "scheduled",
   "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
  },
@@ -1162,7 +1162,7 @@
   "buffer_post_id": "6b2be6af99c01d442d620a9d",
   "kind": "short",
   "slot": "21:00 Eastern",
-  "due_at": "2026-12-29T21:00:00-05:00",
+  "due_at": "2027-01-07T21:00:00-05:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue; this booked post was ephesians-3-20-short before"
  },
@@ -1232,7 +1232,7 @@
   "buffer_post_id": "6b2be73acec113a4e07a235f",
   "kind": "reel",
   "slot": "12:00 Eastern",
-  "due_at": "2026-12-31T12:00:00-05:00",
+  "due_at": "2027-01-06T12:00:00-05:00",
   "status": "scheduled",
   "note": "Booked 24 Dec 02:25 Melbourne and read back."
  },
@@ -1555,5 +1555,135 @@
   "due_at": "2026-12-29T16:00:00-05:00",
   "status": "scheduled",
   "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files"
+ },
+ {
+  "queue_id": "five-how-do-i-pray",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cb91f2880381f193aa2db",
+  "kind": "reel",
+  "slot": "18:00 Eastern",
+  "due_at": "2026-12-25T18:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+ },
+ {
+  "queue_id": "five-how-do-i-pray-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cb938fbf01ead73f44f3b",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-27T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+ },
+ {
+  "queue_id": "five-a-new-year",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cb91fa67e7d5caa74c539",
+  "kind": "reel",
+  "slot": "20:00 Eastern",
+  "due_at": "2026-12-27T20:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+ },
+ {
+  "queue_id": "five-a-new-year-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cb938cf4001168b5b4923",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-29T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+ },
+ {
+  "queue_id": "five-look-again",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cb920a67e7d5caa74c554",
+  "kind": "reel",
+  "slot": "18:00 Eastern",
+  "due_at": "2027-01-02T18:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+ },
+ {
+  "queue_id": "five-look-again-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cb9392880381f193aae8d",
+  "kind": "short",
+  "slot": "16:00 Eastern",
+  "due_at": "2027-01-03T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; Look Again and Ask Him Now changed places, so that Look Again is not on both channels on one US day"
+ },
+ {
+  "queue_id": "five-ask-him-now",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cb920fbf01ead73f44a1c",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2027-01-04T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+ },
+ {
+  "queue_id": "five-ask-him-now-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cb939fbf01ead73f44f98",
+  "kind": "short",
+  "slot": "16:00 Eastern",
+  "due_at": "2027-01-02T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; Look Again and Ask Him Now changed places, so that Look Again is not on both channels on one US day"
+ },
+ {
+  "queue_id": "five-five-questions",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cb920cf4001168b5b4020",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2027-01-06T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+ },
+ {
+  "queue_id": "five-five-questions-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cb939f3f624c49fc0e1c4",
+  "kind": "short",
+  "slot": "16:00 Eastern",
+  "due_at": "2027-01-05T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+ },
+ {
+  "queue_id": "film-my-friend-is-sick-reel",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cb9d1fbf01ead73f4843b",
+  "kind": "reel",
+  "slot": "20:00 Eastern",
+  "due_at": "2027-01-01T20:00:00-05:00",
+  "status": "scheduled",
+  "note": "24 Dec Melbourne: booked by \"Grow followers and book sales\" at 17:21"
+ },
+ {
+  "queue_id": "film-get-up-and-walk-reel",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cba81f3f624c49fc139bb",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-31T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "24 Dec Melbourne: booked here at 17:24, in the place of on-spotify, which moved to 6 January"
+ },
+ {
+  "queue_id": "film-it-is-all-free-30-reel",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cba82f4651c6202dbc986",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2027-01-04T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "24 Dec Melbourne: booked here at 17:24. The film says that the app is coming: if the app has opened, back to draft"
  }
 ]
