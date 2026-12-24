@@ -813,13 +813,16 @@
  "gift90": {
   "title": "A Christmas gift for Jesus: what will you get Him?",
   "desc": "A Christmas gift for Jesus: what will you get Him? He already had gold.\n\nGive away a coat. Pull up a chair. Pray for somebody who is sick. Then sign His birthday card.\n\nThe card: https://jesusisthehealer.shop/christmas?utm_source=youtube-shop&utm_medium=short&utm_campaign=christmas&utm_content=what-will-you-get-him\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nTo open the shop, tap our name and then the first link.\n\n\"Whatever you did for one of the least of these brothers of Mine, you did for Me.\" Matthew 25:40\n\nSend this to somebody you would pull up a chair for.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The people are not real. The birthday is.\n\n#christmas #christmassong #happybirthdayjesus",
-  "parts": [],
-  "buffer_asset": "6b2cca3d2549fc126c0d2eeb",
+  "parts": [
+   "gift90.mp4"
+  ],
+  "buffer_asset": "6b2d29dca8521f015f9b8749",
   "list": "Start here: Somebody Told Me",
   "cover": "gift90.jpg",
   "comment": "What will you get Him? (To sign His card, tap our name and open the first link.)",
   "et_day": "2026-12-24",
-  "melbourne": "Dec 25, 2026 1:15 PM"
+  "melbourne": "Dec 25, 2026 1:15 PM",
+  "size": 87632786
  },
  "g-calendar": {
   "title": "What will this new year bring? | A 2027 calendar of healing verses",
