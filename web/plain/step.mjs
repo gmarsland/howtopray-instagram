@@ -11,6 +11,7 @@ export default (get, root = '') => {
     if (/class=["'][^"']*\bprayer\b|class=["'](?:pray-it|verse)|hold-sheet/.test(t)) { t = t.replace('</head>', () => READ + '\n</head>'); read++; }
     t = t.replace(/<blockquote>(?=Even though I walk)/g, '<blockquote class="verse">');
     if (f === 'healing-scriptures.html' || f === 'prayer-for-healing.html') t = t.replace('</head>', () => DARK + '\n</head>');
+    if (f === 'quizzes.html') t = t.replace('</head>', () => '<style>.w-wall .btn{text-shadow:none}</style>\n</head>');
     if (t !== old) writeFileSync(P + f, t);
   }
   for (const [n, list] of Object.entries(WORDS)) { const p = P + n + '.html'; let t = existsSync(p) ? readFileSync(p, 'utf8') : ''; for (const [a, b] of list) { if (!t.includes(a)) gone.push(n + ': ' + a); t = t.replaceAll(a, b); } if (t) writeFileSync(p, t); }
