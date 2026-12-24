@@ -912,6 +912,36 @@
   }
   // Whoever comes from one of the films has heard the song: the clothes in it come first for them, each with its own scene.
   var FROM_FILM = /[?&]utm_[a-z]+=[^&]*(somebody|song|film|reel|short|video)/i.test(location.search);
+  // ---------- after an order ----------
+  // Fourthwall's own page after paying and its emails cannot be changed (its help pages, read 24 December 2026). But the name at the top of
+  // both leads here, by way of the shop's old address, and most people come back in the same browser. So the shop asks one question, and a
+  // yes empties the bag and leads on to something free. The mark is only a time, in the buyer's own browser.
+  var OUT = 'lx-out', AFTER = '';
+  function outAt() { try { return +localStorage.getItem(OUT) || 0; } catch (e) { return 0; } }
+  function outMark(t) { try { if (t) localStorage.setItem(OUT, t); else localStorage.removeItem(OUT); } catch (e) { /* private mode */ } }
+  function afterOrder() {
+    if (AFTER === 'no') return '';
+    if (AFTER === 'yes') {
+      var to = function (path, name, words) { return '<li><a href="' + BOOK + path + '?utm_source=label&amp;utm_medium=after-order" data-after="' + path + '"><b>' + name + '</b><span>' + words + '</span></a></li>'; };
+      return '<section class="lx-sec lx-after" aria-labelledby="after-h"><div class="sh-wide"><h2 id="after-h" tabindex="-1">Thank you.</h2><p>Your order is confirmed by email. While you wait, choose one of these. All three are free.</p><ul>' +
+        to('/pray', 'Pray for someone now', 'A short prayer. You say their name.') +
+        to('/send', 'Send someone a prayer', 'Choose the words, then send them. It takes less than a minute.') +
+        to('/audiobook', 'Listen to the book', 'The whole audiobook, on your phone.') + '</ul></div></section>';
+    }
+    var ago = Date.now() - outAt(), from = '';
+    try { from = document.referrer && !sessionStorage.getItem(OUT) ? new URL(document.referrer).host : ''; } catch (e) { from = ''; }
+    // back from the pay page's own address, or back by themselves within three days of pressing "Check out"
+    if (!(S.shopUrl && from && S.shopUrl.indexOf('//' + from) > 0) && !(ago > 45000 && ago < 2592e5)) return '';
+    once('After an order: asked');
+    return '<section class="lx-sec lx-after" aria-labelledby="after-h"><div class="sh-wide"><h2 id="after-h">Did you just order?</h2><p class="lx-on-go"><button type="button" class="btn navy" data-ordered="yes">Yes, I ordered</button><button type="button" class="btn line" data-ordered="no">' + (BAG.length ? 'Not yet, open my bag' : 'No') + '</button></p></div></section>';
+  }
+  function ordered(yes) {
+    AFTER = yes ? 'yes' : 'no'; outMark(0); count('After an order: ' + AFTER);
+    try { sessionStorage.setItem(OUT, AFTER); } catch (e) { /* private mode */ } // so that a reload does not ask twice
+    var was = $('.lx-after'); if (yes) { BAG = []; saveBag(); drawBag(); }
+    if (was) was.outerHTML = afterOrder();
+    if (yes) { var h = $('#after-h'); if (h) h.focus({ preventScroll: true }); } else if (BAG.length) openBag(); else { var m = $('#start-h'); if (m) { m.tabIndex = -1; m.focus({ preventScroll: true }); } }
+  }
   function inTheFilm() {
     var got = {}, list = SONG.filter(function (x) { var g = x[2] && songGroup(x); if (!g || !g.base || got[g.key]) return false; got[g.key] = 1; return true; }); if (list.length < 4) return '';
     return '<section class="lx-sec" id="in-the-film" aria-labelledby="film-in-h"><div class="sh-wide"><div class="lx-hd"><div><h2 id="film-in-h">The clothes in the film</h2><p class="lx-sub">Each one, in its own scene.</p></div></div>' +
@@ -1207,7 +1237,7 @@
     var books = kept(box, 'books'), course = kept(box, 'course');
     var hero = $('.lx-hero', box); while (hero.nextSibling) hero.nextSibling.remove();
     heroTags();
-    hero.insertAdjacentHTML('afterend', (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') + (FROM_FILM ? inTheFilm() + doors() + startHere() : startHere() + doors()) + course + deer() + budget() + people() + wornFilm() + linesRail() + books + catalogue() + getUp() + sickGift() + thereRail() + giftsRail() + passOn() + trust() + verse());
+    hero.insertAdjacentHTML('afterend', (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') + afterOrder() + (FROM_FILM ? inTheFilm() + doors() + startHere() : startHere() + doors()) + course + deer() + budget() + people() + wornFilm() + linesRail() + books + catalogue() + getUp() + sickGift() + thereRail() + giftsRail() + passOn() + trust() + verse());
     // the first four stand on the page already (lib/front.mjs): the same pictures stay, so nothing goes blank when the list comes
     $$('#start .lx-card').forEach(function (li) {
       var now = $('.card-pic img', li), was = early.filter(function (e) { return e[0] === $('.lx-lk', li).getAttribute('href'); })[0];
@@ -1709,7 +1739,7 @@
     if (PART) { if (note) note.textContent = 'One moment.'; setTimeout(checkout, 200); return; } // an open offer is reckoned from the whole list
     var ok = BAG.length && BAG.every(function (l) { return UUID.test(l.v); }) && S && /^https:\/\//.test(S.shopUrl || '');
     if (!ok) { if (note) note.textContent = 'This test version shows sample products, so the checkout cannot open from here.'; return; }
-    count('Check out');
+    count('Check out'); outMark(Date.now());
     // Fourthwall's checkout link: variant ids and quantities only; no key, nothing about the buyer
     location.href = S.shopUrl.replace(/\/+$/, '') + '/cart/checkout?products=' + BAG.map(function (l) { return l.v + ':' + l.q; }).join(',') + (window.lpCoupon ? lpCoupon(BAG, S) : '');
   }
@@ -1746,6 +1776,8 @@
     if ((b = c('[data-q]'))) { var l = BAG[+b.getAttribute('data-i')]; if (l) { l.q = Math.min(20, l.q + +b.getAttribute('data-q')); if (l.q < 1) BAG.splice(+b.getAttribute('data-i'), 1); saveBag(); drawBag(); } return; }
     if ((b = c('[data-rm]'))) { BAG.splice(+b.getAttribute('data-rm'), 1); saveBag(); drawBag(); var f = BAGD && $('.bag-in button, .bag-ft button', BAGD); if (f) f.focus(); return; }
     if (c('[data-checkout]')) { checkout(); return; }
+    if ((b = c('[data-ordered]'))) { ordered(b.getAttribute('data-ordered') === 'yes'); return; }
+    if ((b = c('[data-after]'))) { count('After an order: ' + b.getAttribute('data-after')); return; }
     if (c('.lb-pv')) { lbGo(-1); return; }
     if (c('.lb-nx')) { lbGo(1); return; }
     if ((b = c('[data-tell]'))) { tell(b); return; }

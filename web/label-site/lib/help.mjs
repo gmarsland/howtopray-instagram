@@ -33,7 +33,8 @@ ${table}
 <p>Any tax is shown at checkout too. Some countries charge import duty, which the buyer pays.</p></section>
 <section aria-labelledby="hp-time"><h2 id="hp-time">How long it takes</h2>
 <p>Each piece is made when you order it. Printed clothes take about 2 to 5 working days to make. After that, delivery takes about 3 to 7 working days inside the United States, and about 2 to 4 weeks to other countries.</p>
-<p>Gifts and knitted pieces have their own times. We cannot promise a day.</p></section>
+<p>Gifts and knitted pieces have their own times. We cannot promise a day.</p>
+<p>Have you ordered already? While you wait, <a href="https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=label&amp;utm_medium=after-order">pray for someone</a>, or <a href="https://howtoprayforthesickandexpectamiracle.com/send?utm_source=label&amp;utm_medium=after-order">send them a prayer</a>. Both are free.</p></section>
 <section aria-labelledby="hp-size"><h2 id="hp-size">Size guide</h2>
 <p>Lay something that fits you well on a table. Measure it from the collar to the hem, and across the chest under the arms. Then find it here.</p>
 <div class="hp-sizes">${sizes}</div>
