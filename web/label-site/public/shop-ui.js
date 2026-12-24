@@ -1668,8 +1668,7 @@
     return '<section class="lx-sec lx-on" aria-labelledby="on-h"><div class="sh-wide"><h2 id="on-h">' + (n ? 'Somebody will read your back. Then what?' : 'The clothes came from a book.') + '</h2><p>' +
       (n ? 'The book shows you what to do next. ' + (g.hero ? 'It begins with ' : '\u201c' + esc(g.words) + '\u201d is in ') + CH[n] + '. ' : '') +
       'How to Pray for the Sick and Expect a Miracle, by Graham Marsland. You can hear all of it free.</p>' +
-      '<p class="lx-on-go"><a class="btn navy" href="' + BOOK + '/free-copy' + from + '">Hear the book free</a><a class="btn line" href="' + BOOK + '/buy/paperback' + from + '">Buy the paperback on Amazon</a></p>' +
-      '<p>If someone you love is sick, there is a prayer for them now. <a class="lx-link" href="' + BOOK + '/pray' + from + '">Pray the free prayer</a></p></div></section>';
+      '<p class="lx-on-go"><a class="btn navy" href="' + BOOK + '/free-copy' + from + '">Hear the book free</a><a class="btn line" href="' + BOOK + '/buy/paperback' + from + '">Buy the paperback on Amazon</a></p></div></section>';
   }
   function moreLike(g) {
     var list = GROUPS.filter(function (h) { return h.cat === g.cat && h.lineKey !== g.lineKey; });

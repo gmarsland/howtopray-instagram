@@ -65,3 +65,11 @@
   document.addEventListener('click', function (e) { if (isOpen() && !top.contains(e.target)) setOpen(false); });
   if (mq && mq.addEventListener) mq.addEventListener('change', function () { if (!mq.matches && isOpen()) setOpen(false); });
 })();
+
+// the street at the end of every page: the windows light up when it is seen
+(function () {
+  var t = document.querySelector('.tn');
+  if (!t || !window.IntersectionObserver) return;
+  t.classList.add('wait');
+  new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { t.classList.remove('wait'); o.disconnect(); } }, { threshold: 0.6 }).observe(t.querySelector('.tn-st'));
+})();

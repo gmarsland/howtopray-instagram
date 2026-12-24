@@ -1,4 +1,5 @@
 // The one page of the label's website: the head, the header, the shop and the footer. Used by build.mjs and api/piece.mjs.
+import { tonight } from './tonight.mjs';
 export const SITE = 'https://jesusisthehealer.shop';
 export const BOOK = 'https://howtoprayforthesickandexpectamiracle.com';
 export const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -21,8 +22,8 @@ const WAYS = [
 // (a piece's page carries its own piece, api/piece.mjs, so there the list is asked for after the piece is drawn)
 // and on a phone the links go behind the menu button from the first moment.
 const EARLY = `<script>document.documentElement.classList.add('has-menu');window.lxList=function(l){var p=l.pathname,m=/^\\/shop\\/([^/]+)$/.exec(p),a=/[?&]shop=(open|closed)\\b/.exec(l.search);return window.fetch&&!m?fetch('/api/shop?view=list'+(a?'&state='+a[1]:''),{headers:{accept:'application/json'}}).then(function(r){return r.json()}).catch(function(){return null}):null}(location)</script>`;
-// the birthday of Jesus: one line above the header until Christmas Day has ended everywhere. It takes itself away. The opening makes room for it (--strip).
-const STRIP = `<script>if(Date.now()<Date.parse('2026-12-26T12:00:00Z')&&location.pathname!=='/christmas'){document.write('<aside class="strip" aria-label="Christmas"><div class="wrap"><span>Whose birthday is it?</span> <a href="/christmas?utm_source=label&utm_medium=strip&utm_content=christmas">Sign His card</a></div></aside>');(function(){var s=document.querySelector('.strip'),f=function(){document.documentElement.style.setProperty('--strip',s.offsetHeight+'px')};f();addEventListener('resize',f)})()}</script>`;
+// one line above the header on every page: the free prayer for tonight, and the birthday card until Christmas Day has ended everywhere. The opening makes room for it (--strip).
+const STRIP = `<aside class="strip" aria-label="Tonight"><div class="wrap"><span class="q">Is somebody you love sick?</span> <a href="${book('/pray', 'strip')}">Pray for somebody sick tonight</a><script>if(Date.now()<Date.parse('2026-12-26T12:00:00Z')&&location.pathname!=='/christmas')document.write(' <a href="/christmas?utm_source=label&utm_medium=strip&utm_content=christmas">Sign His card</a>')</script></div></aside><script>(function(){var s=document.querySelector('.strip'),f=function(){document.documentElement.style.setProperty('--strip',s.offsetHeight+'px')};f();addEventListener('resize',f)})()</script>`;
 const BAGICON = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>';
 
 export function page({ title, description, path, image, type = 'website', data, closedHidden, box, boxAttr = '', noindex, ogTitle, ogPath, ogImage, ogDescription, main, sale, styles }) {
@@ -72,7 +73,7 @@ ${main || `<section class="band" data-shop-closed${closedHidden ? ' hidden' : ''
 <div data-shop-open${box ? '' : ' hidden'}><div data-shop-page${boxAttr}>${box || ''}</div></div>
 <noscript><div class="wrap"><p class="center">Please turn on JavaScript to see the shop.</p></div></noscript>`}
 </main>
-<footer class="ft"><svg class="ft-hill" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C200 10 380 20 560 55S940 100 1200 30V120H0z" fill="#1a2b49"/><path d="M0 100C260 50 470 70 700 88S1020 90 1200 66V120H0z" fill="#13233f"/></svg><div class="wrap">
+${tonight(path, book)}<footer class="ft"><svg class="ft-hill" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C200 10 380 20 560 55S940 100 1200 30V120H0z" fill="#1a2b49"/><path d="M0 100C260 50 470 70 700 88S1020 90 1200 66V120H0z" fill="#13233f"/></svg><div class="wrap">
   <p class="glory">Jesus is the healer.</p>
   <p class="sendpage"><button class="btn sendbtn" type="button" data-send-page>Send this page to someone</button><span class="sendmsg" role="status" aria-live="polite"></span></p>
   <nav aria-label="Footer" class="ft-ways">${WAYS.map(([h, l], i) => `<div><h2 id="ft-${i}">${h}</h2><ul aria-labelledby="ft-${i}">${l.map(([p, w]) => `<li><a href="${HERE.test(p) ? p : at(p, 'foot')}">${w}</a></li>`).join('')}</ul></div>`).join('')}</nav>

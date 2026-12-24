@@ -68,6 +68,7 @@ export const christmasPage = () => page({
   <canvas class="td-pic" width="1080" height="1350" role="img" aria-label="The card: Happy birthday, Jesus."></canvas>
 </div></section>
 <section class="td-verse"><blockquote>“Today in the City of David a Savior has been born to you. He is Christ the Lord!”</blockquote><p>Luke 2:11</p></section>
+<section class="td-next td-them"><div class="td-w"><h2>Is somebody not well this Christmas?</h2><p>There is a Christmas prayer for them. You say their name, and the words are free.</p><p><a class="btn navy" href="${BOOK}/christmas${X}them#them">Pray for them now</a></p></div></section>
 <section class="td-next" id="tonight"><div class="td-w"><h2>Something to give tonight</h2><p>No parcel to wait for. You can have both of these today.</p></div>
 <div class="td-in2">
   <div class="td-buy"><a href="${PRAYERS}${X}prayers"><img src="/christmas-prayers.jpg" alt="Five of the printed prayer cards: before an operation, when you cannot sleep, for a sick child" width="900" height="900" loading="lazy"></a>
