@@ -646,8 +646,8 @@
   "list": "Learn to pray for someone who is sick",
   "cover": "p-name.jpg",
   "comment": "What was the first prayer you ever prayed? (A free prayer is the third link on our channel. Tap our name.)",
-  "et_day": "2026-12-31",
-  "melbourne": "Jan 1, 2027 4:00 AM",
+  "et_day": "",
+  "melbourne": "waits: after 7 January",
   "size": 8317331
  },
  "p-taxi": {
@@ -888,5 +888,14 @@
   "comment": "Eighteen questions. Which one is yours?",
   "et_day": "2026-12-30",
   "melbourne": "Dec 31, 2026 4:00 AM"
+ },
+ "rise33": {
+  "title": "Have you fallen down? Rise up! | Jesus is alive",
+  "desc": "As in Buffer post 6b2cbb38a67e7d5caa755253",
+  "list": "Learn to pray for someone who is sick",
+  "cover": "rise33.jpg",
+  "comment": "Who needs to get up today? Write their first name, and pray for them.",
+  "et_day": "2026-12-31",
+  "melbourne": "Jan 1, 2027 4:00 AM"
  }
 }
