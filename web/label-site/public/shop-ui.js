@@ -923,7 +923,7 @@
   ];
   // The five second scenes of "That's impossible! Not with Jesus!", each beside the piece that is seen in it (Graham, 24 December 2026,
   // 11.46 pm: use the little films with the things we sell). The group: [the scene, what is asked, what is answered].
-  // Files: /song/item/<scene>-v1.mp4, a lighter -v1s.mp4 for phones, and -v1.webp. A scene goes only where its own piece is seen.
+  // Files: /song/item/<scene>-v1.mp4, a lighter -v1s.mp4 for phones, and -v1.webp. The seventeen from the film are v2 since they have the choir; their pictures stay v1. A scene goes only where its own piece is seen.
   var ITEM = {
     'the-cushion-from-the-boat-in-the-storm--x': ['cushion', 'How can I sleep in this?', 'Even storms obey!'],
     'the-crumbs-a-bowl-for-the-dog--x': ['crumbs', 'Is there some for us?', 'Yes, and so much more!'],
@@ -1076,7 +1076,7 @@
   function sceneTile(name, i) {
     var it = name.indexOf('item/') === 0 && Object.keys(ITEM).map(function (k) { return ITEM[k]; }).filter(function (x) { return 'item/' + x[0] === name; })[0];
     var file = '/song/' + name + (it ? '-v1' : '-v3'), light = window.innerWidth < 760 ? 's' : ''; // a phone gets a lighter film
-    return '<figure class="lx-gf lx-scene' + (it ? ' item' : '') + '" data-i="' + i + '"' + (it ? ' style="--p:url(' + file + '.webp)"' : '') + '><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="' + file + '.webp" src="' + file + light + '.mp4" aria-label="' + (it ? esc('A film of five seconds' + (it[4] ? '' : ', with this piece in it') + '. Somebody asks: ' + it[1] + ' The answer: ' + it[2]) : 'A five second film of this piece, with a line from the song Somebody told me') + '"></video>' +
+    return '<figure class="lx-gf lx-scene' + (it ? ' item' : '') + '" data-i="' + i + '"' + (it ? ' style="--p:url(' + file + '.webp)"' : '') + '><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="' + file + '.webp" src="' + (it && !it[4] ? '/song/' + name + '-v2' : file) + light + '.mp4" aria-label="' + (it ? esc('A film of five seconds' + (it[4] ? '' : ', with this piece in it') + '. Somebody asks: ' + it[1] + ' The answer: ' + it[2]) : 'A five second film of this piece, with a line from the song Somebody told me') + '"></video>' +
       '<div class="lx-scene-b"><button type="button" data-scene-play aria-label="Stop the film">Stop</button><button type="button" class="lx-sound" data-scene-sound>' + soundText(false) + '</button></div></figure>';
   }
   function scene() {

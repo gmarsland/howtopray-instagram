@@ -3,7 +3,7 @@
 // Under each moment stands the piece that is in it, at today's price; a piece that is not on sale is not named. No line may say that a thing heals.
 import { page, esc, SITE, BOOK } from '../lib/shell.mjs';
 import { listOf } from '../lib/groups.mjs';
-import { MOMENTS, FILM, V } from '../lib/impossible.mjs';
+import { MOMENTS, FILM, FILE, V } from '../lib/impossible.mjs';
 
 const PATH = '/impossible', T = 'That\u2019s impossible! Not with Jesus!';
 const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>';
@@ -25,9 +25,9 @@ export default async function handler(req, res) {
   res.end(page({
     title: T + ' The Film', path: PATH, image: `${SITE}/impossible-og-${V}.jpg`, ogTitle: T,
     description: 'Nothing all day, till He came. A film of ninety seconds: eighteen little things from the shop, and eighteen turnarounds. Which one is yours?',
-    data: { '@context': 'https://schema.org', '@type': 'VideoObject', name: T, description: 'A gospel song in ninety seconds. Eighteen people ask a question, and eighteen times the answer turns everything around.', thumbnailUrl: [`${SITE}${FILM}.webp`], contentUrl: `${SITE}${FILM}.mp4`, uploadDate: '2026-12-24T22:00:00+11:00', duration: 'PT1M30S' },
+    data: { '@context': 'https://schema.org', '@type': 'VideoObject', name: T, description: 'A gospel song in ninety seconds. Eighteen people ask a question, and eighteen times the answer turns everything around.', thumbnailUrl: [`${SITE}${FILM}.webp`], contentUrl: `${SITE}${FILE}`, uploadDate: '2026-12-24T22:00:00+11:00', duration: 'PT1M30S' },
     main: `<link rel="stylesheet" href="/impossible.css">
-<div class="im" data-impossible="${FILM}.mp4">
+<div class="im" data-impossible="${FILE}">
 <section class="im-top" aria-labelledby="im-h"><div class="im-in">
 <div class="im-w"><h1 id="im-h">That\u2019s impossible! <em>Not with Jesus!</em></h1>
 <p class="im-lede">Nothing all day, till He came. Eighteen little things, eighteen turnarounds. Which one is yours?</p>
