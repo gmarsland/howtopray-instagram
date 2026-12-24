@@ -1,0 +1,150 @@
+{
+ "about": "Corrections of 25 December 2026, from the thread 'Align every page with the Bible' (plan/bible-review/1-book-website.md). page, old words, new words. A page name may end in *. If an old line is gone the build says so.",
+ "change": [
+  [
+   "quiz-true-or-not-quite",
+   "<b>The answer:</b> Not quite. <span class='rf'>The guide: What never to say</span>",
+   "<b>The answer:</b> No. Never. <span class='rf'>The guide: What never to say</span>"
+  ],
+  [
+   "quiz-true-or-not-quite",
+   "A fair thought. The guide says never to blame the sick person",
+   "Many people have been told that. The guide says never to blame the sick person"
+  ],
+  [
+   "quiz-true-or-not-quite",
+   "<b>The answer:</b> Not quite. <span class='rf'>The guide: Go and show yourself</span>",
+   "<b>The answer:</b> No. Please do not stop it. <span class='rf'>The guide: Go and show yourself</span>"
+  ],
+  [
+   "quiz-true-or-not-quite",
+   "A fair thought. The guide says never to tell anyone to stop medication",
+   "Please do not. The guide says never to tell anyone to stop medication"
+  ],
+  [
+   "healing-scriptures",
+   "By Your stripes <span class=\"say\">their name</span> is healed. Thank You.",
+   "Your Word says that by Your stripes we are healed. So I ask You: heal <span class=\"say\">their name</span>. Thank You."
+  ],
+  [
+   "healing-scriptures",
+   "Father, You did not hold back Your own Son. I know You will not hold back from <span class=\"say\">their name</span> now.",
+   "Father, You did not spare Your own Son, but gave Him up for us all. So I come to You without fear, and I ask You to heal <span class=\"say\">their name</span>."
+  ],
+  [
+   "quiz-what-did-he-promise",
+   "will restore the one who is sick, and the Lord will raise him up.",
+   "will restore the one who is sick. The Lord will raise him up."
+  ],
+  [
+   "quiz-who-met-jesus",
+   "Friends carried me each day to a temple gate",
+   "People carried me each day to a temple gate"
+  ],
+  [
+   "quiz-who-met-jesus",
+   "Friends brought him to Jesus, who laid hands on his eyes twice.",
+   "Some people brought him to Jesus, who laid hands on him twice."
+  ],
+  [
+   "quiz-what-happened-next",
+   "Some friends brought a blind man to Jesus.",
+   "Some people brought a blind man to Jesus."
+  ],
+  [
+   "healings",
+   "They brought them before the day was over. It is not too late tonight.",
+   "They came when the sun was going down. It is not too late tonight."
+  ],
+  [
+   "healings",
+   "paralyzed and in terrible agony",
+   "paralysed and in terrible agony"
+  ],
+  [
+   "evening",
+   "In the Gospels, evening was when people brought the sick to Jesus. You can do the same, in one minute, every night.",
+   "One evening, after sunset, a whole town brought its sick to Jesus. You can bring yours, in one minute, every night."
+  ],
+  [
+   "wear",
+   "Jesus sent the man He healed to be examined (Mark 1:44).",
+   "Jesus told a man He had healed, “Go, show yourself to the priest” (from Mark 1:44)."
+  ],
+  [
+   "cards",
+   "Jesus sent the man He healed to be examined (Mark 1:44).",
+   "Jesus told a man He had healed, “Go, show yourself to the priest” (from Mark 1:44)."
+  ],
+  [
+   "home",
+   "13 January",
+   "14 January"
+  ],
+  [
+   "church/kit",
+   "you will fulfill the law of Christ",
+   "you will fulfil the law of Christ"
+  ],
+  [
+   "church/kit",
+   "This was to fulfill",
+   "This was to fulfil"
+  ],
+  [
+   "40/31",
+   "you will fulfill the law of Christ",
+   "you will fulfil the law of Christ"
+  ],
+  [
+   "40/36",
+   "This was to fulfill",
+   "This was to fulfil"
+  ]
+ ],
+ "films": {
+  "a-new-year": "Hebrews 13:8, Romans 10:13, Psalm 92:14, Isaiah 55:1, Matthew 7:7, John 14:3",
+  "ask-him-now": "Mark 16:17–18, Psalm 119:49, Matthew 7:7, Habakkuk 2:1, Mark 9:24, Mark 5:19",
+  "how-do-i-pray-for-them": "John 16:24, Acts 3:6, Luke 7:13, Romans 10:11, Exodus 15:26, Galatians 2:20, 1 Kings 18:43",
+  "press-play": "Romans 10:17, Isaiah 55:1, Hebrews 13:8",
+  "what-do-i-bring": "Matthew 11:28, Psalm 121:4, Mark 9:24, Psalm 56:8, Romans 8:26, Matthew 28:20, Psalm 91:4, Matthew 15:27, Mark 8:25, Isaiah 46:4, John 6:37, John 11:43, Matthew 4:24",
+  "what-will-you-get-him": "John 21:6, Psalm 121:4, Matthew 15:27, Romans 5:8, Revelation 21:4, Ephesians 2:14, Matthew 2:11, Luke 3:11, Luke 14:13, Matthew 25:40"
+ },
+ "downhill": "The Bible does not say that Martha was angry. She told Jesus plainly what hurt, and He did not send her away (John 11:21).",
+ "nothingForSale": [
+  "prayer-for-my-sick-child",
+  "someone-i-love-is-sick"
+ ],
+ "noPrintSet": [
+  "prayer/when-you-are-in-pain",
+  "prayer/when-you-are-afraid"
+ ],
+ "printSet": [
+  "healing-scriptures",
+  "how-to-pray-for-a-sick-friend",
+  "is-it-gods-will-to-heal-me",
+  "prayer-for-healing",
+  "prayer/before-an-operation",
+  "prayer/while-you-wait-for-results",
+  "prayer/when-the-news-is-bad",
+  "prayer/when-you-cannot-sleep",
+  "prayer/when-you-are-worn-out",
+  "prayer/beside-a-hospital-bed",
+  "prayer/when-the-treatment-is-long",
+  "prayer/when-worry-will-not-leave",
+  "prayer/for-a-broken-heart",
+  "prayer/when-you-feel-alone",
+  "prayer/in-the-darkest-valley",
+  "prayer/for-an-older-person",
+  "prayer/for-someone-far-away",
+  "prayer/for-a-carer",
+  "prayer/for-someone-who-is-grieving",
+  "prayer/when-you-have-doubts",
+  "prayer/when-they-say-it-is-impossible",
+  "prayer/when-it-has-been-years",
+  "prayer/when-you-want-to-stop-praying",
+  "prayer/when-you-lay-hands-on-the-sick",
+  "prayer/ask-the-church-to-pray",
+  "prayer/thank-you-for-healing"
+ ]
+}
