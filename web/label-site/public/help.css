@@ -45,3 +45,4 @@
   @keyframes hp-go { from { offset-distance: 0%; } 92% { opacity: 1; } to { offset-distance: 100%; opacity: 0; } }
   @keyframes hp-lit { 0%, 84% { fill: #0f1c38; } to { fill: #f0cf82; } }
 }
+@media (max-width: 22rem) { .help-pg table { table-layout: fixed; width: 100%; } .help-pg :is(th, td) { overflow-wrap: break-word; padding-inline: 0.2rem; } }

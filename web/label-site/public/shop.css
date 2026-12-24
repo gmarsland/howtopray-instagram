@@ -1261,7 +1261,7 @@ footer.ft { position: relative; background: #13233f; color: #e9e2d0; border-top:
 footer.ft .glory { color: #f0d896; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; }
 footer.ft a { color: #f5f0e4; }
 footer.ft .fine, footer.ft .care, footer.ft .follow { color: #e9e2d0; }
-footer.ft nav.ft-ways { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 1.2rem; justify-content: stretch; margin-block: 0.6rem 1rem; text-align: left; }
+footer.ft nav.ft-ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(9rem, 36%)), 1fr)); gap: 2rem 1.2rem; justify-content: stretch; margin-block: 0.6rem 1rem; text-align: left; }
 .ft-ways h2 { font: 700 1.35rem/1.2 var(--serif); color: #f0d896; padding-bottom: 0.5rem; border-bottom: 1px solid #d6b668; margin-bottom: 0.3rem; }
 .ft-ways ul { list-style: none; margin: 0; padding: 0; }
 footer.ft nav.ft-ways a { display: flex; align-items: center; min-height: 44px; padding: 0.2rem 0; line-height: 1.25; text-decoration: none; font-size: 1.05rem; }
