@@ -46,6 +46,14 @@
     fawn.addEventListener('click', () => { if (fawn.classList.contains('run')) return; make('auto'); if (!v.isConnected) { v.setAttribute('aria-hidden', 'true'); v.addEventListener('ended', end);
         v.addEventListener('playing', () => fawn.querySelector('img').src = risen.src, { once: true }); fawn.querySelector('img').after(v); count('Course: the fawn'); }
       fawn.classList.add('run'); v.currentTime = 0; v.play().catch(() => { v.remove(); fawn.querySelector('img').src = risen.src; fawn.classList.remove('run'); word.hidden = true; }); }); }
+  // The 90 second film fills the screen, and the page comes back when it ends.
+  const reel = document.querySelector('#reel');
+  if (reel) { const m = reel.querySelector('video'), shutter = $('#unreel')[0], behind = [...document.body.children].filter(x => x !== reel && !/^(SCRIPT|STYLE|LINK)$/.test(x.tagName)); let from;
+    const shut = () => { if (reel.hidden) return; m.pause(); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); reel.hidden = true; root.classList.remove('held'); behind.forEach(b => b.inert = false); from.focus({ preventScroll: true }); };
+    $('[data-reel]').forEach(b => b.addEventListener('click', () => { from = b; const src = innerHeight > innerWidth ? reel.dataset.tall : reel.dataset.wide;
+      if (m.getAttribute('src') !== src + '.mp4') { m.textContent = ''; m.poster = src + '.webp'; m.src = src + '.mp4'; m.append(Object.assign(document.createElement('track'), { kind: 'captions', srclang: 'en', label: 'English', src: reel.dataset.words })); }
+      count('Course: film, ' + b.dataset.reel); m.currentTime = 0; reel.hidden = false; root.classList.add('held'); behind.forEach(x => x.inert = true); m.play().catch(() => {}); shutter.focus({ preventScroll: true }); }));
+    shutter.addEventListener('click', shut); m.addEventListener('ended', () => { count('Course: film, to the end'); shut(); }); addEventListener('keydown', e => e.key === 'Escape' && shut()); }
   // The street moves only for those who want it to.
   const s = document.querySelector('.scene');
   if (s && !calm && !thin) { const v = Object.assign(document.createElement('video'), { muted: true, loop: true, playsInline: true, src: '/films/course-v1/rain.mp4' }); v.style.opacity = 0;

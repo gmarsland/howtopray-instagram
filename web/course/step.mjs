@@ -42,9 +42,18 @@ const footer = `<footer><div class="wrap"><p class="glory">Jesus is the healer.<
 <p>The people and places in the moving pictures on this page are made with AI.</p>
 <p>© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia. Scripture quotations from the Berean Standard Bible.</p></div></footer>`;
 
+// The 90 second film: { "tall": "learner-tall-v1", "wide": "learner-wide-v1", "words": "learner-v1" }. Without it, the hall with the fawn stands in its place.
+const F = JSON.parse(here('./film.json')), on = '/films/course-v1/', hall = here('./hall.html'), arrow = '<svg viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>';
+const watch90 = F.tall ? `<button type="button" class="btn watch" data-reel="top">${arrow}<span><i>Watch the </i><b>film</b><i>, 90 seconds</i></span></button>` : '';
+const film90 = F.tall ? `<section id="film"><div class="wrap"><h2>Everybody is a learner</h2>
+  <button type="button" class="door" data-reel="door"><picture><source media="(min-width:700px)" srcset="${on}${F.wide}.webp"><img src="${on}${F.tall}.webp" alt="" width="720" height="1280" loading="lazy"></picture><span>${arrow}Watch, 90 seconds</span></button></div></section>
+` : hall;
+const reel = F.tall ? `<div id="reel" role="dialog" aria-modal="true" aria-label="The film of the course" data-tall="${on}${F.tall}" data-wide="${on}${F.wide}" data-words="${on}${F.words}.vtt" hidden><video playsinline controls preload="none"></video><button type="button" id="unreel" aria-label="Close the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+` : '';
+
 const common = here('./common.css');
 let page = here('./page.html');
-for (const [m, v] of [['/*COMMON*/', common], ['<!--EMBLEM-->', emblem], ['<!--WEEKS-->', weeks], ['<!--FOOTER-->', footer], ['/*SCRIPT*/', here('./page.js')]]) page = put(page, m, v);
+for (const [m, v] of [['/*COMMON*/', common], ['<!--EMBLEM-->', emblem], ['<!--WEEKS-->', weeks], ['<!--FOOTER-->', (F.tall ? footer.replace('on this page are made with AI.', 'on this page are made with AI, and so are the voices in the film.') : footer) + '\n' + reel], ['<!--WATCH-->', watch90], ['<!--FILM-->\n', film90], ['<!--HALL-->\n', F.tall ? hall : ''], ['/*SCRIPT*/', here('./page.js')]]) page = put(page, m, v);
 writeFileSync(SITE + '/course.html', page);
 let watch = here('./watch.html');
 for (const [m, v] of [['/*COMMON*/', common], ['<!--EMBLEM-->', emblem], ['<!--FOOTER-->', footer.replace(/<p>The people and places.*?<\/p>\n/, '')], ['/*STEPS*/', JSON.stringify(STEPS.map(([, , s, a]) => [s, a]))], ['/*SCRIPT*/', here('./watch.js')]]) watch = put(watch, m, v);

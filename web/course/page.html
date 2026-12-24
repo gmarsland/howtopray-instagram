@@ -44,6 +44,17 @@
 #key ol{list-style:none;margin:0;padding:0;font:600 clamp(48px,14.5vw,136px)/1 var(--serif);letter-spacing:-.02em}
 #key li span{display:block;font:400 19px/1.4 var(--sans);letter-spacing:0;color:#dfe3ea;margin:10px auto 34px;max-width:22em}
 #key li:last-child span{margin-bottom:0}#key li{color:var(--cream)}#key li:nth-child(2){color:#ecd9a4}#key li:nth-child(3){color:var(--light)}
+/* the film */
+#film{background:#13233f;text-align:center}#film .wrap{padding-top:0}#film h2{margin-bottom:22px}
+#film .door{position:relative;display:block;width:100%;max-width:1000px;margin:0 auto;padding:0;border:1px solid #d6b66899;border-radius:8px;overflow:hidden;background:#0d1a2e;cursor:pointer}#film .door img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 35%}
+#film .door span{position:absolute;left:0;right:0;bottom:20px;width:max-content;margin:0 auto;display:flex;align-items:center;gap:10px;background:var(--gold);color:#13233f;border-radius:4px;padding:14px 22px;font:700 20px/1.2 var(--sans);white-space:nowrap}#film .door:hover span{background:var(--light)}
+@media(min-width:700px){#film .door img{aspect-ratio:16/9;object-position:50% 50%}}
+.offer .act{display:flex;gap:10px}.offer .act a{flex:1 1 auto;width:auto;padding-left:12px;padding-right:12px;text-align:center}
+.offer .watch{flex:0 0 auto;width:auto;min-width:0;padding-left:16px;padding-right:18px;background:#0b0c12b3;color:var(--cream);gap:8px}.offer .watch:hover{background:var(--panel)}.watch i,.watch b{font:inherit}.watch b::first-letter{text-transform:uppercase}.watch b{display:inline-block}
+@media(max-width:899px){.watch i{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+@media(min-width:900px){.offer .act{flex-wrap:wrap}.offer .act a{flex:0 0 auto}.watch b{display:inline}.watch b::first-letter{text-transform:none}}
+.held{overflow:hidden}#reel{position:fixed;inset:0;z-index:60;background:#060d1a;display:grid;place-items:center}#reel video{width:100%;height:100%;max-height:100svh;object-fit:contain}
+#unreel{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));width:52px;height:52px;padding:12px;border:1.5px solid var(--gold);border-radius:50%;background:#0d1a33d9;color:var(--cream);cursor:pointer}#unreel svg{display:block;width:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 /* the hall */
 #hall{background:#13233f}#hall .wrap{padding-top:0;display:grid;gap:26px;align-items:center;justify-items:center}#hall figure{margin:0;position:relative;width:min(100%,440px)}
 #fawn{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:pointer}#hall figure img,#fawn video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 58%;border-radius:8px}#fawn video{position:absolute;inset:0;height:100%}
@@ -105,7 +116,7 @@ form.again{max-width:760px;margin-top:40px}form.again label{display:block;font-w
     <p>The course, with Graham Marsland. Fourteen short video lessons, and one small step to do each week.</p>
     <p class="cost" data-before>US$25 until 31 December.<br>US$100 from 1 January.</p>
     <p class="cost" data-after hidden>US$100, tax included.</p>
-    <p><a class="btn" href="#price" data-buy="top"><span data-before>Pre-order the course, US$25</span><span data-after hidden>Get the course, US$100</span></a></p>
+    <p class="act"><a class="btn" href="#price" data-buy="top"><span data-before>Pre-order the course, US$25</span><span data-after hidden>Get the course, US$100</span></a><!--WATCH--></p>
     <p class="small" data-before>Tax included. The first lesson opens on 1 January 2027, then two each Friday.</p>
     <p class="small" data-after hidden>Two lessons open each Friday until 19 February 2027.</p>
   </div>
@@ -118,12 +129,7 @@ form.again{max-width:760px;margin-top:40px}form.again label{display:block;font-w
     <li>Expect<span>Him to do it.</span></li>
   </ol>
 </div></section>
-<section id="hall"><div class="wrap">
-  <figure><button type="button" id="fawn"><img src="/films/course-v1/deer-school-v1-first.webp" alt="" width="720" height="1280" loading="lazy"><span>Press, and wait</span><b class="heard">, a short film without sound</b></button>
-  <img id="risen" hidden src="/films/course-v1/deer-school-v1-last.webp" alt="" width="720" height="1280" loading="lazy">
-  <span class="heard">A fawn lies on the floor of a hall while people sit in a circle. It stands up on its own legs and leaps out, and everybody rises with their hands to their faces.</span></figure>
-  <blockquote><p>“Strengthen the limp hands and steady the feeble knees!”</p><cite>Isaiah 35:3</cite></blockquote>
-</div></section>
+<!--FILM-->
 <section id="house"><div class="cornice" aria-hidden="true"></div><div class="wrap">
   <div class="say"><h2>Two windows open each Friday</h2>
   <p>A welcome and fourteen lessons, from 1 January to 19 February 2027. Each one ends with one step for that week.</p></div>
@@ -140,6 +146,7 @@ form.again{max-width:760px;margin-top:40px}form.again label{display:block;font-w
     </ol></div>
   <figure><img src="/films/course-v1/slide.webp" alt="A slide from Lesson Three. This week: ask one person, Can I pray for you?" width="1280" height="334" loading="lazy"><figcaption>From Lesson Three.</figcaption></figure>
 </div></section>
+<!--HALL-->
 <section id="price"><div class="wrap"><div class="paper">
   <h2 data-before>Pre-order the course</h2><h2 data-after hidden>Get the course</h2>
   <p class="big" data-before>US$25</p><p class="big" data-after hidden>US$100</p>
