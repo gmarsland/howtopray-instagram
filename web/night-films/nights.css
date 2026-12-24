@@ -1,0 +1,17 @@
+/* /night: one quiet film for each night, the same one for everybody on that date. It has no sound and it plays once.
+   Without script, with less motion or with saved data the last picture stands still, with the answer under it. */
+.nf{text-align:center}
+.nf .nf-k{color:var(--gold);font-size:1.0625rem;margin-bottom:.5rem}
+.nf h2{margin-bottom:1.3rem}
+.nf-screen{position:relative;width:min(19rem,100%);aspect-ratio:4/7;margin:0 auto;border-radius:16px;overflow:hidden;background:#0a1322;box-shadow:0 0 0 1px rgba(214,182,104,.34),0 0 5rem rgba(214,182,104,.12)}
+.nf-screen img,.nf-screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.nf-screen video{opacity:0;transition:opacity .5s}.nf-screen.on video{opacity:1}
+.nf-screen button{position:absolute;right:.6rem;bottom:.6rem;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(10,19,34,.82);color:var(--gold);cursor:pointer;display:grid;place-items:center}
+.nf-screen button svg{width:22px;height:22px}
+.nf-a{font:400 clamp(1.6rem,6.6vw,2.1rem)/1.25 Gelasio,Georgia,serif;color:var(--gold);margin-top:1.3rem;text-wrap:balance}
+.nf blockquote{font-style:italic;font-size:1.25rem;line-height:1.45;margin:.7rem auto 0;max-width:22em}
+.nf-a,.nf blockquote{transition:opacity 1.6s ease}.nf blockquote{transition-delay:.7s}
+.nf.wait .nf-a,.nf.wait blockquote{opacity:0}
+.nf-send{margin-top:1.3rem}.nf-send a{display:inline-block;padding:.5rem;min-height:44px;text-underline-offset:.25em;text-wrap:balance}
+.nf .tiny{margin-top:.6rem;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){.nf-a,.nf blockquote,.nf-screen video{transition:none}}

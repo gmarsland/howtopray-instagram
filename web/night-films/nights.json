@@ -1,0 +1,106 @@
+[
+ {
+  "id": "window",
+  "q": "Is it a long night?",
+  "a": "Morning will come.",
+  "v": "Weeping may stay the night, but joy comes in the morning.",
+  "r": "Psalm 30:5",
+  "alt": "A window cleaner high above a dark city wipes the glass, and behind her the sky turns to sunrise."
+ },
+ {
+  "id": "armchair",
+  "q": "Who’s sitting up with her?",
+  "a": "Somebody is.",
+  "v": "I will fear no evil, for You are with me.",
+  "r": "Psalm 23:4",
+  "alt": "An old woman sleeps beside an empty armchair, and flowers open quietly all over the wall."
+ },
+ {
+  "id": "ladder",
+  "q": "What do I do now?",
+  "a": "Leave a light on.",
+  "v": "He determines the number of the stars; He calls them each by name.",
+  "r": "Psalm 147:4",
+  "alt": "Somebody on a tall ladder in the dark hangs up one lamp, and the whole sky fills with stars."
+ },
+ {
+  "id": "lighthouse",
+  "q": "Does He ever sleep?",
+  "a": "No, He never does.",
+  "v": "He calmed the storm to a whisper, and the waves of the sea were hushed.",
+  "r": "Psalm 107:29",
+  "alt": "A fisherman in a small boat on a dark sea, and the light of a lighthouse comes over the water to him."
+ },
+ {
+  "id": "storm",
+  "q": "How can I sleep tonight?",
+  "a": "You sleep in the storm, so I’ll sleep too!",
+  "v": "I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety.",
+  "r": "Psalm 4:8",
+  "alt": "A woman lies in a bed on a wild sea. She falls asleep, and the waves become still."
+ },
+ {
+  "id": "alps",
+  "q": "What do I say, then?",
+  "a": "Just say His name.",
+  "v": "My help comes from the LORD, the Maker of heaven and earth.",
+  "r": "Psalm 121:2",
+  "alt": "A man calls into dark mountains, and one after another small lights answer him from every valley."
+ },
+ {
+  "id": "ksheep",
+  "q": "What if I can’t sleep?",
+  "a": "Your Shepherd’s awake!",
+  "v": "Behold, the Protector of Israel will neither slumber nor sleep.",
+  "r": "Psalm 121:4",
+  "alt": "A man who cannot sleep sits up in bed. Sheep climb in and lie down all around him, and he sleeps."
+ },
+ {
+  "id": "giraffes",
+  "q": "Does He ever sleep?",
+  "a": "No, He never does.",
+  "v": "He will not allow your foot to slip; your Protector will not slumber.",
+  "r": "Psalm 121:3",
+  "alt": "A traveller sleeps on the grass by a small fire, and a family of giraffes comes and stands watch."
+ },
+ {
+  "id": "fireflies",
+  "q": "What do I do now?",
+  "a": "Leave a light on.",
+  "v": "For You, O LORD, light my lamp; my God lights up my darkness.",
+  "r": "Psalm 18:28",
+  "alt": "Somebody lights one lamp beside a dark river, and the trees answer with thousands of fireflies."
+ },
+ {
+  "id": "liftdoors",
+  "q": "What if I can’t pray?",
+  "a": "Somebody will.",
+  "v": "The Spirit Himself intercedes for us with groans too deep for words.",
+  "r": "Romans 8:26",
+  "alt": "A woman sits alone in a hospital corridor at night. The lift opens, and people come out to sit with her."
+ },
+ {
+  "id": "truck",
+  "q": "Does He ever sleep?",
+  "a": "No, He never does.",
+  "v": "He determines the number of the stars; He calls them each by name.",
+  "r": "Psalm 147:4",
+  "alt": "A man on the roof of an old truck in the desert looks up, and the stars turn slowly above him."
+ },
+ {
+  "id": "moon",
+  "q": "Who’s still awake?",
+  "a": "Somebody is.",
+  "v": "The LORD is near to all who call on Him, to all who call out to Him in truth.",
+  "r": "Psalm 145:18",
+  "alt": "An old woman on her balcony at night reaches out her hand, and the moon comes close."
+ },
+ {
+  "id": "space",
+  "q": "Does He ever sleep?",
+  "a": "No, He never does.",
+  "v": "Even the darkness is not dark to You.",
+  "r": "Psalm 139:12",
+  "alt": "Somebody far above the earth watches the sun rise at the edge of the world."
+ }
+]
