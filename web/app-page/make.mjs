@@ -84,7 +84,7 @@ const page = (open) => `<!DOCTYPE html>
   <div class="say">
     <h1>You do not have to pray alone.</h1>
     <p class="lede">A free app for the sick, and for everyone who loves them. ${open ? 'It is open now for people who are invited. Everyone else comes later.' : 'It opens soon, first to people who are invited.'}</p>
-    <div class="row"><button type="button" class="btn gold" data-film="${F}nothing-at-all-2-wide.mp4" data-tall="${F}nothing-at-all-2-tall.mp4" data-words="${F}nothing-at-all-2.vtt" hidden>${tri}<span data-play>Play the film</span></button><a class="btn line" href="#start">Tell me when I can join</a></div>
+    <div class="row"><button type="button" class="btn gold" data-film="${F}nothing-at-all-3-wide.mp4" data-tall="${F}nothing-at-all-3-tall.mp4" data-words="${F}nothing-at-all-2.vtt" hidden>${tri}<span data-play>Play the film</span></button><a class="btn line" href="#start">Tell me when I can join</a></div>
     <p class="fine true">90 seconds, with a song. Jesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.</p>
   </div>
 </section>
