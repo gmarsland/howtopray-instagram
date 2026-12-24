@@ -32,7 +32,7 @@ export function helpPage(js) {
     main: `<link rel="stylesheet" href="/help.css">
 <section class="hp-top" aria-labelledby="hp-h"><div class="sh-wide hp-top-in"><div><h1 id="hp-h">Postage, returns and contact</h1><p>The answer you came for is probably here.</p></div>
 <div class="hp-to"><label for="hp-land">Where shall we post it?</label><select id="hp-land">${lands.map((l, i) => `<option value="${i}">${land(l)}</option>`).join('')}<option value="-1">Another country</option></select>
-<dl class="hp-ans" aria-live="polite"><div><dt>A T-shirt</dt><dd data-a="1">US$${tee[0]}</dd></div><div><dt>A hoodie or jumper</dt><dd data-a="2">US$${warm[0]}</dd></div><div class="wide"><dt>To make it</dt><dd>about 2 to 5 working days</dd></div><div class="wide"><dt>Then in the post</dt><dd data-a="3">about 3 to 7 working days</dd></div></dl></div></div></section>
+<dl class="hp-ans" aria-live="polite"><div><dt>A T-shirt</dt><dd data-a="1">US$${tee[0]}</dd></div><div><dt>A hoodie or jumper</dt><dd data-a="2">US$${warm[0]}</dd></div><div class="wide"><dt>To make it</dt><dd>about 2 to 5 working days</dd></div><div class="wide"><dt>Then in the post</dt><dd data-a="3">about 3 to 7 working days</dd></div></dl><svg class="hp-way" viewBox="0 0 330 84" aria-hidden="true" focusable="false"><path class="hp-arc" d="M44 58Q165 -18 278 50"/><path class="hp-tee" d="M16 48l9-6q6 5 12 0l9 6-5 8-4-2v18H25V54l-4 2z"/><path class="hp-home" d="M272 72V50l17-14 17 14v22z"/><rect class="hp-win" x="283" y="51" width="12" height="13" rx="1"/><path class="hp-land-l" d="M4 72h322"/><g class="hp-box"><rect x="-10" y="-9" width="20" height="17" rx="2"/><path d="M-10 -2h20M0 -9v7"/></g></svg></div></div></section>
 <div class="sh-wide gf help-pg">
 <nav class="hp-nav" aria-label="On this page"><a href="#hp-post">What postage costs</a><a href="#hp-time">How long it takes</a><a href="#hp-size">Size guide</a><a href="#hp-back">If something is wrong</a><a href="#hp-pay">How you pay</a><a href="#hp-write">Write to us</a><a href="#hp-who">Who is behind the shop</a></nav>
 <div class="hp-main">
@@ -70,6 +70,7 @@ ${finder}
   var z = ''; try { z = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) { z = ''; }
   var at = /^Australia/.test(z) ? 'Australia' : z === 'Europe/London' ? 'The United Kingdom' : /^Europe.(Berlin|Busingen)$/.test(z) ? 'Germany' : /^America.(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Regina|St_Johns|Montreal)$/.test(z) ? 'Canada' : '';
   P.forEach(function (p, i) { if (p[0] === at) l.value = i; }); say(); l.addEventListener('change', say);
+  var w = document.querySelector('.hp-way'), go = function () { w.classList.remove('go'); void w.getBoundingClientRect(); w.classList.add('go'); }; go(); l.addEventListener('change', go);
   k.addEventListener('change', function () { f.setAttribute('data-find', JSON.stringify(C[+k.value])); f.querySelector('input').dispatchEvent(new Event('input', { bubbles: true })); });
 }());</script>`,
   });

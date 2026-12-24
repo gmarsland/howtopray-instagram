@@ -32,3 +32,16 @@
   .hp-nav a:hover { text-decoration: underline; }
 }
 @media (prefers-color-scheme: dark) { .hp-top { background: #1a2b49; } .hp-to { background: #13233f; } }
+/* the way of a parcel: from where it is made to a home whose window lights up. It goes again when another country is chosen */
+.hp-way { display: block; width: 100%; max-width: 24rem; height: auto; margin: 1rem auto 0; fill: none; stroke: #d6b668; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.hp-arc { stroke-dasharray: 1 7; opacity: 0.75; }
+.hp-land-l { stroke: #31497c; }
+.hp-win { fill: #f0cf82; stroke: none; }
+.hp-box { offset-path: path('M44 58Q165 -18 278 50'); offset-rotate: 0deg; offset-distance: 46%; }
+.hp-box rect { fill: #b98a52; stroke: #f0d896; }
+@media (prefers-reduced-motion: no-preference) {
+  .hp-way.go .hp-box { animation: hp-go 2.6s cubic-bezier(0.45, 0.05, 0.4, 1) forwards; }
+  .hp-way.go .hp-win { animation: hp-lit 2.9s ease forwards; }
+  @keyframes hp-go { from { offset-distance: 0%; } 92% { opacity: 1; } to { offset-distance: 100%; opacity: 0; } }
+  @keyframes hp-lit { 0%, 84% { fill: #0f1c38; } to { fill: #f0cf82; } }
+}
