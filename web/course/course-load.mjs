@@ -1,7 +1,7 @@
 // The course: reads its pages, pictures and functions from one fixed commit, checks each one, and puts them on the site.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/f0f17f0b0e2e919c395bf1c147bc251d87425c50/web/course/';
+const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/e41c6f83ef42b2dae93d45ee362d55de840529d5/web/course/';
 for (const d of ['public/films/course-v1', 'public/course/sheets', 'api/course', 'lib', 'scripts/course']) mkdirSync(d, { recursive: true });
 await Promise.all([
   ['lib/course.js', 'lib/course.js', 'a9f7e77c2f147578d3f9f471c649f6e410ee9464'],
@@ -13,7 +13,7 @@ await Promise.all([
   ['api/letters.js', 'api/course/letters.js', '70f8e9806ba809bf087a7829532ea15d78d62b18'],
   ['step.mjs', 'scripts/course/step.mjs', '36bb98fd2c96d918d785e50ab1027ca610f90131'],
   ['films.json', 'scripts/course/films.json', '5df00a15160e0ce6cb9f3eac2788fecbf1de6f27'],
-  ['film.json', 'scripts/course/film.json', '3f1009bc5f1308aad60dc329a21621a7e6e2ecc3'],
+  ['film.json', 'scripts/course/film.json', '521afbda2e5186fa0618c34e23941b79b67a3e45'],
   ['hall.html', 'scripts/course/hall.html', 'eb6764bbecac79dba3618b375fd9410f9c3493e9'],
   ['page.html', 'scripts/course/page.html', 'f6b40de711fc8ea361d892b5073cde170ccab829'],
   ['page.js', 'scripts/course/page.js', '7ce8c559617ca1978831b45dc48b57f48a587f09'],
@@ -84,11 +84,12 @@ await Promise.all([
   ['files/l7.webp', 'public/films/course-v1/l7.webp', '47f08a2becb7bcaf3812b4722c6270f952bb4d5c'],
   ['files/l8.webp', 'public/films/course-v1/l8.webp', '4fe59919d6c023b02a97e85b648802338eeb1e92'],
   ['files/l9.webp', 'public/films/course-v1/l9.webp', '229b3a58099b61f7cc6499a247e74ed57a6bcd8f'],
-  ['files/learner-tall-v1.mp4', 'public/films/course-v1/learner-tall-v1.mp4', '9b07ca0c229c2b13ab26731232d2aa7c70ff615a'],
   ['files/learner-tall-v1.webp', 'public/films/course-v1/learner-tall-v1.webp', 'f1916303944b604a02331978a31c8726b11dabb5'],
-  ['files/learner-v1.vtt', 'public/films/course-v1/learner-v1.vtt', 'd685f480d21673e88c46ad2778e1338d507cc114'],
-  ['files/learner-wide-v1.mp4', 'public/films/course-v1/learner-wide-v1.mp4', 'a283096ebb2a891e39226017ecb3d2266a368e9f'],
-  ['files/learner-wide-v1.webp', 'public/films/course-v1/learner-wide-v1.webp', 'd9f94494ed5e0ad035c5a9013ba9ab0cc5889bd5'],
+  ['files/learner-tall-v2.mp4', 'public/films/course-v1/learner-tall-v2.mp4', 'cb7092e38b479bf3b9b1b3e934ce8d8c227558d0'],
+  ['files/learner-tall-v2.webp', 'public/films/course-v1/learner-tall-v2.webp', '0b00a55a8901b9fe7ec4baf865b29aafbc1e3823'],
+  ['files/learner-v2.vtt', 'public/films/course-v1/learner-v2.vtt', 'd685f480d21673e88c46ad2778e1338d507cc114'],
+  ['files/learner-wide-v2.mp4', 'public/films/course-v1/learner-wide-v2.mp4', 'd7106d1c9d69401fd11685fd4890acdf219131e3'],
+  ['files/learner-wide-v2.webp', 'public/films/course-v1/learner-wide-v2.webp', '717de9b30072503d729e733c4304defdc6252fb5'],
   ['files/lw.webp', 'public/films/course-v1/lw.webp', 'a379de93fa85c3a274a7968270a391f0d8ec42f8'],
   ['files/rain.mp4', 'public/films/course-v1/rain.mp4', '135760f288fb13c74e13ce0bf4cdf0dcb18b1e0e'],
   ['files/rain.webp', 'public/films/course-v1/rain.webp', 'fadb37e1cbee989aa9ce0a947572c1062939f1fc'],
