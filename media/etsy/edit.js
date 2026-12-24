@@ -106,6 +106,7 @@ window.__do = async (j, base) => {
     const t = await window.__open(j.id);
     if (t != j.title) throw new Error('title: ' + t);
     J.s = 'pictures';
+    while (ids().filter(Boolean).length + j.n > 20) await takeOut(ids().length - 1);     // Etsy holds 20
     const old = ids().filter(Boolean), had = ids().length;
     const L = Array.from({ length: j.n }, (_, i) => [`${base}pictures/${j.k}-${i + 1}.jpg`, `${j.k}-${i + 1}.jpg`, 'image/jpeg']);
     if (!ids().includes('')) L.push([`${base}video/${j.video}.mp4`, j.video + '.mp4', 'video/mp4']);
