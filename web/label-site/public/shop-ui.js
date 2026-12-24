@@ -670,6 +670,49 @@
   // Graham, 24 December 2026, 4.09 pm: "put the first 90-second video on the website ... and replace the 5-second video? And when it plays, make it
   // full screen by default, and then make it go back from full screen when it finishes." It moves in its place, silent; a press fills the screen, from the
   // beginning and with sound, which a browser allows only after a press. At the end, or when somebody leaves it, the page is as it was.
+  // Graham, 24 December 2026, 4.15 pm: "maybe have it so they can buy from the film?" Under the picture, never on it, stands what is worn in the scene.
+  // A size chosen there goes into the bag while the film plays on. While somebody chooses, the piece stays, whatever the film does.
+  function filmBuy(v, bagNow) {
+    var bar = document.createElement('div'), at = -1, x = null, g = null, c = null, w = null, open = false;
+    bar.className = 'lx-buy'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'What is worn in this scene');
+    bar.innerHTML = '<div class="lx-buy-more" hidden></div><div class="lx-buy-row"><span class="lx-buy-pic"></span><p><b></b><span></span></p><button type="button" class="lx-buy-go">Buy this</button><a class="lx-buy-go" hidden>Open</a></div><p class="lx-buy-said" role="status"></p>';
+    var more = $('.lx-buy-more', bar), go = $('button.lx-buy-go', bar), a = $('a.lx-buy-go', bar), said = $('.lx-buy-said', bar);
+    function sizes() { return g ? sizesOf(c ? c.p : g.items[0], c) : []; }
+    function scene(n) {
+      if (open || n === at) return; at = n; x = SONG[n]; g = x[2] ? songGroup(x) : null; w = songNow(n);
+      c = g ? g.colours.filter(function (k) { return k.key === x[1]; })[0] || lead(g) : null;
+      var pp = g ? pics(g, c) : null, ph = pp && (pp.back || pp.a);
+      $('.lx-buy-pic', bar).innerHTML = ph ? img(ph.src, '', { sizes: '64px', w: 128 }) : ''; shown(bar);
+      $('b', bar).textContent = w.name; $('p > span', bar).textContent = g ? (w.kind ? w.kind + ' \u00b7 ' : '') + priceText(g) : 'On the book\u2019s website';
+      go.hidden = !g; a.hidden = !!g; a.setAttribute('href', w.href);
+    }
+    function shut() { open = false; more.hidden = true; more.innerHTML = ''; go.textContent = 'Buy this'; go.setAttribute('aria-expanded', 'false'); scene(Math.min(SONG.length - 1, Math.floor(v.currentTime / 5))); }
+    function put(size) {
+      var keep = ST, name = title(g); ST = { g: g, colour: c ? c.key : '', size: size, all: false };
+      var p = c ? c.p : g.items[0], k = variantOf(p, c);
+      if (k && k.out) { ST = keep; said.textContent = 'That size is sold out at the moment.'; return; }
+      putIn(k, size, 1); ST = keep; count('Bag: ' + g.piece.slug + (g.label ? ', ' + g.lineKey : '')); once('Opening film: into the bag'); saveBag(); drawBag();
+      shut(); said.innerHTML = '<span>In your bag: ' + esc(name) + (size ? ', ' + esc(size) : '') + '.</span> <button type="button" data-buy-bag>See your bag</button>';
+    }
+    go.addEventListener('click', function () {
+      if (open) { shut(); return; }
+      said.textContent = ''; var sz = sizes(); if (sz.length < 2) { put(''); return; }
+      open = true; go.textContent = 'Close'; go.setAttribute('aria-expanded', 'true'); more.hidden = false;
+      var p = c ? c.p : g.items[0], vs = varsOf(p, c);
+      more.innerHTML = '<p>Choose a size' + (c && g.colours.length > 1 ? ' in ' + esc(c.label.toLowerCase()) : '') + '. ' + (g.person === 'all' && g.base ? 'Unisex sizing. ' : '') + (chartOf(g) === FLEECE ? 'This one runs small: order one size up.' : '') + '</p><div>' + sz.map(function (s) {
+        var k = vs.filter(function (q) { return q.s === s; })[0], out = k && k.out;
+        return '<button type="button" data-buy-size="' + esc(s) + '"' + (out ? ' disabled' : '') + '>' + esc(s) + '</button>';
+      }).join('') + '</div><a href="' + esc(w.href) + '">Sizes, colours and more pictures</a>';
+      $('[data-buy-size]:not([disabled])', more).focus();
+    });
+    bar.addEventListener('click', function (e) {
+      var s = e.target.closest('[data-buy-size]'); if (s) { put(s.getAttribute('data-buy-size')); go.focus(); }
+      if (e.target.closest('[data-buy-bag]')) bagNow();
+    });
+    var t = function () { scene(Math.min(SONG.length - 1, Math.floor(v.currentTime / 5))); };
+    v.addEventListener('timeupdate', t); v.addEventListener('seeked', t); t();
+    return bar;
+  }
   function filmLive() {
     var box = $('[data-film]'), b = $('[data-film-sound]'), stop = $('.lx-film-stop'); if (!box || !b) return;
     var a = $('[data-film-wear]'), v = null, big = null, seen = false, held = false, full = false, at = -1, room = null, roomT = 0;
@@ -704,29 +747,33 @@
     function shown() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
     // the page as it was: silent, in its place
     function back() {
-      if (!full) return; full = false;
-      if (big) { big.pause(); big.removeAttribute('src'); big.load(); big.remove(); big = null; }
-      if (v) { v.muted = true; v.loop = true; v.controls = false; v.currentTime = 0; }
+      if (!full) return; full = false; var m = big && $('video', big), where = 0; // somebody who leaves early finds the scene, and the piece in it, on the page
+      if (m) { if (!m.ended) where = m.currentTime; m.pause(); m.removeAttribute('src'); m.load(); big.remove(); big = null; } else if (v && !v.ended) where = v.currentTime;
+      if (v) { v.muted = true; v.loop = true; v.controls = false; v.currentTime = where; }
       set(); b.focus({ preventScroll: true });
     }
     function leave() {
-      once('Opening film: to the end');
+      once('Opening film: to the end'); shut();
+    }
+    function shut() {
       if (shown()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
       else if (v && v.webkitDisplayingFullscreen) v.webkitExitFullscreen();
       else back();
     }
     function fill() {
       if (full) return; once('Opening film: full screen');
-      var probe = document.createElement('video'), ask = probe.requestFullscreen || probe.webkitRequestFullscreen;
+      var m = document.createElement('video'), ask = m.requestFullscreen || m.webkitRequestFullscreen;
       if (ask) { // computers, Android, iPad: a player of its own, wide on a wide screen
         full = true; if (v) v.pause();
-        big = probe; big.className = 'lx-film-big'; big.controls = true; big.playsInline = true; big.setAttribute('playsinline', ''); big.setAttribute('controlslist', 'nodownload'); big.setAttribute('aria-label', ABOUT);
-        big.src = window.innerWidth > window.innerHeight && window.innerWidth >= 760 ? WIDE : FILM;
-        big.addEventListener('ended', leave); document.body.appendChild(big);
+        big = document.createElement('div'); big.className = 'lx-film-big'; big.innerHTML = '<button type="button" class="lx-show-x" aria-label="Close the film">' + CROSS + '</button>';
+        m.controls = true; m.playsInline = true; m.setAttribute('playsinline', ''); m.setAttribute('controlslist', 'nodownload nofullscreen'); m.disablePictureInPicture = true; m.setAttribute('aria-label', ABOUT);
+        m.src = window.innerWidth > window.innerHeight && window.innerWidth >= 760 ? WIDE : FILM;
+        m.addEventListener('ended', leave); $('button', big).addEventListener('click', shut); big.appendChild(m);
+        big.appendChild(filmBuy(m, function () { shut(); setTimeout(openBag, 60); })); document.body.appendChild(big);
         var no = function () { if (full) { back(); songShow(); } }, p;
         try { p = ask.call(big); } catch (e) { no(); return; }
         if (p && p.catch) p.catch(no);
-        start(big); return;
+        start(m); return;
       }
       make();
       if (v.webkitEnterFullscreen) { // iPhone: the film itself opens in the phone's own player, which has its own way out

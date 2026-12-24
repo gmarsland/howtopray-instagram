@@ -934,7 +934,29 @@ video:focus, video:focus-visible { outline: 3px solid #f0d896; outline-offset: 3
 @media (min-width: 52.01rem) { .shop-pg.shop-open header.top .wrap:has(nav) { flex-wrap: wrap; row-gap: 0.3rem; } } /* large letters: a second line, never past the edge */
 
 /* the 90 second film opens the shop (24 December 2026, 4.09 pm). It fills the screen after a press, and closes by itself at the end. */
-.lx-film-big { position: fixed; inset: 0; z-index: 90; width: 100%; height: 100%; object-fit: contain; background: #0b1528; }
+.lx-film-big { position: fixed; inset: 0; z-index: 90; display: flex; flex-direction: column; width: 100%; height: 100%; background: #0b1528; color: #f5f0e4; }
+.lx-film-big video { flex: 1 1 0; min-height: 0; width: 100%; object-fit: contain; background: #0b1528; }
+.lx-buy { flex: none; background: #13233f; border-top: 1px solid rgba(214, 182, 104, 0.6); padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); }
+.lx-buy > * { max-width: 46rem; margin-inline: auto; }
+.lx-buy-row { display: flex; align-items: center; gap: 12px; }
+.lx-buy-pic { flex: none; width: 48px; height: 60px; overflow: hidden; border-radius: 5px; background: #f5f0e4; }
+.lx-buy-pic:empty { display: none; }
+.lx-buy-pic img { width: 100%; height: 100%; object-fit: cover; }
+.lx-buy-row p { flex: 1; min-width: 0; line-height: 1.25; }
+.lx-buy-row b { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-family: var(--serif); font-size: 1.1rem; }
+.lx-buy-row p span { display: block; font-size: 0.98rem; color: #c9cfdb; }
+.lx-buy-go { flex: none; display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.2rem; border: 0; border-radius: 6px; background: #d6b668; color: #13233f; font: 700 1.05rem/1 var(--sans); text-decoration: none; cursor: pointer; }
+.lx-buy-go[hidden] { display: none; }
+.lx-buy-more { padding-bottom: 12px; }
+.lx-buy-more div { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.lx-buy-more [data-buy-size] { min-width: 3.2rem; min-height: 48px; padding: 0 0.8rem; border: 1.5px solid #d6b668; border-radius: 6px; background: none; color: #f5f0e4; font: 700 1.05rem/1 var(--sans); cursor: pointer; }
+.lx-buy-more [data-buy-size]:hover { background: #d6b668; color: #13233f; }
+.lx-buy-more [data-buy-size]:disabled { opacity: 0.45; text-decoration: line-through; }
+.lx-buy-more a { display: inline-block; padding: 8px 0; color: #f0dca4; }
+.lx-buy-said:empty { display: none; }
+.lx-buy-said { padding-top: 6px; }
+.lx-buy-said button { min-height: 44px; padding: 0 0.4rem; border: 0; background: none; color: #f0dca4; font: 700 1.05rem/1 var(--sans); text-decoration: underline; text-underline-offset: 0.25em; cursor: pointer; }
+.lx-buy :focus-visible { outline: 3px solid #f5f0e4; outline-offset: 2px; }
 .lx-film-room { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1.2s; }
 .lx-film-room.on { opacity: 1; }
 .lx-film-copy { position: relative; }
