@@ -882,3 +882,40 @@ body.lx main { overflow-x: clip; }
 @media (max-width: 759px) { .lx-hero-pic:not(.mid) .lx-hero-tag { visibility: hidden; } } /* on a low phone the three captions stood on top of each other */
 @media (max-width: 52rem) { html.has-menu header.top .wrap:not(:has(.menubtn)) .bagbtn { margin-right: calc(0.5rem + 44px); } } /* the room of the menu button, which comes a moment later */
 @media (max-width: 959px) { .pdp-media .g-f { width: 82%; } } /* as wide as the first picture of the gallery that takes its place */
+
+/* the laundromat film opens the shop (24 December 2026). At its sides the room goes on, very soft. On a phone the ways in and the first pieces stay on the first screen. */
+.lx-film { background: #a8662f url(data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAAAwCQCdASooACgAPrVQnksnJKKhqrqsAOAWiWIAnTMTAhduWxe+RD5/A/m/hCvaooSIrIHAkA9e8W01X1lm6U/GmeUz9LqbTieLlqxhtDg4hQGAAP5Stumj5D8cmg//CtbHgR4wG+1M86vewG/IXi525jXKfwQpTHWatDzYwqEeWMdbFtaE/yZAusvXW5skTaIdF7vGDhyNA2lQG9PZ6SR+zS9r/TB5IoT7x7dwhhvHsOLC33DBQAymq7CBPpciBM+uKM+GtrNS6iu/UN/fqh7xKV7vNppmXXMgbdVFbpg3C4IPNPRzYOBMsxRIqg9wPUre/NZMc/Xm1ANAanlAESAA) center / 100% 100%; }
+.lx-film-in { position: relative; display: grid; }
+.lx-film-box { position: relative; margin: 0 auto; aspect-ratio: 1080 / 1600; overflow: hidden; cursor: pointer; background: #c98a45; }
+.lx-film-box img, .lx-film-box video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.lx-film-box video { opacity: 0; }
+.lx-film-box video.on { opacity: 1; }
+.lx-film-sound { position: absolute; z-index: 2; left: 50%; top: 93.9%; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; gap: 0.5rem; min-width: max(66%, 11.2rem); min-height: max(44px, 6.6%); padding: 0 0.9rem; border: 0; border-radius: 999px; background: #d6b668; color: #13233f; font: 700 1.05rem/1 var(--sans); white-space: nowrap; cursor: pointer; box-shadow: 0 6px 20px rgba(9, 18, 35, 0.35); }
+.lx-film-sound:hover { background: #e2c47e; }
+.lx-film-sound svg { flex: none; width: 24px; height: 24px; }
+.lx-film-stop { position: absolute; z-index: 3; right: 6px; top: 8px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgba(19, 35, 63, 0.72); color: #f5f0e4; cursor: pointer; }
+.lx-film-stop[hidden] { display: none; }
+.lx-film-stop svg { width: 22px; height: 22px; }
+.lx-film :is(button, a):focus-visible { outline: 3px solid #f5f0e4; outline-offset: 2px; box-shadow: 0 0 0 6px #13233f; }
+.lx-film-copy { background: #13233f; text-align: center; }
+.lx-film-wear { margin: 0; font-size: 1.05rem; line-height: 1.3; }
+.lx-film-wear a { color: #f0dca4; text-decoration: underline; text-decoration-color: rgba(214, 182, 104, 0.6); text-underline-offset: 0.25em; }
+@media (max-width: 759px) {
+  .lx-film-box { width: min(calc(100vw - 104px), calc((100svh - var(--sh-hd) - var(--strip, 0px) - 176px) * 0.675)); min-width: 190px; }
+  .lx-film-copy { padding: 0 16px 12px; }
+  .lx-film-copy .lx-lock, .lx-film-copy .lx-lede { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .lx-film-wear a { display: block; padding: 9px 0; }
+  .lx-film .lx-cta { margin-top: 0; }
+}
+@media (min-width: 760px) {
+  .lx-film-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 420px; }
+  .lx-film-box { height: clamp(420px, calc(100vh - var(--sh-hd) - var(--strip, 0px) - 84px), 860px); }
+  .lx-film-stop { right: calc(50% + 14px); top: 14px; }
+  .lx-film-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; text-align: left; padding: 2rem clamp(1.6rem, 5vw, 6rem); }
+  .lx-film-copy .lx-lock .h { text-align: left; }
+  .lx-film-copy .lx-lede { margin: 1.3rem 0 0; }
+  .lx-film-copy .lx-cta { justify-content: flex-start; margin-top: 1.6rem; order: 3; }
+  .lx-film-wear { order: 4; margin-top: 1.5rem; }
+}
+.lx-film-box { background: none; }
+.lx-film-box img, .lx-film-box video { -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); } /* the film melts into the room at its sides */
