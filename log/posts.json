@@ -363,7 +363,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "url": "https://www.youtube.com/shorts/JUMWGppqyFw"
  },
  {
   "key": "x-cold",
@@ -390,7 +391,7 @@
   "key": "m-32",
   "channel": "instagram",
   "due_at": "2026-12-24T15:53Z",
-  "status": "scheduled",
+  "status": "sent",
   "buffer_post_id": "6b2cd1d6fbf01ead73fba2b5",
   "asset": "6b2d0d1f2549fc126c0d8bc4",
   "film": "5 seconds",
@@ -411,7 +412,7 @@
   "key": "l-knee",
   "channel": "instagram",
   "due_at": "2026-12-24T16:50Z",
-  "status": "scheduled",
+  "status": "sent",
   "buffer_post_id": "6b2cd09319ced2050a9ea24f",
   "asset": "6b2d0cd16d3bd61a11275069",
   "film": "5 seconds",
