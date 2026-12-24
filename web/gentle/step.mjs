@@ -27,14 +27,16 @@ export default (get, root = '') => {
     ['and you are wondering who we are praying to.</p>', "and you are wondering who we are praying to.</p><p>You do not have to believe anything to read this page. Look at what He did, and then decide.</p>"],
     ["<p class='loud'>That is what God is like.</p>", "<p class='loud'>That is what God is like.</p><p><a href='/prayer/when-you-have-doubts'>Not sure? A father once said so too.</a></p>"],
   ]);
-  edit('index', 'the prayer on the front page', [['</head>', '<style>#words .verse p{font-style:normal}</style>\n</head>']]);
+  edit('index', 'the prayer on the front page', [['<link rel="preload" as="image" href="/films/front-v3/brick-night.webp">', '<link rel="preload" as="image" fetchpriority="high" href="/films/front-v3/brick-night.webp">'], ['<link rel="preload" as="image" href="/films/front-v3/wina-night.webp">', '<link rel="preload" as="image" fetchpriority="high" href="/films/front-v3/wina-night.webp">'], ['</head>', '<style>#words .verse p{font-style:normal}</style>\n</head>']]);
   // the search: the shared list and engine of both websites, with new numbers so that no old copy stays in a browser
   const P = root + 'public/', R = P + 'films/right-v1/', C = P + 'films/onward-v1/tonight.js';
   writeFileSync(R + 'find.js', get('files/right/find.js')); writeFileSync(P + 'find.json', get('files/find.json'));
   { const t = readFileSync(R + 'menu.js', 'utf8'), n = t.replace("'find.js?2'", "'find.js?3'"); if (n === t) console.log('Gentle: menu.js NOT FOUND: find.js?2'); else { writeFileSync(R + 'menu.js', n); done.push('the search'); } }
   if (existsSync(C)) { const t = readFileSync(C, 'utf8'), n = t.replace("'.mn-pray,#house #light'", "'.mn-pray,#house #light,#house #words'"); if (n === t) console.log('Gentle: tonight.js NOT FOUND: #house #light'); else { writeFileSync(C, n); done.push('the flame'); } }
-  let pages = 0;
-  for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html'))) { const t = readFileSync(P + f, 'utf8'), n = t.replaceAll('right-v1/menu.js?2', 'right-v1/menu.js?3').replaceAll('onward-v1/tonight.js?2', 'onward-v1/tonight.js?3'); if (n !== t) { writeFileSync(P + f, n); pages++; } }
-  done.push(`new numbers on ${pages} pages`);
+  let pages = 0, walls = 0;
+  for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html'))) { const t = readFileSync(P + f, 'utf8'); let n = t.replaceAll('right-v1/menu.js?2', 'right-v1/menu.js?3').replaceAll('onward-v1/tonight.js?2', 'onward-v1/tonight.js?3');
+    n = n.replace(/<link rel="preload" as="image" (href="\/films\/(?:front-v3\/brick|pray-v1\/room)-night[^>]*>)/g, (x, rest) => { walls++; return '<link rel="preload" as="image" fetchpriority="high" ' + rest; }); // the first picture comes first on a slow phone
+    if (n !== t) { writeFileSync(P + f, n); pages++; } }
+  done.push(`new numbers on ${pages} pages, the first picture first on ${walls}`);
   console.log(`Gentle: ${done.join('; ')}.`);
 };
