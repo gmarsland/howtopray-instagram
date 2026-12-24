@@ -12,7 +12,8 @@
 .deer p{margin:0;padding:.7rem 1rem .8rem;font-size:1rem;line-height:1.3;color:#e9e4d8;text-align:center;max-width:none;width:100%;background:#0a1428}
 .still .last,.still .end{opacity:1;transition:none}
 /* on a wide screen the film melts into its own light, which reaches to both sides */
-@media(min-width:700px){.deer .screen{width:min(54vw,calc(min(94svh,60rem)*9/16));-webkit-mask:linear-gradient(90deg,#0000,#000 16%,#000 84%,#0000);mask:linear-gradient(90deg,#0000,#000 16%,#000 84%,#0000)}}
+@media(min-width:700px){.deer .screen{width:min(54vw,calc(min(94svh,60rem)*9/16))}}
+@media(min-aspect-ratio:53/100){.deer .screen{-webkit-mask:linear-gradient(90deg,#0000,#000 16%,#000 84%,#0000);mask:linear-gradient(90deg,#0000,#000 16%,#000 84%,#0000)}}
 /* a name, on the glass that the deer has breathed on */
 .deer .screen .misted{inset:auto 27% auto 23%;top:63.5%;width:50%;height:auto;text-align:center;font:italic 600 clamp(1rem,calc(15rem/var(--n,8)),2.1rem)/1.2 Gelasio,Georgia,serif;color:#fffaf0;text-shadow:0 0 6px #1a1512,0 0 14px #1a1512;opacity:0;transition:opacity 1.6s;white-space:nowrap}
 .deer.done .misted{opacity:.95;transition-delay:.4s}

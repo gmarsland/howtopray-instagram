@@ -10,7 +10,7 @@ for (const d of document.querySelectorAll('.deer')) {
   if (calm) { d.classList.add('still', 'done'); continue; }
   let v, reached = false;
   const load = () => { if (v) return; v = film(n); v.addEventListener('error', () => { v.remove(); d.classList.add('still', 'done'); again.hidden = true; }); $('.first', d).after(v); };
-  const play = () => { load(); v.currentTime = 0; d.classList.remove('done'); v.play().then(() => setTimeout(() => d.classList.add('done'), 1500), () => d.classList.add('still', 'done')); };
+  const play = () => { load(); v.currentTime = 0; d.classList.remove('done'); setTimeout(() => { if (!v.currentTime) { v.pause(); d.classList.add('still', 'done'); } }, 6000); v.play().then(() => setTimeout(() => d.classList.add('done'), 1500), () => d.classList.add('still', 'done')); };
   const near = new IntersectionObserver(e => { if (e[0].isIntersecting) { near.disconnect(); load(); } }, { rootMargin: '90% 0px' }); near.observe(d);
   const here = new IntersectionObserver(e => { if (!e[0].isIntersecting || reached) return; reached = true; here.disconnect(); play(); count(n); again.hidden = false; }, { threshold: .62 }); here.observe($('.screen', d));
   again.addEventListener('click', play);
