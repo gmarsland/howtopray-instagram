@@ -3,11 +3,11 @@
  "names.mjs": "9e71a5a6993e351560650c2bcf13c21226e1ebc7",
  "api-church-year.js": "897ecbcc90fe2a8a3a91fa3fc09cc32967cc6d4e",
  "api-church-order.js": "4026e8a6d7190823bcb94b89707b782ae1b487f1",
- "lib-church-order.js": "94ffeffd877591e1adb427b1cef211af495a7927",
+ "lib-church-order.js": "b70d6e8842d622bb861a665c6e0209326881210d",
  "terms.js": "9e30b4bdd444f9746a165ffd8463316bf0832b0e",
  "files/main.html": "bd1ab6c4fcddd1ed5e01f670a98c06710484bf70",
  "files/church.css": "04884d7fdc865e80a9deb8409fef1d4384ef058e",
- "files/gift.html": "4b132129de2747480b2e0a02953d81f2145f719d",
+ "files/gift.html": "bb4df5560c9fc099c4a5021a9f43b978791969cd",
  "files/order.html": "55d99e594db1f514327453c248c724b7087a994b",
  "files/order.css": "5651a5f5d00cf1fe967f326b316fd0eb77535996",
  "files/code.webp": "ea47a9f6a0181d84e54a846ad32eac7d92eb94a9",
@@ -50,7 +50,7 @@
  "files/scenes/still-s.mp4": "c2e4138ae09c9640c9424a6b9c539e41de073267",
  "files/scenes/still.webp": "636d1b7938ad6bfe63f29cbe19130dcdcfb7c2a4",
  "files/scenes/still-last.webp": "980eff870138f58976febebc964ed752170251e4",
- "locked/1.bin": "4f8d4ea197012c87cd32f48986b8a776651bb3c7",
- "locked/2.bin": "eb588ee0c85cf27a35b52a67d23480cbb1edc6c8",
- "locked/3.bin": "f18c2535f1196a99ef72850c47d5186ef886a092"
+ "locked/1.bin": "4dd1d551234f2765b2712667a5a04d38c397cba9",
+ "locked/2.bin": "523f5bdf83aad0baa0c73136a92433e0a303b13a",
+ "locked/3.bin": "498ae9a7f2e3b2a9d0f53f977b8078bebe7819af"
 }

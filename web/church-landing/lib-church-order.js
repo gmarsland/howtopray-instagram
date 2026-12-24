@@ -91,7 +91,7 @@ export async function payPage(o, price, origin, back, now = Date.now()) {
     mode: 'payment', customer: buyer.data.id, submit_type: 'pay', payment_method_types: ['card'], locale: 'en',
     line_items: [{ quantity: 1, tax_rates: tax, price_data: { currency: LANDS[o.country].currency, unit_amount: price.net, tax_behavior: 'exclusive', product_data: {
       name: 'A year for your church: How to Pray for the Sick',
-      description: `${line} The audiobook today. The course${o.country === 'au' ? ', and the app itself for up to twelve invited adults,' : ''} from 1 January 2027. The ebook from 14 January 2027. A place of its own in the app: not open yet, by 28 February 2027.${price.early ? ` 25% less for the first year. The ordinary price is ${money(o.country, price.full)}${price.gst ? ' plus GST' : ''}.` : ''}` } } }],
+      description: `${line} The audiobook today. The course from 1 January 2027.${o.country === 'au' ? ' From the same day, the day we plan to open it: the app itself, for up to twelve adults from your church, by invitation.' : ''} The ebook from 14 January 2027. A place of its own in the app: not open yet, by 28 February 2027.${price.early ? ` 25% less for the first year. The ordinary price is ${money(o.country, price.full)}${price.gst ? ' plus GST' : ''}.` : ''}` } } }],
     invoice_creation: { enabled: 'true', invoice_data: {
       metadata: facts, description: `${line} The year starts on the day the church’s own place in the app is open.`,
       custom_fields: [{ name: o.country === 'au' ? 'Tax invoice' : 'Invoice from', value: `${SELLER}, ABN ${ABN}` }, { name: 'Buyer', value: `${o.legal}, ${o.town}`.slice(0, 140) }, ...(o.ref ? [{ name: 'Your reference', value: o.ref }] : [])],
@@ -128,10 +128,11 @@ export async function churchPaid(id, origin) {
 // Eight signs that cannot be mistaken for each other. The same payment always has the same code.
 const SIGNS = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';
 export const codeFor = (id) => [...createHmac('sha256', secret()).update('church-gift:' + id).digest().subarray(0, 8)].map((b) => SIGNS[b % SIGNS.length]).join('');
-const giftPath = (code) => `church-gift/${code}.json`;
+// The orders of a test version are kept apart, so that they are never counted among the first ten and never open a page on the real site.
+const shelf = () => (live() ? 'church-gift/' : 'church-gift-test/'), giftPath = (code) => `${shelf()}${code}.json`;
 async function keepGift(code, gift) {
   const { put, list } = await import('@vercel/blob');
-  const { blobs } = await list({ prefix: 'church-gift/', limit: 1000 });
+  const { blobs } = await list({ prefix: shelf(), limit: 1000 });
   const before = blobs.filter((b) => b.pathname !== giftPath(code)).length, mine = blobs.find((b) => b.pathname === giftPath(code));
   if (!mine) await put(giftPath(code), JSON.stringify(gift), { access: 'private', addRandomSuffix: false, contentType: 'application/json' });
   return before;
