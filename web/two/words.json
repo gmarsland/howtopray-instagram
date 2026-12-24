@@ -628,6 +628,140 @@
     ]
    },
    "send": "Shall we hear this book together, one chapter a week? The whole audiobook is free. https://howtoprayforthesickandexpectamiracle.com/free?utm_source=church-chat"
+  },
+  "/crowd": {
+   "title": "Walk through one evening with Jesus, as a group",
+   "lines": [
+    "Each person takes the walk on their own phone. It is about three minutes.",
+    "Then ask who they stood beside, and why."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Give everyone three minutes of quiet.",
+     "Ask: “Who were you standing beside?” Nobody has to answer.",
+     "Pray for the people that they came for."
+    ]
+   },
+   "send": "Take three minutes, and find out who you are standing beside. Then tell us, if you would like to. https://howtoprayforthesickandexpectamiracle.com/crowd?utm_source=church-chat"
+  },
+  "/night": {
+   "title": "Somebody in your church is awake tonight",
+   "lines": [
+    "They may be sick, or beside someone who is.",
+    "You cannot sit with all of them. You can let them know that you prayed."
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Send one message tonight: “If you are awake, I am praying for you. You may write to me.” Mean it.",
+     "In the morning, ring the person you thought of first.",
+     "If someone writes that they are in danger, or do not want to live, ring them at once, and call emergency services."
+    ]
+   }
+  },
+  "/hand": {
+   "title": "Four friends carried him. Who are your four?",
+   "lines": [
+    "One person can get tired. Four can carry somebody a long way."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Choose one person who is sick, and ask if they would like this.",
+     "Ask four people to pray for them this week, one after another.",
+     "Each one tells the next: “I prayed. Now it is you.”"
+    ]
+   },
+   "send": "Will you be one of four people who pray for a friend this week? https://howtoprayforthesickandexpectamiracle.com/hand?utm_source=church-chat"
+  },
+  "/hardest": {
+   "title": "What is the hardest part, for your church?",
+   "lines": [
+    "Ask your people this question before you teach on prayer for the sick.",
+    "Their answers tell you where to begin."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Read the six answers aloud.",
+     "Ask people to choose one, quietly.",
+     "Read the Bible story that belongs to the one most people chose."
+    ]
+   },
+   "send": "What is the hardest part of praying for someone who is sick? Choose the one that is true for you. https://howtoprayforthesickandexpectamiracle.com/hardest?utm_source=church-chat"
+  },
+  "/evening": {
+   "title": "One prayer, the same evening hour",
+   "lines": [
+    "Everyone in your group chooses the same time.",
+    "Each person is at home, and you are all praying together."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Agree on one time for your group.",
+     "Each person puts it in their own phone’s calendar from this page.",
+     "On Sunday, ask who they prayed for."
+    ]
+   },
+   "send": "Shall we all pray at the same time each evening? Choose the time here, and it comes to your own calendar. https://howtoprayforthesickandexpectamiracle.com/evening?utm_source=church-chat"
+  },
+  "/healings": {
+   "title": "Twelve people who asked Jesus for someone else",
+   "lines": [
+    "It could be a series, or one story each week in your small group.",
+    "Each one came for somebody they loved."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Read one story aloud each week.",
+     "Ask: “Who would you bring to Jesus today?”",
+     "Pray for each of those people, by first name."
+    ]
+   },
+   "send": "Who are you asking Jesus for? Here are twelve people who asked Him for someone else. https://howtoprayforthesickandexpectamiracle.com/healings?utm_source=church-chat"
   }
  },
  "pastor": {

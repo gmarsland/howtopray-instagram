@@ -13,8 +13,8 @@
 html:not(.is-church) [data-side=church],html.is-church [data-side=me],html:not(.is-church) [data-only=church],html.is-church [data-only=me]{display:none!important}
 .side-with{background:#f5f0e4;color:#262a31;padding:2.2rem 18px}.side-with>div{max-width:40rem;margin:0 auto}
 .side-with h2{font:700 clamp(1.6rem,5.4vw,2.2rem)/1.15 Gelasio,Georgia,serif;color:#13233f;margin:0 0 .7rem;text-wrap:balance}.side-with p{margin:.6rem 0 0;font-size:1.15rem;line-height:1.5;color:#262a31}
-.side-with ol{list-style:none;counter-reset:s;margin:1rem 0 0;padding:0}.side-with li{counter-increment:s;position:relative;padding:.75rem 0 .75rem 2.6rem;border-bottom:1px solid #d9c48f;font-size:1.18rem;line-height:1.45}.side-with li::before{content:counter(s);position:absolute;left:.2rem;top:.6rem;font:700 1.5rem/1.2 Gelasio,Georgia,serif;color:#80611c}
-.side-chat{margin-top:1.8rem}.side-chat h3{font:700 1.3rem/1.2 Gelasio,Georgia,serif;color:#13233f;margin:0 0 .7rem}.side-chat .say-it{margin:0;background:#fff;border:1px solid #d9c48f;border-radius:18px 18px 4px 18px;padding:1rem 1.2rem;overflow-wrap:anywhere}.side-with .acts{margin-top:1rem}.side-with .btn.btn{box-sizing:border-box;display:inline-flex;align-items:center;min-height:48px;padding:.7rem 1.2rem;border:1.5px solid;border-radius:5px;font:700 1.1rem/1.2 Carlito,Calibri,sans-serif;text-decoration:none;cursor:pointer;background:#13233f;color:#fffaf0;border-color:#13233f}.side-with .btn.btn:hover{background:#24436f}
+.side-with ol{list-style:none;counter-reset:s;margin:1rem 0 0;padding:0}.side-with li{counter-increment:s;position:relative;margin:0!important;padding:.75rem 0 .75rem 2.6rem;border-bottom:1px solid #d9c48f;font-size:1.18rem;line-height:1.45}.side-with li::before{content:counter(s);position:absolute;left:.2rem;top:.6rem;font:700 1.5rem/1.2 Gelasio,Georgia,serif;color:#80611c}
+.side-chat{margin-top:1.8rem}.side-chat h3{font:700 1.3rem/1.2 Gelasio,Georgia,serif;color:#13233f;margin:0 0 .7rem}.side-chat .say-it{margin:0;background:#fff;border:1px solid #d9c48f;border-radius:18px 18px 4px 18px;padding:1rem 1.2rem;overflow-wrap:anywhere}.side-with .acts{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}.side-with .btn.btn{box-sizing:border-box;display:inline-flex;align-items:center;min-height:48px;padding:.7rem 1.2rem;border:1.5px solid;border-radius:5px;font:700 1.1rem/1.2 Carlito,Calibri,sans-serif;text-decoration:none;cursor:pointer;background:#13233f;color:#fffaf0;border-color:#13233f}.side-with .btn.btn:hover{background:#24436f}
 
 /* the heads of the pages with two sides */
 .side~header.top,.side~#bar{top:var(--side)}.side~#bar~main #top{min-height:max(calc(100svh - var(--side)),560px)}.side~main .begin .stage{min-height:max(calc(100svh - var(--side)),32rem)}
@@ -24,6 +24,9 @@ html:not(.is-church) [data-side=church],html.is-church [data-side=me],html:not(.
 [data-side=church] .lede{font-size:1.18rem;line-height:1.45}
 .st .s-sign [data-side=church] h1,.st [data-side=church] .s-sign h1.s-title{font-size:clamp(1.35rem,5.6vw,3.4rem);line-height:1.05;max-width:11em;text-align:center;margin:0}
 @media(max-width:860px){.st:not(.st-side) [data-side=church] .acts,.xm [data-side=church] .acts{justify-content:center}.st-side [data-side=church] .acts .btn{padding:.6rem .8rem;font-size:1rem}}
+
+[data-side=church] .more{margin:.7rem auto 0;max-width:24em;font-size:1.15rem;line-height:1.45}[data-side=church] h1+.more{margin-top:1rem}
+.is-church .cw [data-s=start] h1{font-size:clamp(1.5rem,6.3vw,2rem)}.is-church .cw [data-s=start] .art svg{max-height:min(36vh,20rem)}.is-church .cw [data-s=start] .mid{margin-top:.45rem;font-size:1.1rem}
 
 /* ask your pastor: a message in your own voice, on your own phone */
 .pastor{background:#13233f;color:#f5f0e4;padding:clamp(2.6rem,7vw,5rem) 18px}
