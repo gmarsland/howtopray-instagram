@@ -1,4 +1,4 @@
-// The page a church's people open for the book and the course: /church/gift#THEIR-CODE. Nothing they do here is sent or kept.
+// The page a church's people open for the book and the course: /church/gift#THEIR-CODE. Nothing they do here is kept.
 // gifts.json holds, for each church, a lock (from the code) and a box that only the code opens: the church's name and its links.
 (function () {
   'use strict';
@@ -28,7 +28,8 @@
       c.importKey('raw', e.encode(code), 'PBKDF2', false, ['deriveBits']).then(function (k) { return c.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: e.encode('church gift 1'), iterations: 250000 }, k, 512); })
     ]).then(function (got) {
       var bits = new Uint8Array(got[1]), lock = [].map.call(bits.slice(0, 32), function (b) { return ('0' + b.toString(16)).slice(-2); }).join(''), box = got[0][lock];
-      if (!box) return null;
+      // A church that paid on the website has its page from the server. The code goes there only to be looked up.
+      if (!box) return /^[2-9A-HJKMNP-Z]{8}$/.test(code) ? fetch('/api/church-order?gift=' + code, { headers: { Accept: 'application/json' } }).then(function (r) { if (r.status === 404) return null; if (!r.ok) throw new Error('gift'); return r.json(); }).then(function (j) { return j && j.ok ? j : null; }) : null;
       return c.importKey('raw', bits.slice(32), 'AES-GCM', false, ['decrypt'])
         .then(function (k) { return c.decrypt({ name: 'AES-GCM', iv: bytes(box.iv) }, k, bytes(box.box)); })
         .then(function (d) { return JSON.parse(new TextDecoder().decode(d)); });

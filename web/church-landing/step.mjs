@@ -1,8 +1,9 @@
-// 24 December 2026: /church sells the app on one page. A church in Australia, New Zealand or the United States finds its price and reserves its place.
-// It changes the middle of /church only; the header and the footer stay as they are. No money is taken on the page.
+// 24 December 2026: /church sells the app on one page. A church in Australia, New Zealand or the United States finds its price and orders its year on /church/order.
+// It changes the middle of /church only; the header and the footer stay as they are.
 // Runs last, on the finished files. The build stops if something it needs is not there.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
-import { priceOf } from '../api/church-year.js';
+import { priceFor, money } from '../lib/church-order.js';
+import { TERMS } from '../lib/church-terms.js';
 const SCENES = ['first-tall', 'first-wide', 'alone', 'together', 'board', 'qr', 'kitchen', 'hospital', 'get', 'money', 'turn', 'duel', 'lock'].flatMap((n) => [n + '.mp4', n + '.webp']).concat('still.mp4', 'still-s.mp4', 'still.webp', 'still-last.webp');
 const ROOT = process.env.SITE_DIR || 'public';
 const fail = (m) => { console.error('Church landing: ' + m); process.exit(1); };
@@ -14,8 +15,8 @@ export default function (get) {
   if (!tell) fail('the form that tells people when it opens is not on /church');
 
   const rows = [25, 50, 100, 250, 500, 1000].map((n) => {
-    const [, au, gst] = priceOf('au', n).match(/^(\S+) for a year, plus GST \((.*)\)$/) || fail('no Australian price for ' + n), [nz, us] = ['nz', 'us'].map((c) => (priceOf(c, n).match(/^(\S+) for a year$/) || fail(`no price for ${n} in ${c}`))[1]);
-    return `    <tr><th scope="row">${n.toLocaleString('en-US')} people</th><td><span data-for="au"><b>${au}</b> ${gst}</span><span data-for="nz" hidden><b>${nz}</b></span><span data-for="us" hidden><b>${us}</b></span></td></tr>`;
+    const [au, nz, us] = ['au', 'nz', 'us'].map((c) => priceFor(c, n)), gst = `(${money('au', au.total)} with GST)`;
+    return `    <tr><th scope="row">${n.toLocaleString('en-US')} people</th><td><span data-for="au"><b>${money('au', au.net)}</b> ${gst}</span><span data-for="nz" hidden><b>${money('nz', nz.net)}</b></span><span data-for="us" hidden><b>${money('us', us.net)}</b></span></td></tr>`;
   });
   // A church of 100 seen from above: ten curved rows. Lois sits in the sixth. The lights come on outwards from her.
   const seats = [];
@@ -58,7 +59,7 @@ export default function (get) {
   page = once(page, '</style>', get('files/church.css') + '</style>');
 
   const title = 'Someone in your church is sick tonight';
-  const words = 'Give them a place where they can ask, and the whole church can pray. With the book and the course for every person. Reserve your church’s place.';
+  const words = 'Give them a place where they can ask, and the whole church can pray. With the book and the course for every person. See your church’s order.';
   const set = (re, to) => { if ((page.match(re) || []).length !== 1) fail('expected once: ' + re); page = page.replace(re, () => to); };
   set(/<title>[^<]*<\/title>/g, `<title>${title}</title>`);
   set(/<meta name="description" content="[^"]*">/g, `<meta name="description" content="${words}">`);
@@ -86,8 +87,22 @@ export default function (get) {
   mkdirSync(`${ROOT}/church`, { recursive: true });
   writeFileSync(`${ROOT}/church/gift.html`, own);
 
+  // The order: the same head, header and foot, its own middle. The words of the terms come from the same file as the letter that holds them.
+  const plain = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const terms = TERMS.map(([h, lines], i) => `<h3>${i + 1}. ${plain(h)}</h3><ul>${lines.map((l) => `<li>${plain(l)}</li>`).join('')}</ul>`).join('\n');
+  let orderPage = page.slice(0, page.indexOf('<main id="main">')) + '<main id="main">\n' + once(get('files/order.html').toString(), '<!--TERMS-->', terms) + '\n' + page.slice(page.indexOf('</main>'));
+  const alter = (re, to) => { if ((orderPage.match(re) || []).length !== 1) fail('expected once for /church/order: ' + re); orderPage = orderPage.replace(re, () => to); };
+  alter(/<title>[^<]*<\/title>/g, '<title>Your church’s order</title>\n<meta name="robots" content="noindex">');
+  alter(/<meta name="description" content="[^"]*">/g, '<meta name="description" content="A year for your church: what is ready, what is not open yet, the price and the terms.">');
+  alter(/<link rel="canonical" href="[^"]*">\n/g, '');
+  alter(/<meta property="og:url" content="[^"]*">/g, '<meta property="og:url" content="https://howtoprayforthesickandexpectamiracle.com/church/order">');
+  alter(/<meta property="og:title" content="[^"]*">/g, '<meta property="og:title" content="A year for your church">');
+  alter(/<meta property="og:description" content="[^"]*">/g, '<meta property="og:description" content="What is ready, what is not open yet, the price and the terms.">');
+  alter(/<\/style>/g, get('files/order.css') + '</style>');
+  writeFileSync(`${ROOT}/church/order.html`, orderPage);
+
   mkdirSync(`${ROOT}/church/app/scenes`, { recursive: true });
-  for (const f of ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js', 'gift.js', 'gifts.json', ...SCENES.map((f) => 'scenes/' + f), ...(film ? ['church-film.mp4', 'church-film.webp'] : [])]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
+  for (const f of ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js', 'order.js', 'gift.js', 'gifts.json', ...SCENES.map((f) => 'scenes/' + f), ...(film ? ['church-film.mp4', 'church-film.webp'] : [])]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
 
   // The slides: a title for people who hear the page, and a list that fits a phone with large letters.
   if (existsSync(`${ROOT}/church/slides.html`)) {
@@ -102,7 +117,21 @@ export default function (get) {
   let privacy = readFileSync(`${ROOT}/privacy.html`, 'utf8');
   const forty = privacy.match(/ *<li>If you join the forty days of prayer:[^\n]*\n/);
   if (!forty) fail('/privacy has no line about the forty days');
-  privacy = once(privacy, forty[0], forty[0] + '    <li>If you reserve a year in the app for your church: the name, town, country and size of your church, your name and email address, and what you tell us your church can pay. We use these only to write to you about it.</li>\n');
+  privacy = once(privacy, forty[0], forty[0] + '    <li>If you write to us for a church, or your church pays for its year: your name, your email address, the name, town and size of your church, and its invoices. We use these only for your church’s year. Our payment service, Stripe, receives them too, to send the invoice and take the payment.</li>\n');
   writeFileSync(`${ROOT}/privacy.html`, privacy);
-  console.log('Church landing: /church sells the app, in Australian, New Zealand and American dollars, and a church can reserve its place.');
+
+  // Stripe tells one address about every payment. A church's year goes to its own step there; everything else goes on as before.
+  const hook = `${process.env.ROOT_DIR || '.'}/api/audiobook/webhook.js`;
+  let w = readFileSync(hook, 'utf8');
+  const from = "import { POST as audiobook } from '../../lib/hooks/audiobook.js';", other = '  if (!isPack(event?.data?.object)) return audiobook(request);';
+  w = once(w, from, from + "\nimport { churchPaid, isChurchYear } from '../../lib/church-order.js';");
+  w = once(w, other, `  if (isChurchYear(event?.data?.object)) {
+    if (!verifyWebhook(raw, request.headers.get('stripe-signature'), process.env.STRIPE_WEBHOOK_SECRET)) return json({ ok: false }, 400);
+    if (!PAID.includes(event.type)) return json({ ok: true, ignored: event.type });
+    const sent = await churchPaid(event.data.object.id, siteOrigin(request));
+    return json({ ok: sent }, sent ? 200 : 503); // 503 asks Stripe to send this again
+  }
+` + other);
+  writeFileSync(hook, w);
+  console.log('Church landing: /church sells the year, and a church can order it on /church/order.');
 }

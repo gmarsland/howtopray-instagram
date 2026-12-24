@@ -1,0 +1,111 @@
+<div class="o" id="order" data-state="order">
+<section class="o-top"><div class="wrap">
+  <div class="o-say">
+    <p class="eyebrow">Your church’s order</p>
+    <h1 data-ask>A year for <span data-church>your church</span></h1>
+    <h1 data-done hidden>Thank you. The year for <span data-church>your church</span> is paid.</h1>
+    <h1 data-yes hidden>Say yes to an amount</h1>
+    <p class="lede" data-ask>In this year, every person in your church learns how to pray for the sick.</p>
+    <p class="lede" data-done hidden>I will write to you on the day your church’s own place in the app is open. Your year starts on that day.</p>
+  </div>
+  <div class="scene o-sign" aria-hidden="true"><img src="/church/app/scenes/board.webp" width="768" height="1000" alt=""><p class="letters" data-letters></p></div>
+</div></section>
+<noscript><p class="o-note">This page needs JavaScript to work out your price. You can also write to graham@howtoprayforthesickandexpectamiracle.com.</p></noscript>
+<p class="o-note" role="status" aria-live="polite" data-top hidden></p>
+
+<form class="leaf o-form" id="form" data-ask novalidate><div class="wrap">
+  <div class="o-left">
+    <fieldset><legend><span class="n">1</span> Your church</legend>
+      <div class="where" role="radiogroup" aria-label="Where is your church?">
+        <label><input type="radio" name="country" value="au" checked><span>Australia</span></label>
+        <label><input type="radio" name="country" value="nz"><span>New Zealand</span></label>
+        <label><input type="radio" name="country" value="us"><span>United States</span></label>
+      </div>
+      <div class="f"><label for="oc">Your church’s name</label><input id="oc" name="church" autocomplete="organization" autocapitalize="words" maxlength="80" required></div>
+      <div class="two-up">
+        <div class="f"><label for="ot">Town and state</label><input id="ot" name="town" maxlength="80" required></div>
+        <div class="f"><label for="os">People on a usual Sunday</label><input id="os" name="size" type="number" inputmode="numeric" min="1" max="20000" step="1" value="100" required></div>
+      </div>
+      <p class="live" aria-hidden="true" data-live></p>
+    </fieldset>
+
+    <fieldset><legend><span class="n">2</span> What your church has, and when</legend>
+      <ol class="days">
+        <li class="now"><b data-today>On the day you pay</b><span><strong>The audiobook.</strong> I read the whole book to each person, in a little under four hours.</span></li>
+        <li><b>1 January 2027</b><span><strong>The course.</strong> I show them how to pray for the sick, one lesson at a time. The welcome and Lesson One open first, then two lessons each Friday. The last opens on 19 February. Each person has it for a full year.</span></li>
+        <li><b>14 January 2027</b><span><strong>The ebook,</strong> with Scriptures, questions and a prayer after each chapter.</span></li>
+        <li class="wait"><b>Not open yet</b><span><strong>A place of its own in the app.</strong> When someone is sick, they can ask, and your whole church can pray. It is built and tested. Your year starts on the day it opens, and I will write to tell you.<span data-for="us" hidden> In the United States the app opens only after our video provider has confirmed one point about privacy in writing.</span></span></li>
+      </ol>
+      <p class="small">Your people open the first three on one page of this website, with your church’s code. They give no names. <a href="/church/gift#example" target="_blank" rel="noopener">See that page</a>.</p>
+    </fieldset>
+
+    <fieldset><legend><span class="n">3</span> Before you say yes</legend>
+      <ul class="its">
+        <li><strong>No church has used it yet.</strong> You would be one of the first.</li>
+        <li><strong>All your money back if it is late.</strong> If your people cannot use their own place by 28 February 2027, we return all of the money within 14 days. You will not need to ask.</li>
+        <li><strong>All your money back if you change your mind,</strong> for any reason. You can write to us from the day you pay until 60 days after your first day.</li>
+        <li><strong>It is a purchase, not a gift.</strong> You pay Infinite Intelligence Pty Ltd, ABN 24 684 260 366, a company in Australia. It is not tax deductible as a gift. Nothing renews by itself.</li>
+        <li><strong>I cannot promise that anyone will be healed.</strong> Jesus is the healer. Please ask everyone to keep seeing their doctor.</li>
+      </ul>
+      <details class="more" id="terms"><summary>Read the terms for a church’s year</summary><div class="terms"><!--TERMS-->
+        <p class="acts"><button type="button" class="btn line" data-print>Print the terms</button></p></div></details>
+    </fieldset>
+
+    <fieldset><legend><span class="n">4</span> <span data-pay>Who says yes for your church?</span><span data-wait hidden>Where may we write to you?</span></legend>
+      <p class="o-wait" data-wait hidden>We cannot take payment in <b data-land>New Zealand</b> yet. Reserve your place now and you pay nothing. <span data-low>The lower price is kept for you for 30 days from the day we send your order.</span></p>
+      <div class="two-up">
+        <div class="f"><label for="on">Your name</label><input id="on" name="name" autocomplete="name" maxlength="60" required></div>
+        <div class="f" data-pay><label for="or">What you do in the church</label><input id="or" name="role" autocomplete="organization-title" maxlength="60" placeholder="Pastor, treasurer, elder" required></div>
+      </div>
+      <div class="f"><label for="oe">Your email</label><input id="oe" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required></div>
+      <details class="more" data-pay><summary>Does the invoice need another name, or your own reference?</summary>
+        <div class="two-up">
+          <div class="f"><label for="ol">Legal name on the invoice</label><input id="ol" name="legal" maxlength="120"></div>
+          <div class="f"><label for="ox">Your reference</label><input id="ox" name="ref" maxlength="60"></div>
+        </div><p class="small">If your church is not a legal body, name the body behind it, such as its association, its trustees or its denomination.</p></details>
+      <div class="hp" aria-hidden="true"><label for="oh">Company</label><input id="oh" name="company" tabindex="-1" autocomplete="off"></div>
+      <label class="tick" data-pay><input type="checkbox" name="agree"><span>We have read the terms for a church’s year, and we have seen what is not open yet. I may act for this church, and it accepts this order.</span></label>
+      <p class="msg" role="alert"></p>
+      <button class="btn big" type="submit" data-pay><span data-button>Pay A$4,125 by card</span></button>
+      <p class="small" data-pay>You pay on the page of Stripe, our payment service. Your tax invoice comes at once.</p>
+      <div class="o-later"><h3 data-pay>Not today?</h3>
+        <p data-pay><span data-low>Reserve your place before 7 pm on Friday 1 January, Melbourne time, and this price is yours until 31 January. </span>You pay nothing now. We send you this order as a link. You can pass it on to your treasurer or your leaders.</p>
+        <button type="button" class="btn line" data-reserve>Reserve our place</button>
+        <details class="more" id="less"><summary>Is this price too much for your church?</summary><div class="f"><label for="op">What could your church pay this year?</label><input id="op" name="pays" maxlength="40"></div><p class="small">Tell us, and press Reserve. I will write to you, and we will agree one amount. You will have all of it. We do not ask for proof.</p></details></div>
+      <p class="small">We use these details only for your church’s year. <a href="/privacy">Privacy</a>. If your church can only pay by bank transfer, write to <a href="mailto:graham@howtoprayforthesickandexpectamiracle.com?subject=A%20year%20for%20our%20church">graham@howtoprayforthesickandexpectamiracle.com</a>.</p>
+    </fieldset>
+    <div class="kept" tabindex="-1" data-kept hidden><h2>Your church’s place is kept.</h2><p data-mailed>A letter is on its way to you now, with your own link to this order. If you do not see it in a few minutes, look in your junk mail.</p><p data-unmailed hidden>We have your details, and I will write to you.</p><p>You have paid nothing. <a href="/church/kit">Open the free kit</a>, and begin this Sunday.</p></div>
+  </div>
+
+  <aside class="o-right" aria-label="Your price"><div class="paper">
+    <p class="to" data-church>Your church</p>
+    <dl data-lines></dl>
+    <p class="sum" aria-live="polite"><span data-sumsay>In all, with GST</span><b data-total>A$4,125</b></p>
+    <p class="why-low" data-low>25% less for your first year, if you reserve or pay before <b data-ends>7 pm on Friday 1 January, Melbourne time</b>. After that it is the ordinary price.</p>
+    <p class="why-low" data-agreed hidden>The amount we agreed. You have all of it, the same as every other church.</p>
+    <p class="calm">There is no hurry in God. Yes, no and not now are all good answers. <a href="/church#pray">Pray about it first</a>.</p>
+  </div></aside>
+</div></form>
+
+<section class="leaf o-paid" data-done hidden><div class="wrap narrow stack">
+  <p class="acts first"><a class="btn" data-invoice target="_blank" rel="noopener">Open your tax invoice</a><a class="btn line" data-page href="/church/gift">Open your people’s page</a></p>
+  <p class="small" data-written>Both are also in the letter we have sent to <b data-email></b>. It has your whole order in it, so please keep it.</p>
+  <h2>Ready now, for every person</h2>
+  <p>The audiobook is open. This is your church’s code:</p>
+  <p class="plate-code" data-code></p>
+  <p>Show it on the screen on Sunday, with this address: <b>howtoprayforthesick<wbr>andexpectamiracle.com<wbr>/church/gift</b></p>
+  <div class="pass"><p class="bubble" data-words></p><p class="acts"><button type="button" class="btn" data-send hidden>Send it</button><button type="button" class="btn line" data-copy>Copy the words</button></p><p class="small did" role="status" aria-live="polite"></p></div>
+  <p class="small">Give it to your own people. Please do not put it on a public website.</p>
+  <h2>What comes next</h2>
+  <ol class="days"><li class="now"><b>Today</b><span>The audiobook is open. The <a href="/church/kit">free kit</a> has a sermon outline and slides for this Sunday.</span></li>
+    <li><b>1 January 2027</b><span>The course begins, on the same page.</span></li><li><b>14 January 2027</b><span>The ebook opens, on the same page.</span></li>
+    <li class="wait"><b>Not open yet</b><span>Your church’s own place in the app. I will write to you with its code. If your people cannot use it by 28 February 2027, all of the money comes back.</span></li></ol>
+  <h2>Is someone in your church sick tonight?</h2>
+  <p>You do not have to wait for any of this. <a href="/pray">Here is a prayer you can use now</a>.</p>
+</div></section>
+
+<section class="leaf o-paid" data-yes hidden><div class="wrap narrow stack">
+  <p data-who></p><form class="o-amount" novalidate><label for="oa">The amount for the first year, before GST</label><input id="oa" inputmode="decimal" maxlength="10"><button class="btn" type="submit">Yes, send the order</button><p class="msg" role="status" aria-live="polite"></p></form>
+</div></section>
+</div>
+<script src="/church/app/order.js" defer></script>

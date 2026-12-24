@@ -22,9 +22,9 @@
     <p>One person asks from a bed. One prays from a kitchen. One could not sleep anyway.</p>
     <div class="naming"><label for="called">What is your church called?</label>
       <input id="called" type="text" maxlength="40" autocomplete="organization" autocapitalize="words" spellcheck="false" enterkeyhint="done"></div>
-    <p class="small muted">Only you can see it. It stays on your own phone or computer, until you reserve a place.</p>
+    <p class="small muted">Only you can see it. It stays on your own phone or computer, until you send an order.</p>
     <p class="vh" role="status" aria-live="polite" data-said></p>
-    <p class="acts" data-signed hidden><a class="btn" href="#yes">Reserve a place for <span data-church>our church</span></a></p>
+    <p class="acts" data-signed hidden><a class="btn" href="/church/order" data-order>See the order for <span data-church>our church</span></a></p>
   </div>
 </div></section>
 <section class="night offered"><div class="wrap">
@@ -37,9 +37,10 @@
       <label><input type="radio" name="country-top" value="us"><span>United States</span></label>
     </div>
     <p class="price"><span><b><span data-cur>A$</span>5,000 a year</b> <span data-for="au">plus GST, </span>for a church of 100.</span> <span>About a dollar a week for each person. Each of them also has the book and the course.</span></p>
-    <p class="free">Your church’s year helps pay for the app, so that every person can use it free.</p>
-    <p class="acts"><a class="btn" href="#yes">Reserve our place</a><a class="btn line" href="#price">Find our price</a></p>
-    <p class="small quiet">It is not open yet, and reserving costs nothing. Looking for the <a href="/church/kit">free kit for Sunday</a>?</p>
+    <p class="first-year" data-low><b><span data-cur>A$</span>3,750 for the first year,</b> 25% less, for a church that <span data-for="au">reserves or pays</span><span data-for="nz" hidden>reserves</span><span data-for="us" hidden>reserves</span> before <span data-ends>7 pm on Friday 1 January, Melbourne time</span>.</p>
+    <p class="free">The app is free for every person. A church pays for a place of its own.</p>
+    <p class="acts"><a class="btn" href="/church/order" data-order>See our order</a><a class="btn line" href="#price">Find our price</a></p>
+    <p class="small quiet">Ready today: the audiobook. Not open yet: your own place in the app. <a href="#yes">What is ready, and when</a>. Looking for the <a href="/church/kit">free kit for Sunday</a>?</p>
     <p class="small quiet">Are you not the pastor? <a href="#mine">Send it to yours</a>.</p>
   </div>
 </div></section>
@@ -78,7 +79,7 @@
   <div class="till"><div class="scene " style="aspect-ratio:768/880"><img src="/church/app/scenes/money.webp" width="768" height="880" alt="An accountant with a bow tie types on an old adding machine, and a long roll of paper comes out of it." loading="lazy"><video muted playsinline preload="none" tabindex="-1" aria-hidden="true" data-src="/church/app/scenes/money.mp4" data-once></video></div>
     <div class="slip" data-lv><p class="to" data-church>Your church</p>
       <dl data-lines></dl>
-      <p class="total" aria-live="polite"><b data-total>A$5,000</b> <span data-rest>for the year, plus GST. A$5,500 with GST.</span></p>
+      <p class="total" aria-live="polite"><b data-total>A$3,750</b> <span data-rest>for the first year, plus GST. A$4,125 with GST.</span></p>
       <p class="gift-line"><span>Everyone else, everywhere</span><b>free</b></p></div></div>
   <div class="beside"><h2>What would it cost <span data-church>your church</span>?</h2>
     <div class="where" role="radiogroup" aria-label="Where is your church?">
@@ -89,10 +90,11 @@
     <div class="howmany"><label for="people">How many people come on a usual Sunday?</label>
     <input id="people" name="size" form="reserve" type="number" inputmode="numeric" min="1" max="20000" step="1" value="100"></div>
     <p>It is <span data-cur>A$</span>50 a person for the year. Above 250 people, each further person is half price. The smallest price is for 25 people.</p>
-    <p class="acts"><a class="btn" href="#yes">Reserve our place</a><a class="btn line" href="#pray">Pray about it first</a></p>
+    <p class="first-year" data-low><b>25% less for the first year,</b> for a church that <span data-for="au">reserves or pays</span><span data-for="nz" hidden>reserves</span><span data-for="us" hidden>reserves</span> before <span data-ends>7 pm on Friday 1 January, Melbourne time</span>.<span data-for="au"> A church that reserves in time pays by 31 January.</span></p>
+    <p class="acts"><a class="btn" href="/church/order" data-order>See our order</a><a class="btn line" href="#pray">Pray about it first</a></p>
     <p data-for="nz" hidden>If New Zealand GST must be added, your order shows it before you agree to anything.</p>
-    <p><b>If your church cannot pay that,</b> tell us what it can pay this year. We will agree one amount, and you will have all of it. We do not ask for proof.</p>
-    <details class="more"><summary>Other sizes</summary><table class="year"><caption>For a year<span data-for="au">, in Australian dollars, plus GST</span><span data-for="nz" hidden>, in New Zealand dollars</span><span data-for="us" hidden>, in US dollars</span></caption><tbody>
+    <p><b>If your church cannot pay that,</b> <a href="/church/order#less">tell us what it can pay this year</a>. We will agree one amount, and you will have all of it. We do not ask for proof.</p>
+    <details class="more"><summary>Other sizes</summary><table class="year"><caption>The ordinary price for a year<span data-for="au">, in Australian dollars, plus GST</span><span data-for="nz" hidden>, in New Zealand dollars</span><span data-for="us" hidden>, in US dollars</span></caption><tbody>
 <!--SIZES-->
     </tbody></table></details>
     <p class="small">Paid once, at the start of your year. If more people join, nobody is turned away. Nothing renews by itself.</p>
@@ -122,36 +124,30 @@
 
 <section class="leaf" id="yes"><div class="wrap narrow stack">
   <div class="reserve-side">
-  <h2>Reserve a place for <span data-church>your church</span></h2>
-  <p>You pay nothing now. A solicitor will read our papers first. Then I will send you a one-page order. You read it, and pay only if you agree.</p>
-  <form class="signup light" id="reserve" action="/api/church-year" method="post" novalidate>
-    <p class="picked" aria-live="polite"><b data-size>100 people</b><span data-cost>A$5,000 for a year, A$5,500 with GST</span><a href="#price">Change</a></p>
-    <div class="fields">
-      <div class="all"><label for="rc">Your church’s name</label><input id="rc" name="church" autocomplete="organization" required maxlength="80"></div>
-      <div class="all"><label for="rt" data-for="au">Town or suburb, and state</label><label for="rt" data-for="nz" hidden>Town or suburb</label><label for="rt" data-for="us" hidden>Town and state</label><input id="rt" name="town" required maxlength="80"></div>
-      <div class="all"><label for="rn">Your name</label><input id="rn" name="name" autocomplete="name" required maxlength="60"></div>
-      <div class="all"><label for="re">Your email</label><input id="re" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254"></div>
-      <div class="all"><label for="rp">If that is too much: what could your church pay this year? <span class="muted">You may leave this empty.</span></label><input id="rp" name="pays" maxlength="40"></div>
-      <div class="hp" aria-hidden="true"><label for="rx">Company</label><input id="rx" name="company" tabindex="-1" autocomplete="off"></div>
-      <button class="btn go" type="submit">Reserve our place</button>
-    </div>
-    <p class="note muted">We use these details only to write to you about your church’s year. In another country, or would you like to ask something first? Write to <a href="mailto:graham@howtoprayforthesickandexpectamiracle.com?subject=The%20app%20for%20our%20church" style="overflow-wrap:anywhere">graham@howtoprayforthesickandexpectamiracle.com</a>.</p>
-    <p class="msg" role="status" aria-live="polite"></p>
+  <h2>A year for <span data-church>your church</span></h2>
+  <form class="signup light" id="reserve" action="/church/order" method="get" novalidate>
+    <p class="picked" aria-live="polite"><b data-size>100 people</b><span data-cost>A$3,750 for the first year, A$4,125 with GST</span><a href="#price">Change</a></p>
+    <button class="btn go" type="submit">See our order</button>
+    <p class="note" data-for="au">The next page shows everything your church would agree to. You can pay by card there, or reserve your place and pay later.</p>
+    <p class="note" data-for="nz" hidden>We cannot take payment in New Zealand yet. The next page shows everything, and you can reserve your place there. You pay nothing now.</p>
+    <p class="note" data-for="us" hidden>We cannot take payment in the United States yet. The next page shows everything, and you can reserve your place there. You pay nothing now.</p>
   </form>
-  <div class="kept" id="kept" tabindex="-1" hidden>
-    <h3>Your church’s place is kept.</h3>
-    <p data-mailed>An email is on its way to you now. It says what comes next. If you do not see it in a few minutes, look in your junk mail.</p>
-    <p data-unmailed hidden>We have your details, and I will write to you.</p>
-    <p>You have paid nothing. While you wait, <a href="/church/kit">open the free kit</a> and begin this Sunday.</p>
-  </div>
+  <h3 class="gap">What is ready, and when</h3>
+  <ol class="days" style="margin-top:1.2rem">
+    <li class="now"><b>Today</b><span>The audiobook, for every person. And the <a href="/church/kit">free kit</a>, for this Sunday.</span></li>
+    <li><b>1 January 2027</b><span>The course begins: the welcome and Lesson One. Then two lessons each Friday, until 19 February.</span></li>
+    <li><b>14 January 2027</b><span>The ebook.</span></li>
+    <li class="wait"><b>Not open yet</b><span>Your church’s own place in the app. Your year starts on the day it opens.</span></li>
+  </ol>
+  <p class="small">In another country, or would you like to ask something first? Write to <a href="mailto:graham@howtoprayforthesickandexpectamiracle.com?subject=The%20app%20for%20our%20church" style="overflow-wrap:anywhere">graham@howtoprayforthesickandexpectamiracle.com</a>.</p>
   </div>
   <div class="facts-side">
   <h3 class="gap">You are safe to say yes</h3>
   <ul class="its">
     <li><strong>All your money back if it is late.</strong> If your people cannot pray in a place of their own, in a phone’s browser, by 28 February 2027, we return all of it. You will not need to ask.</li>
-    <li><strong>All your money back if it does not help.</strong> Pray together for forty days. If it was not worth it, write to us within 60 days of your first day. We return every dollar, whatever you have used.</li>
+    <li><strong>All your money back if you change your mind,</strong> for any reason. Write to us at any time from the day you pay until 60 days after your first day. We return every dollar, whatever you have used.</li>
     <li><strong>Your year starts when your church’s own place is open,</strong> not on the day you pay.</li>
-    <li><strong>The first ten churches keep their price for each person,</strong> for as long as they stay.</li>
+    <li><strong>The first ten churches keep the ordinary price of today for each person,</strong> for as long as they stay.</li>
   </ul>
   <h3 class="gap">What to know before you say yes</h3>
   <ul class="its">
@@ -202,7 +198,7 @@
 <section class="leaf" id="book"><div class="wrap narrow stack">
   <h2>Questions pastors ask</h2>
   <div class="faq">
-    <details><summary>If the app is free, what does our church pay for?</summary><div class="a"><p>For a place of its own. A person who joins free is among everyone. When your church has its year, your people find each other, and can ask only your church to pray. Each of them also has the book and the course. And your church’s year helps pay for the app, so that every person can use it free.</p></div></details>
+    <details><summary>If the app is free, what does our church pay for?</summary><div class="a"><p>For a place of its own. A person who joins free is among everyone. When your church has its year, your people find each other, and can ask only your church to pray. Each of them also has the book and the course. The app is free for every person. A church pays for a place of its own.</p></div></details>
     <details><summary>Who will see a prayer request?</summary><div class="a"><p>The person chooses each time. If they ask only your church, only the people who joined with your church’s code can see it. If they ask everyone, every member of the app can see it. Our own checkers see a video only when it is held or reported.</p></div></details>
     <details><summary>What happens when our year ends?</summary><div class="a"><p>Nothing renews by itself. If you do not go on, each person can still use the app free. A prayer that was for your church only is then seen by nobody but the person who made it, until they choose.</p></div></details>
     <details><summary>Will the leader see who is sick?</summary><div class="a"><p>The leader has no list and no report. Like everyone in your church, they see the prayer requests that people choose to share.</p></div></details>
@@ -219,7 +215,7 @@
 
 <section class="end" data-lv><div class="scene"><img src="/church/app/scenes/lock.webp" width="768" height="1344" alt="A pastor at the door of a stone church turns with the key in her hand, and smiles at the village below." loading="lazy"><video muted playsinline preload="none" tabindex="-1" aria-hidden="true" data-src="/church/app/scenes/lock.mp4" data-once></video></div>
   <div class="last"><h2><span>Is church over now?</span> <span class="no">It has only begun.</span></h2>
-    <div><p class="acts"><a class="btn" href="#yes">Reserve our place</a><a class="btn line" href="#share">Send it to a pastor</a></p>
+    <div><p class="acts"><a class="btn" href="/church/order" data-order>See our order</a><a class="btn line" href="#share">Send it to a pastor</a></p>
     <p class="small">Graham Marsland, Melbourne</p></div></div>
 </section>
 <script src="/church/app/church.js" defer></script>

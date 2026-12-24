@@ -3,26 +3,29 @@
   'use strict';
   var $ = function (s, e) { return (e || document).querySelector(s); }, all = function (s) { return [].slice.call(document.querySelectorAll(s)); };
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches || !!(navigator.connection || {}).saveData;
-  var form = $('#reserve'), tell = $('#tell'), people = $('#people');
+  var early = true, form = $('#reserve'), tell = $('#tell'), people = $('#people');
   function src() { try { return sessionStorage.getItem('src') || ''; } catch (e) { return ''; } }
   function chosen(name) { return $('input[name="' + name + '"]:checked'); }
-  // The same sum as priceOf() in api/church-year.js: 50 a person, at least 25 people, and half price for each person above 250.
+  // The same sum as lib/church-order.js: 50 a person, at least 25 people, and half price for each person above 250.
   function price(n) { return 50 * Math.min(Math.max(n, 25), 250) + 25 * Math.max(0, n - 250); }
   function money(n) { return n.toLocaleString('en-US', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); }
   function count() { var n = Math.floor(Number(people.value)); return n >= 1 && n <= 20000 ? n : 0; }
-  var MONEY = { au: 'A$', nz: 'NZ$', us: 'US$' };
+  var MONEY = { au: 'A$', nz: 'NZ$', us: 'US$' }, ENDS = { au: '7 pm on Friday 1 January, Melbourne time', nz: '9 pm on Friday 1 January, New Zealand time', us: 'the end of December 31' };
   function show() {
-    var c = chosen('country').value, n = count(), p = price(n), au = c === 'au', sign = MONEY[c];
+    var c = chosen('country').value, n = count(), full = price(n), p = early ? full * 0.75 : full, au = c === 'au', sign = MONEY[c], first = early ? 'for the first year' : 'for the year';
     $('input[name="country-top"][value="' + c + '"]').checked = true;
     all('[data-cur]').forEach(function (e) { e.textContent = sign; });
     all('[data-for]').forEach(function (e) { e.hidden = e.getAttribute('data-for') !== c; });
+    all('[data-low]').forEach(function (e) { e.hidden = !early; });
+    all('[data-ends]').forEach(function (e) { e.textContent = ENDS[c]; });
+    all('[data-order]').forEach(function (e) { e.href = '/church/order?c=' + c + (n ? '&n=' + n : ''); });
     $('[data-total]').textContent = n ? sign + money(p) : 'How many people?';
-    $('[data-rest]').textContent = !n ? 'Please enter a number, up to 20,000.' : au ? 'for the year, plus GST. A$' + money(p * 1.1) + ' with GST.' : 'for the year.';
+    $('[data-rest]').textContent = !n ? 'Please enter a number, up to 20,000.' : au ? first + ', plus GST. A$' + money(p * 1.1) + ' with GST.' : first + '.';
     // The paper roll shows how the sum is made.
     var line = function (a, b) { return '<div><dt>' + a + '</dt><dd>' + b + '</dd></div>'; };
-    $('[data-lines]').innerHTML = !n ? '' : (n < 25 ? line('The smallest price, for 25 people', sign + money(p)) : line(money(Math.min(n, 250)) + ' people × ' + sign + '50', sign + money(50 * Math.min(n, 250))) + (n > 250 ? line(money(n - 250) + ' more × ' + sign + '25', sign + money(25 * (n - 250))) : ''));
+    $('[data-lines]').innerHTML = !n ? '' : (n < 25 ? line('The smallest price, for 25 people', sign + money(full)) : line(money(Math.min(n, 250)) + ' people × ' + sign + '50', sign + money(50 * Math.min(n, 250))) + (n > 250 ? line(money(n - 250) + ' more × ' + sign + '25', sign + money(25 * (n - 250))) : '')) + (early ? line('25% less, first year', '−' + sign + money(full - p)) : '');
     $('[data-size]').textContent = n ? money(n) + (n === 1 ? ' person' : ' people') : 'Your number of people';
-    $('[data-cost]').textContent = !n ? 'Please enter it above' : sign + money(p) + ' for a year' + (au ? ', A$' + money(p * 1.1) + ' with GST' : '');
+    $('[data-cost]').textContent = !n ? 'Please enter it above' : sign + money(p) + ' ' + first + (au ? ', A$' + money(p * 1.1) + ' with GST' : '');
   }
   function choose(c) { $('input[name="country"][value="' + c + '"]').checked = true; show(); }
   all('input[name="country"], input[name="country-top"]').forEach(function (i) { i.addEventListener('change', function () { choose(i.value); }); });
@@ -31,6 +34,9 @@
   var asked = (location.search.match(/[?&]c=(us|au|nz)\b/) || [])[1], zone = '';
   try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
   choose(asked || (/^(America|US)\/|^Pacific\/Honolulu$/.test(zone) ? 'us' : /^Pacific\/(Auckland|Chatham)$|^NZ/.test(zone) ? 'nz' : 'au'));
+
+  // The server's clock says whether the lower first price is still open.
+  fetch('/api/church-order', { headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (j) { if (j.ok) { early = j.early; show(); } }).catch(function () {});
 
   // Small living details, only where motion is welcome. They run while they are on the screen, and never cover a word.
   if (window.IntersectionObserver && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && !(navigator.connection || {}).saveData) {
@@ -175,7 +181,7 @@
   }
 
   // Your church's name goes up on the sign, one letter after another, and then through the page. It is sent nowhere until the form is sent.
-  var called = $('#called'), board = $('[data-letters]'), sign = $('#sign video'), said = $('[data-said]'), rc = $('#rc'), typed = false, waiting;
+  var called = $('#called'), board = $('[data-letters]'), sign = $('#sign video'), said = $('[data-said]'), waiting;
   function clean(s) { return String(s).replace(/[^\p{L}\p{M}\p{N} .,&'’()\-]/gu, '').replace(/\s+/g, ' ').replace(/'/g, '’').slice(0, 40); }
   function rows(name) {
     var words = name.toUpperCase().split(' '), best = [name.toUpperCase()], most = best[0].length;
@@ -194,7 +200,6 @@
     put(name, true);
     all('[data-church]').forEach(function (e) { e.textContent = name || e.getAttribute('data-was') || (e.setAttribute('data-was', e.textContent), e.textContent); });
     $('[data-signed]').hidden = !name;
-    if (!typed) rc.value = name;
     forPastor(name);
     if (!quiet) said.textContent = name ? 'The sign now says: ' + name + ' prays at 2 AM.' : '';
     try { sessionStorage.setItem('church', name); } catch (e) {}
@@ -202,7 +207,6 @@
     if (name && !quiet && window.va && !called.counted) { called.counted = 1; window.va('event', { name: 'Church: put a name on the sign' }); }
   }
   all('[data-church]').forEach(function (e) { e.setAttribute('data-was', e.textContent); });
-  rc.addEventListener('input', function () { typed = true; });
   called.addEventListener('input', function () { clearTimeout(waiting); waiting = setTimeout(sayName, 420); });
   // A letter can carry the name: /church#for=St%20Mark%27s . What stands after # is never sent to a website.
   var given = (location.hash.match(/^#for=([^&]{1,120})/) || [])[1] || '';
@@ -214,26 +218,8 @@
     return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) }).then(function (r) { return r.json(); });
   }
   var MAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-  var say = sayer(form), go = $('.go', form);
-  form.addEventListener('submit', function (ev) {
-    ev.preventDefault();
-    if (!count()) { say('Please enter how many people come on a usual Sunday.', true); people.focus(); return; }
-    var need = [['church', 'Please enter the name of your church.'], ['town', 'Please enter your town.'], ['name', 'Please enter your name.']];
-    for (var i = 0; i < need.length; i++) { var f = form.elements[need[i][0]]; if (!f.value.trim()) { say(need[i][1], true); f.focus(); return; } }
-    if (!MAIL.test(form.elements.email.value.trim())) { say('Please enter a full email address, like name@example.com.', true); form.elements.email.focus(); return; }
-    var data = { country: chosen('country').value, size: String(count()) };
-    ['church', 'town', 'name', 'email', 'pays', 'company'].forEach(function (n) { data[n] = form.elements[n].value.trim(); });
-    go.disabled = true; say('Sending…');
-    post('/api/church-year', data).then(function (j) {
-      go.disabled = false;
-      if (!j.ok) { say(j.message || 'That did not go through. Please try again.', true); return; }
-      say(j.test ? j.message : '');
-      $('[data-mailed]').hidden = !j.emailed; $('[data-unmailed]').hidden = !!j.emailed;
-      if (window.va) window.va('event', { name: 'Church place reserved' });
-      if (!j.test) form.hidden = true;
-      var k = $('#kept'); k.hidden = false; k.focus();
-    }).catch(function () { go.disabled = false; say('The connection dropped. Please try again.', true); });
-  });
+  // The order page takes the country and the size in its address. The church's name goes with the visitor in their own browser, never in the address.
+  form.addEventListener('submit', function (ev) { ev.preventDefault(); location.href = '/church/order?c=' + chosen('country').value + (count() ? '&n=' + count() : ''); });
 
   var tellSay = sayer(tell), tellGo = $('.go', tell);
   tell.addEventListener('submit', function (ev) {
