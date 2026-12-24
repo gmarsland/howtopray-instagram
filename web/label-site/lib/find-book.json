@@ -619,6 +619,13 @@
    "house": "read"
   },
   {
+   "path": "/watch/the-full-movie",
+   "name": "Whose door will you knock on? The full movie",
+   "purpose": "The full movie, 11 minutes, free to watch and to show",
+   "words": "movie film cinema full long watch together church evening group ruth",
+   "house": "read"
+  },
+  {
    "path": "/watch/downhill",
    "name": "What time did He walk on the water?",
    "purpose": "One film, its words and verses, and one next step",

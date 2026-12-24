@@ -54,15 +54,29 @@
     return a[0] + (a[0].indexOf('?') > 0 ? '&' : '?') + 'utm_source=' + MARK + '&utm_medium=search' + (a[1] ? '#' + a[1] : '');
   }
   function row(x) { var li = document.createElement('li'), a = document.createElement('a'), b = document.createElement('b'), s = document.createElement('span'); a.href = mark(x[1]); b.textContent = x[0]; s.textContent = KIND[x[2]] || ''; s.className = 'fd-' + x[2]; a.appendChild(b); a.appendChild(s); a.setAttribute('data-found', x[1].replace(/^https:\/\/[^/]+/, '').replace(/\?.*/, '')); li.appendChild(a); return li; }
+  // somebody who does not want to live: a person who listens, at any hour, before anything else. Numbers read on their own pages on 25 December 2026 (Lifeline, 1737, 988, Samaritans)
+  var LISTEN = [['Australia', 'Lifeline', '13 11 14', '000'], ['New Zealand', 'Call or text', '1737', '111'], ['United States and Canada', 'Call or text', '988', '911'], ['United Kingdom', 'Samaritans', '116 123', '999'], ['Ireland', 'Samaritans', '116 123', '112']];
+  function home() {
+    var z = ''; try { z = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { /* then every country is shown */ }
+    return /^Australia\//.test(z) ? 0 : /^Pacific\/(Auckland|Chatham)$/.test(z) ? 1 : /^(US|Canada)\/|^Pacific\/Honolulu$|^America\/(New_York|Detroit|Kentucky|Indiana|Chicago|Menominee|North_Dakota|Denver|Boise|Phoenix|Los_Angeles|Anchorage|Juneau|Sitka|Nome|Adak|Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Moncton|St_Johns|Regina|Whitehorse|Yellowknife|Iqaluit)/.test(z) ? 2 : /^Europe\/(London|Belfast|Jersey|Guernsey|Isle_of_Man)$/.test(z) ? 3 : z === 'Europe/Dublin' ? 4 : -1;
+  }
+  // the same card in the search and in the menu of the book website: it brings its own colours, so that it can be read on every ground
+  var CARD = '.fd-help.fd-help{margin:.2rem 0 .8rem;padding:.8rem 1rem;border:0;border-radius:10px;background:#f5f0e4;color:#13233f}.fd-help p{margin:0;color:#13233f}.fd-help .fd-c{margin:.8rem 0 .3rem;font-weight:700}.fd-help .fd-t{display:flex;flex-wrap:wrap;gap:.5rem}.fd-help .fd-t a{display:inline-flex;align-items:center;min-height:48px;padding:.4rem 1rem;border-radius:8px;background:#13233f;color:#f5f0e4;font-weight:700;font-size:1.15rem;line-height:1.3;text-decoration:none}.fd-help .fd-t .fd-sos{background:none;color:#13233f;border:2px solid #13233f}.fd-help a:focus-visible,.fd-help summary:focus-visible{outline:3px solid #8a5f00;outline-offset:2px}.fd-help summary{min-height:48px;display:flex;align-items:center;cursor:pointer;color:#13233f;text-decoration:underline;text-underline-offset:4px}';
+  function listen(note) {
+    if (note.querySelector('.fd-t')) return;
+    note.classList.add('fd-help'); if (!document.getElementById('fd-card')) { var st = document.createElement('style'); st.id = 'fd-card'; st.textContent = CARD; document.head.appendChild(st); }
+    var at = home(), line = function (c) { return '<p class="fd-c">' + c[0] + '</p><p class="fd-t"><a href="tel:' + c[2].replace(/ /g, '') + '">' + c[1] + ' ' + c[2] + '</a><a class="fd-sos" href="tel:' + c[3] + '">In danger: ' + c[3] + '</a></p>'; };
+    note.innerHTML = '<p>You matter to God. Please talk to a person now. They listen at any hour, and they will not be shocked.</p>' + (at < 0 ? '' : line(LISTEN[at])) + '<details' + (at < 0 ? ' open' : '') + '><summary>' + (at < 0 ? 'Choose your country' : 'Another country') + '</summary>' + LISTEN.filter(function (c, i) { return i !== at; }).map(line).join('') + '<p class="fd-t"><a href="https://findahelpline.com" rel="noopener">Every other country</a></p></details>';
+  }
   function show() {
-    if (!LIST) return; var q = input.value.trim(), r, note = box.querySelector('.fd-note'); note.hidden = true; note.textContent = '';
+    if (!LIST) return; var q = input.value.trim(), r, note = box.querySelector('.fd-note'); note.hidden = true;
     if (!q) r = { list: FIRST.map(function (n) { return LIST.filter(function (x) { return x[0] === n; })[0]; }).filter(Boolean) };
     else r = search(q);
-    if (r.danger) { note.hidden = false; note.textContent = 'If you may be in danger, please call your emergency number now: 000 in Australia, 111 in New Zealand, 911 in the United States and Canada, 999 in the United Kingdom, 112 in Europe. Stay with somebody you trust. You matter to God.'; }
+    if (r.danger) { note.hidden = false; listen(note); }
     var none = q && !r.list.length; if (none) r.list = [LIST[0]].concat(LIST.filter(function (x) { return x[0] === 'The whole shop' || x[0] === 'Write to us'; }));
     out.textContent = ''; r.list.forEach(function (x) { out.appendChild(row(x)); });
     box.querySelector('.fd-h').textContent = !q ? 'What people often look for' : none ? 'Nothing has that name here. Perhaps one of these?' : r.hard ? 'Start here' : 'Found';
-    clearTimeout(asked); asked = setTimeout(function () { said.textContent = !q ? '' : none ? 'Nothing found. Three other places are listed.' : r.list.length + (r.list.length === 1 ? ' place found.' : ' places found.'); if (none) count('Search: nothing found'); }, 700);
+    clearTimeout(asked); asked = setTimeout(function () { said.textContent = !q ? '' : r.danger ? 'There are people to ring now, at the top of the list.' : none ? 'Nothing found. Three other places are listed.' : r.list.length + (r.list.length === 1 ? ' place found.' : ' places found.'); if (none) count('Search: nothing found'); }, 700);
   }
   function build() {
     var st = document.createElement('style');
@@ -71,12 +85,12 @@
       '.fd input{box-sizing:border-box;width:100%;margin-top:.7rem;min-height:56px;padding:.6rem 1rem;border:2px solid var(--g);border-radius:10px;background:#f5f0e4;color:#13233f;font:400 1.2rem/1.3 Carlito,Calibri,sans-serif;-webkit-appearance:none;appearance:none}.fd input::placeholder{color:#5a6275}.fd input:focus-visible{outline:3px solid var(--i);outline-offset:2px}' +
       '.fd-x{flex:none;width:48px;height:48px;border:0;border-radius:50%;background:none;color:var(--i);cursor:pointer;display:grid;place-items:center}.fd-x:hover{background:var(--l)}.fd-in{overflow-y:auto;overscroll-behavior:contain;padding:0 1.1rem 1.4rem}.fd .fd-h{margin:.4rem 0 .2rem;font:700 1rem/1.3 Carlito,Calibri,sans-serif;color:var(--s)}.fd ul{list-style:none;margin:0;padding:0}' +
       '.fd li a{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.1rem 1rem;min-height:52px;padding:.55rem .3rem;border-bottom:1px solid var(--l);color:var(--i);text-decoration:none}.fd li a:hover b{text-decoration:underline;text-underline-offset:4px}.fd li b{font:500 1.2rem/1.3 Gelasio,Georgia,serif}.fd li span{color:var(--s);font-size:1rem}.fd li .fd-pray{color:var(--g)}' +
-      '.fd :focus-visible{outline:3px solid var(--g);outline-offset:2px}.fd-note{margin:.2rem 0 .8rem;padding:.8rem 1rem;border-radius:10px;background:#f5f0e4;color:#13233f;font-weight:700}.fd-said{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}' +
+      '.fd :focus-visible{outline:3px solid var(--g);outline-offset:2px}.fd-said{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}' +
       '@media (max-width:26rem){.fd label{font-size:1.3rem}}@media (prefers-reduced-motion:no-preference){dialog.fd[open]{animation:fd-in .32s cubic-bezier(.22,.7,.2,1)}@keyframes fd-in{from{transform:translateY(-24px);opacity:0}}}@media print{dialog.fd{display:none}}';
     document.head.appendChild(st);
     box = document.createElement('dialog'); box.className = 'fd'; box.setAttribute('aria-labelledby', 'fd-l');
     box.innerHTML = '<form class="fd-top" role="search" method="dialog"><div class="fd-row"><label id="fd-l" for="fd-q">What are you looking for?</label><button type="button" class="fd-x" aria-label="Close the search"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>' +
-      '<input id="fd-q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" placeholder="A prayer, a T-shirt, my order"></form><div class="fd-in"><p class="fd-note" hidden></p><p class="fd-h">One moment.</p><ul></ul></div><p class="fd-said" role="status"></p>';
+      '<input id="fd-q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="80" placeholder="A prayer, a T-shirt, my order"></form><div class="fd-in"><div class="fd-note" hidden></div><p class="fd-h">One moment.</p><ul></ul></div><p class="fd-said" role="status"></p>';
     document.body.appendChild(box); input = box.querySelector('input'); out = box.querySelector('ul'); said = box.querySelector('.fd-said');
     box.querySelector('.fd-x').addEventListener('click', function () { box.close(); });
     box.addEventListener('click', function (e) { if (e.target === box) box.close(); var a = e.target.closest('[data-found]'); if (a) { e.stopPropagation(); count('Search: went to ' + a.getAttribute('data-found')); if (a.getAttribute('href').split('#')[0].split('?')[0] === location.pathname) box.close(); } });
@@ -86,7 +100,7 @@
       var ls = [].slice.call(out.querySelectorAll('a')), at = ls.indexOf(document.activeElement);
       if (e.key === 'ArrowDown') { e.preventDefault(); (ls[at + 1] || ls[0] || input).focus(); } else if (e.key === 'ArrowUp' && at >= 0) { e.preventDefault(); (ls[at - 1] || input).focus(); }
     });
-    box.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); var a = out.querySelector('a'); if (a && input.value.trim()) a.click(); });
+    box.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); var n = box.querySelector('.fd-note'), a = n.hidden ? out.querySelector('a') : null; if (!n.hidden) { n.querySelector('a').focus(); return; } if (a && input.value.trim()) a.click(); });
   }
   function load() {
     if (LIST) return Promise.resolve(LIST);
@@ -94,7 +108,7 @@
   }
   function open(from) { if (!box) build(); before = from || document.activeElement; if (!box.open) box.showModal(); input.focus(); if (LIST) show(); else load(); count('Search: opened'); }
   // for a page that draws its own box: lpFind.load().then(function () { lpFind.search('my son is sick').list }) gives rows of [name, address, kind, words]
-  window.lpFind = { load: load, search: search, open: open, mark: mark, kinds: KIND };
+  window.lpFind = { load: load, search: search, open: open, mark: mark, kinds: KIND, listen: listen };
   document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-find-open]'); if (b) { e.preventDefault(); open(b); } });
   document.addEventListener('keydown', function (e) { if (window.findKey === false || e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable || document.querySelector('dialog[open]')) return; e.preventDefault(); open(); });
 }());
