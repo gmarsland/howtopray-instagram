@@ -1,6 +1,6 @@
 // Paste into YouTube Studio (/videos/upload) with the clothing channel selected. One video:
 //   await up0(); await up1('wide')  ->  [await up2(),await pl(),await cov()]  ->  await step(3);await d1()
-//   ->  type the date, Return  ->  await d2()  ->  type "4:00 AM", Return  ->  await book()
+//   ->  type the date, Return  ->  await d2()  ->  type the time, Return (when() tells both)  ->  await book()
 // up1 reads the words from meta.json. book() presses the button only when it reads "Schedule" with the right day and time.
 // "Daily upload limit reached" is written at the foot of the window: look at a picture of the page after up1.
 window.deep=(s,r=document)=>{const o=[...r.querySelectorAll(s)];for(const e of r.querySelectorAll('*'))if(e.shadowRoot)o.push(...deep(s,e.shadowRoot));return o};
@@ -25,4 +25,5 @@ window.sch=async()=>{const e=deep('#second-container-expand-button').find(vis);i
 window.state=()=>({date:deep('#datepicker-trigger').filter(vis).map(x=>x.textContent.trim())[0],time:deep('ytcp-datetime-picker input, #time-of-day-container input').filter(vis).map(x=>x.value)[0],button:deep('#done-button').filter(vis).map(x=>x.textContent.trim())[0]});
 window.d1=async()=>{await sch();const f=()=>deep('ytcp-date-picker input, tp-yt-paper-dialog input').filter(vis).find(i=>/\d{4}/.test(i.value));if(!f()){deep('#datepicker-trigger').find(vis).click();await zz(900)}const i=f();i.focus();i.select();return i.value};
 window.d2=async()=>{const i=deep('input').filter(vis).find(i=>/^\d+:\d\d\s?[AP]M$/.test(i.value));i.focus();await zz(300);i.select();return i.value};
-window.book=async()=>{const d=META.melbourne.replace(' 4:00 AM','');const s=state();if(s.button!=='Schedule'||s.date!==d||!/^4:00\s?AM$/.test(s.time))return ['NOT BOOKED',s,d];lk();deep('#done-button').find(vis).click();await zz(4000);const g=btn(/^Got it$/);if(g){g.click();await zz(3000)}lk();return ['BOOKED',N,d,LINKS[N]]};
+window.when=()=>{const [,d,t]=META.melbourne.match(/^(.*\d{4}) (.*)$/);return [d,t]};
+window.book=async()=>{const [d,t]=when();const s=state();if(s.button!=='Schedule'||s.date!==d||s.time.replace(/\s/g,' ')!==t)return ['NOT BOOKED',s,d,t];lk();deep('#done-button').find(vis).click();await zz(4000);const g=btn(/^Got it$/);if(g){g.click();await zz(3000)}lk();return ['BOOKED',N,d,t,LINKS[N]]};
