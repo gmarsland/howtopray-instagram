@@ -102,7 +102,7 @@ ${doors(door('/send?utm_source=next', 'Send them a prayer', 'It takes less than 
 ${doors(door('/free-copy?utm_source=next', 'Give it to one person', 'Somebody you know is praying for someone sick. The whole audiobook is free for them too.'), door('/course?utm_source=next', 'Learn it one step at a time', `The course: a welcome and fourteen lessons, from 1 January. Each ends with one thing to do that week. ${COURSE}`), door('/church/kit?utm_source=next', 'Do it with your church this Sunday', 'A free kit: the words, the slides and the cards.'))}`, { mist: 1, id: 'listened' }),
     band(`<h2>I want to pray with other people</h2>
 <p>You were never meant to do this alone. Find one friend who will pray with you each week, and find a church where the sick are prayed for.</p>
-${doors(door('/the-app?utm_source=next', 'The free prayer app', 'Ask for prayer, and pray for others. Australia and New Zealand first, in January.'), door('/church?utm_source=next', 'Ask your pastor', 'A film and a few words you can send to them.'))}`, { id: 'together' }),
+${doors(door('/the-app?utm_source=next', 'The free prayer app', 'Ask for prayer, and pray for others. It opens first to people who are invited.'), door('/church?utm_source=next', 'Ask your pastor', 'A film and a few words you can send to them.'))}`, { id: 'together' }),
     band(`<h2>I am only beginning with Jesus</h2>
 ${doors(door('/jesus', 'Who is Jesus?', 'Who He is, and how to begin with Him today.'))}
 <p class='center'>Keep seeing your doctor. Jesus is the healer.</p>`, { mist: 1, id: 'beginning' }),
@@ -146,7 +146,7 @@ ${q('details', 'What do you know about me?', `<p>Very little, and we never sell 
 </section>
 <section class='ans'>
 <h2>Prayer</h2>
-${q('pray-for-me', 'Will you pray for me?', `<p>Please begin here, now: <a href='/pray'>a prayer for you, or for someone you love</a>. Then ask your own church. The Bible tells the sick to call the elders of the church to pray over them (James 5:14).</p><p>Please do not send us details of an illness by email. Our <a href='/the-app'>free prayer app</a> is made for asking, and opens first in Australia and New Zealand, in January.</p>`)}
+${q('pray-for-me', 'Will you pray for me?', `<p>Please begin here, now: <a href='/pray'>a prayer for you, or for someone you love</a>. Then ask your own church. The Bible tells the sick to call the elders of the church to pray over them (James 5:14).</p><p>Please do not send us details of an illness by email. Our <a href='/the-app'>free prayer app</a> is made for asking, and it opens first to people who are invited.</p>`)}
 ${q('promise', 'Do you promise that I will be healed?', `<p>No. Nobody should promise that. We tell you what the Bible says, we ask Jesus, and we never blame anyone who is still sick. Please keep seeing your doctor and keep taking your medicine.</p>`)}
 </section>
 </div>

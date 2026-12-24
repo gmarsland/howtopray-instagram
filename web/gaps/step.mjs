@@ -33,8 +33,8 @@ const WAYS = {
 const SEND = ['/jesus', '/next', '/about', '/crowd', '/healing-scriptures', '/give', '/prayed', '/quizzes', '/start', '/prayer-for-my-sick-child'];
 const BUTTON = '<p class="sendpage"><button class="btn sendbtn" type="button" data-send-page>Send this page to someone</button><span class="sendmsg" role="status" aria-live="polite"></span></p>\n  ';
 /* What pages outside /the-app say about the app: [until it opens, from opening day]. The loader for opening day passes open = true. */
-const DAY = ['Australia and New Zealand first, in January.', 'Open now in Australia and New Zealand. We will open in more countries when we can.'];
-const HELP = ['and opens first in Australia and New Zealand, in January.', 'and is open now in Australia and New Zealand. We will open in more countries when we can.'];
+const DAY = ['It opens first to people who are invited.', 'Open now in Australia and New Zealand. We will open in more countries when we can.'];
+const HELP = ['and it opens first to people who are invited.', 'and is open now in Australia and New Zealand. We will open in more countries when we can.'];
 const OLD = '<b>Help build the free prayer app</b><span>A free app where people ask for prayer by video and others pray for them. Coming soon to Kickstarter.</span>';
 export default async (get, root = './', words = './pages.mjs', open = false) => {
   const { pages } = await import(words);
