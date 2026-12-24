@@ -1190,3 +1190,46 @@ main > .bk:first-child { margin-top: 0; }
   .bd-kept:last-child:nth-child(odd) .bd-cover { grid-row: 1 / -1; }
   .bd-kept:last-child:nth-child(odd) .btn { align-self: start; }
 }
+
+/* the stranger's side: a phone over the code on the back, then the page it opens (shop-ui.js, scan) */
+.lx-scan { background: #f5f0e4; color: #262a31; padding: clamp(2.6rem, 6vw, 5rem) 0; }
+.lx-scan-w { text-align: center; max-width: 34rem; margin-inline: auto; }
+.lx-scan h2 { font-size: clamp(1.9rem, 4.6vw, 3.4rem); line-height: 1.08; letter-spacing: -0.01em; color: #13233f; text-wrap: balance; }
+.lx-scan-w > p { margin-top: 0.9rem; font-size: 1.12rem; line-height: 1.6; }
+.lx-scan-go .btn.navy { background: #1f3a63; color: #f5f0e4; }
+.lx-scan-said { text-align: center; max-width: 34rem; margin: 0.4rem auto 0; }
+.lx-scan-said p { margin-top: 0.9rem; line-height: 1.6; }
+.lx-scan-said .lx-link { color: #1f3a63; }
+.lx-scan-st { container-type: inline-size; position: relative; overflow: hidden; width: min(100%, 30rem); aspect-ratio: 4 / 5; margin: 1.6rem auto 0; border-radius: 14px; background: #e6dcc4; cursor: pointer; }
+.lx-scan-c { position: absolute; width: 170cqw; left: -35cqw; top: calc(56cqw - var(--cy) * 226.7cqw); transition: filter 0.4s, transform 0.6s; transform-origin: 50% calc(var(--cy) * 100%); }
+.lx-scan-c img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+.lx-ph { position: absolute; left: 0; top: 0; width: 46cqw; height: 88cqw; margin: -44cqw 0 0 -23cqw; border: 2cqw solid #0e1a30; border-radius: 7cqw; outline: 1px solid #d6b668; box-shadow: 0 5cqw 12cqw rgba(9, 18, 36, 0.4); overflow: hidden; pointer-events: none;
+  transform: translate(calc(var(--px, 0.8) * 100cqw), calc(var(--py, 0.86) * 125cqw)) rotate(var(--turn, 9deg)); transition: transform 0.85s cubic-bezier(0.3, 0.9, 0.3, 1), width 0.5s 0.1s, height 0.5s 0.1s, margin 0.5s 0.1s; }
+.lx-scan.hand .lx-ph { --turn: 0deg; transition-duration: 0.12s; }
+.lx-scan.hold .lx-ph, .lx-scan.open .lx-ph { --px: 0.5 !important; --py: 0.45 !important; --turn: 0deg; }
+.lx-scan.hold .lx-ph { transform: translate(50cqw, 56cqw); transition-duration: 0.85s; }
+.lx-scan.open .lx-ph { width: 70cqw; height: 116cqw; margin: -58cqw 0 0 -35cqw; transform: translate(50cqw, 66cqw); }
+.lx-scan.open .lx-scan-c { filter: brightness(0.6); }
+.lx-ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; opacity: 0; transition: opacity 0.35s 0.15s; }
+.lx-scan.open .lx-ph img { opacity: 1; }
+/* the four corners that a phone draws round a code */
+.lx-ph i { position: absolute; left: 50%; top: 50%; width: 36cqw; height: 36cqw; margin: -18cqw 0 0 -18cqw; --l: 0.9cqw; --s: 7cqw; --g: linear-gradient(#d6b668, #d6b668);
+  background: var(--g) 0 0 / var(--s) var(--l), var(--g) 0 0 / var(--l) var(--s), var(--g) 100% 0 / var(--s) var(--l), var(--g) 100% 0 / var(--l) var(--s), var(--g) 0 100% / var(--s) var(--l), var(--g) 0 100% / var(--l) var(--s), var(--g) 100% 100% / var(--s) var(--l), var(--g) 100% 100% / var(--l) var(--s); background-repeat: no-repeat; }
+.lx-scan.hold .lx-ph i { animation: lx-lock 0.3s 0.8s both; }
+@keyframes lx-lock { 50% { transform: scale(0.9); } }
+@media (min-width: 760px) {
+  .lx-scan-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+  .lx-scan-in { grid-template-rows: 1fr auto auto 1fr; row-gap: 0; }
+  .lx-scan-w { text-align: left; margin: 0; grid-row: 2; }
+  .lx-scan-said { text-align: left; margin: 0; grid-column: 1; grid-row: 3; min-height: 7rem; }
+  .lx-scan-st { margin: 0; grid-column: 2; grid-row: 1 / 5; }
+}
+@media (prefers-reduced-motion: reduce) { .lx-ph, .lx-ph img, .lx-scan-c { transition: none; } }
+
+/* find the size from something that fits (shop-ui.js, finder) */
+.lx-find { margin: 1.1rem 0; padding: 1.1rem 1.2rem; border: 1px solid var(--rule); }
+.lx-find label { display: block; font-weight: 700; line-height: 1.5; }
+.lx-find input { display: block; width: 100%; max-width: 14rem; margin-top: 0.6rem; padding: 0.7rem 0.8rem; font: inherit; font-weight: 400; font-size: 1.1rem; color: var(--ink); background: transparent; border: 1px solid #7d8493; border-radius: 6px; }
+.lx-find [role=status]:empty { display: none; }
+.lx-find [role=status] { margin-top: 0.8rem; font-size: 1.1rem; line-height: 1.5; }
+.lx-find .btn { margin: 0.6rem 0 0; display: block; }

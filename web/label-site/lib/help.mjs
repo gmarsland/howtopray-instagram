@@ -20,13 +20,22 @@ export function helpPage(js) {
   const CHARTS = [['Hoodies and crew jumpers', adult, 'Unisex sizing. These run small. Order one size up from your usual size.'], ['T-shirts', of('Heavyweight T-Shirt'), 'Unisex sizing.'], ['Women\u2019s relaxed T-shirts', of("Women's Relaxed T-Shirt"), ''], ['Kids\u2019 T-shirts', kidsTee, 'For the T-shirts with a line on the back.'], ['Kids\u2019 hoodies', of("Kids' Hoodie"), '']];
   const cell = (n) => `<td>${Math.round(n * 2.54)} cm<span>${Math.round(n * 10) / 10} in</span></td>`;
   const sizes = CHARTS.map(([name, rows, say], i) => `<details${i ? '' : ' open'}><summary>${name}</summary><div>${say ? `<p>${say}</p>` : ''}<table class="lx-size"><thead><tr><th scope="col">Size</th><th scope="col">Length</th><th scope="col">Width, laid flat</th></tr></thead><tbody>${list(rows).map((x) => `<tr><th scope="row">${x[0]}</th>${cell(x[1])}${cell(x[2])}</tr>`).join('')}</tbody></table></div></details>`).join('\n');
+  const land = (l) => l.replace(/^the /, 'The ');
+  const places = JSON.stringify(lands.map((l, i) => [land(l), tee[i], warm[i], i ? 'about 2 to 4 weeks' : 'about 3 to 7 working days'])).replace(/</g, '\\u003c');
+  const finder = `<div class="hp-find"><p><label for="hp-kind"><b>What would you like to wear?</b></label></p><select id="hp-kind">${CHARTS.map(([name, rows], i) => `<option value="${i}">${name}</option>`).join('')}</select>
+<form class="lx-find" data-find="${JSON.stringify(list(CHARTS[0][1]).map((x) => [x[0], x[2]])).replace(/"/g, '&quot;')}"><label>Measure one that fits you, across the chest, laid flat. How wide is it?<input type="text" inputmode="decimal" autocomplete="off" maxlength="8" placeholder="58 cm, or 23 in"></label><p role="status"></p></form></div>`;
+  const charts = JSON.stringify(CHARTS.map(([, rows]) => list(rows).map((x) => [x[0], x[2]])));
   return page({
     title: 'Postage, Returns and Contact · Jesus is the healer', path: HELP,
     description: 'What postage costs, how long an order takes, the size guide, what to do if something is wrong, how to pay, and how to write to us.',
     data: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Postage, returns and contact', url: SITE + HELP },
-    main: `<style>.help-pg section > p + p { margin-top: 0.9rem; } .help-pg table { max-width: 42rem; margin-bottom: 1rem; } .help-pg h2 { scroll-margin-top: 6rem; } .hp-sizes { max-width: 42rem; margin: 1.2rem 0; border-top: 1px solid var(--rule); } .hp-sizes details { border-bottom: 1px solid var(--rule); } .hp-sizes summary { padding: 0.9rem 0; font-weight: 700; font-size: 1.1rem; cursor: pointer; }</style>
+    main: `<link rel="stylesheet" href="/help.css">
+<section class="hp-top" aria-labelledby="hp-h"><div class="sh-wide hp-top-in"><div><h1 id="hp-h">Postage, returns and contact</h1><p>The answer you came for is probably here.</p></div>
+<div class="hp-to"><label for="hp-land">Where shall we post it?</label><select id="hp-land">${lands.map((l, i) => `<option value="${i}">${land(l)}</option>`).join('')}<option value="-1">Another country</option></select>
+<dl class="hp-ans" aria-live="polite"><div><dt>A T-shirt</dt><dd data-a="1">US$${tee[0]}</dd></div><div><dt>A hoodie or jumper</dt><dd data-a="2">US$${warm[0]}</dd></div><div class="wide"><dt>To make it</dt><dd>about 2 to 5 working days</dd></div><div class="wide"><dt>Then in the post</dt><dd data-a="3">about 3 to 7 working days</dd></div></dl></div></div></section>
 <div class="sh-wide gf help-pg">
-<h1>Postage, returns and contact</h1>
+<nav class="hp-nav" aria-label="On this page"><a href="#hp-post">What postage costs</a><a href="#hp-time">How long it takes</a><a href="#hp-size">Size guide</a><a href="#hp-back">If something is wrong</a><a href="#hp-pay">How you pay</a><a href="#hp-write">Write to us</a><a href="#hp-who">Who is behind the shop</a></nav>
+<div class="hp-main">
 <section aria-labelledby="hp-post"><h2 id="hp-post">What postage costs</h2>
 ${table}
 <p>These are close, not exact, for one piece of printed clothing for adults. A second piece in the same order usually adds less. For gifts, posters, puzzles and every other country, the checkout shows the postage to your address before you pay.</p>
@@ -36,7 +45,8 @@ ${table}
 <p>Gifts and knitted pieces have their own times. We cannot promise a day.</p>
 <p>Have you ordered already? While you wait, <a href="https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=label&amp;utm_medium=after-order">pray for someone</a>, or <a href="https://howtoprayforthesickandexpectamiracle.com/send?utm_source=label&amp;utm_medium=after-order">send them a prayer</a>. Both are free.</p></section>
 <section aria-labelledby="hp-size"><h2 id="hp-size">Size guide</h2>
-<p>Lay something that fits you well on a table. Measure it from the collar to the hem, and across the chest under the arms. Then find it here.</p>
+<p>Lay something that fits you well on a table. Measure it from the collar to the hem, and across the chest under the arms. Then type the width here, or find it in the tables.</p>
+${finder}
 <div class="hp-sizes">${sizes}</div>
 <p>A piece can differ by up to 5 cm (2 in).</p></section>
 <section aria-labelledby="hp-back"><h2 id="hp-back">If something is wrong</h2>
@@ -53,6 +63,14 @@ ${table}
 <p>The people and places in many pictures are made with artificial intelligence. The designs are the real ones.</p></section>
 <p class="gf-care">Nothing sold here is a promise of healing. Please keep seeing your doctor.</p>
 <p class="gf-go"><a class="btn line" href="/">See the whole shop</a></p>
-</div>`,
+</div></div>
+<script>(function () {
+  var P = ${places}, C = ${charts}, l = document.getElementById('hp-land'), k = document.getElementById('hp-kind'), f = document.querySelector('.hp-find .lx-find');
+  function say() { var p = P[+l.value]; [1, 2, 3].forEach(function (i) { document.querySelector('[data-a="' + i + '"]').textContent = p ? (i < 3 ? 'US$' : '') + p[i] : i < 3 ? 'Shown at checkout' : 'about 2 to 4 weeks'; }); }
+  var z = ''; try { z = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) { z = ''; }
+  var at = /^Australia/.test(z) ? 'Australia' : z === 'Europe/London' ? 'The United Kingdom' : /^Europe.(Berlin|Busingen)$/.test(z) ? 'Germany' : /^America.(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Regina|St_Johns|Montreal)$/.test(z) ? 'Canada' : '';
+  P.forEach(function (p, i) { if (p[0] === at) l.value = i; }); say(); l.addEventListener('change', say);
+  k.addEventListener('change', function () { f.setAttribute('data-find', JSON.stringify(C[+k.value])); f.querySelector('input').dispatchEvent(new Event('input', { bubbles: true })); });
+}());</script>`,
   });
 }

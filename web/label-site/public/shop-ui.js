@@ -125,8 +125,29 @@
     return '<details id="lx-sizes"><summary>Size guide</summary><div><p>' + (t === FLEECE ? 'This one runs small. Order one size up from your usual size.' : 'Lay a ' + (g.base === 'tee' ? 'T-shirt' : g.base) + ' that fits well on a table, and measure it the same way.') + '</p>' +
       '<table class="lx-size"><thead><tr><th scope="col">Size</th><th scope="col">Length</th><th scope="col">Width, laid flat</th></tr></thead><tbody>' +
       t.map(function (x) { return '<tr><th scope="row">' + x[0] + '</th>' + cell(x[1]) + cell(x[2]) + '</tr>'; }).join('') + '</tbody></table>' +
-      '<p class="sh-small">Length is from the collar to the hem. Width is across the chest, under the arms. A piece can differ by up to 5 cm (2 in).</p></div></details>';
+      finder(t, true) + '<p class="sh-small">Length is from the collar to the hem. Width is across the chest, under the arms. A piece can differ by up to 5 cm (2 in).</p></div></details>';
   }
+  // Find the size from something that fits: one number, in centimetres or inches. No width of ours is both (15 to 28 in, 38 to 71 cm), so nobody is asked which.
+  function finder(t, pick) {
+    return '<form class="lx-find" data-find="' + esc(JSON.stringify(t.map(function (x) { return [x[0], x[2]]; }))) + '"' + (pick ? ' data-pick' : '') + '><label>Measure one that fits you, across the chest, laid flat. How wide is it?' +
+      '<input type="text" inputmode="decimal" autocomplete="off" maxlength="8" placeholder="58 cm, or 23 in"></label><p role="status"></p></form>';
+  }
+  function findSize(f) {
+    var t = JSON.parse(f.getAttribute('data-find')), out = $('[role=status]', f), n = parseFloat($('input', f).value.replace(',', '.')), cm = n > 34, w = cm ? n / 2.54 : n;
+    if (!n || w < t[0][1] * 0.6 || w > t[t.length - 1][1] * 1.6) { out.innerHTML = ''; return; }
+    var got = t.filter(function (x) { return x[1] >= w - 0.5; })[0], say = function (x) { return cm ? Math.round(x * 2.54) + ' cm' : Math.round(x * 10) / 10 + ' in'; };
+    if (!got) { got = t[t.length - 1]; out.innerHTML = 'Our largest is <b>' + got[0] + '</b>, ' + say(got[1]) + ' wide. It would be smaller than yours.'; return; }
+    var b = f.hasAttribute('data-pick') && sizeButton(got[0]);
+    out.innerHTML = 'The nearest is our <b>' + got[0] + '</b>, ' + say(got[1]) + ' wide.' + (b ? ' <button type="button" class="btn navy" data-find-pick="' + esc(got[0]) + '">Choose ' + esc(got[0]) + '</button>' : '');
+    once('Size: found');
+  }
+  function sizeButton(name) { return $$('[data-size]').filter(function (k) { return k.getAttribute('data-size') === name && !k.hasAttribute('data-out'); })[0]; }
+  function findPick(name) {
+    var z = sizeButton(name); if (!z) return; z.click();
+    var ab = $('#sh-add'); if (ab) { ab.scrollIntoView({ block: 'center', behavior: REDUCE ? 'auto' : 'smooth' }); ab.focus({ preventScroll: true }); }
+  }
+  document.addEventListener('input', function (e) { var f = e.target.closest && e.target.closest('.lx-find'); if (f) findSize(f); });
+  document.addEventListener('submit', function (e) { if (e.target.matches('.lx-find')) { e.preventDefault(); findSize(e.target); } });
   function postTable(g) {
     var t = postOf(g);
     return t ? '<table class="lx-size"><thead><tr><th scope="col">Sent to</th><th scope="col">Postage</th></tr></thead><tbody>' + t.map(function (n, i) { return '<tr><th scope="row">' + POST_TO[i].replace(/^the /, 'The ') + '</th><td>about US$' + n + '</td></tr>'; }).join('') + '</tbody></table>' +
@@ -1491,6 +1512,46 @@
     var c = $('.lx-cine'); if (!c || REDUCE || !('IntersectionObserver' in window)) return;
     c.classList.add('moves'); new IntersectionObserver(function (es, me) { if (es[0].isIntersecting) { me.disconnect(); c.classList.add('on'); } }, { threshold: 0.25 }).observe(c);
   }
+  // The stranger's side of it (24 December 2026): hold a phone over the code in the maker's own picture, and the page that the code opens comes up.
+  // Every code on the clothes opens /wear (read with a code reader). The picture on the phone is that page as it is: take it again when /wear changes.
+  // Where the code sits in the maker's picture of a back, as a part of its width and height, measured on the pictures.
+  var CODE_AT = { 'Premium Hoodie': 0.606, 'Heavyweight Hoodie': 0.585, "Kids' Hoodie": 0.606, 'Premium Crew Jumper': 0.565, 'Heavyweight Crew Sweatshirt': 0.528, 'Heavyweight T-Shirt': 0.475, "Women's Relaxed T-Shirt": 0.44 };
+  function scan(ch) {
+    var g = ch.g, y = CODE_AT[g.kind], back = y && !g.quiet && pics(g, ch.c).back; if (!back) return '';
+    return '<section class="lx-scan" aria-labelledby="scan-h"><div class="sh-wide lx-scan-in"><div class="lx-scan-w"><h2 id="scan-h">Now be the stranger behind you.</h2><p>Somebody reads your back and takes out a phone. Hold it over the code.</p>' +
+      '<p class="lx-scan-go"><button type="button" class="btn navy" data-scan aria-expanded="false">Scan the code</button></p>' +
+      '</div>' +
+      '<div class="lx-scan-st" data-scan-stage style="--cy:' + y + '"><div class="lx-scan-c">' + img(back.src, 'The back of the ' + g.kind.toLowerCase() + ', with its code', { sizes: '(min-width: 960px) 50rem, 170vw', w: 1200 }) + '</div>' +
+      '<div class="lx-ph" aria-hidden="true"><i></i><img src="/covers/wear-page-v1.webp" alt="" width="780" height="1440" loading="lazy"></div></div><div class="lx-scan-said" role="status"></div></div></section>';
+  }
+  function scanDone() {
+    var x = $('.lx-scan'); if (!x || x.classList.contains('open')) return;
+    x.classList.remove('hold'); x.classList.add('open'); count('Scan: opened');
+    var b = $('[data-scan]', x); b.textContent = 'Scan it again'; b.setAttribute('aria-expanded', 'true');
+    $('.lx-scan-said', x).innerHTML = '<p><b>It opens a free prayer.</b> For them, or for someone they love. No email is asked for.</p><p><a class="lx-link" href="' + BOOK + '/wear?utm_source=label&amp;utm_medium=scan">Open the real page</a></p>';
+  }
+  function scanGo() {
+    var x = $('.lx-scan'), st = $('.lx-scan-st', x), b = $('[data-scan]', x);
+    if (x.classList.contains('open')) { x.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); b.textContent = 'Scan the code'; $('.lx-scan-said', x).innerHTML = ''; st.style.removeProperty('--px'); st.style.removeProperty('--py'); return; }
+    var r = st.getBoundingClientRect(); if (r.bottom > window.innerHeight || r.top < 0) st.scrollIntoView({ block: 'center', behavior: REDUCE ? 'auto' : 'smooth' });
+    if (REDUCE) { scanDone(); return; }
+    x.classList.add('hold'); setTimeout(scanDone, 1150);
+  }
+  // with a mouse the phone follows the hand, and opens when it is over the code
+  function scanLive() {
+    var st = $('[data-scan-stage]'); if (!st) return;
+    st.addEventListener('click', scanGo);
+    if (REDUCE || !window.matchMedia || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    var over = 0;
+    st.addEventListener('pointermove', function (e) {
+      var x = $('.lx-scan'), r = st.getBoundingClientRect(); if (x.classList.contains('open') || x.classList.contains('hold')) return;
+      var px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+      x.classList.add('hand'); st.style.setProperty('--px', px); st.style.setProperty('--py', py);
+      var on = Math.abs(px - 0.5) < 0.09 && Math.abs(py - 0.45) < 0.08;
+      if (on && !over) over = setTimeout(scanGo, 260); if (!on && over) { clearTimeout(over); over = 0; }
+    });
+    st.addEventListener('pointerleave', function () { clearTimeout(over); over = 0; $('.lx-scan').classList.remove('hand'); st.style.removeProperty('--px'); st.style.removeProperty('--py'); });
+  }
   // PART: the page has drawn itself from what it carried (window.lxOne, api/piece.mjs), and the whole list is still on its way
   var PART = false;
   function stub(g) { return g.items.some(function (p) { return p.stub; }); }
@@ -1524,7 +1585,7 @@
     if (ST.size) { var ch0 = chosen(); if (sizesOf(ch0.p, ch0.c).indexOf(ST.size) < 0) ST.size = ''; }
     box.innerHTML = '<div class="sh-wide">' + (S.sample ? SAMPLE_NOTE : '') +
       '<nav class="sh-crumbs" aria-label="Where you are"><a href="' + esc(shopHref()) + '">Shop</a><span aria-hidden="true">/</span><a id="lx-crumb" href="#"></a></nav>' +
-      '<div class="lx-pd"><div class="lx-pd-media"></div><div class="lx-pd-info"></div></div></div><div class="lx-pd-cine"></div><div class="lx-pd-rest"></div><div class="lx-pd-after"></div>';
+      '<div class="lx-pd"><div class="lx-pd-media"></div><div class="lx-pd-info"></div></div></div><div class="lx-pd-cine"></div><div class="lx-pd-scan"></div><div class="lx-pd-rest"></div><div class="lx-pd-after"></div>';
     document.body.classList.add('lx');
     var served = document.title;
     drawPiece();
@@ -1541,13 +1602,14 @@
     media.innerHTML = gallery(ch); inf.innerHTML = info(ch);
     var ci = $('.lx-pd-cine'), re = $('.lx-pd-rest'), html = cine(ch), fresh = !re.innerHTML;
     if (ci.told !== html) { ci.told = html; ci.innerHTML = html; cineLive(); scene(); }
+    var sc = $('.lx-pd-scan'), sh = scan(ch); if (sc.told !== sh) { sc.told = sh; sc.innerHTML = sh; scanLive(); }
     var open = $$('details[open] > summary', re).map(function (e) { return e.textContent; });
     re.innerHTML = rest(ch);
     if (!fresh) $$('details', re).forEach(function (e) { e.open = open.indexOf($('summary', e).textContent) >= 0; });
     var first = $('img', media); if (first) first.classList.remove('fd'); // it stands on the page already: no second fading in
     var cr = $('#lx-crumb'); if (cr) { cr.textContent = CAT_NAME[g.cat] || 'Shop'; cr.setAttribute('href', shopHref('cat=' + g.cat, '#shop-all')); }
     afterPiece(g);
-    shown(media); galWatch(); if (!ci.told) scene(); setPrice(); watchAdd(); teamSum();
+    shown(media); shown(sc); galWatch(); if (!ci.told) scene(); setPrice(); watchAdd(); teamSum();
     var sb = $('#sh-stick b'); if (sb) sb.textContent = title(g);
     try { history.replaceState(history.state, '', groupHref(g, ch.c && ch.c.key)); } catch (e) { /* sandbox */ }
     document.title = title(g) + (g.label || g.hero ? ' · ' + g.kind : '') + (title(g) === 'Jesus is the healer' ? '' : ' · Jesus is the healer');
@@ -1803,6 +1865,8 @@
     if (c('[data-course]')) { count('Course: opened from the shop'); return; }
     if ((b = c('a[href^="' + BOOK + '"]'))) { if (/#book|\/(audiobook|free-copy|read|buy|give)\b/.test(b.href)) count(/\/buy\/paperback/.test(b.href) ? 'To the book: paperback' : 'To the book'); return; }
     if (!ST) return;
+    if (c('[data-scan]')) { scanGo(); return; }
+    if ((b = c('[data-find-pick]'))) { findPick(b.getAttribute('data-find-pick')); return; }
     if (c('[data-guide]')) { var sg = $('#lx-sizes'); if (sg) { sg.open = true; sg.scrollIntoView({ block: 'center', behavior: REDUCE ? 'auto' : 'smooth' }); $('summary', sg).focus({ preventScroll: true }); } return; }
     if (c('[data-add]')) { addToBag(); return; }
     if ((b = c('[data-tq]'))) { var ts = b.getAttribute('data-s'); ST.team[ts] = Math.max(0, Math.min(20, (ST.team[ts] || 0) + +b.getAttribute('data-tq'))); teamSum(); return; }
