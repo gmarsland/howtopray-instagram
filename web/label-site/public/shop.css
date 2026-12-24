@@ -1135,3 +1135,7 @@ main > .bk:first-child { margin-top: 0; }
 .dr-c { margin: 0.6rem 0 1.2rem; }
 .dr .sh-small { margin-top: 1.2rem; color: #4a4f59; }
 @media (min-width: 760px) { .dr-pic { width: 19rem; } .dr-in { grid-template-columns: 19rem minmax(0, 30rem); justify-content: center; align-items: center; justify-items: start; text-align: left; gap: clamp(2rem, 6vw, 5rem); } }
+
+/* one thing moves at a time: the small lights rest while a card plays its film */
+.card-pic:has(.card-live.on) .lv { opacity: 0; transition: opacity 0.3s; }
+.lx-pic[data-live^="m-"]::after { display: none; }

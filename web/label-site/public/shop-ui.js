@@ -429,7 +429,7 @@
   // Graham, 24 December 2026, on the first picture of every piece: "a couple of seconds clip that does something kind of subtle and nice".
   // A moment made from the picture itself: /song/card/m-<name>-v1.mp4. The name is the picture's (a person), or the piece's key with its colour (a thing).
   // After it the card turns to its back, where there is one. The list holds only what has been made.
-  var MOMENTS = ' ';
+  var MOMENTS = ' c12cc9c6 33610dc6 7fceae2d 4e2ece50 heavyweight-t-shirt-jesus-is-the-healer-white heavyweight-crew-sweatshirt-jesus-is-the-healer-pink knitted-jumper-jesus-is-the-healer kids-t-shirt-jesus-is-the-healer 4503d4d5 6a1084c6 ';
   function momentOf(g, c, sh) {
     var name = sh ? sh.src.replace(/^.*\/|\.webp$/g, '') : g.key.replace(/--x$/, '').replace('--', '-') + (c && g.colours.length > 1 ? '-' + c.key : '');
     return MOMENTS.indexOf(' ' + name + ' ') < 0 ? '' : 'm-' + name;
@@ -463,7 +463,7 @@
       if (LIT !== box) return;
       if (!ask) { if (!FINE || !/^m-/.test(name)) nextLive(box); return; } // a moment under the pointer ends where it began, and rests
       li.classList.add('shown'); // the question is asked: the card turns to its back, then back to the person
-      backT = setTimeout(function () { if (LIT !== box) return; li.classList.remove('shown'); if (FINE) start(v); else nextLive(box); }, 2600);
+      backT = setTimeout(function () { if (LIT !== box) return; li.classList.remove('shown'); if (/^m-/.test(name) && FINE) return; if (FINE) start(v); else nextLive(box); }, 2600);
     });
     $('img', box).insertAdjacentElement('afterend', v); li.classList.add('lit'); start(v);
   }
