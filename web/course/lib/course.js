@@ -13,7 +13,7 @@ import { resendReady, sendEmail } from './resend.js';
 
 // One moment for everything: midnight in Los Angeles, 3 am in New York, 7 pm on 1 January in Melbourne.
 export const OPENS = Date.parse('2027-01-01T08:00:00Z');
-const WEEK = 7 * 24 * 3600 * 1000;
+const WEEK = 7 * 24 * 3600 * 1000, LETTERS_END = Date.parse('2027-02-23T08:00:00Z');
 export const LESSONS = [
   'The Key to Prayer', 'The God Who Heals', 'By His Stripes', 'Lay Hands on the Sick', 'He Sent His Word', 'Ask', 'Expectation', 'No Doubt',
   'Do Not Let Me Be Put to Shame', 'In the Name of Jesus Christ of Nazareth', 'Moved with Compassion', 'How to Pray for the Sick',
@@ -94,26 +94,29 @@ const P = (html) => `<p style="margin:0 0 16px;">${html}</p>`;
 const FOOT = 'You bought the course at howtoprayforthesickandexpectamiracle.com.';
 // A line is words, or [words, link words, address].
 const line = (l) => (Array.isArray(l) ? `${esc(l[0])} <a href="${esc(l[2])}" style="color:#1f3a63;font-weight:bold;">${esc(l[1])}</a>` : esc(l)), plain = (l) => (Array.isArray(l) ? `${l[0]} ${l[1]}: ${l[2]}` : l);
-function letter(subject, lines, button) {
+// off: why the letter comes, the words of the way out, and its address.
+export function letter(subject, lines, button, off = null) {
   const postal = process.env.POSTAL_ADDRESS || '';
   return {
     subject,
-    html: `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0;background:#f3f5f9;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-top:4px solid #a98431;"><tr><td style="padding:28px;font:17px/1.6 Georgia,'Times New Roman',serif;color:#262a31;">${P(esc(lines[0]))}<p style="margin:22px 0;"><a href="${esc(button[1])}" style="display:inline-block;background:#1f3a63;color:#ffffff;text-decoration:none;font:bold 17px Arial,sans-serif;padding:14px 22px;border-radius:6px;">${esc(button[0])}</a></p>${lines.slice(1).map((l) => P(line(l))).join('')}</td></tr><tr><td style="padding:0 28px 28px;font:13px/1.5 Arial,sans-serif;color:#5a6371;">${esc(FOOT)}${postal ? '<br>' + esc(postal) : ''}</td></tr></table></td></tr></table></body></html>`,
-    text: [lines[0], button.join(': '), ...lines.slice(1).map(plain), FOOT, postal].filter(Boolean).join('\n\n') + '\n',
+    html: `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0;background:#f3f5f9;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-top:4px solid #a98431;"><tr><td style="padding:28px;font:17px/1.6 Georgia,'Times New Roman',serif;color:#262a31;">${P(esc(lines[0]))}<p style="margin:22px 0;"><a href="${esc(button[1])}" style="display:inline-block;background:#1f3a63;color:#ffffff;text-decoration:none;font:bold 17px Arial,sans-serif;padding:14px 22px;border-radius:6px;">${esc(button[0])}</a></p>${lines.slice(1).map((l) => P(line(l))).join('')}</td></tr><tr><td style="padding:0 28px 28px;font:13px/1.5 Arial,sans-serif;color:#5a6371;">${esc(off ? off[0] : FOOT)}${off ? ` <a href="${esc(off[2])}" style="color:#5a6371;">${esc(off[1])}</a>.` : ''}${postal ? '<br>' + esc(postal) : ''}</td></tr></table></td></tr></table></body></html>`,
+    text: [lines[0], button.join(': '), ...lines.slice(1).map(plain), off ? `${off[0]} ${off[1]}: ${off[2]}` : FOOT, postal].filter(Boolean).join('\n\n') + '\n',
   };
 }
 export function linkEmail(link, now = Date.now()) {
   const before = now < OPENS, site = link.slice(0, link.indexOf('/course'));
   return letter(before ? 'Your place in the course is kept' : 'Your course is open', [
     before ? 'Thank you. Your place in the course How to Pray for the Sick is kept. This button opens your own page:' : 'Thank you. The course How to Pray for the Sick is yours. This button opens your own page:',
+    before ? 'You can begin tonight. Your first two pages are on it already, to print or to read on your phone: one to ask a friend to learn with you, and one to pray for somebody who is sick.' : '',
     before ? 'The Welcome and Lesson One open on Friday, 1 January 2027 (midnight in Los Angeles, 3 am in New York, 8 am in London, 7 pm in Melbourne). After that two lessons open each Friday, until the last one on 19 February.' : 'Two lessons open each Friday, from 1 January to 19 February 2027. Your page shows which ones are open.',
     'You watch on your own page, on a phone, a tablet or a computer. There is no password. Keep this email: the button is the way back to your page, and it is only for you.',
+    now < LETTERS_END ? 'While the course runs, we write to you twice a week: on Friday, when the lessons open, and on Tuesday, to ask how it went. Each letter has a line to stop them.' : '',
     [before ? 'While you wait, pray for somebody today.' : 'Pray for somebody today.', 'A free prayer to pray for them', site + '/pray?utm_source=course-email#them'],
     ['Learn it with a friend. Please send them this page, not your own link:', 'the course page', site + '/course?utm_source=friend'],
     'If a lesson does not open on its day, reply to this email and you will have all your money back. If you change your mind for any reason, reply by 31 January 2027 and you will have all your money back.',
     'Please keep seeing your doctor, and ask everyone you pray for to do the same.',
     'Jesus is the healer.', 'Graham Marsland',
-  ], ['Open my course', link]);
+  ].filter(Boolean), ['Open my course', link]);
 }
 // The same payment can arrive here twice (from Stripe, and when the buyer comes back). Resend sends one email for one idempotency key.
 export async function sendLink(session, origin, again = '') {

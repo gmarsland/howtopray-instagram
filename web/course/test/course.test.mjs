@@ -79,3 +79,21 @@ test('the page of a lesson: two are free at once, the others come on their day a
   assert.deepEqual((await pages(O + 7 * 86400e3)).slice(0, 6), ['/course/sheets/sheet-0-a4.pdf', '/course/sheets/sheet-1-a4.pdf', 'signed:course/page-02-a4.pdf', 'signed:course/page-03-a4.pdf', null, null]); // Lesson 3 is late, and its page is there; Lesson 5 waits for its day
   assert.equal((await pages(O + 14 * 86400e3))[4], null); // a page that is not whole is not shown
 });
+test('the letters: sixteen, on Fridays and Tuesdays, each once, only to those who paid and want them', async () => {
+  const L = await import(at + 'lib/course-letters.js'), api = await import(at + 'api/course/letters.js'), D = 86400e3;
+  assert.equal(L.LETTERS.length, 16); assert.deepEqual(L.LETTERS.map((l) => new Date(l.at).getUTCDay()), Array(8).fill([5, 2]).flat()); assert.equal(new Date(L.LETTERS[15].at).toISOString(), '2027-02-23T08:00:00.000Z');
+  assert.equal(L.dueLetter(O - 1), null); assert.equal(L.dueLetter(O).id, 'fri-0'); assert.equal(L.dueLetter(O + 20 * 3600e3), null); assert.equal(L.dueLetter(O + 4 * D).id, 'tue-0');
+  const get = (q, headers = { 'user-agent': 'vercel-cron/1.0' }, parts = {}) => api.GET(new Request('https://x.test/api/course/letters' + q, { headers }), { pause: 0, stopped: async () => new Set(), lessons: async () => course.LESSONS.map((l) => ({ ...l, state: 'open' })), ...parts });
+  const a = (id, email, more = {}) => session({ id: 'cs_test_' + id, created: Math.floor(O / 1000) - 500, customer_details: { email }, ...more });
+  const sold = [a('one1111111', 'one@example.com'), a('one2222222', 'One@example.com'), a('two1111111', 'two@example.com'), a('back111111', 'back@example.com', { payment_intent: { latest_charge: { refunded: true } } }), a('book111111', 'book@example.com', { metadata: { product: 'audiobook' } })];
+  box.answer = ({ path }) => ({ ok: true, status: 200, data: { data: /sessions$/.test(path) ? sold : [], has_more: false } });
+  clock(O + 12 * 60e3); mails.length = 0;
+  assert.equal((await get('', {})).status, 401); assert.deepEqual(await (await get('?dry=1', {})).json(), { ok: true, dry: true, letter: 'fri-0', late: [] }); assert.equal(mails.length, 0);
+  let r = await (await get('', undefined, { lessons: async () => course.LESSONS.map((l) => ({ ...l, state: l.n === 1 ? 'late' : 'open' })) })).json(); assert.deepEqual(r.late, [1]); assert.equal(mails.length, 0); // no letter says "open" about a lesson that is not there
+  r = await (await get('')).json(); assert.equal(r.sent, 2); assert.equal(mails.length, 2); assert.match(mails[0].subject, /open/); assert.match(mails[0].idempotencyKey, /^course-letter-fri-0-cs_test_/); assert.match(mails[0].headers['List-Unsubscribe'], /letters\?stop=/);
+  mails.length = 0; r = await (await get('', undefined, { stopped: async () => new Set([L.stopName('cs_test_two1111111')]) })).json(); assert.equal(r.sent, 1); assert.notEqual(mails[0].to, 'two@example.com');
+  process.env.COURSE_LETTERS = 'off'; mails.length = 0; await get(''); assert.equal(mails.length, 0); delete process.env.COURSE_LETTERS; done();
+  const code = L.stopCode(ID); assert.ok(L.readStop(code)); assert.equal(course.checkKey(code), null); assert.ok(!code.includes(ID)); for (const bad of ['', 'x', code + 'x', code.replace(/^./, (c) => c === 'A' ? 'B' : 'A')]) assert.equal(L.readStop(bad), null);
+  assert.match(await (await get('?stop=' + code)).text(), /<form method="post">/); assert.equal((await get('?stop=wrong')).status, 400);
+  for (const l of L.LETTERS) { const m = L.courseLetter(l, { link: 'https://x.test/course/watch#k', stop: 'https://x.test/s', site: 'https://x.test' }); assert.ok(m.subject && !/undefined|US\$|this week/.test(m.html + m.text), l.id); assert.equal(m.text.split('course/watch#k').length, 2); assert.match(m.text, /keep seeing your doctor/); assert.match(m.text, /Stop these letters: https/); }
+});
