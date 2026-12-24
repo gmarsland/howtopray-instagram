@@ -582,8 +582,8 @@
   "cover": "l-fall.jpg",
   "comment": "Where will you wear yours? (The shop is the first link on our channel. Tap our name.)",
   "size": 9416505,
-  "et_day": "2027-01-01",
-  "melbourne": "Jan 2, 2027 4:00 AM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "l-bird": {
   "title": "Say it again! | The parrots learned it",
@@ -595,8 +595,8 @@
   "cover": "l-bird.jpg",
   "comment": "What would a parrot learn in your kitchen? (The shop is the first link on our channel. Tap our name.)",
   "size": 10100555,
-  "et_day": "2027-01-02",
-  "melbourne": "Jan 3, 2027 4:00 AM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "l-listen2": {
   "title": "What you gonna do? | Watch the wall of the studio",
@@ -608,8 +608,8 @@
   "cover": "l-listen2.jpg",
   "comment": "Where do you listen: in the car, or in the kitchen?",
   "size": 7181894,
-  "et_day": "2027-01-03",
-  "melbourne": "Jan 4, 2027 4:00 AM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "l-lift": {
   "title": "Who you gonna tell? | Wait for the lift",
@@ -621,8 +621,8 @@
   "cover": "l-lift.jpg",
   "comment": "Who would you tell first? (The shop is the first link on our channel. Tap our name.)",
   "size": 7899074,
-  "et_day": "2027-01-04",
-  "melbourne": "Jan 5, 2027 4:00 AM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "otp90": {
   "title": "How do you lift somebody? One, two, three, pray!",
@@ -675,5 +675,57 @@
   "et_day": "2027-01-05",
   "melbourne": "Jan 6, 2027 4:00 AM",
   "size": 5177588
+ },
+ "p-late": {
+  "title": "Am I too old to help? | Watch the clock",
+  "desc": "Are you too old to help somebody who is sick? Never too late. Watch the clock.\n\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=late\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nTo open the shop, tap our name and then the first link.\n\nSend this to the oldest person you know who still prays.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianhoodie #christianclothing #grandma #nevertoolate",
+  "parts": [
+   "p-late.mp4"
+  ],
+  "list": "Hoodies and jumpers",
+  "cover": "p-late.jpg",
+  "comment": "Who is the oldest person who ever prayed for you? (The shop is the first link on our channel. Tap our name.)",
+  "size": 10194941,
+  "et_day": "2027-01-01",
+  "melbourne": "Jan 2, 2027 4:00 AM"
+ },
+ "p-stone": {
+  "title": "What if it weighs too much? | Watch the stone",
+  "desc": "What if it weighs too much? God carries the weight. Watch the stone.\n\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=stone\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nTo open the shop, tap our name and then the first link.\n\nSend this to someone who is carrying a lot this week.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI.\n\n#jesusisthehealer #prayforthesick #strongwoman #scotland #faith",
+  "parts": [
+   "p-stone.mp4"
+  ],
+  "list": "Learn to pray for someone who is sick",
+  "cover": "p-stone.jpg",
+  "comment": "What are you ready to put down today? (The shop is the first link on our channel. Tap our name.)",
+  "size": 7832894,
+  "et_day": "2027-01-02",
+  "melbourne": "Jan 3, 2027 4:00 AM"
+ },
+ "p-tower": {
+  "title": "How do you lift somebody? | Look who is at the top",
+  "desc": "How do you lift somebody? One, two, three, pray! Look who is at the top.\n\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=tower\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nTo open the shop, tap our name and then the first link.\n\nSend this to the people who hold you up.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI.\n\n#jesusisthehealer #prayforthesick #humantower #castellers #friends",
+  "parts": [
+   "p-tower.mp4"
+  ],
+  "list": "Learn to pray for someone who is sick",
+  "cover": "p-tower.jpg",
+  "comment": "Who is at the bottom of your tower, holding you up? (The shop is the first link on our channel. Tap our name.)",
+  "size": 11946824,
+  "et_day": "2027-01-03",
+  "melbourne": "Jan 4, 2027 4:00 AM"
+ },
+ "p-steps": {
+  "title": "What if the door is shut? | Watch the wall",
+  "desc": "What if the door is shut? Go in through the roof. Four friends did, in Mark 2.\n\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=steps\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nTo open the shop, tap our name and then the first link.\n\nSend this to someone who has knocked on every door.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI.\n\n#jesusisthehealer #prayforthesick #mark2 #faith #friends",
+  "parts": [
+   "p-steps.mp4"
+  ],
+  "list": "Learn to pray for someone who is sick",
+  "cover": "p-steps.jpg",
+  "comment": "Which door was shut, and how did you get in? (The shop is the first link on our channel. Tap our name.)",
+  "size": 6389352,
+  "et_day": "2027-01-04",
+  "melbourne": "Jan 5, 2027 4:00 AM"
  }
 }
