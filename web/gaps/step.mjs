@@ -57,8 +57,8 @@ export default async (get, root = './', words = './pages.mjs', open = false) => 
   const head = s.slice(0, m0), tail = s.slice(m1), row = s.match(/<div class="s-row">[\s\S]*?<div class="s-band" aria-hidden="true"><\/div>/); if (!row) fail('the windows of /start');
   const esc = (x) => x.replace(/&/g, '&amp;').replace(/'/g, '&#39;').replace(/</g, '&lt;');
   const form = read('/free-copy').match(/<form class="signup[^"]*" id="start"[\s\S]*?<\/form>/); if (!form) fail('the form on /free-copy');
-  const signup = form[0].replace(/\s*<div class="optins">[\s\S]*?<\/div>/, '').replace('class="signup light" id="start"', 'class="signup here" id="seven-form"').replace(/>Start listening free</, '>Send me the next six<').replace(/ autofocus/g, '');
-  if (signup.includes('checkbox') || !signup.includes('data-signup') || !signup.includes('Send me the next six') || !signup.includes('id="seven-form"')) fail('the form for /seven');
+  const signup = form[0].replace(/\s*<label[^>]*>\s*<input type="checkbox"[\s\S]*?<\/label>/g, '').replace(/\s*<div class="optins">\s*<\/div>/, '').replace(/class="signup[^"]*" id="start"/, 'class="signup here" id="seven-form"').replace(/(<button[^>]*type="submit"[^>]*>)[\s\S]*?<\/button>/, '$1Send me the next six</button>').replace(/ autofocus/g, '');
+  if (signup.includes('checkbox') || !signup.includes('data-signup') || !signup.includes('Send me the next six') || !signup.includes('id="seven-form"')) fail('the form for /seven: ' + signup);
   mkdirSync(root + 'public/seven', { recursive: true });
   for (const p of pages) {
     let h = head, k = 0;
