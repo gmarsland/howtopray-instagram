@@ -201,7 +201,7 @@
   "key": "p-late",
   "channel": "instagram",
   "due_at": "2026-12-24T09:55Z",
-  "status": "scheduled",
+  "status": "sent",
   "buffer_post_id": "6b2cca33a67e7d5caa7a3265",
   "asset": "6b2cc2d1a058d7495b4651dc",
   "film": "5 seconds",
@@ -216,7 +216,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "url": "https://www.instagram.com/reel/DhU7hjEz0iV/"
  },
  {
   "key": "FREE",
