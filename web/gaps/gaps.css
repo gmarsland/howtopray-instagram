@@ -18,3 +18,5 @@
 .gp .stack > :is(ul, ol, blockquote) + * { margin-top: 1.4rem; }
 .gp .stack > details + h2 { margin-top: 2rem; }
 .gp .prayer .care { font-style: normal; font-size: 1rem; }
+.gp-more { display: flex; flex-wrap: wrap; gap: .1rem 1.3rem; margin: .8rem 0 1rem; }
+.gp-more a { display: inline-flex; align-items: center; min-height: 44px; }

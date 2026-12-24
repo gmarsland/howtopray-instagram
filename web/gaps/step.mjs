@@ -19,6 +19,10 @@ const longer = (nav) => {
   return nav;
 };
 const SHORT = { '/contact': '/help', '/support': '/help', '/faq': '/help', '/refunds': '/help', '/press': '/hosts', '/media': '/hosts' };
+/* Pages with a foot of their own get one row. The quiet pages get nothing that is for sale. */
+const FREE = [['/pray', 'Free prayer'], ['/jesus', 'Who is Jesus?'], ['/next', 'What now?'], ['/40', 'Forty days of prayer'], ['/help', 'Help']];
+const MORE = [['/jesus', 'Who is Jesus?'], ['/next', 'What now?'], ['/40', 'Forty days of prayer'], ['/course', 'The course'], ['/the-app', 'The free prayer app'], ['/church', 'For churches'], ['/about', 'Who is Graham?'], ['/help', 'Help']];
+const OWN = { '/index': MORE, '/pray': MORE, '/night': FREE, '/evening': FREE, '/hand': FREE, '/hardest': FREE, '/healings': FREE };
 const way = (href, words) => `<section class="band gp-way"><div class="wrap narrow"><p><a href="${href}">${words}</a></p></div></section>\n`;
 const WAYS = {
   '/films': ['/jesus', 'Who is Jesus?'], '/christmas': ['/jesus', 'Who is Jesus, and how do I begin with Him?'],
@@ -57,15 +61,20 @@ export default async (get, root = './', words = './pages.mjs') => {
   writeFileSync(at('/audiobook/listen'), swap(read('/audiobook/listen'), '<p>Would you like a copy to underline, or to give to a friend?', '<p><b><a href="/next?utm_source=listen">What now? Choose one next step.</a></b></p>\n      <p>Would you like a copy to underline, or to give to a friend?', 'the end of the audiobook'));
   /* 5. the foot of every page that has one */
   const all = []; const walk = (d) => { for (const f of readdirSync(root + 'public' + d, { withFileTypes: true })) { if (f.isDirectory()) { if (!/^\/(films|fonts|shop|books|podcast)/.test(d + '/' + f.name)) walk(d + '/' + f.name); } else if (f.name.endsWith('.html')) all.push(d + '/' + f.name.slice(0, -5)); } }; walk('');
-  let n = 0; const without = [], link = `<link rel="stylesheet" href="${NEW}gaps.css?${V}">\n</head>`, js = `<script src="${NEW}gaps.js?${V}" defer></script>\n</body>`;
+  let n = 0, k = 0; const without = [], link = `<link rel="stylesheet" href="${NEW}gaps.css?${V}">\n</head>`, js = `<script src="${NEW}gaps.js?${V}" defer></script>\n</body>`;
   for (const p of all) {
     if (NOT.test(p)) continue;
     let t = readFileSync(root + 'public' + p + '.html', 'utf8'); const a = t.lastIndexOf('<nav aria-label="Footer">'), b = t.indexOf('</nav>', a);
-    if (a < 0) without.push(p); else { const nav = longer(t.slice(a, b)); if (!nav) fail('the foot of ' + p); t = t.slice(0, a) + nav + t.slice(b); n++; }
-    if (WAYS[p] || pages.some((x) => x.path === p)) t = t.replace('</head>', () => link);
+    if (OWN[p]) {
+      if (a >= 0) fail(p + ' has a new foot');
+      const f = t.lastIndexOf('<footer'), foot = t.slice(f), row = foot.match(/<p class="follow-us[^"]*">[\s\S]*?<\/p>/); if (f < 0 || !row) fail('the foot of ' + p);
+      t = t.slice(0, f) + foot.replace(row[0], () => `${row[0]}\n<nav class="gp-more" aria-label="More on this site">${OWN[p].map(([h, l]) => `<a href="${h}">${l}</a>`).join(' ')}</nav>`); k++;
+    } else if (a < 0) without.push(p); else { const nav = longer(t.slice(a, b)); if (!nav) fail('the foot of ' + p); t = t.slice(0, a) + nav + t.slice(b); n++; }
+    if (WAYS[p] || OWN[p] || pages.some((x) => x.path === p)) t = t.replace('</head>', () => link);
     if (pages.some((x) => x.path === p)) t = t.replace('</body>', () => js);
     writeFileSync(root + 'public' + p + '.html', t);
   }
+  if (!process.env.GAPS_MIN && k !== Object.keys(OWN).length) fail('the pages with a foot of their own');
   if (n < Number(process.env.GAPS_MIN || 100)) fail('the foot: only ' + n + ' pages have it');
   /* 6. the list for search engines */
   const map = root + 'public/sitemap.xml'; writeFileSync(map, swap(readFileSync(map, 'utf8'), '</urlset>', pages.map((p) => `  <url><loc>${SITE}${p.path}</loc></url>\n`).join('') + '</urlset>', 'the sitemap'));
