@@ -13,7 +13,7 @@ export default async function handler(req, res) {
   let s = null;
   try { s = await listOf(); } catch (e) { console.error('impossible: the list did not come:', e.message); }
   const on = (s && s.on && s.open !== false && s.pieces) || [];
-  const sale = (slug) => slug && on.find((p) => p.slug === slug && (!p.until || Date.now() < Date.parse(p.until)));
+  const sale = (slug) => slug && on.find((p) => p.slug === slug.split('?')[0] && (!p.until || Date.now() < Date.parse(p.until)));
   const list = MOMENTS.map(([n, q, a, ref, slug, name], i) => {
     const x = sale(slug);
     return `<li class="im-m"><button type="button" class="im-pic" data-moment="${i}" aria-label="Play this moment: ${esc(q)}"><img src="${pic(n, 'q')}" alt="" width="600" height="800" loading="lazy"><img class="im-a" data-src="${pic(n, 'a')}" alt="" width="600" height="800"><i>${PLAY}</i></button>

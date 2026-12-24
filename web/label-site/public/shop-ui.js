@@ -1308,6 +1308,7 @@
     var nav = performance && performance.getEntriesByType ? (performance.getEntriesByType('navigation')[0] || {}).type : '';
     if (back && nav === 'back_forward') { if (back.n > F.n) { F.n = back.n; draw(); } window.scrollTo(0, back.y || 0); }
     else if (location.hash === '#song-h') window.scrollTo(0, 0); // the film is the first thing on the page
+    else if (location.hash === '#in-the-film' && document.getElementById('in-the-film')) document.getElementById('in-the-film').scrollIntoView();
     else if (location.hash === '#shop-all' || F.who || F.cat || F.line) { var a = document.getElementById('shop-all'); if (a) a.scrollIntoView(); }
   }
   // the catalogue: the filters, the count, the cards
@@ -1524,7 +1525,13 @@
   function told(g) { var w = g.items[0].words || {}; return !!(g.wear && g.base && (g.label || g.hero) && w.gospel); }
   function verseOf(g, w) { return (w.more || []).filter(function (m) { return g.ref && /\d+:\d+(-\d+)?\.?$/.test(m); })[0] || ''; }
   function cine(ch) {
-    var g = ch.g, w = ch.p.words || {}; if (!told(g)) return '';
+    var g = ch.g, w = ch.p.words || {}, it = ITEM[g.key];
+    // a thing that has its scene: what is asked and what is answered, and the way to the whole film
+    if (it) return '<section class="lx-cine lx-asked" aria-labelledby="cine-h"><div class="lx-say-room" aria-hidden="true" style="background-image:url(/song/item/' + it[0] + '-v1.webp)"></div><div class="sh-wide lx-cine-in"><div class="lx-cine-w">' +
+      '<p class="lx-asked-q">' + esc(it[1]) + '</p><h2 id="cine-h">' + esc(it[2]) + '</h2><p class="lx-cine-g">Eighteen people ask. Eighteen times, Jesus is the answer. It takes ninety seconds.</p><p><a class="btn lx-btn-gold" href="/impossible?utm_source=label&amp;utm_medium=piece&amp;utm_content=' + it[0] + '">See the whole film</a></p></div></div></section>';
+    if (g.piece.slug === 'greeting-card') return '<section class="lx-cine lx-asked" aria-labelledby="cine-h"><div class="lx-say-room" aria-hidden="true" style="background-image:url(/song/greeting-v3.webp)"></div><div class="sh-wide lx-cine-in"><div class="lx-cine-w">' +
+      '<h2 id="cine-h">What do I write?</h2><p class="lx-cine-g">Say where they are today, and start with words that are ready for you. Change any of them. They are free.</p><p><a class="btn lx-btn-gold" href="/gifts-for-someone-who-is-sick#gw-h">Find the words</a></p></div></div></section>';
+    if (!told(g)) return '';
     var film = sceneOf(g, ch.c), one = photosOf(g, ch.c)[0], v = verseOf(g, w);
     var at = (/(?:[1-3] )?[A-Z][a-z]+ \d+:\d+(?:-\d+)?\.?$/.exec(v) || [''])[0], said = v.slice(0, v.length - at.length).trim(); // the words stay exact; three points show that the sentence began earlier or goes on
     if (/^[a-z]/.test(said)) said = '\u2026 ' + said; if (/[,;]$/.test(said)) said += ' \u2026'; if (said.split('\u201c').length > said.split('\u201d').length) said += '\u201d';
