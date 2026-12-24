@@ -1,0 +1,196 @@
+{
+ "pic": "people",
+ "close": 1169.49,
+ "chapters": [
+  {
+   "t": 26.23,
+   "title": "Is it really my place to pray for the sick?",
+   "pics": [
+    [
+     26.23,
+     "table"
+    ],
+    [
+     37.91,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 124.62,
+   "title": "There is no VIP lounge",
+   "pics": [
+    [
+     124.62,
+     "door"
+    ]
+   ]
+  },
+  {
+   "t": 180.43,
+   "title": "Unschooled, ordinary men",
+   "pics": [
+    [
+     180.43,
+     "people"
+    ]
+   ]
+  },
+  {
+   "t": 243.69,
+   "title": "The widening circle",
+   "pics": [
+    [
+     243.69,
+     "crowd"
+    ],
+    [
+     275.14,
+     "people"
+    ],
+    [
+     307.47,
+     "crowd"
+    ]
+   ]
+  },
+  {
+   "t": 355.17,
+   "title": "Ananias was afraid, and he went",
+   "pics": [
+    [
+     355.17,
+     "house"
+    ],
+    [
+     408.47,
+     "hand"
+    ]
+   ]
+  },
+  {
+   "t": 461.47,
+   "title": "In a car outside a train station",
+   "pics": [
+    [
+     461.47,
+     "road"
+    ],
+    [
+     530.01,
+     "phone"
+    ]
+   ]
+  },
+  {
+   "t": 563.87,
+   "title": "What Jesus asked us to do",
+   "pics": [
+    [
+     563.87,
+     "bible"
+    ]
+   ]
+  },
+  {
+   "t": 596.46,
+   "title": "Obedience is like a delivery",
+   "pics": [
+    [
+     596.46,
+     "letter"
+    ]
+   ]
+  },
+  {
+   "t": 712.57,
+   "title": "Why hands?",
+   "pics": [
+    [
+     712.57,
+     "hand"
+    ],
+    [
+     783.14,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 848.63,
+   "title": "Ask first, and be gentle",
+   "pics": [
+    [
+     848.63,
+     "voice"
+    ]
+   ]
+  },
+  {
+   "t": 880.94,
+   "title": "No promises, and no blame",
+   "pics": [
+    [
+     880.94,
+     "shield"
+    ],
+    [
+     956.59,
+     "doctor"
+    ]
+   ]
+  },
+  {
+   "t": 1065.82,
+   "title": "One thing to do this week",
+   "pics": [
+    [
+     1065.82,
+     "voice"
+    ]
+   ]
+  },
+  {
+   "t": 1097.66,
+   "title": "Pray with us",
+   "pics": [
+    [
+     1097.66,
+     "kneel"
+    ]
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "t": 214,
+   "d": 16.46153846153846,
+   "text": "When they saw the boldness of Peter and John and realized that they were unschooled, ordinary men, they marveled and took note that these men had been with Jesus.",
+   "ref": "Acts 4:13"
+  },
+  {
+   "t": 260,
+   "d": 9,
+   "text": "Whoever believes in Me will also do the works that I am doing.",
+   "ref": "From John 14:12"
+  },
+  {
+   "t": 293,
+   "d": 14.307692307692308,
+   "text": "After this, the Lord appointed seventy-two others and sent them two by two ahead of Him to every town and place He was about to visit.",
+   "ref": "Luke 10:1"
+  },
+  {
+   "t": 424,
+   "d": 9.538461538461538,
+   "text": "Something like scales fell from Saul’s eyes, and his sight was restored.",
+   "ref": "From Acts 9:18"
+  },
+  {
+   "t": 588,
+   "d": 9.076923076923077,
+   "text": "They will lay their hands on the sick, and they will be made well.",
+   "ref": "From Mark 16:18"
+  }
+ ]
+}

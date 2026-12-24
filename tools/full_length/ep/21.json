@@ -1,0 +1,234 @@
+{
+ "pic": "rock",
+ "close": 1239.91,
+ "chapters": [
+  {
+   "t": 24.63,
+   "title": "What do I do with my doubts?",
+   "pics": [
+    [
+     24.63,
+     "clock"
+    ],
+    [
+     72.82,
+     "table"
+    ]
+   ]
+  },
+  {
+   "t": 110.13,
+   "title": "I have no doubt",
+   "pics": [
+    [
+     110.13,
+     "letter"
+    ]
+   ]
+  },
+  {
+   "t": 163.07,
+   "title": "Faith is not pretending",
+   "pics": [
+    [
+     163.07,
+     "mountain"
+    ],
+    [
+     196.26,
+     "sunrise"
+    ],
+    [
+     263.23,
+     "phone"
+    ]
+   ]
+  },
+  {
+   "t": 315.1,
+   "title": "Faith is not pressure",
+   "pics": [
+    [
+     315.1,
+     "heart"
+    ],
+    [
+     340.84,
+     "shield"
+    ],
+    [
+     389.38,
+     "doctor"
+    ]
+   ]
+  },
+  {
+   "t": 436.66,
+   "title": "Peter on the water",
+   "pics": [
+    [
+     436.66,
+     "rock"
+    ],
+    [
+     521.25,
+     "hand"
+    ]
+   ]
+  },
+  {
+   "t": 552.83,
+   "title": "I do believe; help my unbelief",
+   "pics": [
+    [
+     552.83,
+     "hand-in-hand"
+    ]
+   ]
+  },
+  {
+   "t": 641.98,
+   "title": "Doubt you feed, and doubt you fight",
+   "pics": [
+    [
+     641.98,
+     "seed"
+    ],
+    [
+     698.42,
+     "cloud"
+    ]
+   ]
+  },
+  {
+   "t": 750.72,
+   "title": "Decide before you pray",
+   "pics": [
+    [
+     750.72,
+     "rock"
+    ]
+   ]
+  },
+  {
+   "t": 787.58,
+   "title": "Where faith comes from",
+   "pics": [
+    [
+     787.58,
+     "ear"
+    ],
+    [
+     857.22,
+     "bible"
+    ],
+    [
+     911.33,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 938.43,
+   "title": "A quiet hour",
+   "pics": [
+    [
+     938.43,
+     "bread"
+    ],
+    [
+     985.78,
+     "doctor"
+    ]
+   ]
+  },
+  {
+   "t": 1015.08,
+   "title": "When the doubt comes",
+   "pics": [
+    [
+     1015.08,
+     "cloud"
+    ],
+    [
+     1054.46,
+     "eye"
+    ]
+   ]
+  },
+  {
+   "t": 1079.55,
+   "title": "Faith as small as a mustard seed",
+   "pics": [
+    [
+     1079.55,
+     "seed"
+    ]
+   ]
+  },
+  {
+   "t": 1148.12,
+   "title": "One thing to do this week",
+   "pics": [
+    [
+     1148.12,
+     "letter"
+    ]
+   ]
+  },
+  {
+   "t": 1191.4,
+   "title": "Pray with us",
+   "pics": [
+    [
+     1191.4,
+     "kneel"
+    ]
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "t": 241,
+   "d": 18,
+   "text": "Yet he did not waver through disbelief in the promise of God, but was strengthened in his faith and gave glory to God, being fully persuaded that God was able to do what He had promised.",
+   "ref": "Romans 4:20–21"
+  },
+  {
+   "t": 461,
+   "d": 17.76923076923077,
+   "text": "“Lord, if it is You,” Peter replied, “command me to come to You on the water.” “Come,” said Jesus. Then Peter got down out of the boat, walked on the water, and came toward Jesus.",
+   "ref": "Matthew 14:28–29"
+  },
+  {
+   "t": 527,
+   "d": 12.846153846153847,
+   "text": "Immediately Jesus reached out His hand and took hold of Peter. “You of little faith,” He said, “why did you doubt?”",
+   "ref": "Matthew 14:31"
+  },
+  {
+   "t": 600,
+   "d": 9,
+   "text": "I do believe; help my unbelief!",
+   "ref": "From Mark 9:24"
+  },
+  {
+   "t": 714,
+   "d": 9.384615384615385,
+   "text": "He who doubts is like a wave of the sea, blown and tossed by the wind.",
+   "ref": "From James 1:6"
+  },
+  {
+   "t": 805,
+   "d": 9.538461538461538,
+   "text": "Consequently, faith comes by hearing, and hearing by the word of Christ.",
+   "ref": "Romans 10:17"
+  },
+  {
+   "t": 1100,
+   "d": 16.0,
+   "text": "If you have faith the size of a mustard seed, you can say to this mountain, ‘Move from here to there,’ and it will move. Nothing will be impossible for you.",
+   "ref": "From Matthew 17:20"
+  }
+ ]
+}
