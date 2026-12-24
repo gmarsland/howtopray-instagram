@@ -1,0 +1,12 @@
+/* /christmas: the film lies exactly over the picture */
+.xm .sky { position: relative; max-width: 60rem; margin-inline: auto; }
+.xm .sky video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.4s; pointer-events: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.xm .sky video.on { opacity: 1; }
+/* /give: one book turns out to be two, and the second comes a little towards the reader */
+@media (prefers-reduced-motion: no-preference) {
+  .pair.two img { animation: book-left 1.5s cubic-bezier(0.22, 0.8, 0.3, 1) 0.9s both; }
+  .pair.two img:last-child { animation-name: book-right; }
+}
+@keyframes book-left { from { transform: translateX(4rem); } to { transform: rotate(-4deg); } }
+@keyframes book-right { from { transform: translateX(-4rem); } 70% { transform: translateX(0.5rem) rotate(5deg) scale(1.05); } to { transform: rotate(4deg); } }
+@media print { .xm .sky video { display: none; } }
