@@ -108,7 +108,7 @@ ${reel || c?.film ? `<div id="reel" role="dialog" aria-modal="true" hidden><vide
   <button id="close" aria-label="Close, and go back to the house"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
 </div>
 </main>
-<script src="${NEW}house.js?3"></script>
+<script src="${NEW}house.js?4"></script>
 ${scripts}`;
   if (/lv-|front-v2\/front\.|\{\{/.test(page)) fail('something of the page before is left: ' + page.match(/.{30}(lv-|front-v2\/front\.|\{\{).{30}/)?.[0]);
   for (const id of ['pray', 'start', 'listen-free', 'book', 'shop', 'tell', 'more', 'name', 'words', 'christmas', 'birthday']) if (page.split(` id="${id}"`).length !== 2 && old.includes(` id="${id}"`)) fail('no place called #' + id);

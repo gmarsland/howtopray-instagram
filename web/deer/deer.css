@@ -1,0 +1,25 @@
+/* The short films made only for this website. A film stands still until it is reached, plays once, and rests on its last picture. */
+.deer{position:relative;isolation:isolate;overflow:hidden;background:#0a1428;display:grid;place-items:center;margin:0;padding:0;max-width:none}
+.deer .amb{position:absolute;inset:0;z-index:-1;background:0 0/100% 100%}
+.deer::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0a1428d9,#0a142800 38%,#0a142800 62%,#0a1428d9)}
+.deer .end,.deer .last{opacity:0;transition:opacity 2.6s ease-in-out}
+.deer.done .end{opacity:1}
+.deer .screen{position:relative;width:min(100vw,calc(92svh*9/16));aspect-ratio:9/16;overflow:hidden}
+.deer .screen>*,.deer-in .pane>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;max-width:none;margin:0}
+.deer .screen button{background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.deer .screen button[hidden]{display:none}
+.deer .screen button:focus-visible{outline:3px solid #fffaf0;outline-offset:-8px;box-shadow:inset 0 0 0 8px #13233f}
+.deer p{margin:0;padding:.7rem 1rem .8rem;font-size:1rem;line-height:1.3;color:#e9e4d8;text-align:center;max-width:none;width:100%;background:#0a1428}
+.still .last,.still .end{opacity:1;transition:none}
+/* on a wide screen the film melts into its own light, which reaches to both sides */
+@media(min-width:700px){.deer .screen{width:min(54vw,calc(min(94svh,60rem)*9/16));-webkit-mask:linear-gradient(90deg,#0000,#000 16%,#000 84%,#0000);mask:linear-gradient(90deg,#0000,#000 16%,#000 84%,#0000)}}
+/* a name, on the glass that the deer has breathed on */
+.deer .screen .misted{inset:auto 27% auto 23%;top:63.5%;width:50%;height:auto;text-align:center;font:italic 600 clamp(1rem,calc(15rem/var(--n,8)),2.1rem)/1.2 Gelasio,Georgia,serif;color:#fffaf0;text-shadow:0 0 6px #1a1512,0 0 14px #1a1512;opacity:0;transition:opacity 1.6s;white-space:nowrap}
+.deer.done .misted{opacity:.95;transition-delay:.4s}
+/* the dark window of the front page: the film brings its own room and its own frame */
+.deer-in>.in{visibility:hidden}
+.deer-in .pane{position:absolute;z-index:0;left:calc(var(--u)*.2);top:calc(var(--u)*.3);width:calc(var(--u)*1.1);height:calc(var(--u)*1.7);overflow:hidden;background:#0a1428}
+.deer-in .pane .last,.deer-in .pane .dayroom{opacity:0;transition:opacity 1.6s}
+#theirs.deer-in.lit .last{opacity:1}#theirs.deer-in .pane .dayroom{opacity:0}#theirs.deer-in.lit .pane .dayroom{opacity:var(--k);transition:opacity 2.6s}
+.deer-in.run form,.deer-in.run .mist{opacity:0!important;transition:opacity .5s}.deer-in form{transition:opacity 1s}
+@media print{.deer{display:none}}

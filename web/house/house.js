@@ -54,7 +54,7 @@ new IntersectionObserver((es, o) => { for (const e of es) if (e.isIntersecting |
 const name = $('#name'), light = $('#light'), named = $$('.their');
 const put = () => { const v = name.value.trim(); name.style.setProperty('--n', Math.max(6, name.value.length || 10)); named.forEach(n => { n.textContent = v || 'their name'; n.classList.toggle('lit', !!v); }); light.textContent = v ? 'Pray for ' + v : light.dataset.say; };
 name.addEventListener('input', put); put();
-$('#nameform').addEventListener('submit', e => { e.preventDefault(); const was = $('#theirs').classList.contains('on'); $('#theirs').classList.add('on'); count('Front: window lit'); $('#told').textContent = 'The light is on.'; name.blur(); setTimeout(() => $('#pray').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }), calm || was ? 0 : 1700); });
+$('#nameform').addEventListener('submit', e => { e.preventDefault(); const was = $('#theirs').classList.contains('on'); $('#theirs').classList.add('on'); count('Front: window lit'); $('#told').textContent = 'The light is on.'; name.blur(); setTimeout(() => $('#pray').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }), calm || was ? 0 : +$('#theirs').dataset.wait || 1700); });
 
 /* ---------- inside one window: it grows until it fills the screen, and the person sings the answer */
 const say = $('#say'), film = $('#film'), v = film.querySelector('video'), below = [$('#house'), $('#below')]; let open = -1, from = null, moving = null;
