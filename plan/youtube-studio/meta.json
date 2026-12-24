@@ -348,12 +348,12 @@
   "melbourne": "Dec 28, 2026 10:15 AM",
   "title_form": "question",
   "files": [
-   "media/repaired/full-movie/part-0.bin",
-   "media/repaired/full-movie/part-1.bin",
-   "media/repaired/full-movie/part-2.bin"
+   "media/repaired/full-movie-v2/part-0.bin",
+   "media/repaired/full-movie-v2/part-1.bin",
+   "media/repaired/full-movie-v2/part-2.bin"
   ],
   "thumb": "media/repaired/full-movie/cover-wide.jpg",
   "by": "studio",
-  "id": "pMuRGhBCfOg"
+  "old_id": "pMuRGhBCfOg"
  }
 }
