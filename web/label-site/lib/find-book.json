@@ -405,7 +405,7 @@
    "path": "/prayer/when-you-are-afraid",
    "name": "When you are afraid",
    "purpose": "One prayer and one verse for this one moment",
-   "words": "prayer afraid fear scared panic",
+   "words": "peace prayer afraid fear scared panic",
    "house": "pray"
   },
   {
@@ -447,7 +447,7 @@
    "path": "/prayer/when-worry-will-not-leave",
    "name": "When worry will not leave",
    "purpose": "One prayer and one verse for this one moment",
-   "words": "prayer worry anxiety anxious stress",
+   "words": "peace prayer worry anxiety anxious stress",
    "house": "pray"
   },
   {
@@ -799,6 +799,13 @@
    "purpose": "One question, answered in one episode",
    "words": "podcast episode listen",
    "house": "read"
+  },
+  {
+   "path": "/together",
+   "name": "Ask friends to pray at the same hour",
+   "purpose": "One name, one hour, and a link for two or three friends. Each sees it in their own time (Matthew 18:19-20)",
+   "words": "together friends same time hour group agree two or three gather prayer chain alarm calendar remind church family overseas",
+   "house": "pray"
   },
   {
    "path": "/tell",

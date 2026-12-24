@@ -69,7 +69,9 @@ ${cards ? `<section aria-labelledby="gf-gifts"><h2 id="gf-gifts">Gifts to send</
 ${words(here)}
 <section aria-labelledby="gf-today"><h2 id="gf-today">If you are seeing them today</h2>
 <p>The gifts from our shop are made after you order, and then posted. That usually takes weeks, not days, and we cannot promise a day. If they are in hospital now, print a prayer card at home and take it with you. The cards are free.</p>
-<p class="gf-go"><a class="btn line" href="${go('/cards', 'today')}">Print a free prayer card</a></p></section>
+<p class="gf-go"><a class="btn line" href="${go('/cards', 'today')}">Print a free prayer card</a></p>
+<p style="margin-top:1.4rem">You cannot go to them? Ask two or three friends to pray at the same hour, each at home. That is free too.</p>
+<p class="gf-go"><a class="btn line" href="${go('/together', 'together')}">Ask friends to pray at the same hour</a></p></section>
 <p class="gf-care">Nothing sold here is a promise of healing. Keep seeing your doctor.</p>
 <p class="gf-go"><a class="btn line" href="/">See the whole shop</a></p>
 </div>`,
