@@ -2213,8 +2213,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-25T08:28Z",
-  "status": "scheduled",
-  "note": "four day mix of 24 December; words in log/posts.json"
+  "status": "draft",
+  "note": "four day mix of 24 December; words in log/posts.json Held 24 December: its picture prints January 2027."
  },
  {
   "queue_id": "XMAS90",
