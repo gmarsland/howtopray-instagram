@@ -14,6 +14,8 @@ export default (get, root = '') => {
   const keys = Object.keys(es.needs); if (keys.join() !== Object.keys(pt.needs).join()) stop('the two languages do not hold the same needs');
   const alternates = (k) => [['en', es.needs[k][0]], ['es', 'es/' + es.needs[k][1]], ['pt', 'pt/' + pt.needs[k][1]], ['x-default', es.needs[k][0]]].map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE}/${p}">`).join('\n');
   const list = (w, but) => `<ul class="nd">${keys.filter((k) => k !== but).map((k) => `<li><a href="/${w.home}/${w.needs[k][1]}">${w.needs[k][3]}</a></li>`).join('')}</ul>`;
+  // the letter with a name on it (/es/enviar, /pt/enviar, built by letter-es-load.mjs); the parents' page opens it for friends who pray along
+  const letter = (w, k) => `<p>${w.letter}</p>\n<p class="acts"><a class="btn line" href="/${w.home}/enviar#${k === 'child' ? 'with-me' : 'sick'}">${w.letterGo}</a></p>\n`;
   const CSS = '<style>.ev h1{font-size:min(clamp(2.2rem,8.5vw,3.5rem),12vw)}.ev h1,.band h2{overflow-wrap:break-word}.nd{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}.nd li{border-bottom:1px solid var(--rule)}.nd a{display:block;padding:.8rem 0;min-height:44px;font-family:var(--serif);font-size:1.15rem;line-height:1.35}.stack>.nd,.stack>.do{margin-top:1.1rem}.do{padding-left:1.3em}.do li+li{margin-top:.8rem}</style>\n';
 
   for (const w of [es, pt]) for (const k of keys) {
@@ -63,7 +65,7 @@ export default (get, root = '') => {
 <h2>${w.sendH}</h2>
 <p class="msg" id="m-one">${esc(text)}</p>
 <p class="acts"><a class="btn" href="https://wa.me/?text=${encodeURIComponent(text)}">${w.wa}</a> <button type="button" class="btn line cp" data-from="m-one">${w.copyWords}</button></p>
-</div></section>
+${k === 'thanks' ? '' : letter(w, k)}</div></section>
 <section class="band mist"><div class="wrap narrow stack">
 <h2>${w.moreH}</h2>
 ${list(w, k)}
@@ -84,6 +86,7 @@ ${list(w, k)}
     let t = shells[w.home]; const at = t.indexOf('<section class="band mist" id="como"'); if (at < 0) stop('no steps on /' + w.home);
     const tail = t.slice(at).replace(/<section class="band( mist)?"/g, (m, mist) => (mist ? '<section class="band"' : '<section class="band mist"'));
     t = t.slice(0, at) + `<section class="band mist" id="${w === es ? 'necesidades' : 'necessidades'}"><div class="wrap narrow stack">\n<h2>${w.listH}</h2>\n<p>${w.listP}</p>\n${list(w)}\n</div></section>\n` + tail;
+    t = swap(t, /(<p class="acts"><a class="btn"[^>]*>[^<]*<\/a> <button[^>]*data-from="m-sick">[^<]*<\/button><\/p>\n)/, t.match(/<p class="acts"><a class="btn"[^>]*>[^<]*<\/a> <button[^>]*data-from="m-sick">[^<]*<\/button><\/p>\n/)?.[0] + letter(w), '/' + w.home);
     writeFileSync(P + w.home + '.html', swap(t, '</head>', CSS + '</head>', '/' + w.home));
   }
 
