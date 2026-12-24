@@ -1,0 +1,6 @@
+const { chromium } = require('playwright'), fs=require('fs');
+const f=(w,s)=>`@font-face{font-family:Gelasio;font-weight:${w};font-style:${s};src:url(data:font/woff2;base64,${fs.readFileSync(`/tmp/pr/fonts/gelasio-latin-${w}-${s}.woff2`).toString('base64')})}`;
+const em=`<svg viewBox="-50 -50 100 100" width="76" height="76"><g fill="none" stroke="#d6b668" stroke-width="3" stroke-linecap="round"><circle r="21"/>${[...Array(12)].map((_,i)=>`<path d="M0 -30V-${i%3?37:43}" transform="rotate(${i*30})"/>`).join('')}<path d="M0 -12V12M-7 -4H7"/></g></svg>`;
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:760,height:100}});
+await p.setContent(`<style>${f(600,'normal')}${f(400,'italic')}*{margin:0}body{width:760px;height:100px;background:radial-gradient(circle at 30% 40%,#2b4670,#13233f 80%);display:flex;align-items:center;justify-content:center;gap:20px}</style>${em}<div><div style="font:600 31px Gelasio;color:#f5f0e4">Jesus is the healer.</div><div style="font:italic 400 19px Gelasio;color:#d6b668;margin-top:2px">Thank you. May He bless whoever this is for.</div></div>`);
+await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:'shop/receipt-banner.png'});await b.close()})()
