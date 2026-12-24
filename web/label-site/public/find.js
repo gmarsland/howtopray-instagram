@@ -10,7 +10,9 @@
   var FIRST = ['A free prayer for tonight', 'The whole shop', 'The audiobook, free', 'The book, every edition', 'The podcast, free', 'For your church', 'Where is my order?', 'Who is Jesus?'];
   // words of fear and grief: the prayer comes first, and nothing that is sold is shown
   var HARD = /\b(afraid|scared|terrified|fright\w*|panic\w*|anxi\w*|dying|die|died|dead|death|funeral|grie\w*|widow\w*|passed away|miscarr\w*|stillb\w*|terminal|palliative|hospice|cancer|tumou?r|chemo\w*|icu|intensive care|coma|stroke|hopeless|no hope|lonely|alone|depress\w*|despair|suicid\w*|kill myself|end it|end my life|self.?harm|hurt myself|want to die|give up|help me|abuse\w*|emergency)\b/i;
-  var DANGER = /suicid|kill myself|end it all|end my life|self.?harm|hurt myself|want to die|don.?t want to live/i;
+  var DANGER = /suicid|kill myself|end it all|end my life|self.?harm|hurt myself|want to die|don.?t want to live|(cut|cutting) myself|better off dead|no reason to live|overdose/i;
+  // somebody has died: words for the person who is left, never a page about somebody who is sick
+  var GONE = /\b(died|dead|death|funeral|burial|buried|cremat\w*|grie[fv]\w*|mourn\w*|widow\w*|passed (away|on)|miscarr\w*|stillb\w*|lost (my|our|her|his|a|the) (\w+ )?(mum|mom|mother|dad|father|wife|husband|son|daughter|child|baby|brother|sister|friend|partner|gran\w*|nan\w*|uncle|aunt\w*|cousin|twins?))\b/i, FORGONE = ['For someone who is grieving', 'Awake in the night', 'For a broken heart', 'When you feel alone'], FORDANGER = ['A free prayer for tonight', 'Awake in the night', 'When you feel alone', 'In the darkest valley'];
   var SMALL = /^(a|an|the|i|is|my|me|to|for|of|on|in|and|do|does|how|what|where|can|you|your|with|it|am|are|have|need|want|get|some|who|has|had|have|been|there|this|that|we|he|she)$/;
   // somebody close is ill, and nothing was said of a gift or a thing to buy: the same
   var ILL = /\b(sick|ill|illness|unwell|hospital|surger\w*|operation|diagnos\w*|pain|disease)\b/i, THING = /\b(gifts?|present|puzzles?|jigsaw|shirts?|t-?shirts?|hoodies?|jumpers?|cards?|buy|mugs?|blankets?|books?|audiobook|kindle|course|podcast|app|shop|poster|candle|journal|calendar|sign|church|film|kit)\b/i;
@@ -29,8 +31,10 @@
   }
   function hit(t, words) { var best = 0; for (var i = 0; i < words.length; i++) { var w = words[i], v = w === t ? 3 : (t.length > 1 && w.indexOf(t) === 0) || (w.length > 3 && t === w + 's') ? 2 : near(t, w) ? 1 : 0; if (v > best) best = v; } return best; }
   function search(q) {
+    var named = function (l) { return l.map(function (n) { return LIST.filter(function (x) { return x[0] === n; })[0]; }).filter(Boolean); };
     var all = plain(q).split(' ').filter(Boolean), ts = all.filter(function (t) { return !SMALL.test(t); }); if (!ts.length) ts = all;
-    var danger = DANGER.test(q.replace(/\u2019/g, "'")), thing = THING.test(q), hard = danger || HARD.test(q) || (ILL.test(q) && !thing), hits = [];
+    var danger = DANGER.test(q.replace(/\u2019/g, "'")), gone = !danger && GONE.test(q) && !/dead sea|(raises?|raised|raising|from) the dead|dead to life/i.test(q), thing = THING.test(q), hard = danger || HARD.test(q) || (ILL.test(q) && !thing), hits = [];
+    if (danger || gone) { var few = named(danger ? FORDANGER : FORGONE); if (few.length) return { list: few, hard: true, danger: danger }; }
     // a word that nearly fits counts only when no name or word fits it well
     var loose = {}; ts.forEach(function (t) { loose[t] = !LIST.some(function (x) { return hit(t, x.n) > 1 || hit(t, x.w) > 1; }); });
     LIST.forEach(function (x, i) {
@@ -39,6 +43,8 @@
       if (n && (n === ts.length || (n / ts.length >= 0.5 && s >= 3) || hard)) hits.push([s + (n === ts.length ? 6 : 0) + (x[2] === 'wear' && x[1].indexOf('?g=') > 0 ? 0 : 0.6) - i / 1000, x]);
     });
     hits.sort(function (a, b) { return b[0] - a[0]; });
+    // the first find is a prayer, and nobody asked for a thing: then nothing that is sold stands under it
+    if (!thing && hits.length && hits[0][1][2] === 'pray') hits = hits.filter(function (h) { return h[1][2] !== 'wear' && h[1][2] !== 'buy'; });
     var r = hits.map(function (h) { return h[1]; }).slice(0, hard ? 6 : 12), p = LIST[0];
     if (hard) { r = r.filter(function (x) { return x !== p; }); r.unshift(p); }
     return { list: r, hard: hard, danger: danger };
@@ -52,7 +58,7 @@
     if (!LIST) return; var q = input.value.trim(), r, note = box.querySelector('.fd-note'); note.hidden = true; note.textContent = '';
     if (!q) r = { list: FIRST.map(function (n) { return LIST.filter(function (x) { return x[0] === n; })[0]; }).filter(Boolean) };
     else r = search(q);
-    if (r.danger) { note.hidden = false; note.textContent = 'If you may be in danger, please call your emergency number now: 000 in Australia, 911 in the United States and Canada, 999 in the United Kingdom, 112 in Europe. Stay with somebody you trust. You matter to God.'; }
+    if (r.danger) { note.hidden = false; note.textContent = 'If you may be in danger, please call your emergency number now: 000 in Australia, 111 in New Zealand, 911 in the United States and Canada, 999 in the United Kingdom, 112 in Europe. Stay with somebody you trust. You matter to God.'; }
     var none = q && !r.list.length; if (none) r.list = [LIST[0]].concat(LIST.filter(function (x) { return x[0] === 'The whole shop' || x[0] === 'Write to us'; }));
     out.textContent = ''; r.list.forEach(function (x) { out.appendChild(row(x)); });
     box.querySelector('.fd-h').textContent = !q ? 'What people often look for' : none ? 'Nothing has that name here. Perhaps one of these?' : r.hard ? 'Start here' : 'Found';
