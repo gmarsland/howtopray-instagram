@@ -5,8 +5,10 @@ export const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => 
 
 const EMBLEM = '<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10"/><g stroke-width="1.3"><path d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></g></svg>';
 const book = (path, place) => { const [p, h] = path.split('#'); return BOOK + p + '?utm_source=label&amp;utm_content=' + place + (h ? '#' + h : ''); };
-const NAV = [['/pray', 'Free prayer', 'Prayer'], ['/cards', 'Prayer cards', 'Cards'], ['/films', 'The films', 'Films'], ['/#book', 'The book', 'Book'], ['/audiobook', 'The audiobook', 'Audiobook'], ['/podcast', 'The podcast', 'Podcast']];
-const FOOT = [['/pray', 'Free prayer'], ['/cards', 'Prayer cards'], ['/films', 'The films'], ['/#book', 'The book'], ['/audiobook', 'The audiobook'], ['/podcast', 'The podcast'], ['/40', 'Forty days of prayer'], ['/church', 'For churches'], ['/app', 'Help build the prayer app'], ['/privacy', 'Privacy']];
+const NAV = [['/pray', 'Free prayer', 'Prayer'], ['/cards', 'Prayer cards', 'Cards'], ['/films', 'The films', 'Films'], ['/books', 'The book', 'Book'], ['/audiobook', 'The audiobook', 'Audiobook'], ['/podcast', 'The podcast', 'Podcast']];
+const OURS = ['/books']; // these stand in the shop itself
+const at = (p, place) => (OURS.includes(p) ? p : book(p, place));
+const FOOT = [['/pray', 'Free prayer'], ['/cards', 'Prayer cards'], ['/films', 'The films'], ['/books', 'The book'], ['/audiobook', 'The audiobook'], ['/podcast', 'The podcast'], ['/40', 'Forty days of prayer'], ['/church', 'For churches'], ['/app', 'Help build the prayer app'], ['/privacy', 'Privacy']];
 
 // Runs before anything is drawn: the list of pieces is asked for at once, beside the script and not after it (shop-ui.js takes window.lxList),
 // (a piece's page carries its own piece, api/piece.mjs, so there the list is asked for after the piece is drawn)
@@ -53,7 +55,7 @@ ${data ? '<script type="application/ld+json">' + JSON.stringify(data).replace(/<
 ${STRIP}
 <header class="top"><div class="wrap">
   <a class="brand" href="/" aria-label="Jesus is the healer, home">${EMBLEM}<span>Jesus is the healer</span></a>
-  <nav aria-label="Site"><a href="/"${path === '/' ? ' aria-current="page"' : ''}>Shop</a>${NAV.map(([p, w, t]) => `<a href="${book(p, 'menu')}"><span class="wide">${w}</span><span class="tight">${t}</span></a>`).join('')}</nav>
+  <nav aria-label="Site"><a href="/"${path === '/' ? ' aria-current="page"' : ''}>Shop</a>${NAV.map(([p, w, t]) => `<a href="${at(p, 'menu')}"${path === p ? ' aria-current="page"' : ''}><span class="wide">${w}</span><span class="tight">${t}</span></a>`).join('')}</nav>
   <button type="button" id="sh-bagbtn" class="bagbtn" aria-haspopup="dialog">${BAGICON}<span aria-hidden="true">Bag</span><b id="sh-bagn" aria-hidden="true" hidden>0</b></button>
 </div></header>
 <main id="main"${main ? ' data-shop-bag' : ''}>
@@ -65,10 +67,10 @@ ${main || `<section class="band" data-shop-closed${closedHidden ? ' hidden' : ''
 </main>
 <footer><div class="wrap">
   <p class="glory">Jesus is the healer.</p>
-  <p class="care">The clothes come from the book <a href="${book('/#book', 'foot')}">How to Pray for the Sick and Expect a Miracle</a>, by Graham Marsland.</p>
+  <p class="care">The clothes come from the book <a href="/books">How to Pray for the Sick and Expect a Miracle</a>, by Graham Marsland.</p>
   <p class="care">This site and the book are not medical advice. Please keep seeing your doctor and following any treatment you have been prescribed. In an emergency, call emergency services first. And find a Bible-believing local church where the sick are prayed for: you were never meant to do this alone.</p>
   <p class="sendpage"><button class="btn sendbtn" type="button" data-send-page>Send this page to someone</button><span class="sendmsg" role="status" aria-live="polite"></span></p>
-  <nav aria-label="Footer"><a href="/">Shop</a><a href="/gifts-for-someone-who-is-sick">Gifts for someone who is sick</a><a href="/somebody-told-me">Thank the one who told you</a><a href="/christmas">Happy birthday, Jesus</a><a href="/postage-and-returns">Postage, returns and contact</a>${FOOT.map(([p, w]) => `<a href="${book(p, 'foot')}">${w}</a>`).join('')}</nav>
+  <nav aria-label="Footer"><a href="/">Shop</a><a href="/gifts-for-someone-who-is-sick">Gifts for someone who is sick</a><a href="/somebody-told-me">Thank the one who told you</a><a href="/christmas">Happy birthday, Jesus</a><a href="/postage-and-returns">Postage, returns and contact</a>${FOOT.map(([p, w]) => `<a href="${at(p, 'foot')}">${w}</a>`).join('')}</nav>
   <p class="follow">Follow: <a href="https://www.youtube.com/@JesusIsTheHealerShop" rel="noopener">Our films on YouTube</a> <a href="https://www.instagram.com/howtoprayforthesick/" rel="noopener">Instagram</a> <a href="https://www.youtube.com/@HowtoPrayfortheSick" rel="noopener">The book on YouTube</a> <a href="https://www.facebook.com/profile.php?id=61597386930428" rel="noopener">Facebook</a> <a href="https://www.pinterest.com/howtoprayforthesick/" rel="noopener">Pinterest</a> <a href="https://podcasts.apple.com/us/podcast/how-to-pray-for-the-sick-and-expect-a-miracle/id6841931465" rel="noopener">Apple Podcasts</a> <a href="https://open.spotify.com/show/0FoLgqJFaYOGPjuS9TTMEM" rel="noopener">Spotify</a></p>
   <p class="fine">© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia. Scripture quotations from the Berean Standard Bible.</p>
 </div></footer>

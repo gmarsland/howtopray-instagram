@@ -930,7 +930,7 @@
     return '<nav class="lx-doors" aria-label="Came for something else?"><ul class="sh-wide">' + [
       ['/gifts-for-someone-who-is-sick', ICONS.box, 'A gift for someone sick'],
       [BOOK + '/pray?utm_source=label&amp;utm_content=door', ICONS.cross, 'A free prayer, now'],
-      [BOOK + '/free-copy?utm_source=label&amp;utm_content=door', ICONS.word, 'The book, free to hear']
+      ['/books', ICONS.word, 'The book, to buy or hear']
     ].map(function (d) { return '<li><a href="' + d[0] + '">' + d[1] + '<span>' + d[2] + '</span></a></li>'; }).join('') + '</ul></nav>';
   }
   // What happens when you wear it: one film of 33 seconds with its own song (/mnt/project-files/shop-reels/wear/ in the project's files).
@@ -1054,11 +1054,18 @@
       railHead('quiet-h', 'The quieter collection', 'The same front. The line is smaller on the back, with a small code low down. It opens the same free prayer.') +
       rail(list, 'The quieter collection') + '</div></section>';
   }
-  // the book the clothes came from, at the foot of the front page
-  function bookFoot() {
-    var from = '?utm_source=label&amp;utm_medium=front&amp;utm_content=foot';
-    return '<section class="lx-sec lx-on" aria-labelledby="book-h"><div class="sh-wide"><h2 id="book-h">The clothes came from a book.</h2><p>How to Pray for the Sick and Expect a Miracle, by Graham Marsland. It shows you what to do when somebody asks. You can hear all of it free.</p>' +
-      '<p class="lx-on-go"><a class="btn navy" href="' + BOOK + '/free-copy' + from + '">Hear the book free</a><a class="btn line" href="' + BOOK + '/buy/paperback' + from + '">Buy the paperback on Amazon</a></p></div></section>';
+  // The books (lib/books.mjs) and the course (lib/course.mjs) are written in the page itself, as templates, and put in their places here.
+  function kept(box, k) { var t = $('#kept-' + k, box); return t ? t.innerHTML : ''; }
+  // A price that changes at one moment: both stand in the page, and the server's clock says which one is shown. It turns over while the page is open too.
+  function dated() {
+    if (!$('[data-until]')) return;
+    var off = 0, turn = function () {
+      var now = Date.now() + off, next = 0;
+      $$('[data-until]').forEach(function (e) { var t = Date.parse(e.getAttribute('data-until')); e.hidden = now >= t; if (t > now && (!next || t < next)) next = t; });
+      $$('[data-from]').forEach(function (e) { e.hidden = now < Date.parse(e.getAttribute('data-from')); });
+      if (next && next - now < 2e9) setTimeout(turn, next - now + 50);
+    };
+    fetch('/api/now', { cache: 'no-store' }).then(function (x) { return x.json(); }).then(function (x) { off = x.now - Date.now(); }).catch(function () { /* the device's own clock, then */ }).then(turn);
   }
   // The puzzles, and the things that were really there. In this order; anything new goes last.
   var PUZZLES = [/ninety-nine/i, /what does it say/i, /last piece/i, /every word of mark/i, /not by sight/i, /where jesus healed/i];
@@ -1103,13 +1110,14 @@
 
   // The order of the front page (Graham, 23 December 2026: "Think about how the shop displays on mobile and what's the best sequence
   // for everyone", "never confusing or hard", "without being distracting"). First the way into the clothes, then four pieces (on a phone their
-  // tops stand on the first screen: of the first 12 phones only one came as far as them), a door for whoever came for something else, the story, everything, gifts, the song, the book. Nothing is said twice.
+  // tops stand on the first screen: of the first 12 phones only one came as far as them), a door for whoever came for something else, the story, everything, gifts, the song. The books stand before everything. Nothing is said twice.
   function shopPage(box) {
     readFilters();
     var early = $$('.lx-start .lx-card', box).map(function (li) { return [li.querySelector('a').getAttribute('href'), $('.card-pic img', li)]; });
+    var books = kept(box, 'books'), course = kept(box, 'course');
     var hero = $('.lx-hero', box); while (hero.nextSibling) hero.nextSibling.remove();
     heroTags();
-    hero.insertAdjacentHTML('afterend', (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') + (FROM_FILM ? inTheFilm() + doors() + startHere() : startHere() + doors()) + people() + wornFilm() + linesRail() + catalogue() + getUp() + sickGift() + thereRail() + giftsRail() + passOn() + bookFoot() + trust() + verse());
+    hero.insertAdjacentHTML('afterend', (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') + (FROM_FILM ? inTheFilm() + doors() + startHere() : startHere() + doors()) + course + people() + wornFilm() + linesRail() + books + catalogue() + getUp() + sickGift() + thereRail() + giftsRail() + passOn() + trust() + verse());
     // the first four stand on the page already (lib/front.mjs): the same pictures stay, so nothing goes blank when the list comes
     $$('#start .lx-card').forEach(function (li) {
       var now = $('.card-pic img', li), was = early.filter(function (e) { return e[0] === $('.lx-lk', li).getAttribute('href'); })[0];
@@ -1120,7 +1128,7 @@
     draw(true);
     wire(box);
     if (!S.sample) facts();
-    song(); heroLive(); filmLive(); rise(); worn(); sayLive();
+    song(); dated(); heroLive(); filmLive(); rise(); worn(); sayLive();
     var hs = $('[data-hero-song]'); if (hs) hs.addEventListener('click', songShow);
     if (FROM_FILM) once('Front: came from a film');
     window.addEventListener('scroll', function down() { if (window.scrollY > 150) { window.removeEventListener('scroll', down); once('Front: moved down'); } }, { passive: true });
@@ -1666,6 +1674,8 @@
       var im = $('.card-pic img', b); if (im && !REDUCE) im.style.viewTransitionName = 'pp-hero';
       return;
     }
+    if ((b = c('[data-book]'))) { count('Book: ' + b.getAttribute('data-book')); return; }
+    if (c('[data-course]')) { count('Course: opened from the shop'); return; }
     if ((b = c('a[href^="' + BOOK + '"]'))) { if (/#book|\/(audiobook|free-copy|read|buy|give)\b/.test(b.href)) count(/\/buy\/paperback/.test(b.href) ? 'To the book: paperback' : 'To the book'); return; }
     if (!ST) return;
     if (c('[data-guide]')) { var sg = $('#lx-sizes'); if (sg) { sg.open = true; sg.scrollIntoView({ block: 'center', behavior: REDUCE ? 'auto' : 'smooth' }); $('summary', sg).focus({ preventScroll: true }); } return; }
@@ -1772,7 +1782,7 @@
     $$('[data-shop-closed]').forEach(function (e) { e.hidden = true; });
     $$('[data-shop-open]').forEach(function (e) { e.hidden = false; });
     var box = $('[data-shop-page]');
-    if (!box && $('[data-shop-bag]')) { loadBag(); freshBag(); shopChrome(); }
+    if (!box && $('[data-shop-bag]')) { loadBag(); freshBag(); shopChrome(); dated(); }
     if (box) {
       loadBag(); freshBag(); shopChrome();
       if (box.hasAttribute('data-piece')) piecePage(box);

@@ -7,6 +7,7 @@ import { shotsOf } from './lib/shots.build.mjs';
 import { toldPage, christmasPage } from './lib/told.mjs';
 import { helpPage } from './lib/help.mjs';
 import { frontPage } from './lib/front.mjs';
+import { booksPage } from './lib/books.mjs';
 
 async function get(path, type) {
   for (let n = 1; ; n++) {
@@ -35,6 +36,7 @@ const styles = (await Promise.all(['site.css', 'shop.css', 'lp-feature.css'].map
 await writeFile('public/index.html', frontPage(styles));
 await writeFile('public/somebody-told-me.html', toldPage());
 await writeFile('public/christmas.html', christmasPage());
+await writeFile('public/books.html', booksPage());
 await writeFile('public/postage-and-returns.html', helpPage(js));
 await writeFile('public/404.html', page({ title: 'Page not found · Jesus is the healer', description: 'This page is not here.', path: '/404', noindex: true }).replace(/<p class="lede">.*?<\/p>/, '<h1>This page is not here.</h1><p class="lede">The whole shop is one step away.</p><p><a class="btn navy" href="/">See the shop</a></p>').replace(/<script src="\/shop-ui\.js" defer><\/script>\n/, '').replace(/ *<button type="button" id="sh-bagbtn".*?<\/button>\n/, ''));
-console.log('label-site: ' + jobs.length + ' files copied, 5 pages written');
+console.log('label-site: ' + jobs.length + ' files copied, 6 pages written');

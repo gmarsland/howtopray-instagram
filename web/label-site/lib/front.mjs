@@ -3,6 +3,8 @@
 import { readFileSync } from 'node:fs';
 import { page, SITE } from './shell.mjs';
 import { HELP } from './help.mjs';
+import { shelf } from './books.mjs';
+import { ON, coursePlace } from './course.mjs';
 
 // Each of the three moves in their own picture: data-scene is the clip, /song/card/<scene>-v1.mp4.
 // Graham, 24 December 2026: "I want the image of the person on the cover photo, not another person."
@@ -51,9 +53,11 @@ ${start()}
 <div class="lx-wait" aria-hidden="true"></div>`;
 
 const OPENING = film;
+// the books, and the course when it is on sale: written here, put in their places by shop-ui.js (kept)
+const KEPT = () => `<template id="kept-books">${shelf('front')}</template>${ON ? `<template id="kept-course">${coursePlace()}</template>` : ''}`;
 
 export const frontPage = (styles) => page({ styles, title: 'Christian Clothing and Gifts: Jesus Is the Healer', ogTitle: 'Jesus is the healer: clothing and gifts', description: 'Clothing and gifts that carry the message Jesus is the healer, from the book How to Pray for the Sick and Expect a Miracle.', path: '/',
-  closedHidden: true, box: OPENING(),
+  closedHidden: true, box: OPENING() + KEPT(),
   data: { '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebSite', name: 'Jesus is the healer', url: 'https://jesusisthehealer.shop/' },
     { '@type': 'OnlineStore', name: 'Jesus is the healer', url: 'https://jesusisthehealer.shop/', logo: 'https://jesusisthehealer.shop/favicon.svg',

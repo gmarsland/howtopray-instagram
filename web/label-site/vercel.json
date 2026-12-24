@@ -7,11 +7,12 @@
     { "source": "/shop", "destination": "/", "permanent": true },
     { "source": "/(wear|pray|cards|films|audiobook|podcast|app|free-copy|privacy|church|40)", "destination": "https://howtoprayforthesickandexpectamiracle.com/$1", "permanent": false },
     { "source": "/(night|evening|crowd|hand|healings|send)", "destination": "https://howtoprayforthesickandexpectamiracle.com/$1?utm_source=label", "permanent": false },
-    { "source": "/book", "destination": "https://howtoprayforthesickandexpectamiracle.com/?utm_source=label#book", "permanent": false }
+    { "source": "/book", "destination": "/books", "permanent": false }
   ],
   "rewrites": [
     { "source": "/gifts-for-someone-who-is-sick", "destination": "/api/gifts" },
     { "source": "/somebody-told-me", "destination": "/somebody-told-me.html" },
+    { "source": "/books", "destination": "/books.html" },
     { "source": "/christmas", "destination": "/christmas.html" },
     { "source": "/postage-and-returns", "destination": "/postage-and-returns.html" },
     { "source": "/shop/:slug", "destination": "/api/piece?slug=:slug" },
