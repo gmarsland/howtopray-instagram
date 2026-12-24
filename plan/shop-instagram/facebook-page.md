@@ -24,4 +24,4 @@ Words: the caption of the same film in `plan.json`, with one change. On Facebook
 
 Buffer channels: Facebook Page `6b2be1c501be4a856cc8fae4`, the shop's YouTube `6b2be15d01be4a856cc8f6c9`.
 
-The shop's YouTube, asked for by its own thread: the 90 second film, 24 December, 4.10 pm Melbourne. The newer 90 second file in Buffer is asset `6b2be27fc53ed2a2f4e8effd`; do not use the older `6b2bcf2773a2d20aa6ce1927`.
+The shop's YouTube is now booked by its own thread. The first 90 second film there is a draft and is not to be booked again; the new one (asset `6b2ca5aca757e353b42754bc`) goes out on 25 December, 2.30 pm Melbourne.

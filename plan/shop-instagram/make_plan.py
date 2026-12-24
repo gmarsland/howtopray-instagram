@@ -8,8 +8,8 @@ here = pathlib.Path(__file__).parent; root = here.parent.parent
 meta = json.load(open(sys.argv[1])); ET = ZoneInfo("America/New_York")
 queue = json.load(open(root / "plan/queue.json")); queue = queue if isinstance(queue, list) else next(v for v in queue.values() if isinstance(v, list))
 END = ("Jesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\n"
-       "The people, places and song are made with AI. The clothes and their words are the ones in the shop.")
-STILL = END.replace("The people, places and song are", "The people and places are")
+       "The people, animals, places and song are made with AI. The clothes and their words are the ones in the shop.")
+STILL = END.replace("The people, animals, places and song are", "The people and places are")
 TAGS = "#jesusisthehealer #christianclothing #christiantshirts #prayforthesick #christianstreetwear"
 SHOP = "See it at JesusIsTheHealer.shop. The link is in our profile."
 FREE = {"09": "The book is at HowToPrayForTheSickAndExpectAMiracle.com",
@@ -18,17 +18,20 @@ FREE = {"09": "The book is at HowToPrayForTheSickAndExpectAMiracle.com",
         "13": "Hear it free at HowToPrayForTheSickAndExpectAMiracle.com/audiobook"}
 RAW = "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/"
 def due(day, hour): return datetime.fromisoformat(f"{day}T{hour:02d}:00").replace(tzinfo=ET).isoformat()
-MOVED = {"wear": "2026-12-28", "11": "2026-12-27"}   # the book's Instagram has the wear film on 27 December
+NEW90 = "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/1ade296a14220bb7fe6fbad5d0ce389fbf43e96c/media/clothing-youtube/somebody-told-me/new90.mp4"
+# The new 90 seconds is on the shop's YouTube first: 25 December, 2.30 pm Melbourne.
+MOVED = {"new90": "2026-12-25", "wear": "2026-12-28", "11": "2026-12-27"}   # the book's Instagram has the wear film on 27 December
 items = []
 for k, m in meta.items():
-    if k in ("wide", "wearwide", "xmas"): continue   # the wide films are for YouTube; the Christmas film is on the book's Instagram that day
+    if k in ("wide", "wearwide", "new90wide", "xmas"): continue   # the wide films are for YouTube; the Christmas film is on the book's Instagram that day
+    if k in ("friend", "new30"): continue            # Graham said yes to these for YouTube; not yet asked for Instagram
     paras = m["desc"].split("\n\n"); send = next((p for p in paras if p.startswith("Send this")), "Send this to the one who told you.")
     q = m["title"].split(" | ")[0]
-    if k in ("90", "30"): q = "Who told you?"
+    if k in ("new90", "30"): q = "Who told you?"
     m["et_day"] = MOVED.get(k, m["et_day"])
     if "Send" in paras[0]: send = ""                       # its first words already ask the reader to send it
     items.append({"id": "film-" + k, "kind": "reel", "day": m["et_day"], "due": due(m["et_day"], 18), "ai": True, "cover_offset_ms": 1500,
-                  "source": f"media/shop-instagram/films/{k}.mp4",
+                  "source": NEW90 if k == "new90" else f"media/shop-instagram/films/{k}.mp4",
                   "caption": "\n\n".join(filter(None, [q, paras[0], FREE.get(k, SHOP), send, END, TAGS]))})
 C = [("hoodie-jesus-is-the-healer", "2026-12-24", 20, "Who would you wear it for?", "The person in front of you may love somebody who is sick. The front says who Jesus is. The code on the back opens a free prayer.\n\nHeavyweight hoodie, navy, from US$79. Made when you order it. It runs small, so order one size up.", "Send this to the one who told you."),
      ("t-shirt-jesus-is-the-healer-pink", "2026-12-28", 12, "Who will ask you about it?", "Four words on the front. If somebody asks, you can say, “May I pray for you?” The code on the back opens a free prayer you can read together.\n\nWomen’s T-shirt, pink, from US$45. Made when you order it.", "Send this to the friend you would have coffee with."),
@@ -51,6 +54,6 @@ clash = [x["id"] for x in items if x["id"].startswith("film-") and book.get(x["i
 assert not clash, clash
 assert all(len(x["caption"]) <= 2200 and x["caption"].count("#") <= 5 for x in items)
 for x in items:                                 # films whose version with the shop's address is not here yet
-    if x["kind"] == "reel" and not (root / x["source"]).exists(): x["waiting"] = "the version with the shop's address"
+    if x["kind"] == "reel" and not x["source"].startswith("https") and not (root / x["source"]).exists(): x["waiting"] = "the version with the shop's address"
 (here / "plan.json").write_text(json.dumps(items, indent=1, ensure_ascii=False) + "\n")
 for x in items: print(x["due"], x["id"], "| book:", book.get(x["id"][5:], "-"))
