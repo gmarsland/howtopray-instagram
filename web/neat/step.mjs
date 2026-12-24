@@ -61,7 +61,7 @@ export default (get, root = '') => {
   const mine = new Set(), code = [];
   const walk = (d) => { if (existsSync(d)) for (const e of readdirSync(d, { withFileTypes: true })) { const f = d + '/' + e.name; if (e.isDirectory()) walk(f); else if (/\.js$/.test(f) && !/shop/.test(f)) code.push(readFileSync(f, 'utf8')); } };
   walk(root + 'lib'); walk(root + 'api');
-  for (const t of code) for (const [, a] of t.matchAll(/(?:howtoprayforthesickandexpectamiracle\.com|\$\{(?:SITE|site|BASE|base|ORIGIN|origin|HOME|home)[\w.()]*\})(\/[\w\/.-]*[\w\/-])/g)) mine.add(a);
+  for (const t of code) for (const [, a] of t.matchAll(/(?:howtoprayforthesickandexpectamiracle\.com|\$\{[\w.()]+\})(\/[a-z][\w\/.-]+[\w\/-])/g)) mine.add(a);
   const conf = existsSync(root + 'vercel.json') ? JSON.parse(readFileSync(root + 'vercel.json', 'utf8')) : {}, ways = [...(conf.redirects || []), ...(conf.rewrites || [])].map((w) => new RegExp('^' + w.source.replace(/\/:[\w]+\*?(\([^)]*\))?/g, '/?.*') + '$'));
   const lost = [...mine].filter((a) => { const q = a.replace(/\/$/, ''); return !(q === '' || /^\/(api|podcast)\b/.test(q) || existsSync(P + q.slice(1)) || existsSync(P + q.slice(1) + '.html') || existsSync(P + q.slice(1) + '/index.html') || ways.some((w) => w.test(q))); });
   done.push(`${mine.size} addresses in the emails${lost.length ? ', NOT FOUND: ' + lost.join(' ') : ' all lead to a page'}`);
