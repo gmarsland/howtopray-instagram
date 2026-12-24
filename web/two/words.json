@@ -1,0 +1,658 @@
+{
+ "pages": {
+  "/pray": {
+   "title": "Pray for the sick, with your church",
+   "lines": [
+    "Somebody in your church is sick today, and may not have told you.",
+    "Here is a prayer that any two people can pray together."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Choose two people who are willing. They do not need a title.",
+     "Ask on Sunday: “Would anyone like prayer today?” Nobody has to say why.",
+     "Pray the prayer on this page with them, one short part at a time.",
+     "Write to them on Wednesday, and ask how they are."
+    ]
+   },
+   "send": "If you are sick, or you love someone who is, here is a free prayer you can pray today. https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=church-chat"
+  },
+  "/send": {
+   "title": "Send a prayer to someone in your church",
+   "lines": [
+    "Who was not there last Sunday?",
+    "A message takes less than a minute. It tells them that somebody noticed."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Think of one person who has been away.",
+     "Choose the words on this page that fit, and send them today.",
+     "Ask before you tell anybody else that they are sick.",
+     "Ask two others in your group to do the same."
+    ]
+   },
+   "send": "Who was not with us on Sunday? Choose one person, and send them a prayer today. https://howtoprayforthesickandexpectamiracle.com/send?utm_source=church-chat"
+  },
+  "/cards": {
+   "title": "A prayer for each person your church visits",
+   "lines": [
+    "Before a visit, choose the prayer that fits.",
+    "Read the verse, say their name, and pray. Then leave the words with them."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Give each person on your visiting list one prayer from this page.",
+     "Read it aloud with them, if they would like that.",
+     "Send it to their phone, so that they have it that night."
+    ]
+   },
+   "send": "Here are 52 free prayers for someone who is sick. Which one is for the person you are thinking of? https://howtoprayforthesickandexpectamiracle.com/cards?utm_source=church-chat"
+  },
+  "/films": {
+   "title": "One minute of film, for a Sunday",
+   "lines": [
+    "Each film tells one healing from the Bible, in the words of the Bible.",
+    "Play one before you pray for the sick."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Play one film from this page on your screen.",
+     "Read the same verses aloud from your own Bible.",
+     "Ask: “What would you like Jesus to do for you?” Leave a moment of quiet.",
+     "Pray for everyone at once. The kit has the words."
+    ]
+   },
+   "send": "One minute, from the Bible. Who would you like to watch it with? https://howtoprayforthesickandexpectamiracle.com/films?utm_source=church-chat"
+  },
+  "/audiobook": {
+   "title": "Hear the book together",
+   "lines": [
+    "Fourteen chapters, read by me. The whole audiobook is free for every person in your group."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Hear one chapter each week, each person at home.",
+     "When you meet, ask one question: “What will we do about it this week?”",
+     "Then pray for one person, by name, with their permission."
+    ]
+   },
+   "send": "Shall we hear this book together, one chapter a week? The whole audiobook is free. https://howtoprayforthesickandexpectamiracle.com/audiobook?utm_source=church-chat"
+  },
+  "/free-copy": {
+   "title": "Hear the book together",
+   "lines": [
+    "Fourteen chapters, read by me. The whole audiobook is free for every person in your group."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Hear one chapter each week, each person at home.",
+     "When you meet, ask one question: “What will we do about it this week?”",
+     "Then pray for one person, by name, with their permission."
+    ]
+   },
+   "send": "Shall we hear this book together, one chapter a week? The whole audiobook is free. https://howtoprayforthesickandexpectamiracle.com/free-copy?utm_source=church-chat"
+  },
+  "/40": {
+   "kicker": "10 February to Easter, 28 March 2027",
+   "title": "Forty days, with your whole church",
+   "lines": [
+    "One verse, one prayer and one person each morning, from 10 February to Easter.",
+    "The sermon, the slides and the messages are written for you, free."
+   ],
+   "button": [
+    "Open the free church kit",
+    "/church/kit"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Choose a few people. Twelve is a good number, and two is enough.",
+     "Hold Healing Sunday first. The outline and the slides are in the kit.",
+     "Send one message each morning from 10 February.",
+     "Meet for 45 minutes on Sundays. Each guide is one page."
+    ]
+   },
+   "send": "From 10 February to Easter, shall we pray for the sick together each morning? It takes about ten minutes. https://howtoprayforthesickandexpectamiracle.com/40?utm_source=church-chat"
+  },
+  "/quizzes": {
+   "title": "Ten minutes that get a group talking",
+   "lines": [
+    "Nobody keeps score. Read a question aloud, and let people guess.",
+    "Every answer opens a short note to learn from."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Choose one quiz, and put it on a screen or a phone.",
+     "Let people talk before you open the answer.",
+     "End with one minute of prayer for somebody who is sick."
+    ]
+   },
+   "send": "One for our group: which of these would you get right? Nobody keeps score. https://howtoprayforthesickandexpectamiracle.com/quizzes?utm_source=church-chat"
+  },
+  "/someone-i-love-is-sick": {
+   "title": "Someone in your church is sick",
+   "lines": [
+    "Perhaps you heard an hour ago. You do not need a plan yet.",
+    "Pray first. Then let them know that they are not alone."
+   ],
+   "button": [
+    "Pray for them now",
+    "#now"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Write to them today. Two lines are enough.",
+     "Ask if you may tell the church, and what you may say.",
+     "Ask one person to bring a meal, and one person to drive.",
+     "Go and pray with them, if they would like that. Go again next week."
+    ]
+   },
+   "send": "Someone in our church is not well. Will you pray with me today? https://howtoprayforthesickandexpectamiracle.com/someone-i-love-is-sick?utm_source=church-chat"
+  },
+  "/how-to-pray-for-a-sick-friend": {
+   "title": "Teach your people to pray for a sick friend",
+   "lines": [
+    "Most people would like to pray for a friend. They do not know what to say.",
+    "This page is short enough to teach in ten minutes."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "Hear how a church begins",
+    "/podcast/how-do-i-lead-my-church-to-pray-for-the-sick"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Read the steps on this page aloud.",
+     "Let people practise in twos, with a real need and permission.",
+     "Read out “What never to say”. It protects people who are sick."
+    ]
+   },
+   "send": "Would you like to pray for a friend, and do not know what to say? This is a simple guide. https://howtoprayforthesickandexpectamiracle.com/how-to-pray-for-a-sick-friend?utm_source=church-chat"
+  },
+  "/prayer-for-healing": {
+   "title": "Prayers for your prayer team",
+   "lines": [
+    "Short prayers for a hospital, for an operation, and for someone far away.",
+    "Give one to each person who prays for others in your church."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Choose one prayer for each person on your list.",
+     "Say their name where the line is.",
+     "Ask how they are a few days later, and pray again."
+    ]
+   },
+   "send": "Which of these prayers fits the person you are praying for this week? https://howtoprayforthesickandexpectamiracle.com/prayer-for-healing?utm_source=church-chat"
+  },
+  "/healing-scriptures": {
+   "title": "Sixteen verses, for your church to read aloud",
+   "lines": [
+    "Let your people hear what God has said, in many voices.",
+    "One person reads the verse, and everyone prays the prayer."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Give sixteen people one verse each.",
+     "Read them aloud, slowly, with no comment between them.",
+     "Then pray for the sick, all together."
+    ]
+   },
+   "send": "Here are sixteen promises from God’s Word. Which one will you read aloud today? https://howtoprayforthesickandexpectamiracle.com/healing-scriptures?utm_source=church-chat"
+  },
+  "/prayer-for-my-sick-child": {
+   "title": "When a child in your church is sick",
+   "lines": [
+    "The mother and the father need you too.",
+    "Pray for the child, and carry something for the family."
+   ],
+   "button": [
+    "Pray for the child now",
+    "#now"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Ask the parents what they need today: a meal, a lift, or someone to sit with them.",
+     "Ask before you tell others, or say the child’s name.",
+     "Pray with the parents in the room. Never pray with a child alone."
+    ]
+   },
+   "send": "A family in our church needs our prayers. Here is a prayer we can all pray today. https://howtoprayforthesickandexpectamiracle.com/prayer-for-my-sick-child?utm_source=church-chat"
+  },
+  "/is-it-gods-will-to-heal-me": {
+   "title": "When someone asks you, “Does God want me well?”",
+   "lines": [
+    "You will be asked this beside a bed. Let Jesus answer it.",
+    "Read them Mark 1:40 and 41, slowly."
+   ],
+   "button": [
+    "Read His answer",
+    "#answer"
+   ],
+   "second": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Read the verses with them, and stop there for a moment.",
+     "Never tell a sick person that their faith was too small.",
+     "Ask if you may pray, and pray with them.",
+     "Remind them to keep seeing their doctor."
+    ]
+   },
+   "send": "Have you ever asked if God wants you well? A man asked Jesus that very question. https://howtoprayforthesickandexpectamiracle.com/is-it-gods-will-to-heal-me?utm_source=church-chat"
+  },
+  "/give": {
+   "title": "A book beside each bed your church visits",
+   "lines": [
+    "You cannot always be in the room. A book can stay."
+   ],
+   "button": [
+    "Buy the paperback",
+    "/buy/paperback?utm_source=church-side"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Take one with you on your next visit.",
+     "Write the person’s name inside, and one line from your church.",
+     "Read one page aloud before you leave."
+    ]
+   }
+  },
+  "/christmas": {
+   "title": "Who will not be at church this Christmas?",
+   "lines": [
+    "Somebody is in a hospital bed, or alone at home.",
+    "Take the prayer to them."
+   ],
+   "button": [
+    "Send them a prayer",
+    "/send"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Write down the names of the people who cannot come.",
+     "Share the names between you, one visit or one call each.",
+     "Pray the prayer on this page with them."
+    ]
+   },
+   "send": "Who cannot be with us this Christmas? Send them this prayer today. https://howtoprayforthesickandexpectamiracle.com/christmas?utm_source=church-chat"
+  },
+  "/prayed": {
+   "title": "Did your church pray for someone this week?",
+   "lines": [
+    "Ask it every Sunday. After a few weeks, people start to look for someone."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Ask for a show of hands, with no names.",
+     "Thank God aloud for every prayer.",
+     "Then ask: “Who will you pray for this week?”"
+    ]
+   },
+   "send": "Did you pray for someone who is sick this week? One tap is enough. https://howtoprayforthesickandexpectamiracle.com/prayed?utm_source=church-chat"
+  },
+  "/prayer/in-the-darkest-valley": {
+   "title": "When someone in your church may be dying",
+   "lines": [
+    "Go. You do not need the right words."
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Ask the family if you may come, and when.",
+     "Sit down. Read Psalm 23 slowly, and pray quietly.",
+     "Ask who is caring for the family, and give that person a night of rest.",
+     "Stay near afterwards, and in the months that follow."
+    ]
+   },
+   "tone": "hard"
+  },
+  "/prayer/for-someone-who-is-grieving": {
+   "title": "When someone in your church is grieving",
+   "lines": [
+    "Many people come in the first week. Fewer come in the third month."
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Say the name of the person who has died. Most families are glad to hear it.",
+     "Never explain why. Say, “I am so sorry. I am here.”",
+     "Write three dates in your calendar: one month, three months and one year. Visit on each one."
+    ]
+   },
+   "tone": "hard"
+  },
+  "/prayer/when-the-news-is-bad": {
+   "title": "When someone in your church has had bad news",
+   "lines": [
+    "Today they need one person, more than they need many words."
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Ask: “Would you like me to come?” Go today, if they say yes.",
+     "Ask what you may tell the church, and tell nobody more than that.",
+     "Offer to go with them to the next appointment."
+    ]
+   },
+   "tone": "hard"
+  },
+  "/prayer/when-they-say-it-is-impossible": {
+   "title": "When the doctors can do no more",
+   "lines": [
+    "Stay with them, and keep asking Jesus with them."
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Ask them what they would like you to pray. Pray that.",
+     "Never tell them to stop a medicine or a treatment.",
+     "Ask the family what would help this week, and do one of those things."
+    ]
+   },
+   "tone": "hard"
+  },
+  "/prayer/when-you-want-to-stop-praying": {
+   "title": "When someone in your church is tired of praying",
+   "lines": [
+    "Do not correct them. Pray in their place for a while."
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Say: “You do not have to pray today. I will.”",
+     "Never tell them that they did it wrong, or that their faith was too small.",
+     "Write to them next week, and say that you are still praying."
+    ]
+   },
+   "tone": "hard"
+  },
+  "/prayer/for-a-broken-heart": {
+   "title": "When someone in your church has a broken heart",
+   "lines": [
+    "They may be smiling on Sunday."
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Ask twice how they are. Wait for the second answer.",
+     "Invite them to a meal this week.",
+     "Pray with them, if they would like that."
+    ]
+   },
+   "tone": "hard"
+  },
+  "/prayer/when-you-feel-alone": {
+   "title": "When someone in your church is sick and alone",
+   "lines": [
+    "Who has not been seen for three weeks?"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Ring them today, and visit them this week.",
+     "Ask one person nearby to call each Tuesday.",
+     "Ask what they miss most about Sunday, and take some of it to them."
+    ]
+   },
+   "tone": "hard"
+  },
+  "/prayer/ask-the-church-to-pray": {
+   "title": "When someone asks your church to pray",
+   "lines": [
+    "It took courage to ask. Let them hear from you today."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Answer the same day: “Thank you for telling us. When may we come?”",
+     "Two of you go. Bring the oil, if that is what your church does.",
+     "Ask what you may tell the others, and tell them no more than that.",
+     "Go back the next week, whatever has happened."
+    ]
+   },
+   "send": "If you are sick, please ask us to pray. You are not a trouble to us. https://howtoprayforthesickandexpectamiracle.com/prayer/ask-the-church-to-pray?utm_source=church-chat"
+  },
+  "/prayer/when-you-lay-hands-on-the-sick": {
+   "title": "When your people lay hands on the sick",
+   "lines": [
+    "Teach it gently, so that everyone is safe."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Always ask first. A hand on the shoulder is enough.",
+     "Two people pray together, where others can see.",
+     "Never say that someone is healed. Let them tell you, and let their doctor confirm it."
+    ]
+   },
+   "send": "Would you like to pray for the sick with us? This is a simple prayer to begin with. https://howtoprayforthesickandexpectamiracle.com/prayer/when-you-lay-hands-on-the-sick?utm_source=church-chat"
+  },
+  "/prayer/thank-you-for-healing": {
+   "title": "When someone in your church has been healed",
+   "lines": [
+    "Thank God together, and tell it truthfully."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Ask them if the church may hear about it. Wait for a clear yes.",
+     "Say what is known, and what the doctor has said.",
+     "Then pray for the people who are still waiting. They are listening too."
+    ]
+   },
+   "send": "Has God healed you, or someone you love? Let us thank Him together. https://howtoprayforthesickandexpectamiracle.com/prayer/thank-you-for-healing?utm_source=church-chat"
+  },
+  "/prayer/*": {
+   "title": "For someone in your church",
+   "lines": [
+    "Is there someone in your church who needs this prayer today?",
+    "Pray it for them, then go and pray it with them."
+   ],
+   "button": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Say their name in the prayer.",
+     "Send it to them, with one line of your own.",
+     "Ask before you tell others that they are sick."
+    ]
+   },
+   "send": "Who needs this prayer today? Pray it for them, and send it to them. https://howtoprayforthesickandexpectamiracle.com/prayer?utm_source=church-chat"
+  },
+  "/free": {
+   "title": "Hear the book together",
+   "lines": [
+    "Fourteen chapters, read by me. The whole audiobook is free for every person in your group."
+   ],
+   "button": [
+    "Begin this Sunday, free",
+    "/church/kit#sunday"
+   ],
+   "second": [
+    "See a place for your church",
+    "/church"
+   ],
+   "with": {
+    "title": "With your church this week",
+    "lines": [
+     "Hear one chapter each week, each person at home.",
+     "When you meet, ask one question: “What will we do about it this week?”",
+     "Then pray for one person, by name, with their permission."
+    ]
+   },
+   "send": "Shall we hear this book together, one chapter a week? The whole audiobook is free. https://howtoprayforthesickandexpectamiracle.com/free?utm_source=church-chat"
+  }
+ },
+ "pastor": {
+  "title": "Would your church like to pray like this?",
+  "lines": [
+   "Send it to your pastor. You can use the app free, whatever your church decides."
+  ],
+  "label": "What is your church called? You may leave this empty.",
+  "message": "I thought of {church}. When one of us is sick, they could ask, and all of us could pray. There is a film of 81 seconds. Would you watch it, and pray about it? {link}",
+  "messageNoName": "I thought of our church. When one of us is sick, they could ask, and all of us could pray. There is a film of 81 seconds. Would you watch it, and pray about it? {link}",
+  "subject": "For our church",
+  "buttons": [
+   "Send it to my pastor",
+   "Copy the words",
+   "Email it"
+  ],
+  "small": "You send it from your own phone. We do not see who you send it to.",
+  "link": "https://howtoprayforthesickandexpectamiracle.com/church?utm_source=member#for={church}",
+  "linkNoName": "https://howtoprayforthesickandexpectamiracle.com/church?utm_source=member",
+  "on": [
+   "/",
+   "/40",
+   "/films",
+   "/how-to-pray-for-a-sick-friend",
+   "/prayer/ask-the-church-to-pray"
+  ]
+ }
+}

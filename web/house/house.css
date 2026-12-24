@@ -20,7 +20,7 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img,svg{max-width:100%}
 @keyframes bars{to{background-size:3px 90%,3px 35%,3px 100%}}
 
 
-:root{--u:clamp(104px,min(38.5vw,17.6svh),190px);--k:0;--s:0;--t:calc(var(--u)*1.8)}
+:root{--u:clamp(104px,min(38.5vw,(100svh - var(--side,0px))*.176),190px);--k:0;--s:0;--t:calc(var(--u)*1.8)}
 .d1{--k:.16}.d2{--k:.42}.d3{--k:.72}.d4{--k:1;--s:1}
 .day{opacity:var(--k);transition:opacity 2.6s ease-in-out;pointer-events:none}
 .brick{position:absolute;inset:0;z-index:-2;background:#1b1418 url(brick-night.webp) 50% 0/var(--t)}
@@ -170,7 +170,7 @@ footer{padding:56px var(--gut) 72px;color:#c9cfdb;font-size:17px;background:line
 @media(max-height:480px) and (max-width:860px){h1{font-size:34px;padding-top:4px;padding-bottom:10px}.roof{height:calc(var(--u)*.72);background-position:50% 100%}.roof .day{background-position:50% 100%}}
 @media(min-width:700px){.four{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:861px){
-  :root{--u:clamp(100px,min(12.9vw,23svh),290px)}
+  :root{--u:clamp(100px,min(12.9vw,(100svh - var(--side,0px))*.23),290px)}
   .wide{display:block}
   header{padding-top:20px}.brand{font-size:20px}header nav a{padding:0 16px;font-size:19px}
   #house{grid-template:"sky" auto "roof" auto "wall" auto/minmax(0,1fr)}.air{grid-area:1/1/2/2}.sky{padding-bottom:calc(var(--u)*.16)}

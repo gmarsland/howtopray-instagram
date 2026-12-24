@@ -1,0 +1,46 @@
+/* The switch at the top of every page, "For me" and "For my church", and "Ask your pastor". Only opacity and transform move. */
+:root{--side:46px}
+.side{position:relative;z-index:40;box-sizing:border-box;height:var(--side);display:flex;justify-content:center;align-items:center;background:#080f20;color:#f5f0e4;font:700 1rem/1 Carlito,Calibri,sans-serif;border-bottom:1px solid #d6b66833}
+.side a{position:relative;display:flex;align-items:center;justify-content:center;gap:.45em;box-sizing:border-box;height:44px;width:min(9.6rem,48vw);padding:0 .4rem;font-size:min(1rem,5.2vw);color:#f5f0e4!important;text-decoration:none!important;white-space:nowrap;isolation:isolate;-webkit-tap-highlight-color:transparent}
+.side a::before{content:"";position:absolute;inset:5px 0;z-index:-1;border:1px solid #d6b66880;border-radius:99px 0 0 99px;background:#13233f}
+.side a+a::before{border-radius:0 99px 99px 0;border-left:0}
+.side a[aria-current]{color:#13233f!important}.side a[aria-current]::before{background:#d6b668;border-color:#d6b668}
+.side a:not([aria-current]):hover{color:#f7dc93!important}
+.side a:focus-visible{outline:3px solid #f7dc93;outline-offset:-3px;border-radius:99px}
+.side svg{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.side-said{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[data-side]{display:contents}
+html:not(.is-church) [data-side=church],html.is-church [data-side=me],html:not(.is-church) [data-only=church],html.is-church [data-only=me]{display:none!important}
+.side-with{background:#f5f0e4;color:#262a31;padding:2.2rem 18px}.side-with>div{max-width:40rem;margin:0 auto}
+.side-with h2{font:700 clamp(1.6rem,5.4vw,2.2rem)/1.15 Gelasio,Georgia,serif;color:#13233f;margin:0 0 .7rem;text-wrap:balance}.side-with p{margin:.6rem 0 0;font-size:1.15rem;line-height:1.5;color:#262a31}
+.side-with ol{list-style:none;counter-reset:s;margin:1rem 0 0;padding:0}.side-with li{counter-increment:s;position:relative;padding:.75rem 0 .75rem 2.6rem;border-bottom:1px solid #d9c48f;font-size:1.18rem;line-height:1.45}.side-with li::before{content:counter(s);position:absolute;left:.2rem;top:.6rem;font:700 1.5rem/1.2 Gelasio,Georgia,serif;color:#80611c}
+.side-chat{margin-top:1.8rem}.side-chat h3{font:700 1.3rem/1.2 Gelasio,Georgia,serif;color:#13233f;margin:0 0 .7rem}.side-chat .say-it{margin:0;background:#fff;border:1px solid #d9c48f;border-radius:18px 18px 4px 18px;padding:1rem 1.2rem;overflow-wrap:anywhere}.side-with .acts{margin-top:1rem}.side-with .btn.btn{box-sizing:border-box;display:inline-flex;align-items:center;min-height:48px;padding:.7rem 1.2rem;border:1.5px solid;border-radius:5px;font:700 1.1rem/1.2 Carlito,Calibri,sans-serif;text-decoration:none;cursor:pointer;background:#13233f;color:#fffaf0;border-color:#13233f}.side-with .btn.btn:hover{background:#24436f}
+
+/* the heads of the pages with two sides */
+.side~header.top{top:var(--side)}.side~main .begin .stage{min-height:max(calc(100svh - var(--side)),32rem)}
+.xm [data-side=church] h1{position:static;width:auto;height:auto;clip:auto;overflow:visible;font:700 clamp(1.8rem,7vw,2.8rem)/1.12 Gelasio,Georgia,serif;color:#fffaf0;margin:1rem auto .6rem;max-width:16em;text-wrap:balance}
+[data-side=church] .acts.acts{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.1rem}.st [data-side=church] .lede+.lede,.room [data-side=church] .lede+.lede,.free-hero [data-side=church] .lede+.lede{margin-top:.45rem}
+[data-side=church] h1{line-height:1.12;text-wrap:balance}.st-cinema.st [data-side=church] .acts{justify-content:center!important}
+[data-side=church] .lede{font-size:1.18rem;line-height:1.45}
+.st .s-sign [data-side=church] h1,.st [data-side=church] .s-sign h1.s-title{font-size:clamp(1.35rem,5.6vw,3.4rem);line-height:1.05;max-width:11em;text-align:center;margin:0}
+@media(max-width:860px){.st:not(.st-side) [data-side=church] .acts,.xm [data-side=church] .acts{justify-content:center}.st-side [data-side=church] .acts .btn{padding:.6rem .8rem;font-size:1rem}}
+
+/* ask your pastor: a message in your own voice, on your own phone */
+.pastor{background:#13233f;color:#f5f0e4;padding:clamp(2.6rem,7vw,5rem) 18px}
+.pastor>div{max-width:66rem;margin:0 auto;display:grid;gap:1.6rem}
+.pastor h2{font:700 clamp(1.9rem,6.4vw,3rem)/1.1 Gelasio,Georgia,serif;color:#fffaf0;margin:0;text-wrap:balance}
+.pastor p{margin:.8rem 0 0;font-size:1.15rem;line-height:1.5;color:#f5f0e4}
+.pastor .small{font-size:1rem;color:#d5dcea}
+.pastor label{display:block;margin:1.4rem 0 .4rem;font-weight:700;color:#fffaf0}
+.pastor input{box-sizing:border-box;width:100%;max-width:26rem;min-height:3.1rem;padding:0 .9rem;font:inherit;font-size:1.15rem;border:1.5px solid #d6b668;border-radius:6px;background:#0d1a33;color:#fffaf0}
+.pastor .say-it{position:relative;align-self:center;background:#f5f0e4;color:#262a31;border-radius:18px 18px 4px 18px;padding:1.2rem 1.3rem;font-size:1.2rem;line-height:1.5;overflow-wrap:anywhere;box-shadow:0 18px 40px #0006}
+.pastor .say-it b{color:#13233f}.pastor .say-it u{color:#1f3a63}
+.pastor .acts{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.1rem}
+.pastor .acts :is(a,button){box-sizing:border-box;min-height:48px;padding:.7rem 1.2rem;display:inline-flex;align-items:center;border:1.5px solid #d6b668;border-radius:5px;font:700 1.1rem/1.2 Carlito,Calibri,sans-serif;text-decoration:none;cursor:pointer;background:none;color:#f5f0e4}
+.pastor .acts [data-main]{background:#d6b668;color:#13233f}.pastor .acts :is(a,button):hover{background:#24436f;color:#fffaf0}.pastor .acts [data-main]:hover{background:#f7dc93;color:#13233f}.pastor [hidden]{display:none!important}
+.pastor :focus-visible{outline:3px solid #f7dc93;outline-offset:3px}
+@media(min-width:861px){.pastor>div{grid-template-columns:1fr 1fr;gap:4rem}}
+@media(max-width:17em){.side svg{display:none}}
+@media print{.side,.pastor{display:none}}
+::view-transition-group(*){animation-duration:.45s}::view-transition-group(side-thumb){animation-duration:.35s}
+@media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
