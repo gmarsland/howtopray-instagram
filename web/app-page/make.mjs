@@ -1,0 +1,221 @@
+// Writes page.html, the app's own page. Run: node make.mjs . The words are here; the look is files/app.css; what moves is files/app.js.
+import { writeFileSync } from 'node:fs';
+const F = '/films/app-v1/', HOST = 'https://howtoprayforthesickandexpectamiracle.com';
+const svg = (vb, d, w = 1.8) => `<svg viewBox="0 0 ${vb} ${vb}" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const sun = svg(64, '<circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10"/><path stroke-width="1.6" d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/>', 2.2);
+const hands = svg(24, '<path d="M11.4 2.8C9.2 5.6 7.4 9.2 7 12.8l-.5 3.6 4.9 2.6z"/><path d="M12.6 2.8c2.2 2.8 4 6.4 4.4 10l.5 3.6-4.9 2.6z"/><path d="M5.2 17.6l5.4 3.2"/><path d="M18.8 17.6l-5.4 3.2"/>', 1.7);
+const camera = svg(24, '<rect x="3" y="7" width="12" height="10" rx="2.6"/><path d="M15 10.6l5-3v8.8l-5-3"/>', 1.9);
+const bell = svg(24, '<path d="M6 16V11a6 6 0 0 1 12 0v5l1.6 2H4.4z"/><path d="M10 21h4"/>', 1.9);
+const tri = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>';
+const cross = svg(24, '<path d="M5 5l14 14M19 5L5 19"/>', 2.2);
+const film = (name, { small, still = name, once, wait, cls = '', first } = {}) => `<img class="${cls}" src="${F}${still}.webp" alt="" ${first ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"><video class="${cls}" data-src="${F}${small ?? name}.mp4"${small ? ` data-wide="${F}${name}.mp4"` : ''} muted playsinline preload="none" tabindex="-1" aria-hidden="true"${once ? ' data-once' : ' loop'}${wait ? ' data-wait' : ''}></video>`;
+
+// The first four who asked Him. Bible words: Berean Standard Bible, as in the films.
+const four = [
+  ['Bartimaeus', 'a blind man', 'He had to shout. You can whisper.', 'Rabboni, let me see again.', 'He sees.', 'And immediately he received his sight and followed Jesus along the road.', 'Mark 10:46–52'],
+  ['A woman', 'sick for twelve years', 'She asked without a word. She only reached out.', 'If only I touch His garments', 'She is well.', 'Daughter, your faith has healed you.', 'Mark 5:25–34'],
+  ['A man with leprosy', 'nobody would touch him', 'He asked if Jesus wanted to. He did.', 'If You are willing, You can make me clean.', 'He is clean.', 'And immediately the leprosy left him, and the man was cleansed.', 'Mark 1:40–42'],
+  ['A man at the gate', 'he had never walked', 'He asked for money. Peter had something better.', '', 'He walked, and leaped, and praised God.', 'He sprang to his feet and began to walk.', 'Acts 3:1–8'],
+];
+const card = ([name, what, line, asked, now, verse, ref], i) => `<li class="one" data-in>
+  <div class="pic"><div class="scene a">${film('a' + (i + 1))}</div><div class="scene b">${film('b' + (i + 1), { once: true, wait: true })}</div><span class="chip a">Asked</span><span class="chip b">Answered</span></div>
+  <div class="txt" tabindex="-1"><h3>${name}</h3>
+    <p class="a">${what[0].toUpperCase() + what.slice(1)}. ${line}</p>${asked ? `\n    <q class="a">${asked}</q>` : `\n    <q class="a">Silver or gold I do not have, but what I have I give you.</q>`}
+    <p class="b">${now}</p><q class="b">${verse}</q>
+    <p class="ref">${ref}</p>
+    <button type="button" class="btn gold" data-turn aria-label="${name}: see what happened" hidden>See what happened</button></div><i class="rays"></i>
+</li>`;
+
+const page = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You do not have to pray alone · The free prayer app</title>
+<meta name="description" content="A free app for the sick, and for everyone who loves them. Ask for prayer in a short video, and people you have never met will pray for you. It opens soon.">
+<link rel="canonical" href="${HOST}/the-app">
+<meta property="og:type" content="website">
+<meta property="og:url" content="${HOST}/the-app">
+<meta property="og:title" content="You do not have to pray alone.">
+<meta property="og:description" content="A free prayer app for the sick, and for everyone who loves them. It opens soon.">
+<meta property="og:image" content="${HOST}${F}share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A woman sits awake in bed at night. Her bed is high above a city full of lit windows. The words say: You do not have to pray alone.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1528">
+<link rel="preload" as="image" href="${F}night.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400;1,700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="${F}app.css?1">
+<script>document.documentElement.classList.add('js')</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<a class="skip" href="#start">Skip to: tell me when it opens</a>
+<header class="head">
+  <a class="home" href="/?utm_source=app" style="color:#f5f0e4">${sun}<span>How to Pray for the Sick</span></a>
+  <nav aria-label="Site" style="color:#f5f0e4"><a href="/pray?utm_source=app">Pray now, free</a><a href="/#book">The book</a><a href="/films">The films</a><a href="/church?utm_source=app">For churches</a></nav>
+</header>
+<main>
+
+<section id="top" class="dark">
+  <div class="scene">${film('night', { small: 'night-s', first: true })}</div>
+  <div class="say">
+    <h1>You do not have to pray alone.</h1>
+    <p class="lede">A free app for the sick, and for everyone who loves them. It opens soon.</p>
+    <div class="row"><button type="button" class="btn gold" data-film="${F}real-app-wide.mp4" data-tall="${F}real-app-tall.mp4" hidden>${tri}<span data-play>Play the film</span></button><a class="btn line" href="#start">Tell me when it opens</a></div>
+    <p class="fine">48 seconds, with a song. See the real app.</p>
+  </div>
+</section>
+
+<section id="press" aria-label="Try it: one press">
+  <div class="wrap">
+    <div class="intro" data-in><h2 style="color:#f5f0e4">Somebody is asking. Press Pray.</h2><p class="lede" style="color:#eef0f4">She asks in a short video. You watch, and you pray. One press tells her so.</p></div>
+    <div class="phone" data-in><div class="in">
+      <div class="scene">${film('asks')}${film('come', { cls: 'come', wait: true })}</div>
+      <p class="tabs" aria-hidden="true"><span>Testimonies</span><b>Prayer requests</b></p>
+      <p class="toast" role="status" data-toast></p>
+      <div class="who"><span class="chip">For her mother</span><strong>Ruth</strong><span class="said">Who is praying with&nbsp;me?</span></div>
+      <button type="button" id="pray"><i>${hands}</i><span data-word>Pray</span><span class="vh"> for Ruth</span></button>
+      <span class="bottom" aria-hidden="true"><i>${camera}</i>Ask for prayer</span>
+    </div></div>
+    <div class="sheet"><p class="on">On Ruth’s phone</p><h3>Your prayer request</h3><div class="n"><b data-n>214</b><p>people have prayed for you<small>Only you can see it.</small></p></div></div>
+    <p class="note fine">Ruth and her number are made up, so that you can try it.</p>
+  </div>
+</section>
+
+<section id="number">
+  <div class="wrap">
+    <div class="head2" data-in><h2>Who can see how many prayed?</h2></div>
+    <div class="two" data-in>
+      <div class="hers"><p class="cap">Ruth sees this.</p><b>214</b></div>
+      <div class="others"><p class="cap">Everybody else sees this.</p><p class="cap">Nothing at all.</p></div>
+    </div>
+    <p class="lede end" data-in>No likes. No followers. Nobody is compared. The person with two prayers is never placed beside the person with two hundred.</p>
+  </div>
+</section>
+
+<section id="ask">
+  <div class="wrap">
+    <div class="head2" data-in><h2>Your own words are enough.</h2><p class="lede">Three small steps, and people begin to pray.</p></div>
+    <ol>
+      <li data-in><img src="${F}screen-who.webp" alt="The app asks: Who is this prayer for? For me, or for someone I love." width="640" height="1385" loading="lazy" decoding="async"><div><h3>Say who it is for.</h3><p>For you, or for someone you love. If it is for them, ask them first.</p></div></li>
+      <li data-in><img src="${F}screen-say.webp" alt="The app is recording. It says: Tell us what you need Jesus to do." width="640" height="1385" loading="lazy" decoding="async"><div><h3>Say it to your phone.</h3><p>Up to 60 seconds. You can watch it first, and film it again.</p></div></li>
+      <li data-in><img src="${F}screen-up.webp" alt="The app says: Your request is up. Ask your family and your church to pray with you." width="640" height="1385" loading="lazy" decoding="async"><div><h3>It is up for a week.</h3><p>One tap keeps it up for another week. You can take it down at any time.</p></div></li>
+    </ol>
+    <p class="fine">These are screens of the real app, with sample names. Plain colours stand where videos go.</p>
+  </div>
+</section>
+
+<section id="answer" data-in-view>
+  <div class="scene">${film('tell', { small: 'tell-s', once: true })}</div>
+  <p class="told">${sun}<span>A prayer you prayed has been answered.</span></p>
+  <div class="say">
+    <h2>What if He answers?</h2>
+    <p class="lede">Then you press “Jesus has answered my prayer” and tell everybody, in up to two minutes.</p>
+    <p>Your request comes down. Your testimony takes its place. And everyone who prayed for you is told, in the app.</p>
+  </div>
+</section>
+
+<section id="four">
+  <div class="top"><div class="wrap"><div class="head2" data-in><h2>People have always asked Him.</h2><p class="lede">Here are four who did. Their stories are in the Bible, and they are true.</p></div></div></div>
+  <div class="low"><div class="wrap">
+    <ul class="cards" role="list">
+${four.map(card).join('\n')}
+    </ul>
+    <div class="after" data-in><p class="lede">He is the same yesterday and today and forever. So we ask Him too.</p><p class="fine">Hebrews 13:8. I do not promise that anyone will be healed. If you are still sick, you are not to blame.</p><p><a class="btn navy" href="/films">Watch the four short films</a></p></div>
+  </div></div>
+</section>
+
+<section id="free" class="part light">
+  <div class="wrap">
+    <h2 class="big" data-in>Free.</h2>
+    <p class="lede" data-in>For every person. You pay nothing to ask, to watch or to pray. There is no advertising in it. A church can have a place of its own, and a church pays for that by its size.</p>
+    <div class="row"><a class="btn line" href="/church?utm_source=app">I am here for my church</a></div>
+    <div class="pair">
+      <div data-in><h3>Later: pray on video</h3><p>You will be able to answer a request with a short video of your own prayer, so that a person can hear their name in it.</p></div>
+      <div data-in><h3>Later: preach</h3><p>You will be able to share the good news of Jesus in a video, for people who have never heard it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="start" class="light" style="padding:clamp(80px,12vw,150px) 0">
+  <div class="wrap">
+    <h2>Be told the day it opens.</h2>
+    <p class="lede" style="margin-top:16px">Leave your email. I will write to you on that day.</p>
+    <form action="/api/subscribe" method="post" novalidate data-tell>
+      <div class="f2"><div><label for="fn">First name</label><input id="fn" name="firstName" autocomplete="given-name" required maxlength="60"></div>
+      <div><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254"></div></div>
+      <div class="hp" aria-hidden="true"><label for="co">Company</label><input id="co" name="company" tabindex="-1" autocomplete="off"></div>
+      <input type="hidden" name="app" value="yes"><input type="hidden" name="page" value="/the-app">
+      <button class="btn navy" type="submit">Tell me when it opens</button>
+      <p class="msg" role="status" aria-live="polite"></p>
+      <p class="fine">Free, with nothing to buy. The whole audiobook, read by me, comes to your email now. Then come seven short emails, one step a day, and one more two weeks later. You can stop them with one press.</p>
+    </form>
+    <div class="thanks" tabindex="-1" hidden><h3>Thank you, <span data-name></span>.</h3><p class="lede">I will tell you the day the app opens.</p><p data-mailed>The whole audiobook is on its way to your email now.</p><p>Do you know somebody who should not pray alone? <a href="#send">Send them this page</a>.</p></div>
+  </div>
+</section>
+
+<section id="today" class="part light">
+  <div class="wrap grid">
+    <div data-in><h2>Where it stands today</h2><p>Most of the app is built, and it is running on a test system. The film shows the real app. It opens soon, on the web first, so there is nothing to download. Apps for iPhone and Android come after.</p><p>A Kickstarter campaign is coming too. A pledge helps build the app, so that every person can use it free. It is not open yet.</p></div>
+    <div data-in><h2>What I do not promise</h2><p>I do not promise that anyone will be healed, and nobody who is still sick is to blame. This app is not medical advice. Keep seeing your doctor, and keep taking what your doctor gives you. In an emergency, call emergency services first.</p><p>Jesus is the healer.</p></div>
+    <div data-in><h2>Prayer is not for sale</h2><p>I pray for everyone who asks, whether they give or not. You never need to pay to be prayed for.</p><p>Graham Marsland</p></div>
+    <div data-in><h2>How this page was made</h2><p>The moving pictures and the song were made with AI. The people in them are made up. The screens of the app are real.</p></div>
+  </div>
+</section>
+
+<section id="questions" class="part light">
+  <div class="wrap">
+    <div class="head2"><h2>Before you ask</h2></div>
+    <details><summary>When does it open?</summary><p>Soon. It opens on the web first, in Australia and New Zealand, and then in the United States. Leave your email and I will write to you on the day.</p></details>
+    <details><summary>Who can use it?</summary><p>Every adult, 18 and older. You do not need to belong to a church. You join with your name, the year you were born and your mobile number. A code comes to your phone, so there is no password to remember.</p></details>
+    <details><summary>Can I ask for somebody else?</summary><p>Yes. You film yourself, and you tell people what you need Jesus to do for them. Please ask them first.</p></details>
+    <details><summary>Who sees my request?</summary><p>People who have joined the app. You can also let people outside the app watch that one video with your link, and you can turn that off. You can take your request down at any time.</p></details>
+    <details><summary>Who looks after what goes up?</summary><p>Each video goes through an automatic check before other people see it. Any person can report a video.</p></details>
+    <details><summary>What if nothing happens?</summary><p>Then ask again. One tap keeps your request up for another week, and people keep praying. Keep seeing your doctor. You are not to blame, and you are not alone.</p></details>
+    <details id="words"><summary>The film, in words</summary><p>A woman stands in the tea fields with a phone. A choir sings: “Who is praying with me? People everywhere!” The hills fill with people who wave to her.</p><p>Then comes the real app, one screen after another. Join with your mobile number. See who is asking for prayer. Tap Pray, and Maria will know. Ask for prayer, for you or for someone you love. Say it in a short video. Your request is up, for seven days. See how many people have prayed for you.</p><p>In a quiet library a man whispers to the woman at the desk. The choir sings: “What if He answers me? Tell the whole wide world!” All the books fly off the shelves.</p><p>At the end it says: Free. No likes. No followers. Nobody is compared. “Jesus Christ is the same yesterday and today and forever.” Hebrews 13:8.</p></details>
+  </div>
+</section>
+
+<section id="now" class="part light">
+  <div class="wrap">
+    <div class="head2" data-in><h2>You do not have to wait.</h2><p class="lede">He hears you now. These are free, today.</p></div>
+    <div class="pair three">
+      <a class="door" href="/pray?utm_source=app" data-in><h3>Pray for somebody now</h3><p>Put in their name and pray, one line at a time.</p><p><u>Pray now</u></p></a>
+      <a class="door" href="/night?utm_source=app" data-in><h3>Awake at two in the morning</h3><p>A page for the night, when nobody else is up.</p><p><u>Open the night page</u></p></a>
+      <a class="door" href="/audiobook?utm_source=app" data-in><h3>Learn how to pray for the sick</h3><p>The whole audiobook, free, read by me.</p><p><u>Listen free</u></p></a>
+    </div>
+  </div>
+</section>
+
+<section id="send" class="part">
+  <div class="wrap">
+    <h2>Who should not pray alone tonight?</h2>
+    <p class="bubble">I thought of you. This is a free app where people pray for you when you are sick. It opens soon: <span style="overflow-wrap:anywhere">howtoprayforthesickandexpectamiracle.com/the-app</span></p>
+    <div class="row"><button type="button" class="btn gold" data-send hidden>Send it to them</button><button type="button" class="btn line" data-copy hidden>Copy the words</button></div>
+    <p class="msg" role="status" data-did></p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p class="glory">Jesus is the healer.</p>
+  <p>Please keep seeing your doctor and following any treatment you have been prescribed. In an emergency, call emergency services first.</p>
+  <nav aria-label="Footer"><a href="/">Home</a><a href="/pray">Free prayer</a><a href="/cards">Prayer cards</a><a href="/films">The films</a><a href="/#book">The book</a><a href="/audiobook">The audiobook</a><a href="/podcast">The podcast</a><a href="/church">For churches</a><a href="/privacy">Privacy</a></nav>
+  <p class="fine">© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia.</p>
+</div></footer>
+
+<aside aria-label="Always near"><a id="pill" class="off" href="#start"><i>${bell}</i>Tell me when it opens</a>
+<button type="button" id="hold" aria-pressed="false" aria-label="Hold the moving pictures still" hidden><svg class="p1" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg><svg class="p2" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button></aside>
+<div id="film" role="dialog" aria-modal="true" aria-label="The film" hidden><video playsinline controls preload="none"><track kind="captions" src="${F}real-app.vtt" srclang="en" label="Words of the song"></video><button type="button" id="shut" aria-label="Close the film">${cross}</button></div>
+<script src="/site.js" defer></script>
+<script src="${F}app.js?1" defer></script>
+</body>
+</html>
+`;
+if (/\b(don't|can't|won't|isn't|it's|you're|doesn't|I'll)\b|—/i.test(page)) throw new Error('a contraction or a long dash');
+writeFileSync(new URL('./page.html', import.meta.url), page);
+console.log('page.html', page.length);
