@@ -15,13 +15,11 @@ const ids = window.__src = () => media().map(x => (x.querySelector('img')?.src |
 
 window.__open = async id => {
   const link = () => $$('a').find(a => (a.getAttribute('href') || '').includes('listing-editor/edit/' + id));
-  let a;
-  for (let i = 0; i < 50 && !(a = link()); i++) await zz(400);          // the list needs a moment after a save
-  if (a) a.click();
-  else { history.pushState({}, '', '/your/shops/me/listing-editor/edit/' + id); dispatchEvent(new PopStateEvent('popstate', { state: {} })); }
-  for (let i = 0; i < 75; i++) {
+  const there = () => location.pathname.endsWith('/' + id);
+  for (let i = 0; i < 150; i++) {                    // after a save the list draws itself again and can lose a press
+    if (there() && document.querySelector('#field-description textarea')?.value) break;
+    if (!there() && i % 12 == 0) link()?.click();
     await zz(400);
-    if (location.pathname.endsWith('/' + id) && document.querySelector('#field-description textarea')?.value) break;
   }
   await zz(1500);
   return document.querySelector('#field-title textarea,#field-title input')?.value;
