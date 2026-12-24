@@ -413,8 +413,8 @@
   "cover": "l-arcade2.jpg",
   "comment": "Who would the claw pick up in your family? One name. (The shop is the first link on our channel. Tap our name.)",
   "size": 7765640,
-  "et_day": "2026-12-26",
-  "melbourne": "Dec 27, 2026 2:30 PM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "l-balls2": {
   "title": "Good news travels like this | Who told him?",
@@ -439,8 +439,8 @@
   "cover": "l-lion.jpg",
   "comment": "What would you say to somebody who is frightened today?",
   "size": 11113513,
-  "et_day": "2026-12-29",
-  "melbourne": "Dec 30, 2026 2:30 PM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "l-year": {
   "title": "What will this new year bring? | One house, twelve months",
@@ -491,8 +491,8 @@
   "cover": "l-rain.jpg",
   "comment": "Has a stranger ever prayed for you? (The free prayer is the third link on our channel. Tap our name.)",
   "size": 8612203,
-  "et_day": "2027-01-02",
-  "melbourne": "Jan 3, 2027 2:30 PM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "l-disco2": {
   "title": "What did it say? | Read the mirror ball",
@@ -897,5 +897,32 @@
   "comment": "Who needs to get up today? Write their first name, and pray for them.",
   "et_day": "2026-12-31",
   "melbourne": "Jan 1, 2027 4:00 AM"
+ },
+ "bring90": {
+  "title": "What do you bring to someone who is sick? | What do I bring?",
+  "desc": "What do you bring to someone who is sick? Flowers? A lasagne? The dog? Eighteen people ask, and every one of them gets an answer they did not see coming.\n\n\"I am with you always.\" Matthew 28:20\n\nGifts for someone who is sick: https://jesusisthehealer.shop/gifts-for-someone-who-is-sick?utm_source=youtube-shop&utm_medium=short&utm_content=bring\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nTo open the shop, tap our name and then the first link.\n\nSend this to the friend who never knows what to bring.\n\nIf you are still sick, you are not to blame. Jesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor and taking your medicine while you pray.\nThe people, places and voices are made with AI.\n\n#jesusisthehealer #getwellgift #hospitalgift #prayforthesick #christiangifts",
+  "list": "Gifts for someone who is sick",
+  "cover": "bring90.jpg",
+  "comment": "What did somebody bring you that you have never forgotten?",
+  "et_day": "2026-12-26",
+  "melbourne": "Dec 27, 2026 2:30 PM"
+ },
+ "press30": {
+  "title": "What do I say to a sick friend? | Press play, a free audiobook",
+  "desc": "A Christian audiobook, free with your email. What do you say to a friend who is sick? You do not have to find the words tonight. Just press play.\n\nThe whole audiobook: https://howtoprayforthesickandexpectamiracle.com/free?utm_source=youtube-shop&utm_medium=short&utm_content=press-play\nHow to Pray for the Sick and Expect a Miracle, read by the author, Graham Marsland.\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=press-play\n\nTo open the shop, tap our name and then the first link.\n\nWhat does it cost? Jesus paid it all.\n\nSend this to somebody who loves somebody who is sick.\n\nIf you are still sick, you are not to blame. Jesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI.\n\n#jesusisthehealer #christianaudiobook #freeaudiobook #howtopray #prayforthesick",
+  "list": "Learn to pray for someone who is sick",
+  "cover": "press30.jpg",
+  "comment": "Where would you listen first: in the car, in the kitchen or in bed?",
+  "et_day": "2026-12-29",
+  "melbourne": "Dec 30, 2026 2:30 PM"
+ },
+ "awake90": {
+  "title": "Can't sleep? Who is still awake? | A song for the night",
+  "desc": "Can you not sleep? A nurse is awake, a baker is awake, and so are you. Eighteen people, one night, and one answer.\n\n\"Behold, the Protector of Israel will neither slumber nor sleep.\" Psalm 121:4\n\nA page to pray with in the night: https://howtoprayforthesickandexpectamiracle.com/night?utm_source=youtube-shop&utm_medium=short&utm_content=still-awake\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=still-awake\n\nTo open the shop, tap our name and then the first link.\n\nWho is awake tonight? Send it to them now.\n\nIf you are still sick, you are not to blame. Jesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI.\n\n#jesusisthehealer #cantsleep #nightprayer #psalm121 #gospelmusic",
+  "list": "Learn to pray for someone who is sick",
+  "cover": "awake90.jpg",
+  "comment": "What time is it where you are?",
+  "et_day": "2027-01-02",
+  "melbourne": "Jan 3, 2027 2:30 PM"
  }
 }
