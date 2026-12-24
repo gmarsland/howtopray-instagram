@@ -3412,7 +3412,7 @@
   "buffer_post_id": "6b2cd4222880381f1943152d",
   "kind": "short",
   "slot": "mixed",
-  "due_at": "2027-01-01T20:35:00+00:00",
+  "due_at": "2027-01-12T03:00:00+00:00",
   "status": "scheduled",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
@@ -3523,8 +3523,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-26T01:24:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "AWAKE90",
@@ -3573,8 +3573,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-30T03:20:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "s-geyser",
@@ -3633,8 +3633,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-31T01:05:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "s-baker",
@@ -3713,8 +3713,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-31T21:10:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "i-bus",
@@ -3723,8 +3723,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-01T00:50:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "s-liftdoors",
@@ -3763,8 +3763,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-01T11:15:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "k-seesaw",
@@ -3823,8 +3823,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-02T01:55:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "s-fireflies",
@@ -3853,8 +3853,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-02T10:40:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "k-trees",
@@ -3883,8 +3883,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-02T18:20:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "k-sheep",
@@ -3903,8 +3903,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-02T23:55:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "s-fridge",
@@ -3943,8 +3943,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-03T10:05:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "i-mat",
@@ -3953,8 +3953,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-03T12:15:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "k-turn",
@@ -3993,8 +3993,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-03T22:45:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "s-ladder",
@@ -4023,8 +4023,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-04T10:30:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "k-optician",
@@ -4043,8 +4043,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-04T17:05:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "i-poster",
@@ -4053,8 +4053,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-04T21:30:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "i-blanket",
@@ -4063,8 +4063,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-05T12:40:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "k-finale",
@@ -4083,8 +4083,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-05T21:15:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "i-code",
@@ -4093,8 +4093,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-06T01:20:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "IMP90",
@@ -4103,8 +4103,8 @@
   "kind": "short",
   "slot": "mixed",
   "due_at": "2026-12-28T20:00:00+00:00",
-  "status": "draft",
-  "note": "24 December: held at its own place. Graham asked for a funkier song and mended clips. Never send this cut: the new files go into this same place after his yes."
+  "status": "scheduled",
+  "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
   "queue_id": "AWAKE90",
@@ -4215,5 +4215,165 @@
   "due_at": "2027-01-02T16:20:00+00:00",
   "status": "scheduled",
   "note": "new Rise up!, Graham's yes on a card, 24 December 2026, 8.55 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-shadows",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2bff3f624c49fd4ac72",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-04T00:20:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-ceiling",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2bf2880381f194d103f",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-04T06:20:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-lunch",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2c1fbf01ead7307361d",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-04T12:20:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-shop",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2c1cf4001168b6e13ca",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-04T19:20:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-martha",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2c2f3f624c49fd4ae40",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-05T00:10:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-basin",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2c3a67e7d5caa86a4b4",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-05T02:30:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-you",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2c4cf4001168b6e13d5",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-05T04:40:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-step",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2c4b187c1e57cb44202",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-05T10:20:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-digger",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2c5fbf01ead730739fc",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-05T14:50:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-pool",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2c5cf4001168b6e13db",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-05T19:20:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-wall",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2c6b187c1e57cb443bb",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-05T23:20:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-door",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2c7b187c1e57cb443bc",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-06T03:20:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-source",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2c8f3f624c49fd4ae97",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-06T05:30:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "DOWN70",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cf2bda67e7d5caa86a3e7",
+  "kind": "short",
+  "slot": "mixed",
+  "due_at": "2027-01-01T20:35:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "DOWN70",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2bdfbf01ead730735b6",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-01T23:40:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
+ },
+ {
+  "queue_id": "d-church",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cf2be19ced2050aaa9827",
+  "kind": "reel",
+  "slot": "mixed",
+  "due_at": "2027-01-03T18:50:00+00:00",
+  "status": "scheduled",
+  "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  }
 ]
