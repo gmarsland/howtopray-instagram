@@ -69,7 +69,7 @@
     book.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px) scale(' + sx + ',' + sy + ')', opacity: 0 }, { opacity: 1, offset: 0.25 }, { transform: 'none', opacity: 1 }], { duration: 1100, easing: 'cubic-bezier(0.3, 0.05, 0.15, 1)' }).onfinish = function () { book.style.transformOrigin = ''; };
   }
   var data = navigator.connection && navigator.connection.saveData;
-  if (still.matches || data || !('IntersectionObserver' in window) || room.getBoundingClientRect().top < innerHeight * 0.3) return; // already past it: nothing is hidden from a reader
+  if (still.matches || data || !('IntersectionObserver' in window) || room.getBoundingClientRect().top < -0.4 * innerHeight) return; // already past it: nothing is hidden from a reader
   room.classList.add('film');
   film = document.createElement('video'); film.muted = true; film.playsInline = true; film.setAttribute('playsinline', ''); film.setAttribute('muted', ''); film.preload = 'none'; film.tabIndex = -1; film.disablePictureInPicture = true;
   film.poster = '/covers/open/' + shape() + '-night-v1.webp'; film.src = '/covers/open/' + shape() + '-v1.mp4'; bg.appendChild(film);
