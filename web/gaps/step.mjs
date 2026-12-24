@@ -2,7 +2,7 @@
 // three doors on /start that led to the wrong page, and one line onward from five pages.
 // This step runs last, because it borrows the finished shell of /start (switch, follow buttons, foot). If a place it looks for is gone, the build stops.
 // To take it away: take gaps-load.mjs out of patch-last.mjs, and its redirects out of vercel.json.
-import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, renameSync } from 'node:fs';
 const NEW = '/films/gaps-v1/', V = '1', SITE = 'https://howtoprayforthesickandexpectamiracle.com';
 const SHOP = 'https://jesusisthehealer.shop/?utm_source=book-site&amp;utm_medium=foot';
 const fail = (m) => { console.error('Gaps: ' + m); process.exit(1); };
@@ -29,6 +29,9 @@ const WAYS = {
   '/is-it-gods-will-to-heal-me': ['/jesus', 'I am only beginning with Jesus. Where do I start?'],
   '/how-to-pray-for-a-sick-friend': ['/next', 'I have prayed for my friend. What now?'],
 };
+/* Pages that had no way to pass them on. The button is the one other pages have, and site.js makes it work. */
+const SEND = ['/jesus', '/next', '/about', '/read', '/crowd', '/healing-scriptures', '/give', '/prayed', '/quizzes', '/start', '/prayer-for-my-sick-child'];
+const BUTTON = '<p class="sendpage"><button class="btn sendbtn" type="button" data-send-page>Send this page to someone</button><span class="sendmsg" role="status" aria-live="polite"></span></p>\n  ';
 /* What pages outside /the-app say about the app: [until it opens, from opening day]. The loader for opening day passes open = true. */
 const DAY = ['Australia and New Zealand first, in January.', 'Open now in Australia and New Zealand. We will open in more countries when we can.'];
 const HELP = ['and opens first in Australia and New Zealand, in January.', 'and is open now in Australia and New Zealand. We will open in more countries when we can.'];
@@ -77,7 +80,7 @@ export default async (get, root = './', words = './pages.mjs', open = false) => 
   writeFileSync(at('/audiobook/listen'), swap(read('/audiobook/listen'), '<p>Would you like a copy to underline, or to give to a friend?', '<p><b><a href="/next?utm_source=listen">What now? Choose one next step.</a></b></p>\n      <p>Would you like a copy to underline, or to give to a friend?', 'the end of the audiobook'));
   /* 5. the foot of every page that has one */
   const all = []; const walk = (d) => { for (const f of readdirSync(root + 'public' + d, { withFileTypes: true })) { if (f.isDirectory()) { if (!/^\/(films|fonts|shop|books|podcast)/.test(d + '/' + f.name)) walk(d + '/' + f.name); } else if (f.name.endsWith('.html')) all.push(d + '/' + f.name.slice(0, -5)); } }; walk('');
-  let n = 0, k = 0; const without = [], link = `<link rel="stylesheet" href="${NEW}gaps.css?${V}">\n</head>`, js = `<script src="${NEW}gaps.js?${V}" defer></script>\n</body>`;
+  let n = 0, k = 0, sent = 0; const without = [], link = `<link rel="stylesheet" href="${NEW}gaps.css?${V}">\n</head>`, js = `<script src="${NEW}gaps.js?${V}" defer></script>\n</body>`;
   for (const p of all) {
     if (NOT.test(p)) continue;
     let t = readFileSync(root + 'public' + p + '.html', 'utf8'); const a = t.lastIndexOf('<nav aria-label="Footer">'), b = t.indexOf('</nav>', a);
@@ -85,13 +88,15 @@ export default async (get, root = './', words = './pages.mjs', open = false) => 
       if (a >= 0) fail(p + ' has a new foot');
       const f = t.lastIndexOf('<footer'), foot = t.slice(f), row = foot.match(/<p class="follow-us[^"]*">[\s\S]*?<\/p>/); if (f < 0 || !row) fail('the foot of ' + p);
       t = t.slice(0, f) + foot.replace(row[0], () => `${row[0]}\n<nav class="gp-more" aria-label="More on this site">${OWN[p].map(([h, l]) => `<a href="${h}">${l}</a>`).join(' ')}</nav>`); k++;
-    } else if (a < 0) without.push(p); else { const nav = longer(t.slice(a, b)); if (!nav) fail('the foot of ' + p); t = t.slice(0, a) + nav + t.slice(b); n++; }
+    } else if (a < 0) without.push(p); else { const nav = longer(t.slice(a, b)); if (!nav) fail('the foot of ' + p); t = t.slice(0, a) + (SEND.includes(p) ? BUTTON : '') + nav + t.slice(b); n++; }
+    if (SEND.includes(p)) { if (t.split('data-send-page').length !== 2 || !t.includes('src="/site.js')) fail('the send button of ' + p); sent++; }
     if (WAYS[p] || OWN[p] || pages.some((x) => x.path === p)) t = t.replace('</head>', () => link);
     if (pages.some((x) => x.path === p)) t = t.replace('</body>', () => js);
     writeFileSync(root + 'public' + p + '.html', t);
   }
   if (!process.env.GAPS_MIN && k !== Object.keys(OWN).length) fail('the pages with a foot of their own');
   if (n < Number(process.env.GAPS_MIN || 100)) fail('the foot: only ' + n + ' pages have it');
+  if (sent !== SEND.length && !process.env.GAPS_MIN) fail('the send buttons: ' + sent);
   /* 6. the list for search engines */
   const map = root + 'public/sitemap.xml'; writeFileSync(map, swap(readFileSync(map, 'utf8'), '</urlset>', pages.map((p) => `  <url><loc>${SITE}${p.path}</loc></url>\n`).join('') + '</urlset>', 'the sitemap'));
   /* 7. short addresses that people type, as small pages, so that vercel.json stays as it is for the app's opening day */
@@ -99,7 +104,18 @@ export default async (get, root = './', words = './pages.mjs', open = false) => 
     try { readFileSync(at(from)); fail(from + ' is already a page'); } catch (e) { if (e.code !== 'ENOENT') throw e; }
     writeFileSync(at(from), `<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>One moment</title><meta name="robots" content="noindex"><link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0; url=${to}"></head><body><p><a href="${to}">Go to the page</a></p></body></html>\n`);
   }
+  /* 8. the emails of days 5, 6 and 7 lead to a prayer, to something to send, and to the next step */
+  renameSync(root + 'lib/gift.js', root + 'lib/gift-16.js'); writeFileSync(root + 'lib/gift.js', get('gift.js'));
+  const mail = async (f) => (await import(new URL(f + '?gaps', 'file://' + process.cwd() + '/' + root + 'lib/').href)).giftDailyEmail;
+  const now = await mail('gift.js'), was = await mail('gift-16.js'), un = 'https://example.com/api/unsubscribe?e=reader%40example.com&t=abc';
+  const reader = { origin: 'https://example.com', firstName: 'Reader', unsubscribeUrl: un };
+  for (let d = 1; d <= 14; d++) {
+    const a = was(d, reader), b = now(d, reader); if (!a) continue;
+    const c = [b.html, b.text].map((x) => x.split('utm_campaign=onward').length - 1).join(), want = d >= 5 && d <= 7 ? '1,1' : '0,0';
+    if (c !== want || (want === '0,0' && JSON.stringify(a) !== JSON.stringify(b))) fail('the email of day ' + d + ' is not right: ' + c);
+    if (want === '1,1') console.log(b.text.split('\n').filter((l) => l.includes('utm_campaign=onward')).map((l) => '| day ' + d + ': ' + l).join('\n'));
+  }
   mkdirSync(root + 'public' + NEW, { recursive: true });
   for (const f of ['gaps.css', 'gaps.js']) writeFileSync(root + 'public' + NEW + f, get(f));
-  console.log(`Gaps${open ? ' (the app is open)' : ''}: ${pages.length} new pages, ${Object.keys(WAYS).length + 2} lines onward, the longer foot on ${n} pages. Without this foot: ${without.join(' ')}`);
+  console.log(`Gaps${open ? ' (the app is open)' : ''}: ${pages.length} new pages, ${Object.keys(WAYS).length + 2} lines onward, the longer foot on ${n} pages, ${sent} send buttons, three emails. Without this foot: ${without.join(' ')}`);
 };

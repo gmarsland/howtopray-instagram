@@ -1,6 +1,7 @@
 {
- "step.mjs": "921b00825f807a3f8efb62099cec3c600889649c",
+ "step.mjs": "e00208f0dc65f784356eeb33443e1ee86c392b44",
  "pages.mjs": "0c47c212a0b61f53e94bda027f99037a67fca614",
  "gaps.css": "3f73ee98a1020b2a98bf27ce492e91c947def755",
- "gaps.js": "7f4218371018801fe16187d072f12ef2afc6cb31"
+ "gaps.js": "7f4218371018801fe16187d072f12ef2afc6cb31",
+ "gift.js": "02929d0f007aca278e23e5c48edb0d7de4b2b2c4"
 }
