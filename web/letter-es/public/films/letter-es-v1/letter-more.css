@@ -1,0 +1,3 @@
+/* the letter without a film: once open, the words have the whole page */
+.lt.opened.done .stage{display:none}.lt.opened.done.lt{display:block}.lt.opened .inside{min-height:100svh;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding:2rem 1.25rem 3rem}
+.seal:disabled{cursor:default}
