@@ -1,5 +1,5 @@
 // Small finds of the review of every page (25 December 2026). Each edit names itself in the build log when its place is not found.
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 export default (get, root = '') => {
   const P = root + 'public/', done = [];
   const edit = (page, name, fn) => { const p = P + page + '.html', t = readFileSync(p, 'utf8'), n = fn(t); if (n === t) return console.log(`Neat: ${name} NOT FOUND`); writeFileSync(p, n); done.push(name); };
@@ -16,6 +16,20 @@ export default (get, root = '') => {
   const CALL = [['Australia: Lifeline', 'tel:131114', '13 11 14'], ['New Zealand', 'tel:1737', '1737'], ['United States and Canada', 'tel:988', '988'], ['United Kingdom and Ireland: Samaritans', 'tel:116123', '116 123'], ['Australia', 'tel:000', '000'], ['New Zealand', 'tel:111', '111'], ['United States and Canada', 'tel:911', '911'], ['United Kingdom', 'tel:999', '999'], ['Ireland', 'tel:112', '112']];
   const LIST = (a, b) => `<div class="list">${CALL.slice(a, b).map(([c, h, n]) => `<a class="b call" href="${h}">${c} <b>${n}</b></a>`).join('')}</div>`;
   edit('night', 'plain words where no script runs', (t) => t.replace('<div id="words" tabindex="-1"></div>', () => `$&<noscript><style>#words,#acts,#tools,footer{display:none!important}noscript p{margin-top:.9rem}noscript h2{margin-top:1.6rem}</style><h1 class="big">You are awake. So is He.</h1><p>Father, it is late, and I am awake. You are awake too.</p><p>Lord Jesus, You healed the people who came to You. I am coming to You now. Please heal me, in the name of Jesus Christ of Nazareth.</p><p>Thank You that I am not alone in this room. Give me sleep. Stay with me until the morning. Amen.</p><h2>A real person, now</h2>${LIST(0, 4)}<h2>In danger, or very unwell</h2>${LIST(4)}</noscript>`.replace('$&', '<div id="words" tabindex="-1"></div>')));
+  // a message to a friend carried "?utm_source=sent-prayer" behind the address. Now it says "?friend" (or "?church" in the words for a church's own chat),
+  // and the page gives that its old name before anything is counted, so that the numbers go on
+  const SRC = '(send|sent-prayer|sent-film|share|friend|quiz-share|give|news|whatsapp|member|pastor|leaders|christmas|church-chat)', OURS = 'howtoprayforthesickandexpectamiracle\\.com', word = (s) => ({ 'church-chat': 'church', member: 'member', pastor: 'pastor', leaders: 'leaders' })[s] || 'friend';
+  const PLAIN = new RegExp(`(${OURS}[a-z0-9/-]*)\\?utm_source=${SRC}(?:&(?:amp;)?utm_[a-z]+=[a-z0-9-]+)*(?![a-z0-9-]|&(?!quot;))`, 'g'), CODED = new RegExp(`(${OURS}(?:%2F|[a-z0-9/-])*)%3Futm_source%3D${SRC}(?:%26utm_[a-z]+%3D[a-z0-9-]+)*(?![a-z0-9-])`, 'g');
+  const short = (t) => t.replace(PLAIN, (_, a, s) => `${a}?${word(s)}`).replace(CODED, (_, a, s) => `${a}%3F${word(s)}`);
+  const NAME = "<script>(function(l){var s={'?friend':'friend','?church':'church-chat','?member':'member','?pastor':'pastor','?leaders':'leaders'}[l.search];if(s)history.replaceState(null,'',l.pathname+'?utm_source='+s+l.hash)})(location)</script>";
+  let sent = 0; for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html') && !/^films[\\/]/.test(x))) { const t = readFileSync(P + f, 'utf8'); let u = short(t); if (u !== t) sent++; u = u.replace('</head>', () => NAME + '</head>'); if (u !== t) writeFileSync(P + f, u); }
+  done.push(`a clean address in the messages of ${sent} pages`);
+  // the send buttons that are written in files of their own; a new number for each, because browsers keep them
+  const FILES = [['movie-v1/cinema.js', 2], ['watch-v1/watch.js', 2], ['short-v1/short.js', 2], ['onward-v1/onward.js', 3], ['onward-v1/tonight.js', 4]];
+  for (const [f] of FILES) { const J = P + 'films/' + f; if (!existsSync(J)) { console.log(`Neat: ${f} NOT FOUND`); continue; } const js = readFileSync(J, 'utf8'), k = js.replaceAll('?utm_source=sent-film&utm_content=${id}', '?friend').replaceAll('?utm_source=sent-film', '?friend').replaceAll('?utm_source=friend', '?friend').replaceAll("'utm_source=friend'", "'friend'"); if (k === js) console.log(`Neat: the address in ${f} NOT FOUND`); writeFileSync(J, k); }
+  for (const f of ['forty.js', 'crowd.js']) { const J = P + f, js = existsSync(J) ? readFileSync(J, 'utf8') : '', k = short(js).replace('?utm_source=crowd&utm_medium=share', '?friend'); if (k === js) console.log(`Neat: the address in ${f} NOT FOUND`); else writeFileSync(J, k); }
+  let now = 0; for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html') && !/^films[\\/]/.test(x))) { const t = readFileSync(P + f, 'utf8'); let u = t; for (const [j, n] of FILES) u = u.replace(new RegExp(`(/films/${j.replace('.', '\\.')})(\\?\\d+)?`, 'g'), `$1?${n}`); if (u !== t) { writeFileSync(P + f, u); now++; } }
+  done.push(`and in 7 send buttons on ${now} pages`);
   // our long email address breaks after the @, not in the middle of a word
   let n = 0; for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html'))) { const t = readFileSync(P + f, 'utf8'), u = t.replace(/>(\s*[a-z]+)@howtopray/g, '>$1@<wbr>howtopray'); if (u !== t) { writeFileSync(P + f, u); n++; } }
   done.push(`the email address on ${n} pages`);
