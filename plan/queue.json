@@ -1780,7 +1780,7 @@
  {
   "id": "hebrews-13-8-repaired",
   "kind": "reel",
-  "slot": "12:00 Eastern (second post of the day)",
+  "slot": "morning",
   "topic": "Does Jesus still heal today?",
   "layout": "person",
   "media": [
@@ -1803,7 +1803,7 @@
    "instagram"
   ],
   "repaired": true,
-  "note": "Added 24 December 2026 in place of clothing-film-90. Last on Instagram 30 November. Book after 6 January, once the repaired look has been judged."
+  "note": "Added 24 December 2026 in place of clothing-film-90. Last on Instagram 30 November. Book after 6 January, once the repaired look has been judged. Now the first post of that day, because the podcast pictures moved to 3 January."
  },
  {
   "id": "stand-12",
@@ -2032,7 +2032,9 @@
   "channels": [
    "instagram"
   ],
-  "slot": "12:00 Eastern (second post of the day)"
+  "slot": "12:00 Eastern (second post of the day)",
+  "held": true,
+  "held_note": "24 December 2026: the new laundromat clip (living-laundry) went out that day in its place, and the book film took its booking in Buffer. Do not book it."
  },
  {
   "id": "paper-four-friends",
@@ -2395,12 +2397,14 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day. 24 December: a new laundromat clip went out on this channel that day, so put another clip in this place (Buffer 6b2c02cefc91ca55f422ba29) in the daily run of 25 December.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "held_note": "24 December 2026: the new laundromat clip (living-laundry) went out that day in its place, and the book film took its booking in Buffer. Do not book it."
  },
  {
   "id": "ad-book",
   "kind": "reel",
-  "day": "2027-01-07",
+  "day": "2026-12-30",
   "series": "advertisement",
   "layout": "book-advertisement",
   "ai": true,
@@ -2428,7 +2432,8 @@
    }
   },
   "words_source": "plan/book-advertisement/post-words.md (project files): read again before booking",
-  "note": "Moved from 2027-01-06 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md)."
+  "note": "Moved from 2027-01-06 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md). 24 December: booked for 30 December on Instagram and 6 January on YouTube (US days). It names no price and no date, so it needs no remake.",
+  "slot": "12:00 Eastern (second post of the day)"
  },
  {
   "id": "clothing-bumper",
@@ -2550,8 +2555,10 @@
    }
   ],
   "caption": "Does God want me well?\n\nAt Marah the water was too bitter to drink. There God told His people one of His names: “I am the LORD who heals you.” (From Exodus 15:26)\n\nOne thing to do this week: write that verse on a card, put it where you will see it, and read it aloud every morning.\n\nIf you are still sick, you are not to blame.\n\nHear this question talked through, free, on the podcast at the link in my profile. Its two voices are made with artificial intelligence.\n\nJesus is the healer. Keep seeing your doctor.\n\n#HowToPrayForTheSick #PrayerForHealing #HealingPrayer #ChristianEncouragement #JesusHeals",
-  "day": "2027-01-09",
-  "words_source": "plan/episode-pictures/posts.json (project files)"
+  "day": "2027-01-03",
+  "words_source": "plan/episode-pictures/posts.json (project files)",
+  "slot": "12:00 Eastern (second post of the day)",
+  "note": "Moved forward from 9 January on 24 December 2026."
  },
  {
   "id": "clothing-stage",

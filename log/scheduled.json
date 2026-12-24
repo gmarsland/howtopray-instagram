@@ -967,14 +967,14 @@
   "sent_at": "2026-12-23T21:03:22Z"
  },
  {
-  "queue_id": "clothing-laundry",
+  "queue_id": "ad-book",
   "channel": "instagram",
   "buffer_post_id": "6b2ba835bb9e79a598ea10f4",
   "kind": "reel",
   "slot": "16:00 Eastern",
   "due_at": "2026-12-24T16:00:00-05:00",
   "status": "draft",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd218e1a24f9fd67a9cc6"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd218e1a24f9fd67a9cc6; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on"
  },
  {
   "queue_id": "clothing-prayer",
@@ -1287,14 +1287,14 @@
   "note": "Booked 24 Dec 04:20 Melbourne and read back."
  },
  {
-  "queue_id": "clothing-laundry",
+  "queue_id": "ad-book",
   "channel": "instagram",
   "buffer_post_id": "6b2ba835bb9e79a598ea10f4",
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2026-12-30T12:00:00-05:00",
   "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on"
  },
  {
   "queue_id": "paper-four-friends",
@@ -1387,14 +1387,14 @@
   "note": "Booked 24 Dec 04:20 Melbourne and read back."
  },
  {
-  "queue_id": "clothing-laundry-short",
+  "queue_id": "ad-book",
   "channel": "youtube",
   "buffer_post_id": "6b2c02cefc91ca55f422ba29",
   "kind": "short",
   "slot": "12:20 Eastern",
   "due_at": "2027-01-06T12:20:00-05:00",
   "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on"
  },
  {
   "queue_id": "film-call-him-short",
@@ -1445,5 +1445,15 @@
   "due_at": "2026-12-23T20:56:00-05:00",
   "status": "scheduled",
   "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:41 Melbourne at Graham's word (the new laundromat clip everywhere today). That thread owns it. Asset 6b2c77f2a757e353b42723e0."
+ },
+ {
+  "queue_id": "episode-want-me-well",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c78a8f4651c6202c9b3cf",
+  "kind": "carousel",
+  "slot": "12:00 Eastern (second post of the day)",
+  "due_at": "2027-01-03T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:43 Melbourne, moved forward from 9 January; words read back here, equal to the queue."
  }
 ]
