@@ -1685,5 +1685,25 @@
   "due_at": "2027-01-04T12:00:00-05:00",
   "status": "scheduled",
   "note": "24 Dec Melbourne: booked here at 17:24. The film says that the app is coming: if the app has opened, back to draft"
+ },
+ {
+  "queue_id": "course-opens",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cbdeda67e7d5caa760092",
+  "kind": "image",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-28T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "the course is on pre-order; picture media/course/course-question.jpg, no price on it; the price words are true until 1 January 2027, 08:00 UTC"
+ },
+ {
+  "queue_id": "course-opens",
+  "channel": "youtube-posts",
+  "buffer_post_id": null,
+  "kind": "picture post",
+  "slot": "07:30 Eastern",
+  "due_at": "2026-12-24T07:30:00-05:00",
+  "status": "scheduled",
+  "note": "scheduled on YouTube itself (Posts, Scheduled), not in Buffer; link /course with utm_content=course-opens; picture media/course/course-question-square.jpg"
  }
 ]
