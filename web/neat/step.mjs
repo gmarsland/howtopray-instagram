@@ -37,8 +37,8 @@ export default (get, root = '') => {
   const html = readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html') && !/^films[\\/]/.test(x)); let told = 0;
   const say = (t) => { let i = 0; const many = (t.match(/ data-from=/g) || []).length > 2; return t
     .replace(/<button(?![^>]*aria-label)([^>]*) data-from=(["'])([\w-]+)\2([^>]*)>([^<]+)</g, (all, a, q, id, z, word) => { // the first words of the note, never all of it
-      const own = many && (t.match(new RegExp(`id=["']${id}["'][^>]*>([^<]+)`)) || [])[1]; if (!own) return all; told++;
-      return `<button${a} data-from=${q}${id}${q}${z} aria-label="${word}: ${own.replace(/["&]/g, '').split(' ').slice(0, 6).join(' ')} …">${word}<`; })
+      const own = many && (t.match(new RegExp(`id=["']${id}["'][^>]*>(?:\\s|<[^>]+>)*([^<]+)`)) || [])[1]; if (!own) return all; told++;
+      return `<button${a} data-from=${q}${id}${q}${z} aria-label="${word}: ${own.trim().replace(/["&]/g, '').split(/\s+/).slice(0, 6).join(' ')} …">${word}<`; })
     .replace(/<h3>([^<]+)<\/h3>(<button type="button" class="sf-b")/g, (all, h, b) => (told++, `<h3 id="sf-n${++i}">${h}</h3>${b} aria-describedby="sf-n${i}"`))
     .replace(/<p class="for">((?:(?!<\/p>).)*<\/p>(?:(?!class="for"|class="hear")[\s\S])*?<button class="hear")/g, (all, rest) => (told++, `<p class="for" id="for-n${++i}">${rest} aria-describedby="for-n${i}"`))
     .replace(/(data-send-film="[^"]+" data-title="([^"]+)"[^>]*)>Send this film</g, (all, a, n) => (told++, `${a} aria-label="Send this film: ${n}">Send this film<`)); };
