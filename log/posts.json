@@ -534,9 +534,9 @@
   "key": "x-far",
   "channel": "instagram",
   "due_at": "2026-12-25T08:28Z",
-  "status": "draft",
+  "status": "scheduled",
   "buffer_post_id": "6b2ccfdd19ced2050a9e81b0",
-  "asset": "6b2d07aae38776fb6ffdc656",
+  "asset": "6b2d11c5a2e584b19b55820e",
   "film": "5 seconds",
   "caption": "What if they are too far away at Christmas? You can still pray together.\n\nA whole ocean stands between two kitchens. Look at the table.\n\nWho is on the other side of the world today? Send it to them.\n\nA prayer app is coming. It opens first to people who are invited. To hear about it, type this into your phone: howtoprayforthesickandexpectamiracle.com/the-app\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#longdistancefamily #christmasabroad #prayforfamily #prayerapp #jesus",
   "hashtags": [
@@ -599,7 +599,7 @@
   "due_at": "2026-12-25T14:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd3c2b187c1e57ca9b58e",
-  "asset": "6b2d088a6d3bd61a112749ea",
+  "asset": "6b2d11fca058d7495b46bf56",
   "film": "90 seconds",
   "caption": "Sign His birthday card: https://jesusisthehealer.shop/christmas?utm_source=youtube&utm_medium=short&utm_content=what-will-you-get-him\nA link cannot be pressed in a Short, so type JesusIsTheHealer.shop/christmas into your phone.\n\nIt is the birthday of Jesus. What do you give Somebody who gave everything first?\n\nGive away a coat. Pull up a chair. Pray for somebody who is sick.\n\n“Whatever you did for one of the least of these brothers of Mine, you did for Me.” (Matthew 25:40)\n\nSend this to somebody you would pull up a chair for.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The birthday is real.\n\n#Christmas #Jesus #ChristmasSong",
   "hashtags": [
@@ -618,7 +618,7 @@
   "due_at": "2026-12-25T17:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfd8fbf01ead73faf4b5",
-  "asset": "6b2d088a6d3bd61a112749ea",
+  "asset": "6b2d11fca058d7495b46bf56",
   "film": "90 seconds",
   "caption": "What will you get Jesus for His birthday?\n\nHe gave first. He came for the one who does not believe, the one who is awake at three, and the one who only asked for crumbs. So give away a coat. Pull up a chair. Pray for somebody who is sick. Wear His name, and somebody will ask.\n\n“Whatever you did for one of the least of these brothers of Mine, you did for Me.” (Matthew 25:40)\n\nSend this to somebody you would pull up a chair for.\n\nTo sign His birthday card, type this into your phone: JesusIsTheHealer.shop/christmas\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. Made with artificial intelligence. The people are not real. The birthday is.\n\n#christmasfilm #jesusbirthday #matthew2540 #christmasday #jesus",
   "hashtags": [
@@ -863,7 +863,7 @@
   "key": "w-4",
   "channel": "instagram",
   "due_at": "2026-12-26T11:16Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cd13db187c1e57ca8c431",
   "asset": "6b2ccf026d3bd61a1126f961",
   "film": "5 seconds",
@@ -873,6 +873,28 @@
    "#freeprayer",
    "#christianclothing",
    "#prayforthesick",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
+ },
+ {
+  "key": "m-33",
+  "channel": "instagram",
+  "due_at": "2026-12-26T11:16Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cd091b187c1e57ca84bd3",
+  "asset": "6b2ccee7a8521f015f9b020b",
+  "film": "5 seconds",
+  "caption": "Who goes the other way? Jesus came to serve.\n\nEverybody is going up. One man comes down, with a bowl and a towel. (Mark 10:45)\n\nWho serves, and nobody sees it? Thank a nurse or a carer today.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#servantleadership #nurses #carers #mark1045 #jesus",
+  "hashtags": [
+   "#servantleadership",
+   "#nurses",
+   "#carers",
+   "#mark1045",
    "#jesus"
   ],
   "numbers": {
@@ -1060,7 +1082,7 @@
   "key": "w-1",
   "channel": "instagram",
   "due_at": "2026-12-26T21:56Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cd1572880381f1941ecfa",
   "asset": "6b2cd00e2b17905d139dc883",
   "film": "5 seconds",
@@ -1070,6 +1092,28 @@
    "#streetwear",
    "#christianapparel",
    "#shibuya",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
+ },
+ {
+  "key": "k-rain",
+  "channel": "instagram",
+  "due_at": "2026-12-26T21:56Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2ce27acf4001168b68980a",
+  "asset": "6b2cdf4da8521f015f9b17b6",
+  "film": "What do I bring?",
+  "caption": "Does God see me when I cry? Not one of them falls unseen.\n\n“Put my tears in Your bottle.” (From Psalm 56:8)\n\nSend this quietly to somebody who has cried this week.\n\nTo see the clothes and the gifts, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#griefsupport #psalm56 #whenyoucry #comfort #jesus",
+  "hashtags": [
+   "#griefsupport",
+   "#psalm56",
+   "#whenyoucry",
+   "#comfort",
    "#jesus"
   ],
   "numbers": {
@@ -1163,7 +1207,7 @@
   "key": "w-5",
   "channel": "instagram",
   "due_at": "2026-12-27T04:22Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cd149a67e7d5caa7c0d9e",
   "asset": "6b2cd0082549fc126c0d3602",
   "film": "5 seconds",
@@ -1178,7 +1222,30 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
+ },
+ {
+  "key": "d-shadows",
+  "channel": "instagram",
+  "due_at": "2026-12-27T04:22Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf2bff3f624c49fd4ac72",
+  "asset": "6b2cf67f6d3bd61a11273051",
+  "film": "Downhill",
+  "caption": "Is it too late for me?\n\nOne man asked Him with only hours left. “Truly I tell you, today you will be with Me in Paradise.” (From Luke 23:43)\n\nFor somebody who does not know Jesus yet. Send it kindly.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#isittoolate #nevertoolate #luke23 #secondchances #jesus",
+  "hashtags": [
+   "#isittoolate",
+   "#nevertoolate",
+   "#luke23",
+   "#secondchances",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf203a757e353b427b38e"
  },
  {
   "key": "y-letters",
@@ -1245,7 +1312,7 @@
   "key": "w-2",
   "channel": "instagram",
   "due_at": "2026-12-27T12:52Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cd159f3f624c49fc8f720",
   "asset": "6b2cd013e38776fb6ffd7877",
   "film": "5 seconds",
@@ -1255,6 +1322,28 @@
    "#sharingyourfaith",
    "#faithbasedclothing",
    "#escalator",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
+ },
+ {
+  "key": "k-hen",
+  "channel": "instagram",
+  "due_at": "2026-12-27T12:52Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2ce2bc2880381f1948033d",
+  "asset": "6b2cdf4ee38776fb6ffd8c7b",
+  "film": "What do I bring?",
+  "caption": "Where can my child hide? A prayer for a frightened child.\n\nLook at the hill again. “He will cover you with His feathers.” (From Psalm 91:4)\n\nSend this to a father or a mother who is worried tonight.\n\nTo see the clothes and the gifts, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#psalm91 #prayerforachild #fatherslove #protection #jesus",
+  "hashtags": [
+   "#psalm91",
+   "#prayerforachild",
+   "#fatherslove",
+   "#protection",
    "#jesus"
   ],
   "numbers": {
@@ -1347,7 +1436,7 @@
   "key": "w-3",
   "channel": "instagram",
   "due_at": "2026-12-27T17:17Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cd1d519ced2050a9f2579",
   "asset": "6b2cd0272b17905d139dc8a5",
   "film": "5 seconds",
@@ -1362,7 +1451,30 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
+ },
+ {
+  "key": "d-basin",
+  "channel": "instagram",
+  "due_at": "2026-12-27T17:17Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf2c3a67e7d5caa86a4b4",
+  "asset": "6b2cf66fa2e584b19b555a31",
+  "film": "Downhill",
+  "caption": "Who had this job before him?\n\n“He poured water into a basin and began to wash the disciples’ feet.” (From John 13:5)\n\nSend this to a nurse or a carer. Somebody very great did their work first.\n\nTo learn how to pray for a sick friend, type this into your phone: howtoprayforthesickandexpectamiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#caregiver #nurselife #agedcare #john13 #jesus",
+  "hashtags": [
+   "#caregiver",
+   "#nurselife",
+   "#agedcare",
+   "#john13",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1a5e38776fb6ffda71a"
  },
  {
   "key": "e-gate",
@@ -1393,7 +1505,7 @@
   "buffer_post_id": "6b2cd425b187c1e57ca9cdb8",
   "asset": "6b2ccee7a8521f015f9b020b",
   "film": "5 seconds",
-  "caption": "A free prayer: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=m-33\nA link cannot be pressed in a Short, so type the address into your phone.\n\nA prayer for nurses and carers, and for everybody who serves and is not seen.\n\nEverybody is going up. One man comes down, with a bowl and a towel. (Mark 10:45)\n\nThank a nurse or a carer today. Send them this.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#nurses #carers #servantleadership #jesus",
+  "caption": "Who is Jesus? https://howtoprayforthesickandexpectamiracle.com/jesus?utm_source=youtube&utm_medium=short&utm_content=m-33\nA link cannot be pressed in a Short, so type the address into your phone.\n\nA prayer for nurses and carers, and for everybody who serves and is not seen.\n\nEverybody is going up. One man comes down, with a bowl and a towel. (Mark 10:45)\n\nThank a nurse or a carer today. Send them this.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#nurses #carers #servantleadership #jesus",
   "hashtags": [
    "#nurses",
    "#carers",
@@ -1472,9 +1584,9 @@
   "due_at": "2026-12-27T23:41Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d42880381f1942128f",
-  "asset": "6b2d0d46a058d7495b46b824",
+  "asset": "6b2d12002549fc126c0d92f5",
   "film": "5 seconds",
-  "caption": "What is His name to you? The names of God, and the one He gave Himself for the sick.\n\n“I am the LORD who heals you.” (Exodus 15:26) This man was born blind. Watch his face.\n\nWhich name do you call Him by? Write it here.\n\nTo find the book, type this into your phone: howtoprayforthesickandexpectamiracle.com/book\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#namesofgod #jehovahrapha #exodus1526 #biblestory #jesus",
+  "caption": "What is His name to you? The names of God, and the one He gave Himself for the sick.\n\n“I am the LORD who heals you.” (Exodus 15:26) This man was born blind. Watch his hands.\n\nWhich name do you call Him by? Write it here.\n\nTo find the book, type this into your phone: howtoprayforthesickandexpectamiracle.com/book\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#namesofgod #jehovahrapha #exodus1526 #biblestory #jesus",
   "hashtags": [
    "#namesofgod",
    "#jehovahrapha",
@@ -2150,7 +2262,7 @@
   "buffer_post_id": "6b2cd423f3f624c49fca1285",
   "asset": "6b2cd01b2b17905d139dc894",
   "film": "5 seconds",
-  "caption": "A free prayer: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=m-31\nA link cannot be pressed in a Short, so type the address into your phone.\n\nHow do I thank God for healing? Ten were healed, and one came back.\n\nNine of them went on. Watch the one who turns round. (Luke 17:15)\n\nWhat do you want to thank Him for today?\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#thankyougod #gratitude #tenlepers #jesus",
+  "caption": "A prayer to say thank you: https://howtoprayforthesickandexpectamiracle.com/prayer/thank-you-for-healing?utm_source=youtube&utm_medium=short&utm_content=m-31\nA link cannot be pressed in a Short, so type the address into your phone.\n\nHow do I thank God for healing? Ten were healed, and one came back.\n\nNine of them went on. Watch the one who turns round. (Luke 17:15)\n\nWhat do you want to thank Him for today?\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#thankyougod #gratitude #tenlepers #jesus",
   "hashtags": [
    "#thankyougod",
    "#gratitude",
@@ -2230,7 +2342,7 @@
   "key": "e-last",
   "channel": "instagram",
   "due_at": "2026-12-29T18:57Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cd2eef4651c6202e33b4f",
   "asset": "6b2cd231e38776fb6ffd7b2c",
   "film": "5 seconds",
@@ -2240,6 +2352,28 @@
    "#learntopray",
    "#prayforothers",
    "#letsgo",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
+ },
+ {
+  "key": "cboard",
+  "channel": "instagram",
+  "due_at": "2026-12-29T18:57Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2ca67fa67e7d5caa6f5fde",
+  "asset": "6b2ca600a058d7495b46324f",
+  "film": "5 seconds",
+  "caption": "When do you pray for someone who is sick? A prayer request does not wait for Sunday.\n\nSunday at ten is a good time. So is Tuesday at two in the morning.\n\nPut this in your church prayer chain and ask: who needs prayer tonight?\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayerrequest #prayforthesick #prayerchain #churchlife #jesus",
+  "hashtags": [
+   "#prayerrequest",
+   "#prayforthesick",
+   "#prayerchain",
+   "#churchlife",
    "#jesus"
   ],
   "numbers": {
@@ -3281,7 +3415,7 @@
   "buffer_post_id": "6b2cecbaa67e7d5caa848520",
   "asset": "6b2cf765a757e353b427bb45",
   "film": "Rise up! (new)",
-  "caption": "Who can do all this? Jesus is alive!\n\nEarly in the morning she came to a grave, and it was open. “He is not here; He has risen, just as He said!” (From Matthew 28:6)\n\nWho told you first? Tell us their name.\n\nTo see the whole film, type this into your phone: howtoprayforthesickandexpectamiracle.com/watch/rise-up\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#emptytomb #matthew28 #jesusisalive #sunrise #jesus",
+  "caption": "Who can do all this? Jesus is alive!\n\nEarly in the morning she came to a grave, and it was open. “He is not here; He has risen, just as He said!” (From Matthew 28:6)\n\nWho told you first? Tell us their name.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#emptytomb #matthew28 #jesusisalive #sunrise #jesus",
   "hashtags": [
    "#emptytomb",
    "#matthew28",
@@ -3466,7 +3600,7 @@
   "key": "i-hat",
   "channel": "instagram",
   "due_at": "2027-01-01T20:23Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2ce27119ced2050aa4e753",
   "asset": "6b2cf16da058d7495b469070",
   "film": "That's impossible! Not with Jesus!",
@@ -3482,7 +3616,28 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
+ },
+ {
+  "key": "p-stone",
+  "channel": "instagram",
+  "due_at": "2027-01-01T20:23Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cca36fbf01ead73f97bcf",
+  "asset": "6b2d0626a058d7495b46ad99",
+  "film": "5 seconds",
+  "caption": "What if it weighs too much? A prayer for strength.\n\nShe has carried this one a long way. Watch the stone.\n\nWho is carrying too much this week? Let them know that you are praying.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#prayerforstrength #caregiver #christianencouragement #strongwoman #jesus",
+  "hashtags": [
+   "#prayerforstrength",
+   "#caregiver",
+   "#christianencouragement",
+   "#strongwoman",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  }
  },
  {
   "key": "DOWN70",
@@ -3513,7 +3668,7 @@
   "buffer_post_id": "6b2cecb62880381f194adcdf",
   "asset": "6b2cf75e2549fc126c0d6ca3",
   "film": "Rise up! (new)",
-  "caption": "Can dry bones live? Can they dance?\n\nGod showed Ezekiel a valley full of bones and asked him, “Son of man, can these bones come to life?” (From Ezekiel 37:3) Watch what they do.\n\nFor somebody who says that it is too late.\n\nTo see the whole film, type this into your phone: howtoprayforthesickandexpectamiracle.com/watch/rise-up\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#ezekiel37 #drybones #tambourine #praisedance #jesus",
+  "caption": "Can dry bones live? Can they dance?\n\nGod showed Ezekiel a valley full of bones and asked him, “Son of man, can these bones come to life?” (From Ezekiel 37:3) Watch what they do.\n\nFor somebody who says that it is too late.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#ezekiel37 #drybones #tambourine #praisedance #jesus",
   "hashtags": [
    "#ezekiel37",
    "#drybones",
@@ -4264,7 +4419,7 @@
   "key": "cqr",
   "channel": "instagram",
   "due_at": "2027-01-03T23:31Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cc25119ced2050a9a736c",
   "asset": "6b2ca60ba2e584b19b54f4db",
   "film": "5 seconds",
@@ -4279,7 +4434,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
  },
  {
   "key": "i-candle",
@@ -4564,7 +4720,7 @@
   "buffer_post_id": "6b2cd42419ced2050aa00c01",
   "asset": "6b2d0d1f2549fc126c0d8bc4",
   "film": "5 seconds",
-  "caption": "A free prayer: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=m-32\nA link cannot be pressed in a Short, so type the address into your phone.\n\nWho is missing from the table? For everybody who feels left out.\n\nIt is the loudest table in the world, and one chair is empty. “Come, for everything is now ready.” (From Luke 14:17)\n\nSend it to somebody who thinks that they are not invited.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#youareinvited #lonely #roomatthetable #jesus",
+  "caption": "Who is Jesus? https://howtoprayforthesickandexpectamiracle.com/jesus?utm_source=youtube&utm_medium=short&utm_content=m-32\nA link cannot be pressed in a Short, so type the address into your phone.\n\nWho is missing from the table? For everybody who feels left out.\n\nIt is the loudest table in the world, and one chair is empty. “Come, for everything is now ready.” (From Luke 14:17)\n\nSend it to somebody who thinks that they are not invited.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#youareinvited #lonely #roomatthetable #jesus",
   "hashtags": [
    "#youareinvited",
    "#lonely",
@@ -4691,7 +4847,7 @@
   "buffer_post_id": "6b2cf2c4cf4001168b6e13d5",
   "asset": "6b2cf6832b17905d139dfe0b",
   "film": "Downhill",
-  "caption": "Where is it all going? To you.\n\n“If anyone is thirsty, let him come to Me and drink.” (From John 7:37)\n\nTell us where you are watching from.\n\nTo see the whole film, type this into your phone: howtoprayforthesickandexpectamiracle.com/watch/downhill\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#thirsty #livingwater #john7 #comeasyouare #jesus",
+  "caption": "Where is it all going? To you.\n\n“If anyone is thirsty, let him come to Me and drink.” (From John 7:37)\n\nTell us where you are watching from.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#thirsty #livingwater #john7 #comeasyouare #jesus",
   "hashtags": [
    "#thirsty",
    "#livingwater",
@@ -4987,7 +5143,7 @@
   "due_at": "2027-01-06T02:42Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca37f3f624c49fc69dc7",
-  "asset": "6b2cbaace38776fb6ffd5f04",
+  "asset": "6b2d11c9a8521f015f9b6071",
   "film": "5 seconds",
   "caption": "How to pray for someone who is sick, when you do not know what to say.\n\nShe only looked up to find her gate. Keep your eyes on the board.\n\nSave this for the day when a friend rings with bad news.\n\nTo find the book, type this into your phone: howtoprayforthesickandexpectamiracle.com/book\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#howtopray #prayforsomeonewhoissick #christianbooks #healingprayer #jesus",
   "hashtags": [
@@ -5037,27 +5193,6 @@
   }
  },
  {
-  "key": "cboard",
-  "channel": "instagram",
-  "due_at": "2027-01-06T08:31Z",
-  "status": "scheduled",
-  "buffer_post_id": "6b2ca67fa67e7d5caa6f5fde",
-  "asset": "6b2ca600a058d7495b46324f",
-  "film": "5 seconds",
-  "caption": "When do you pray for someone who is sick? A prayer request does not wait for Sunday.\n\nSunday at ten is a good time. So is Tuesday at two in the morning.\n\nPut this in your church prayer chain and ask: who needs prayer tonight?\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayerrequest #prayforthesick #prayerchain #churchlife #jesus",
-  "hashtags": [
-   "#prayerrequest",
-   "#prayforthesick",
-   "#prayerchain",
-   "#churchlife",
-   "#jesus"
-  ],
-  "numbers": {
-   "48h": null,
-   "7d": null
-  }
- },
- {
   "key": "m-01",
   "channel": "instagram",
   "due_at": "2027-01-06T11:12Z",
@@ -5079,27 +5214,6 @@
   }
  },
  {
-  "key": "p-stone",
-  "channel": "instagram",
-  "due_at": "2027-01-06T12:47Z",
-  "status": "scheduled",
-  "buffer_post_id": "6b2cca36fbf01ead73f97bcf",
-  "asset": "6b2d0626a058d7495b46ad99",
-  "film": "5 seconds",
-  "caption": "What if it weighs too much? A prayer for strength.\n\nShe has carried this one a long way. Watch the stone.\n\nWho is carrying too much this week? Let them know that you are praying.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#prayerforstrength #caregiver #christianencouragement #strongwoman #jesus",
-  "hashtags": [
-   "#prayerforstrength",
-   "#caregiver",
-   "#christianencouragement",
-   "#strongwoman",
-   "#jesus"
-  ],
-  "numbers": {
-   "48h": null,
-   "7d": null
-  }
- },
- {
   "key": "d-source",
   "channel": "instagram",
   "due_at": "2027-01-06T14:17Z",
@@ -5107,7 +5221,7 @@
   "buffer_post_id": "6b2cf2c8f3f624c49fd4ae97",
   "asset": "6b2cf681a757e353b427b9ea",
   "film": "Downhill",
-  "caption": "Where does the stream come from?\n\nA soldier pierced His side with a spear, “and immediately blood and water flowed out.” (From John 19:34)\n\nIt came down for everybody. Who needs to hear that today?\n\nTo see the whole film, type this into your phone: howtoprayforthesickandexpectamiracle.com/watch/downhill\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#thecross #mountainstream #john19 #graceupongrace #jesus",
+  "caption": "Where does the stream come from?\n\nA soldier pierced His side with a spear, “and immediately blood and water flowed out.” (From John 19:34)\n\nIt came down for everybody. Who needs to hear that today?\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#thecross #mountainstream #john19 #graceupongrace #jesus",
   "hashtags": [
    "#thecross",
    "#mountainstream",
@@ -5148,7 +5262,7 @@
   "due_at": "2027-01-06T17:19Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca3419ced2050a9d1913",
-  "asset": "6b2cbaad2549fc126c0d1cb2",
+  "asset": "6b2d11d5a2e584b19b558222",
   "film": "5 seconds",
   "caption": "Can I pray for you? Five words you can say to a stranger who is sick.\n\nOne umbrella, two people, a wet street. He asked, and look what the rain did.\n\nWho will you ask this week? Tell us how it went.\n\nTo learn how to pray for a sick friend, type this into your phone: howtoprayforthesickandexpectamiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#caniprayforyou #prayforsomeone #prayforthesick #healingprayer #jesus",
   "hashtags": [
@@ -5208,7 +5322,7 @@
   "key": "cmoney",
   "channel": "instagram",
   "due_at": "2027-01-06T20:21Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cc251b187c1e57ca3d70e",
   "asset": "6b2d0d25a8521f015f9b595d",
   "film": "5 seconds",
@@ -5223,7 +5337,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
  },
  {
   "key": "m-29",
@@ -5291,7 +5406,7 @@
   "key": "m-20",
   "channel": "instagram",
   "due_at": "2027-01-06T23:33Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2ccf882880381f1941377c",
   "asset": "6b2cce922549fc126c0d342d",
   "film": "5 seconds",
@@ -5306,7 +5421,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
  },
  {
   "key": "d-lunch",
@@ -5338,32 +5454,11 @@
   "buffer_post_id": "6b2cd421f4651c6202e3b177",
   "asset": "6b2d0d93a757e353b427db28",
   "film": "5 seconds",
-  "caption": "A free prayer: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=m-30\nA link cannot be pressed in a Short, so type the address into your phone.\n\nCan I pray for healing more than once? Jesus touched his eyes twice.\n\nThe first time, the man saw people like trees, walking around. (Mark 8:24) So Jesus put His hands on him again.\n\nWho have you prayed for once already? Pray again today.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#prayagain #keeppraying #healinginthebible #jesus",
+  "caption": "What to do after you have prayed: https://howtoprayforthesickandexpectamiracle.com/next?utm_source=youtube&utm_medium=short&utm_content=m-30\nA link cannot be pressed in a Short, so type the address into your phone.\n\nCan I pray for healing more than once? Jesus touched his eyes twice.\n\nThe first time, the man saw people like trees, walking around. (Mark 8:24) So Jesus put His hands on him again.\n\nWho have you prayed for once already? Pray again today.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#prayagain #keeppraying #healinginthebible #jesus",
   "hashtags": [
    "#prayagain",
    "#keeppraying",
    "#healinginthebible",
-   "#jesus"
-  ],
-  "numbers": {
-   "48h": null,
-   "7d": null
-  }
- },
- {
-  "key": "k-hen",
-  "channel": "instagram",
-  "due_at": "2027-01-07T04:34Z",
-  "status": "scheduled",
-  "buffer_post_id": "6b2ce2bc2880381f1948033d",
-  "asset": "6b2cdf4ee38776fb6ffd8c7b",
-  "film": "What do I bring?",
-  "caption": "Where can my child hide? A prayer for a frightened child.\n\nLook at the hill again. “He will cover you with His feathers.” (From Psalm 91:4)\n\nSend this to a father or a mother who is worried tonight.\n\nTo see the clothes and the gifts, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#psalm91 #prayerforachild #fatherslove #protection #jesus",
-  "hashtags": [
-   "#psalm91",
-   "#prayerforachild",
-   "#fatherslove",
-   "#protection",
    "#jesus"
   ],
   "numbers": {
@@ -5406,27 +5501,6 @@
    "#biblestory",
    "#healinginthebible",
    "#prayforhealing",
-   "#jesus"
-  ],
-  "numbers": {
-   "48h": null,
-   "7d": null
-  }
- },
- {
-  "key": "k-rain",
-  "channel": "instagram",
-  "due_at": "2027-01-07T12:48Z",
-  "status": "scheduled",
-  "buffer_post_id": "6b2ce27acf4001168b68980a",
-  "asset": "6b2cdf4da8521f015f9b17b6",
-  "film": "What do I bring?",
-  "caption": "Does God see me when I cry? Not one of them falls unseen.\n\n“Put my tears in Your bottle.” (From Psalm 56:8)\n\nSend this quietly to somebody who has cried this week.\n\nTo see the clothes and the gifts, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#griefsupport #psalm56 #whenyoucry #comfort #jesus",
-  "hashtags": [
-   "#griefsupport",
-   "#psalm56",
-   "#whenyoucry",
-   "#comfort",
    "#jesus"
   ],
   "numbers": {
@@ -5502,7 +5576,7 @@
   "key": "m-18",
   "channel": "youtube",
   "due_at": "2027-01-07T17:25Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cd421cf4001168b634634",
   "asset": "6b2ccef42549fc126c0d34b8",
   "film": "5 seconds",
@@ -5511,6 +5585,27 @@
    "#whattopray",
    "#prayerforhealing",
    "#healingscriptures",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
+ },
+ {
+  "key": "u-stone",
+  "channel": "youtube",
+  "due_at": "2027-01-07T17:25Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d1255b187c1e57cbf09f6",
+  "asset": "6b2cf763a8521f015f9b3a72",
+  "film": "5 seconds",
+  "caption": "A prayer for a sick child: https://howtoprayforthesickandexpectamiracle.com/prayer-for-my-sick-child?utm_source=youtube&utm_medium=short&utm_content=u-stone\nA link cannot be pressed in a Short, so type the address into your phone.\n\nIs she too far gone? A prayer for somebody you have not given up on.\n\nEverybody in the house said that it was over. Jesus took the girl by the hand. “Little girl, I say to you, get up!” (From Mark 5:41)\n\nWho could you hold by the hand today?\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayerforsickchild #mark5 #dontgiveup #jesus",
+  "hashtags": [
+   "#prayerforsickchild",
+   "#mark5",
+   "#dontgiveup",
    "#jesus"
   ],
   "numbers": {
@@ -5796,7 +5891,7 @@
   "key": "m-20",
   "channel": "youtube",
   "due_at": "2027-01-08T17:30Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cd423a67e7d5caa7d25b7",
   "asset": "6b2cce922549fc126c0d342d",
   "film": "5 seconds",
@@ -5805,6 +5900,27 @@
    "#afterprayer",
    "#waitingongod",
    "#expectamiracle",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
+ },
+ {
+  "key": "s-nurse",
+  "channel": "youtube",
+  "due_at": "2027-01-08T17:30Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d12562880381f19579aec",
+  "asset": "6b2d0d2fa8521f015f9b5968",
+  "film": "5 seconds",
+  "caption": "A free page to pray with in the night: https://howtoprayforthesickandexpectamiracle.com/night?utm_source=youtube&utm_medium=short&utm_content=s-nurse\nA link cannot be pressed in a Short, so type the address into your phone.\n\nA prayer for nurses on the night shift.\n\nTen hours on her feet, and the longest corridor in the world. Watch the floor.\n\nFor every nurse who is awake tonight: thank you. Send it to one.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#nightshift #prayerfornurses #nurselife #jesus",
+  "hashtags": [
+   "#nightshift",
+   "#prayerfornurses",
+   "#nurselife",
    "#jesus"
   ],
   "numbers": {
@@ -5964,7 +6080,7 @@
   "due_at": "2027-01-09T10:53Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfdea67e7d5caa7ba3aa",
-  "asset": "6b2cbaaee38776fb6ffd5f08",
+  "asset": "6b2d11cda757e353b427e18c",
   "film": "5 seconds",
   "caption": "What did her T-shirt say? A Christian T-shirt for women, on roller skates.\n\nShe came to skate. Then the mirror ball had something to say.\n\nWhich friend would skate with you in this? Send it to them.\n\nTo see the T-shirt, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#christiantshirt #christianfashion #rollerskating #joy #jesus",
   "hashtags": [
@@ -5978,28 +6094,6 @@
    "48h": null,
    "7d": null
   }
- },
- {
-  "key": "d-shadows",
-  "channel": "instagram",
-  "due_at": "2027-01-09T12:47Z",
-  "status": "scheduled",
-  "buffer_post_id": "6b2cf2bff3f624c49fd4ac72",
-  "asset": "6b2cf67f6d3bd61a11273051",
-  "film": "Downhill",
-  "caption": "Is it too late for me?\n\nOne man asked Him with only hours left. “Truly I tell you, today you will be with Me in Paradise.” (From Luke 23:43)\n\nFor somebody who does not know Jesus yet. Send it kindly.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#isittoolate #nevertoolate #luke23 #secondchances #jesus",
-  "hashtags": [
-   "#isittoolate",
-   "#nevertoolate",
-   "#luke23",
-   "#secondchances",
-   "#jesus"
-  ],
-  "numbers": {
-   "48h": null,
-   "7d": null
-  },
-  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf203a757e353b427b38e"
  },
  {
   "key": "p-steps",
@@ -6085,28 +6179,6 @@
   }
  },
  {
-  "key": "d-basin",
-  "channel": "instagram",
-  "due_at": "2027-01-09T21:23Z",
-  "status": "scheduled",
-  "buffer_post_id": "6b2cf2c3a67e7d5caa86a4b4",
-  "asset": "6b2cf66fa2e584b19b555a31",
-  "film": "Downhill",
-  "caption": "Who had this job before him?\n\n“He poured water into a basin and began to wash the disciples’ feet.” (From John 13:5)\n\nSend this to a nurse or a carer. Somebody very great did their work first.\n\nTo learn how to pray for a sick friend, type this into your phone: howtoprayforthesickandexpectamiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#caregiver #nurselife #agedcare #john13 #jesus",
-  "hashtags": [
-   "#caregiver",
-   "#nurselife",
-   "#agedcare",
-   "#john13",
-   "#jesus"
-  ],
-  "numbers": {
-   "48h": null,
-   "7d": null
-  },
-  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1a5e38776fb6ffda71a"
- },
- {
   "key": "ASK",
   "channel": "youtube",
   "due_at": "2027-01-09T21:45Z",
@@ -6174,7 +6246,7 @@
   "due_at": "2027-01-10T03:14Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca33cf4001168b605b8a",
-  "asset": "6b2cbaa72b17905d139daecd",
+  "asset": "6b2d11d1a2e584b19b55821f",
   "film": "5 seconds",
   "caption": "What if I am frightened? Prayer for fear, and one step anyway.\n\nHe turned round to look at what was following him. Watch the shadow.\n\nWho is about to do something hard this week? Send them this before they go.\n\nFor a free prayer when you are frightened, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayerforfear #christianencouragement #prayforthesick #faith #jesus",
   "hashtags": [
@@ -6250,7 +6322,7 @@
   "due_at": "2027-01-10T12:43Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1cfcf4001168b627421",
-  "asset": "6b2cbab1a058d7495b464868",
+  "asset": "6b2d11cbe38776fb6ffdd5af",
   "film": "5 seconds",
   "caption": "What do I bring her in hospital? A card with a prayer in it.\n\nHe came with nothing but a card. Watch the window.\n\nWho is in hospital tonight? Send this to somebody who will go with you.\n\nTo see the card, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The card is the one in the shop.\n\n#prayerforsomeoneinhospital #getwellcard #christiangifts #prayforthesick #jesus",
   "hashtags": [
@@ -6353,7 +6425,7 @@
   "key": "cget",
   "channel": "instagram",
   "due_at": "2027-01-10T23:26Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cc251cf4001168b5dcbc7",
   "asset": "6b2d0d23e38776fb6ffdceb6",
   "film": "5 seconds",
@@ -6368,7 +6440,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
  },
  {
   "key": "g02",
@@ -6523,7 +6596,7 @@
   "due_at": "2027-01-11T21:18Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc24fb187c1e57ca3d522",
-  "asset": "6b2ce590a058d7495b467fc0",
+  "asset": "6b2d11c62b17905d139e25ab",
   "film": "5 seconds",
   "caption": "Who keeps a prayer app free for people who are sick? Jesus! Through His church.\n\nThere is a gate in the way, and it wants money. Then the church comes, and carries the gate away.\n\nJesus paid for it all. He gives through His church, so the app is free for every person.\n\nSend this to the people who pray for the sick in your church.\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayerapp #prayforthesick #prayerforhealing #churchlife #jesus",
   "hashtags": [
@@ -6545,7 +6618,7 @@
   "due_at": "2027-01-11T23:28Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d9cf4001168b62777a",
-  "asset": "6b2cd030a058d7495b4661ea",
+  "asset": "6b2d11d3a058d7495b46bf20",
   "film": "5 seconds",
   "caption": "What will you listen to today? A free Christian audiobook on healing prayer.\n\nThe walls of the studio could not hold it. Look what is outside.\n\nKnow somebody who drives a lot? Send them this.\n\nTo hear the whole book, type this into your phone: howtoprayforthesickandexpectamiracle.com/audiobook\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#christianaudiobook #healingprayer #freeaudiobook #prayforthesick #jesus",
   "hashtags": [
@@ -6585,7 +6658,7 @@
   "key": "m-18",
   "channel": "instagram",
   "due_at": "2027-01-12T08:37Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2cd094f3f624c49fc86f17",
   "asset": "6b2ccef42549fc126c0d34b8",
   "film": "5 seconds",
@@ -6600,7 +6673,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
  },
  {
   "key": "g03",
@@ -6666,27 +6740,6 @@
   }
  },
  {
-  "key": "m-33",
-  "channel": "instagram",
-  "due_at": "2027-01-12T17:12Z",
-  "status": "scheduled",
-  "buffer_post_id": "6b2cd091b187c1e57ca84bd3",
-  "asset": "6b2ccee7a8521f015f9b020b",
-  "film": "5 seconds",
-  "caption": "Who goes the other way? Jesus came to serve.\n\nEverybody is going up. One man comes down, with a bowl and a towel. (Mark 10:45)\n\nWho serves, and nobody sees it? Thank a nurse or a carer today.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#servantleadership #nurses #carers #mark1045 #jesus",
-  "hashtags": [
-   "#servantleadership",
-   "#nurses",
-   "#carers",
-   "#mark1045",
-   "#jesus"
-  ],
-  "numbers": {
-   "48h": null,
-   "7d": null
-  }
- },
- {
   "key": "g11",
   "channel": "instagram",
   "due_at": "2027-01-12T19:13Z",
@@ -6734,7 +6787,7 @@
   "due_at": "2027-01-12T23:26Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfe119ced2050a9e82c5",
-  "asset": "6b2cbceda757e353b4276d67",
+  "asset": "6b2d11cfa8521f015f9b6076",
   "film": "5 seconds",
   "caption": "Who is coming with you? You are not the only one who prays.\n\nShe thought she was alone in the gallery. Watch the paintings.\n\nSend this to the people you pray with.\n\nTo see the hoodie, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#cloudofwitnesses #churchfamily #christianhoodie #prayer #jesus",
   "hashtags": [
@@ -6753,7 +6806,7 @@
   "key": "p-crowd",
   "channel": "instagram",
   "due_at": "2027-01-13T03:16Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2ccf8719ced2050a9e6b94",
   "asset": "6b2d061ba2e584b19b557097",
   "film": "5 seconds",
@@ -6768,7 +6821,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
  },
  {
   "key": "g01",
@@ -6818,7 +6872,7 @@
   "due_at": "2027-01-13T12:48Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf88f3f624c49fc83594",
-  "asset": "6b2cbceca058d7495b464ab5",
+  "asset": "6b2d11d0a757e353b427e194",
   "film": "5 seconds",
   "caption": "Who needs to hear it? Somebody you love, who is a long way off.\n\nHe has been knitting in this harbour for a while. How long is that scarf?\n\nWho is at the other end of yours? Send it to them.\n\nTo see the hoodie, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#knitting #prayforfamily #christianhoodie #love #jesus",
   "hashtags": [
@@ -6902,7 +6956,7 @@
   "due_at": "2027-01-13T21:18Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd129f3f624c49fc8e1c6",
-  "asset": "6b2cceefa2e584b19b552344",
+  "asset": "6b2d11c8a058d7495b46bf11",
   "film": "5 seconds",
   "caption": "Say it again! Good news is easy to learn.\n\nShe said it once. The parrots did the rest.\n\nSend this to the friend who never stops talking.\n\nTo see the jumper, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#parrots #goodnews #christianclothing #funnychristian #jesus",
   "hashtags": [

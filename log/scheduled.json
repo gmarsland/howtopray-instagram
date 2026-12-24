@@ -1462,7 +1462,7 @@
   "buffer_post_id": "6b2ca67fa67e7d5caa6f5fde",
   "kind": "reel",
   "slot": "05:32 Eastern",
-  "due_at": "2027-01-06T08:31Z",
+  "due_at": "2026-12-29T18:57Z",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
  },
@@ -1903,7 +1903,7 @@
   "kind": "reel",
   "slot": "06:32 Eastern",
   "due_at": "2027-01-03T23:31Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "released on 24 December at his word; says the app opens soon"
  },
  {
@@ -1913,7 +1913,7 @@
   "kind": "reel",
   "slot": "07:22 Eastern",
   "due_at": "2027-01-10T23:26Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "released on 24 December at his word; says the app opens soon; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
  {
@@ -1923,7 +1923,7 @@
   "kind": "reel",
   "slot": "07:32 Eastern",
   "due_at": "2027-01-06T20:21Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "released on 24 December at his word; says the app opens soon; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
  {
@@ -1993,7 +1993,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-13T03:16Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -2023,7 +2023,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-06T23:33Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -2213,7 +2213,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-25T08:28Z",
-  "status": "draft",
+  "status": "scheduled",
   "note": "four day mix of 24 December; words in log/posts.json Held 24 December: its picture prints January 2027."
  },
  {
@@ -2372,7 +2372,7 @@
   "buffer_post_id": "6b2cd091b187c1e57ca84bd3",
   "kind": "reel",
   "slot": "mixed",
-  "due_at": "2027-01-12T17:12Z",
+  "due_at": "2026-12-26T11:16Z",
   "status": "scheduled",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
@@ -2462,7 +2462,7 @@
   "buffer_post_id": "6b2cca36fbf01ead73f97bcf",
   "kind": "reel",
   "slot": "mixed",
-  "due_at": "2027-01-06T12:47Z",
+  "due_at": "2027-01-01T20:23Z",
   "status": "scheduled",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
@@ -2543,7 +2543,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-12T08:37Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -2653,7 +2653,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-26T11:16Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -2713,7 +2713,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-27T04:22Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -2793,7 +2793,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-26T21:56Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -2823,7 +2823,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-27T12:52Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -3003,7 +3003,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-27T17:17Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -3253,7 +3253,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-29T18:57Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -3383,7 +3383,7 @@
   "kind": "short",
   "slot": "mixed",
   "due_at": "2027-01-07T17:25Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -3423,7 +3423,7 @@
   "kind": "short",
   "slot": "mixed",
   "due_at": "2027-01-08T17:30Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -3573,7 +3573,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-01T20:23Z",
-  "status": "scheduled",
+  "status": "draft",
   "note": "new cut, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
  {
@@ -3702,7 +3702,7 @@
   "buffer_post_id": "6b2ce27acf4001168b68980a",
   "kind": "reel",
   "slot": "mixed",
-  "due_at": "2027-01-07T12:48Z",
+  "due_at": "2026-12-26T21:56Z",
   "status": "scheduled",
   "note": "mix from 24 December; words in log/posts.json"
  },
@@ -3802,7 +3802,7 @@
   "buffer_post_id": "6b2ce2bc2880381f1948033d",
   "kind": "reel",
   "slot": "mixed",
-  "due_at": "2027-01-07T04:34Z",
+  "due_at": "2026-12-27T12:52Z",
   "status": "scheduled",
   "note": "mix from 24 December; words in log/posts.json"
  },
@@ -4222,7 +4222,7 @@
   "buffer_post_id": "6b2cf2bff3f624c49fd4ac72",
   "kind": "reel",
   "slot": "mixed",
-  "due_at": "2027-01-09T12:47Z",
+  "due_at": "2026-12-27T04:22Z",
   "status": "scheduled",
   "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
@@ -4272,7 +4272,7 @@
   "buffer_post_id": "6b2cf2c3a67e7d5caa86a4b4",
   "kind": "reel",
   "slot": "mixed",
-  "due_at": "2027-01-09T21:23Z",
+  "due_at": "2026-12-27T17:17Z",
   "status": "scheduled",
   "note": "Downhill, Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne; words in log/posts.json"
  },
@@ -4705,5 +4705,23 @@
   "due_at": "2027-01-02T21:10Z",
   "status": "scheduled",
   "channel": "instagram"
+ },
+ {
+  "queue_id": "yt-u-stone",
+  "buffer_post_id": "6b2d1255b187c1e57cbf09f6",
+  "kind": "short",
+  "due_at": "2027-01-07T17:25Z",
+  "status": "scheduled",
+  "channel": "youtube",
+  "note": "5 second clip, in the place of a clip that failed the test alone"
+ },
+ {
+  "queue_id": "yt-s-nurse",
+  "buffer_post_id": "6b2d12562880381f19579aec",
+  "kind": "short",
+  "due_at": "2027-01-08T17:30Z",
+  "status": "scheduled",
+  "channel": "youtube",
+  "note": "5 second clip, in the place of a clip that failed the test alone"
  }
 ]
