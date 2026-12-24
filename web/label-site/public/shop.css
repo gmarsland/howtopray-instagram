@@ -1239,3 +1239,10 @@ main > .bk:first-child { margin-top: 0; }
   .bk:has(h2#books-h) .bk-row { display: flex; overflow-x: auto; scroll-snap-type: x proximity; gap: 1.1rem; margin-inline: -16px; padding: 0.4rem 16px 0.8rem; }
   .bk:has(h2#books-h) .bk-li, .bk:has(h2#books-h) .bk-li:first-child { --h: 13.5rem; flex: 0 0 13rem; scroll-snap-align: center; }
 }
+
+/* the little films of the things (ITEM in shop-ui.js): their own picture, blurred, fills the room beside them */
+.lx-scene.item { position: relative; overflow: hidden; isolation: isolate; }
+.lx-scene.item::before { content: ''; position: absolute; inset: -12%; z-index: -1; background: var(--p) center / cover; filter: blur(18px) brightness(0.62); }
+.lx-scene.item video { background: none; }
+.lx-scene.item .lx-scene-b { flex-wrap: wrap; justify-content: flex-end; }
+.lx-scene.item .lx-scene-b button { white-space: nowrap; }

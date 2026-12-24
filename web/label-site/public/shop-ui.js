@@ -847,6 +847,28 @@
     ['premium-crew-jumper--greater-things-than-these', 'pink', 'bounce'],
     ['/wear', 'What the code opens']
   ];
+  // The five second scenes of "That's impossible! Not with Jesus!", each beside the piece that is seen in it (Graham, 24 December 2026,
+  // 11.46 pm: use the little films with the things we sell). The group: [the scene, what is asked, what is answered].
+  // Files: /song/item/<scene>-v1.mp4, a lighter -v1s.mp4 for phones, and -v1.webp. A scene goes only where its own piece is seen.
+  var ITEM = {
+    'the-cushion-from-the-boat-in-the-storm--x': ['cushion', 'How can I sleep in this?', 'Even storms obey!'],
+    'the-crumbs-a-bowl-for-the-dog--x': ['crumbs', 'Is there some for us?', 'Yes, and so much more!'],
+    'organic-ribbed-beanie--jesus-is-the-healer': ['beanie', 'How many are left?', 'God has counted all three!'],
+    'every-word-of-mark-1-000-piece-puzzle--x': ['mark', 'Will it hold me up?', 'Every single word!'],
+    'cork-coaster--he-sent-forth-his-word-and-healed-them': ['coaster', 'That\u2019s impossible!', 'Not with Jesus!'],
+    'hand-out-card--someone-prayed-for-you-today': ['card', 'Who left this for me?', 'Someone prayed for you!'],
+    'the-hem-a-knitted-blanket-with-a-fringe-to-hold--x': ['hem', 'How long will it rain?', 'Jesus stops the rain!'],
+    'crew-socks--how-beautiful-are-the-feet': ['socks', 'Where are you off to?', 'I have good news!'],
+    'prayer-journal--what-i-asked-what-he-did': ['journal', 'Is anybody there?', 'Yes, and He loves you!'],
+    'is-someone-sick-knock-the-front-garden-sign--x': ['sign', 'Who would come to me?', 'Everybody came!'],
+    'soy-candle--your-word-is-a-lamp-to-my-feet': ['candle', 'That\u2019s impossible!', 'Not with Jesus!'],
+    'knitted-blessing-blanket--may-the-lord-bless-you-and-keep-you': ['blanket', 'Is there room for me?', 'There is room for all!'],
+    'ninety-nine-and-one-the-lost-sheep-puzzle--x': ['bus', 'Who goes back for one?', 'Jesus always does!'],
+    'the-mat-a-rug-for-coming-home--x': ['mat', 'Can I still come home?', 'Love runs all the way!'],
+    'poster--i-am-willing': ['poster', 'How did you get out?', 'He said, \u201cI am willing!\u201d'],
+    '2027-wall-calendar--a-year-of-healing-scripture': ['calendar', 'What comes after Friday?', 'Sunday! Jesus lives!'],
+    'what-does-it-say-the-puzzle-you-can-scan--x': ['code', 'That\u2019s impossible!', 'Not with Jesus!']
+  };
   // Sound: never by itself, one film at a time, and never from a film that cannot be seen. The same button everywhere.
   var SPEAKER = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>';
   function soundText(on) { return SPEAKER + (on ? '<path d="M16 10l4 4M20 10l-4 4"/></svg>Turn sound off' : '<path d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.7a7.5 7.5 0 0 1 0 10.6"/></svg>Play with sound'); }
@@ -855,6 +877,7 @@
   var NODATA = !!(navigator.connection && navigator.connection.saveData), songIO = null;
   function songGroup(x) { return GKEY[x[0]] || GROUPS.filter(function (g) { return g.piece.slug === x[0]; })[0] || null; }
   function sceneOf(g, c) {
+    if (ITEM[g.key]) return 'item/' + ITEM[g.key][0];
     var x = SONG.filter(function (s) { return s[2] && songGroup(s) === g && (!s[1] || (c && c.key === s[1])); })[0];
     return x ? x[2] : '';
   }
@@ -970,8 +993,9 @@
   }
   var AGAIN = /^(candle|greeting)$/; // these two scenes are still the first ones; every other was filmed again (v2, 24 December 2026)
   function sceneTile(name, i) {
-    var file = '/song/' + name + (AGAIN.test(name) ? '-v1' : '-v2');
-    return '<figure class="lx-gf lx-scene" data-i="' + i + '"><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="' + file + '.webp" src="' + file + '.mp4" aria-label="A five second film of this piece, with a line from the song Somebody told me"></video>' +
+    var it = name.indexOf('item/') === 0 && Object.keys(ITEM).map(function (k) { return ITEM[k]; }).filter(function (x) { return 'item/' + x[0] === name; })[0];
+    var file = '/song/' + name + (it || AGAIN.test(name) ? '-v1' : '-v2'), light = it && window.innerWidth < 760 ? 's' : ''; // a phone gets a lighter film
+    return '<figure class="lx-gf lx-scene' + (it ? ' item' : '') + '" data-i="' + i + '"' + (it ? ' style="--p:url(' + file + '.webp)"' : '') + '><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="' + file + '.webp" src="' + file + light + '.mp4" aria-label="' + (it ? esc('A film of five seconds, with this piece in it. Somebody asks: ' + it[1] + ' The answer: ' + it[2]) : 'A five second film of this piece, with a line from the song Somebody told me') + '"></video>' +
       '<div class="lx-scene-b"><button type="button" data-scene-play aria-label="Stop the film">Stop</button><button type="button" class="lx-sound" data-scene-sound>' + soundText(false) + '</button></div></figure>';
   }
   function scene() {
