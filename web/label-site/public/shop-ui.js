@@ -1075,6 +1075,69 @@
     };
     fetch('/api/now', { cache: 'no-store' }).then(function (x) { return x.json(); }).then(function (x) { off = x.now - Date.now(); }).catch(function () { /* the device's own clock, then */ }).then(turn);
   }
+  // "What would you like to spend?" Graham, 24 December 2026: "They can select their price, and we give them a range of options within their budget range".
+  // Each amount has its own short list: single pieces (one, by the start of their key), things that go well together (sets: every piece in one size, at
+  // its own price, so nothing is taken off and the margin stays), and the book or the course, which are sold on their own pages. Prices are always read
+  // from the shop; whatever costs more than the amount, or is sold out, is left out. Not yet shown to Graham: it shows only on a test page.
+  var BUDGET_ON = !/^(www\.)?jesusisthehealer\.shop$/.test(location.hostname);
+  var BUDGET = {
+    15: { one: ['greeting-card', 'cork-coaster--by-his-stripes', 'hand-out-card'], more: ['paperback', 'audio'] },
+    30: { one: ['mug--', 'crew-socks'], sets: [['For somebody in bed', 'A card to write in, and a coaster for the glass beside it.', ['greeting-card', 'cork-coaster--for-i-am']], ['Two for the table', 'Two coasters, each with a verse about healing.', ['cork-coaster--by-his-stripes', 'cork-coaster--he-sent']]], more: ['course'] },
+    50: { one: ['womens-relaxed-t-shirt--it-is-written', 'heavyweight-t-shirt--i-am-willing', 'the-last-piece', 'embroidered-cap'], sets: [['Light for a dark evening', 'A candle, and a card to write in.', ['soy-candle', 'greeting-card']]], more: ['hardcover'] },
+    80: { one: ['premium-hoodie--it-is-written', 'premium-crew-jumper--it-is-finished', 'the-hem'], sets: [['For a hospital table', 'A puzzle of 100 large pieces, and a mug.', ['the-last-piece', 'mug--']]], more: ['heirloom'] },
+    100: { one: ['knitted-jumper', 'premium-hoodie--by-his-stripes'], sets: [['For the one who cares for somebody', 'A candle, a mug, a coaster and a card.', ['soy-candle', 'mug--', 'cork-coaster--jesus', 'greeting-card']], ['A year of praying', 'A calendar with a verse for each month, and a journal for what you asked and what He did.', ['2027-wall-calendar', 'prayer-journal']]], more: ['course100'] },
+    150: { one: ['knitted-jumper'], sets: [['A long evening at home', 'The whole Gospel of Mark as a puzzle, a candle and a camp mug.', ['every-word-of-mark', 'soy-candle', 'enamel-camp-mug']], ['For somebody sick at home', 'A puzzle for the bed table, a candle, a mug and a card.', ['the-last-piece', 'soy-candle', 'mug--', 'greeting-card']], ['A year of praying, by candlelight', 'A calendar, a journal, a candle and a card.', ['2027-wall-calendar', 'prayer-journal', 'soy-candle', 'greeting-card']]] }
+  };
+  var KEPT_ON = { // sold on their own pages, so never in the bag
+    paperback: ['The book, in paperback', 'US$14.99 on Amazon', '/buy/paperback', 'Buy on Amazon', '/covers/book-paperback-v1.webp'],
+    audio: ['The audiobook', 'US$14.99, or free', '/audiobook', 'Get the audiobook', '/covers/book-audio-v1.webp'],
+    hardcover: ['The book, in hardcover', 'US$39.99 on Amazon', '/buy/hardcover', 'Buy on Amazon', '/covers/book-hardcover-v1.webp'],
+    heirloom: ['The Heirloom Edition', 'US$79.99 on Amazon', '/buy/heirloom', 'Buy on Amazon', '/covers/book-heirloom-v1.webp'],
+    course: ['The course', 'US$25 until 31 December', '/course', 'Pre-order the course', '/covers/course-rain-v1.webp', 'until'],
+    course100: ['The course', 'US$100', '/course', 'Get the course', '/covers/course-rain-v1.webp', 'from']
+  };
+  function byStart(k) { return GROUPS.filter(function (g) { return g.key.indexOf(k) === 0; })[0]; }
+  function firstOf(g) { // the piece in its smallest price, in the colour on its card
+    var c = lead(g), p = g.items.filter(function (x) { return !c || varsOf(x, c).length; })[0] || g.items[0];
+    var v = varsOf(p, c).filter(function (x) { return !x.out; }).sort(function (a, b) { return a.p - b.p; })[0];
+    return v ? { g: g, c: c, p: p, v: v } : null;
+  }
+  function setOf(x) { var l = x[2].map(function (k) { var g = byStart(k); return g && firstOf(g); }); return l.every(Boolean) ? l : null; }
+  function sumOf(l) { return l.reduce(function (a, i) { return a + i.v.p; }, 0); }
+  function budget() {
+    if (!BUDGET_ON) return '';
+    return '<section class="bd" id="budget" aria-labelledby="budget-h"><div class="sh-wide"><h2 id="budget-h">What would you like to spend?</h2><div class="bd-ch" role="group" aria-labelledby="budget-h">' +
+      Object.keys(BUDGET).map(function (n) { return '<button type="button" class="bd-b" data-budget="' + n + '" aria-pressed="false">US$' + n + '</button>'; }).join('') +
+      '</div><p class="bd-say" role="status"></p><ul class="bd-row"></ul></div></section>';
+  }
+  function budgetShow(n) {
+    var sec = $('#budget'), b = BUDGET[n], html = [];
+    $$('[data-budget]', sec).forEach(function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-budget') === String(n))); });
+    (b.sets || []).forEach(function (x, i) {
+      var l = setOf(x); if (!l || sumOf(l) > n) return;
+      var all = 'Put ' + (l.length === 2 ? 'both' : 'all ' + ['three', 'four'][l.length - 3]) + ' in the bag';
+      html.push('<li class="bd-li"><div class="bd-pics bd-' + l.length + '">' + l.map(function (it) { return '<a href="' + esc(groupHref(it.g, it.c && it.c.key)) + '">' + img(pics(it.g, it.c).a.src, it.g.kind + (it.g.words ? ', ' + it.g.words : ''), { sizes: '(min-width: 760px) 14vw, 40vw', w: 384 }) + '</a>'; }).join('') +
+        '</div><h3>' + esc(x[0]) + '</h3><p>' + esc(x[1]) + '</p><p class="bd-p">' + money(sumOf(l)) + ' together</p><button type="button" class="btn navy" data-set="' + n + '.' + i + '" aria-label="' + all + ': ' + esc(x[0]) + '">' + all + '</button></li>');
+    });
+    var ones = b.one.map(byStart).filter(function (g) { return g && g.price <= n; }), turns = dress(ones);
+    ones = ones.map(function (g, i) { return card(g, { colour: turns[i], sizes: '(min-width: 1100px) 22vw, (min-width: 760px) 30vw, 46vw' }); });
+    var more = (b.more || []).map(function (k) {
+      var x = KEPT_ON[k];
+      return '<li class="bd-li bd-kept"' + (x[5] ? ' data-' + x[5] + '="2027-01-01T08:00:00Z"' + (x[5] === 'from' ? ' hidden' : '') : '') + '><div class="bd-cover"><img src="' + x[4] + '" alt="" loading="lazy" decoding="async"></div><h3>' + x[0] + '</h3><p class="bd-p">' + x[1] + '</p><a class="btn line" href="' + BOOK + x[2] + '?utm_source=label&amp;utm_medium=budget&amp;utm_content=' + k + '">' + x[3] + '</a></li>';
+    });
+    var row = $('.bd-row', sec); row.innerHTML = ones.slice(0, 2).concat(html, ones.slice(2), more).join('');
+    $('.bd-say', sec).textContent = 'For US$' + n + ' or less. Postage is added before you pay.';
+    wire(row); dated(); count('Budget: ' + n);
+  }
+  function setIn(at) {
+    var w = at.split('.'), x = BUDGET[w[0]].sets[+w[1]], l = setOf(x); if (!l) return;
+    l.forEach(function (i) {
+      var pp = pics(i.g, i.c), ph = pp.back || pp.a, line = BAG.filter(function (b) { return b.k === i.v.id; })[0];
+      if (line) line.q = Math.min(20, line.q + 1);
+      else BAG.push({ k: i.v.id, v: i.v.id, slug: i.g.piece.slug, g: i.g.key, t: title(i.g), o: [i.g.words, i.v.s].filter(Boolean).join(', '), p: i.v.p, im: ph ? ph.src : i.p.image, q: 1 });
+    });
+    count('Budget set: ' + x[0]); saveBag(); drawBag(); openBag();
+  }
   // The deer in the shop. Graham said yes to it on 24 December 2026 ("Yes, all twelve": one deer runs from page to page of our websites).
   // It waits on its first picture until somebody presses, plays once without sound, and rests on its last. With less movement only the last one shows.
   function deer() {
@@ -1144,7 +1207,7 @@
     var books = kept(box, 'books'), course = kept(box, 'course');
     var hero = $('.lx-hero', box); while (hero.nextSibling) hero.nextSibling.remove();
     heroTags();
-    hero.insertAdjacentHTML('afterend', (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') + (FROM_FILM ? inTheFilm() + doors() + startHere() : startHere() + doors()) + course + deer() + people() + wornFilm() + linesRail() + books + catalogue() + getUp() + sickGift() + thereRail() + giftsRail() + passOn() + trust() + verse());
+    hero.insertAdjacentHTML('afterend', (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') + (FROM_FILM ? inTheFilm() + doors() + startHere() : startHere() + doors()) + course + deer() + budget() + people() + wornFilm() + linesRail() + books + catalogue() + getUp() + sickGift() + thereRail() + giftsRail() + passOn() + trust() + verse());
     // the first four stand on the page already (lib/front.mjs): the same pictures stay, so nothing goes blank when the list comes
     $$('#start .lx-card').forEach(function (li) {
       var now = $('.card-pic img', li), was = early.filter(function (e) { return e[0] === $('.lx-lk', li).getAttribute('href'); })[0];
@@ -1703,6 +1766,8 @@
     }
     if ((b = c('[data-book]'))) { count('Book: ' + b.getAttribute('data-book')); return; }
     if (c('[data-deer]')) { deerRuns(); return; }
+    if ((b = c('[data-budget]'))) { budgetShow(+b.getAttribute('data-budget')); return; }
+    if ((b = c('[data-set]'))) { setIn(b.getAttribute('data-set')); return; }
     if (c('[data-course]')) { count('Course: opened from the shop'); return; }
     if ((b = c('a[href^="' + BOOK + '"]'))) { if (/#book|\/(audiobook|free-copy|read|buy|give)\b/.test(b.href)) count(/\/buy\/paperback/.test(b.href) ? 'To the book: paperback' : 'To the book'); return; }
     if (!ST) return;
