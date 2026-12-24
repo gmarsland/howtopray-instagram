@@ -3,7 +3,7 @@
 // Runs last, on the finished files. The build stops if something it needs is not there.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { priceOf } from '../api/church-year.js';
-const SCENES = ['first-tall', 'first-wide', 'alone', 'together', 'board'].flatMap((n) => [n + '.mp4', n + '.webp']);
+const SCENES = ['first-tall', 'first-wide', 'alone', 'together', 'board', 'qr', 'kitchen', 'hospital', 'get', 'money', 'turn', 'duel', 'lock'].flatMap((n) => [n + '.mp4', n + '.webp']);
 const ROOT = process.env.SITE_DIR || 'public';
 const fail = (m) => { console.error('Church landing: ' + m); process.exit(1); };
 const once = (text, from, to) => { if (text.split(from).length !== 2) fail('expected once: ' + String(from).slice(0, 70)); return text.replace(from, () => to); };
@@ -50,7 +50,7 @@ export default function (get) {
   <button type="button" class="hold" data-hold aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ii" d="M8 5v14M16 5v14"/><path class="go" d="M8 5l11 7-11 7z"/></svg><span class="vh">Pause the moving pictures</span></button>
 </div>${film ? `<details class="words"><summary>Read the words of the film</summary><p>${film.words.join('<br>')}</p></details>` : ''}</section>`;
   let main = get('files/main.html').toString();
-  for (const [mark, to] of [['<!--SIZES-->', rows.join('\n')], ['<!--TELL-->', tell[0]], ['<!--FAR-->', night], ['<!--FILM-->', shown]]) main = once(main, mark, to);
+  for (const [mark, to] of [['<!--SIZES-->', rows.join('\n')], ['<!--TELL-->', tell[0]], ['<!--FILM-->', shown]]) main = once(main, mark, to);
 
   const begin = page.indexOf('<main id="main">'), end = page.indexOf('</main>');
   if (begin < 0 || end < begin) fail('the middle of /church was not found');

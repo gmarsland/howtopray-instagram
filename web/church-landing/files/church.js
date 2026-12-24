@@ -18,6 +18,9 @@
     all('[data-for]').forEach(function (e) { e.hidden = e.getAttribute('data-for') !== c; });
     $('[data-total]').textContent = n ? sign + money(p) : 'How many people?';
     $('[data-rest]').textContent = !n ? 'Please enter a number, up to 20,000.' : au ? 'for the year, plus GST. A$' + money(p * 1.1) + ' with GST.' : 'for the year.';
+    // The paper roll shows how the sum is made.
+    var line = function (a, b) { return '<div><dt>' + a + '</dt><dd>' + b + '</dd></div>'; };
+    $('[data-lines]').innerHTML = !n ? '' : (n < 25 ? line('The smallest price, for 25 people', sign + money(p)) : line(money(Math.min(n, 250)) + ' people × ' + sign + '50', sign + money(50 * Math.min(n, 250))) + (n > 250 ? line(money(n - 250) + ' more × ' + sign + '25', sign + money(25 * (n - 250))) : ''));
     $('[data-size]').textContent = n ? money(n) + (n === 1 ? ' person' : ' people') : 'Your number of people';
     $('[data-cost]').textContent = !n ? 'Please enter it above' : sign + money(p) + ' for a year' + (au ? ', A$' + money(p * 1.1) + ' with GST' : '');
   }
@@ -73,7 +76,7 @@
   var scenes = all('video[data-src]');
   function load(v) { if (!v.getAttribute('src')) { v.src = v.hasAttribute('data-wide') && window.matchMedia('(min-width: 60rem)').matches ? v.getAttribute('data-wide') : v.getAttribute('data-src'); v.addEventListener('playing', function () { v.classList.add('on'); }); } }
   function run(v) { if (calm || held || !v.wanted || v.done) return; load(v); var p = v.play(); if (p) p.catch(function () {}); }
-  scenes.forEach(function (v) { v.muted = true; if (v.hasAttribute('data-once')) v.addEventListener('ended', function () { v.done = true; }); });
+  scenes.forEach(function (v) { v.muted = true; if (v.hasAttribute('data-once')) v.addEventListener('ended', function () { v.done = true; v.parentNode.classList.add('came'); }); });
   if (!calm && window.IntersectionObserver) {
     var near = new IntersectionObserver(function (list) { list.forEach(function (e) { var v = e.target; v.wanted = e.isIntersecting && !v.hasAttribute('data-wait'); if (v.wanted) run(v); else v.pause(); }); }, { threshold: 0.25 });
     var start = function () { scenes.forEach(function (v) { near.observe(v); }); };
@@ -102,9 +105,31 @@
     (function on() { n += 1; known(n); if (n < most) setTimeout(on, n === 1 ? 900 : Math.max(24, 380 * Math.pow(0.86, n))); else setTimeout(end, 900); })();
   });
 
+  // One minute of stillness. The words leave, the two questions stay, and the light grows. It can be ended at any time.
+  var still = $('[data-still]'), minute = $('[data-minute]'), hush = $('[data-hush]'), clock;
+  function wake(whole) { clearTimeout(clock); still.classList.remove('hush'); minute.textContent = whole ? 'Be still for another minute' : 'Be still for one minute'; hush.textContent = whole ? 'That was one minute. Go on whenever you are ready.' : ''; }
+  minute.addEventListener('click', function () {
+    if (still.classList.contains('hush')) { wake(false); return; }
+    still.classList.add('hush'); minute.textContent = 'Go on'; hush.textContent = 'Be still. Your minute has begun.'; clock = setTimeout(function () { wake(true); }, 60000);
+    if (window.va) window.va('event', { name: 'Church: one minute of stillness' });
+  });
+
+  // Words to pass on. The visitor sends them from their own phone; nothing is sent from here.
+  all('[data-pass]').forEach(function (box) {
+    var text = $('.bubble', box).textContent.trim(), did = $('.did', box), send = $('[data-send]', box), kind = box.getAttribute('data-pass');
+    function noted(how) { if (window.va) window.va('event', { name: 'Church: words for ' + kind, data: { how: how } }); }
+    function done(ok) { did.textContent = ok ? 'Copied. Now paste it into a message.' : 'Press and hold the words above to copy them.'; }
+    if (navigator.share) { send.hidden = false; send.addEventListener('click', function () { navigator.share({ text: text }).then(function () { noted('sent'); }).catch(function () {}); }); }
+    $('[data-copy]', box).addEventListener('click', function () {
+      noted('copied');
+      function older() { var a = document.createElement('textarea'), ok = false; a.value = text; a.setAttribute('readonly', ''); a.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.appendChild(a); a.select(); try { ok = document.execCommand('copy'); } catch (e) {} a.remove(); $('[data-copy]', box).focus({ preventScroll: true }); done(ok); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done(true); }, older); else older();
+    });
+  });
+
   // Your church's name goes up on the sign, one letter after another, and then through the page. It is sent nowhere until the form is sent.
   var called = $('#called'), board = $('[data-letters]'), sign = $('#sign video'), said = $('[data-said]'), rc = $('#rc'), typed = false, waiting;
-  function clean(s) { return String(s).replace(/[^\p{L}\p{M}\p{N} .,&'’()\-]/gu, '').replace(/\s+/g, ' ').slice(0, 40); }
+  function clean(s) { return String(s).replace(/[^\p{L}\p{M}\p{N} .,&'’()\-]/gu, '').replace(/\s+/g, ' ').replace(/'/g, '’').slice(0, 40); }
   function rows(name) {
     var words = name.toUpperCase().split(' '), best = [name.toUpperCase()], most = best[0].length;
     if (most > 13) for (var i = 1; i < words.length; i++) { var a = words.slice(0, i).join(' '), b = words.slice(i).join(' '), m = Math.max(a.length, b.length); if (m < most) { most = m; best = [a, b]; } }
