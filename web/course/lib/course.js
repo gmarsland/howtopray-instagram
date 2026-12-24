@@ -76,20 +76,24 @@ export async function lessons(now = Date.now(), { have = null, signWith = null }
 // ---- the emails ----
 const P = (html) => `<p style="margin:0 0 16px;">${html}</p>`;
 const FOOT = 'You bought the course at howtoprayforthesickandexpectamiracle.com.';
+// A line is words, or [words, link words, address].
+const line = (l) => (Array.isArray(l) ? `${esc(l[0])} <a href="${esc(l[2])}" style="color:#1f3a63;font-weight:bold;">${esc(l[1])}</a>` : esc(l)), plain = (l) => (Array.isArray(l) ? `${l[0]} ${l[1]}: ${l[2]}` : l);
 function letter(subject, lines, button) {
   const postal = process.env.POSTAL_ADDRESS || '';
   return {
     subject,
-    html: `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0;background:#f3f5f9;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-top:4px solid #a98431;"><tr><td style="padding:28px;font:17px/1.6 Georgia,'Times New Roman',serif;color:#262a31;">${P(esc(lines[0]))}<p style="margin:22px 0;"><a href="${esc(button[1])}" style="display:inline-block;background:#1f3a63;color:#ffffff;text-decoration:none;font:bold 17px Arial,sans-serif;padding:14px 22px;border-radius:6px;">${esc(button[0])}</a></p>${lines.slice(1).map((l) => P(esc(l))).join('')}</td></tr><tr><td style="padding:0 28px 28px;font:13px/1.5 Arial,sans-serif;color:#5a6371;">${esc(FOOT)}${postal ? '<br>' + esc(postal) : ''}</td></tr></table></td></tr></table></body></html>`,
-    text: [lines[0], button.join(': '), ...lines.slice(1), FOOT, postal].filter(Boolean).join('\n\n') + '\n',
+    html: `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0;background:#f3f5f9;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-top:4px solid #a98431;"><tr><td style="padding:28px;font:17px/1.6 Georgia,'Times New Roman',serif;color:#262a31;">${P(esc(lines[0]))}<p style="margin:22px 0;"><a href="${esc(button[1])}" style="display:inline-block;background:#1f3a63;color:#ffffff;text-decoration:none;font:bold 17px Arial,sans-serif;padding:14px 22px;border-radius:6px;">${esc(button[0])}</a></p>${lines.slice(1).map((l) => P(line(l))).join('')}</td></tr><tr><td style="padding:0 28px 28px;font:13px/1.5 Arial,sans-serif;color:#5a6371;">${esc(FOOT)}${postal ? '<br>' + esc(postal) : ''}</td></tr></table></td></tr></table></body></html>`,
+    text: [lines[0], button.join(': '), ...lines.slice(1).map(plain), FOOT, postal].filter(Boolean).join('\n\n') + '\n',
   };
 }
 export function linkEmail(link, now = Date.now()) {
-  const before = now < OPENS;
+  const before = now < OPENS, site = link.slice(0, link.indexOf('/course'));
   return letter(before ? 'Your place in the course is kept' : 'Your course is open', [
     before ? 'Thank you. Your place in the course How to Pray for the Sick is kept. This button opens your own page:' : 'Thank you. The course How to Pray for the Sick is yours. This button opens your own page:',
     before ? 'The Welcome and Lesson One open on Friday, 1 January 2027 (midnight in Los Angeles, 3 am in New York, 8 am in London, 7 pm in Melbourne). After that two lessons open each Friday, until the last one on 19 February.' : 'Two lessons open each Friday, from 1 January to 19 February 2027. Your page shows which ones are open.',
     'You watch on your own page, on a phone, a tablet or a computer. There is no password. Keep this email: the button is the way back to your page, and it is only for you.',
+    [before ? 'While you wait, pray for somebody today.' : 'Pray for somebody today.', 'A free prayer to pray for them', site + '/pray?utm_source=course-email#them'],
+    ['Learn it with a friend. Please send them this page, not your own link:', 'the course page', site + '/course?utm_source=friend'],
     'If a lesson does not open on its day, reply to this email and you will have all your money back. If you change your mind for any reason, reply by 31 January 2027 and you will have all your money back.',
     'Please keep seeing your doctor, and ask everyone you pray for to do the same.',
     'Jesus is the healer.', 'Graham Marsland',

@@ -50,6 +50,7 @@ test('Stripe’s message sends the course email once, and leaves other sales alo
   const send = (o, good = true) => { const raw = JSON.stringify(o), t = Math.floor(Date.now() / 1000); return post('audiobook/webhook', raw, { 'stripe-signature': `t=${t},v1=${good ? crypto.createHmac('sha256', 'pretend-hook').update(`${t}.${raw}`).digest('hex') : 'aa'}` }); };
   mails.length = 0; const e = (type, o) => ({ type, data: { object: session(o) } });
   assert.equal((await send(e('checkout.session.completed'))).status, 200); assert.equal(mails.length, 1); assert.match(mails[0].text, /\/course\/watch#cs_test_/); assert.equal(mails[0].idempotencyKey, 'course-link-' + ID);
+  assert.match(mails[0].html, /href="https?:\/\/[^"]+\/pray\?utm_source=course-email#them"/); assert.match(mails[0].text, /\/course\?utm_source=friend/); assert.equal(mails[0].text.split('cs_test_').length, 2); // the buyer's own key stands in the button only
   assert.equal((await send(e('checkout.session.completed'), false)).status, 400); await send(e('checkout.session.completed', { payment_status: 'unpaid' })); assert.equal(mails.length, 1);
   assert.equal(await (await send(e('checkout.session.completed', { metadata: { product: 'audiobook' } }))).text(), 'audiobook step'); assert.equal(await (await send(e('checkout.session.completed', { metadata: { product: 'church-pack' } }), false)).text(), '{"ok":false}');
 });

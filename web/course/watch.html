@@ -19,6 +19,7 @@ main{min-height:80svh;padding-top:64px;background:linear-gradient(#0d1a2e,#13233
 #list .p{height:76px;display:grid;place-items:center;background:#0d1a2e;border-radius:4px}#list .p img{max-width:80%;max-height:80%}
 #list .open .p{background:radial-gradient(#6b4c1f,#1a2b49)}#list h2{letter-spacing:0;font:600 23px/1.2 var(--serif);margin:0}#list p{margin:4px 0 0;line-height:1.35}#list small{font:700 17px var(--sans);color:var(--gold)}
 #list .btn{grid-column:1/-1}@media(min-width:700px){#list li{grid-template-columns:96px 1fr auto}#list .btn{grid-column:auto;min-width:150px}}
+#beside{display:grid;gap:34px 48px;margin:44px 0 0}@media(min-width:700px){#beside{grid-template-columns:1fr 1fr}}#beside h2{font-size:clamp(26px,3.4vw,34px);margin:0 0 8px}#beside p{margin:0 0 12px;line-height:1.45}#beside p a{display:inline-block;padding:8px 0}#beside .btn{margin-top:4px}
 form div{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}form input{flex:1 1 240px;min-height:56px;font:19px var(--sans);padding:0 14px;border:1.5px solid #d6b668;border-radius:4px;background:#fff;color:#262a31}
 </style>
 </head>
@@ -32,6 +33,15 @@ form div{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}form input{flex:1 1
     <p class="keep" id="keep">Your link is also in the email we sent you. Keep that email, or save this page. If it is not there in a few minutes, look in your junk folder.</p>
     <section id="player" hidden aria-labelledby="now"><video controls playsinline preload="metadata"></video><h2 id="now"></h2><p id="step"></p></section>
     <ol id="list"></ol>
+    <div id="beside">
+      <section aria-labelledby="wait"><h2 id="wait">While you wait</h2>
+        <p id="after" hidden>You have the lessons. Now choose one next step. <a href="/next?utm_source=course">See what comes next.</a></p>
+        <p id="today">Is somebody you know sick today? <a href="/pray?utm_source=course#them">Pray for them now, free.</a></p>
+        <p id="forty">Forty days of prayer, from 10 February to Easter. One short prayer each morning. <a href="/40?utm_source=course">See the forty days, free.</a></p></section>
+      <section aria-labelledby="friend"><h2 id="friend">Learn it with a friend</h2>
+        <p>They see the public page of the course. Your own link stays with you.</p>
+        <button type="button" class="btn" id="send">Send the course page</button><p id="sent" role="status"></p></section>
+    </div>
     <p class="keep">Please keep seeing your doctor, and ask everyone you pray for to do the same. For any question, or to have your money back, reply to the email with your link.</p>
   </div>
   <form id="again" action="/api/course/send-link" method="post" hidden><label for="em">Type the email address you paid with, and we will send your link again.</label><div><input id="em" name="email" type="email" autocomplete="email" required maxlength="254"><button class="btn" type="submit">Send my link</button></div><p role="status"></p></form>
