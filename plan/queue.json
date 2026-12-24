@@ -1722,7 +1722,6 @@
   "channels": [
    "youtube"
   ],
-  "day": "2026-12-27",
   "series": "film-clip",
   "ai": true,
   "verses": [
@@ -1748,7 +1747,10 @@
     ],
     "until_then": "https://youtu.be/3oUM_6GyFCk"
    }
-  }
+  },
+  "was_day": "2026-12-27",
+  "held": true,
+  "held_note": "24 December 2026: gave its place to real-recording-1-short; the whole film is a Short on 3 January. February at the earliest."
  },
  {
   "id": "clothing-film-90",
@@ -1973,7 +1975,7 @@
  {
   "id": "stand-12-short",
   "kind": "short",
-  "day": "2026-12-30",
+  "day": "2027-01-09",
   "series": "verse",
   "layout": "person",
   "ai": true,
@@ -2006,7 +2008,7 @@
   "channels": [
    "youtube"
   ],
-  "note": "Its Reel kept its day; the Short gave way to the clothing clips on 23 December 2026. Repaired video and new words since 24 December 2026.",
+  "note": "Its Reel kept its day; the Short gave way to the clothing clips on 23 December 2026. Repaired video and new words since 24 December 2026. Moved on 24 December 2026 from 30 December to 9 January; real-recording-2-short has its place. Not yet in Buffer: book it when its day is near.",
   "repaired": true
  },
  {
@@ -6908,5 +6910,97 @@
    "instagram"
   ],
   "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "real-recording-1",
+  "kind": "reel",
+  "day": "2026-12-26",
+  "series": "real-recording",
+  "layout": "real-recording",
+  "ai": false,
+  "verses": [],
+  "topic": "A real recording",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca8eaa757e353b42757b8",
+    "seconds": 5
+   }
+  ],
+  "words_source": "project files, brian-testimony/five-second-clips/posts.md",
+  "note": "Graham, 24 December 2026: his yes to 5 second clips of this real recording, mixed with the others (his words are in the project memory, brian-testimony.md). A real recording with only the real voice: AI mark OFF. The film and the words are NOT kept in this public repository: project files, brian-testimony/five-second-clips/posts.md. If the person ever asks, delete the posts the same day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "12:00 Eastern"
+ },
+ {
+  "id": "real-recording-1-short",
+  "kind": "short",
+  "day": "2026-12-27",
+  "series": "real-recording",
+  "layout": "real-recording",
+  "ai": false,
+  "verses": [],
+  "topic": "A real recording",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca8eaa757e353b42757b8",
+    "seconds": 5
+   }
+  ],
+  "words_source": "project files, brian-testimony/five-second-clips/posts.md",
+  "note": "Graham, 24 December 2026: his yes to 5 second clips of this real recording, mixed with the others (his words are in the project memory, brian-testimony.md). A real recording with only the real voice: AI mark OFF. The film and the words are NOT kept in this public repository: project files, brian-testimony/five-second-clips/posts.md. If the person ever asks, delete the posts the same day.",
+  "channels": [
+   "youtube"
+  ],
+  "slot": "09:50 Eastern"
+ },
+ {
+  "id": "real-recording-2",
+  "kind": "reel",
+  "day": "2026-12-29",
+  "series": "real-recording",
+  "layout": "real-recording",
+  "ai": false,
+  "verses": [],
+  "topic": "A real recording",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca8eaa2e584b19b54f77a",
+    "seconds": 5
+   }
+  ],
+  "words_source": "project files, brian-testimony/five-second-clips/posts.md",
+  "note": "Graham, 24 December 2026: his yes to 5 second clips of this real recording, mixed with the others (his words are in the project memory, brian-testimony.md). A real recording with only the real voice: AI mark OFF. The film and the words are NOT kept in this public repository: project files, brian-testimony/five-second-clips/posts.md. If the person ever asks, delete the posts the same day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern"
+ },
+ {
+  "id": "real-recording-2-short",
+  "kind": "short",
+  "day": "2026-12-30",
+  "series": "real-recording",
+  "layout": "real-recording",
+  "ai": false,
+  "verses": [],
+  "topic": "A real recording",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca8eaa2e584b19b54f77a",
+    "seconds": 5
+   }
+  ],
+  "words_source": "project files, brian-testimony/five-second-clips/posts.md",
+  "note": "Graham, 24 December 2026: his yes to 5 second clips of this real recording, mixed with the others (his words are in the project memory, brian-testimony.md). A real recording with only the real voice: AI mark OFF. The film and the words are NOT kept in this public repository: project files, brian-testimony/five-second-clips/posts.md. If the person ever asks, delete the posts the same day.",
+  "channels": [
+   "youtube"
+  ],
+  "slot": "10:35 Eastern"
  }
 ]

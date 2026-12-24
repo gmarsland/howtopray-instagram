@@ -802,14 +802,14 @@
   "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02); to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue Repaired video, new words, AI mark; draft given its date."
  },
  {
-  "queue_id": "stand-12-short",
+  "queue_id": "real-recording-2-short",
   "channel": "youtube",
   "buffer_post_id": "6b2871cc1ade8fa540d3cb23",
-  "kind": "reel",
+  "kind": "short",
   "slot": "morning",
   "due_at": "2026-12-30T10:35:00-05:00",
   "status": "scheduled",
-  "note": "daily task 21 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b2871cc69ca630ae25fc0c6, same day; asset 6b2871bfcbd811272168ae4d; description and title equal to the queue; may fail with the daily posting limit if the 23 Dec Short goes out (see learning.md, 21 Dec); growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-24T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\") from 24 Dec 09:05 Eastern"
+  "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files; in place of stand-12-short"
  },
  {
   "queue_id": "story-book-is-it-my-fault",
@@ -852,14 +852,14 @@
   "note": "daily task 22 Dec 09:35 Melbourne; Matthew 10:8 checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/10-8.htm (“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.”, exact match with the picture and alt text); picture looked at (modern layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b29aa54ef79ff36acfc5ac0; alt text equal to the queue; its Reel and Short (matthew-10-8, 26 Dec, headline layout) are next to book; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); Story, draft, no new day: Stories reach nobody"
  },
  {
-  "queue_id": "film-clip-i-am-willing-a",
+  "queue_id": "real-recording-1-short",
   "buffer_post_id": "6b2a7196567320170e7926c0",
   "kind": "short",
   "slot": "09:50 Eastern",
   "due_at": "2026-12-27T09:50:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1 (Film and Animation), notifySubscribers true; 24 h 15 min after the 26 Dec Short (09:35 Eastern by the rule); asset 6b2a71816b687b80131e99a9 (25.1 s, MD5 05e3843c58b279de6514b6775521da74); Mark 1:40 checked word for word against the Berean Standard Bible line on biblehub.com/mark/1-40.htm; replaces the stand-10 Short; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
+  "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files; in place of film-clip-i-am-willing-a"
  },
  {
   "queue_id": "film-short-i-am-willing",
@@ -1535,5 +1535,25 @@
   "due_at": "2027-01-05T21:00:00-05:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "real-recording-1",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca932a67e7d5caa70628e",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-26T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files"
+ },
+ {
+  "queue_id": "real-recording-2",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca933a67e7d5caa70628f",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2026-12-29T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files"
  }
 ]
