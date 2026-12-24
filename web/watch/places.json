@@ -1,0 +1,94 @@
+{
+ "homes": {
+  "still-awake": {
+   "page": "/night",
+   "at": "<section id=\"send\">"
+  },
+  "one-two-three-pray": {
+   "page": "/someone-i-love-is-sick",
+   "at": "<section class=\"band mist\" id=\"visit\">"
+  },
+  "what-do-i-bring": {
+   "page": "/how-to-pray-for-a-sick-friend",
+   "at": "<section class=\"band mist\"><div class=\"wrap narrow stack\">\n  <h2>On the phone, or from far away</h2>"
+  },
+  "how-do-i-pray-for-them": {
+   "page": "/pray",
+   "at": "<p class=\"follow-us said\">",
+   "last": true,
+   "tag": "div",
+   "h": "h3"
+  },
+  "press-play": {
+   "page": "/audiobook",
+   "at": "<section class=\"band mist\" data-ab=\"on\"><div class=\"wrap narrow stack\">\n  <h2>Already bought it?</h2>"
+  },
+  "rise-up": {
+   "page": "/healings",
+   "at": "<section class=\"still\">"
+  },
+  "what-will-you-get-him": {
+   "page": "/christmas",
+   "at": "<section class=\"closing band\">"
+  },
+  "ask-him-now": {
+   "page": "/prayer-for-healing",
+   "at": "<section class=\"band mist\"><div class=\"wrap narrow stack-lg\">\n  <h2>Prayers for the moments that matter</h2>"
+  },
+  "five-questions": {
+   "page": "/is-it-gods-will-to-heal-me",
+   "at": "<section class=\"closing band\">"
+  },
+  "a-new-year": {
+   "page": "/40",
+   "at": "<section class=\"band\"><div class=\"wrap narrow stack\">\n  <h2>The forty days</h2>"
+  },
+  "downhill": {
+   "page": "/films",
+   "at": "<section class=\"fs\" id=\"songs\""
+  }
+ },
+ "shelf": [
+  "still-awake",
+  "what-do-i-bring",
+  "one-two-three-pray",
+  "downhill",
+  "rise-up",
+  "five-questions",
+  "how-do-i-pray-for-them",
+  "press-play",
+  "ask-him-now",
+  {
+   "href": "/#film",
+   "first": "/films/front-v3/open-the-book-v1-first.mp4",
+   "still": "/films/front-v3/open-the-book-v1.webp",
+   "q": "What can I do for her?",
+   "t": "Open the book",
+   "long": "90 seconds"
+  },
+  {
+   "href": "/course#film",
+   "still": "/films/course-v1/learner-tall-v1.webp",
+   "q": "Do you know how to pray?",
+   "t": "Everybody is a learner",
+   "long": "90 seconds"
+  },
+  {
+   "href": "/the-app#top",
+   "still": "/films/watch-v1/nothing-at-all-v1.webp",
+   "q": "Who would pray for me?",
+   "t": "Nothing at all",
+   "long": "90 seconds",
+   "first": "/films/watch-v1/nothing-at-all-v1-first.mp4"
+  },
+  {
+   "href": "/the-app#how",
+   "still": "/films/app-v1/how-1.webp",
+   "q": "How does the app work?",
+   "t": "How the app works",
+   "long": "38 seconds"
+  },
+  "a-new-year",
+  "what-will-you-get-him"
+ ]
+}
