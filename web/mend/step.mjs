@@ -52,7 +52,11 @@ export default (get, root = '') => {
   page('healings', 'tell a friend', (t) => t.replace('<button class="btn" id="send">Send this to a friend</button></div>', '<button class="btn" id="send">Send this to a friend</button></div>\n  <p>Has He helped you? <a href="/tell?utm_source=healings">Tell one friend</a>.</p>'));
   page('prayer-for-my-sick-child', 'a window for the child', (t) => t.replace(/(<h2>What to do today<\/h2>[\s\S]*?<\/ol>)/, '$1\n<p>Is your child awake, or afraid? <a href="/light-a-window">Light a window together</a>.</p>'));
   // "Shop" stood twice in the header: the script looked for the address without the little tail that counts visits
-  { const p = P + 'shop-ui.js', old = existsSync(p) ? readFileSync(p, 'utf8') : '', t = old.replaceAll('a[href="https://jesusisthehealer.shop/"]', 'a[href^="https://jesusisthehealer.shop/"]'); if (t === old) gone.push('shop-ui.js'); else writeFileSync(p, t); }
+  { const p = P + 'shop-ui.js', old = existsSync(p) ? readFileSync(p, 'utf8') : '', t = old.replaceAll('a[href="https://jesusisthehealer.shop/"]', 'a[href^="https://jesusisthehealer.shop/"]'); if (t === old) gone.push('shop-ui.js'); else {
+    // the list of all pieces (222 KB) is fetched only by a page that shows pieces: before, every prayer fetched it for nothing
+    const at = "  fetch('/api/shop' + (ON_PIECE", light = t.replace(at, "  if (!$('[data-shop-page],a[data-shop-photo],[data-shop-open],[data-shop-closed]') && !SPOTS[path] && !(path === '/' && $('section#book'))) { links(); wear(); return; }\n" + at);
+    if (light === t) gone.push('shop-ui.js, the list'); writeFileSync(p, light);
+  } }
   // the search: words for somebody whose person has died, and nothing sold under a prayer (a new number, because browsers keep the old file for a year)
   { const p = P + 'films/right-v1/menu.js', old = existsSync(p) ? readFileSync(p, 'utf8') : '', t = old.replace("'find.js?1'", "'find.js?2'"); if (t === old) gone.push('menu.js'); else writeFileSync(p, t); }
   // the first pictures of the audiobook come first
