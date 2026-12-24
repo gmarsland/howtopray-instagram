@@ -129,7 +129,7 @@
   });
 
   // The form. The visitor stays on this page.
-  var form = $('[data-tell]'), msg = $('.msg', form), go = $('button', form), MAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var form = $('[data-tell]'), msg = $('.msg', form), go = $('button', form), as = form.getAttribute('data-tell') || 'the-app', MAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   function say(t, bad) { msg.textContent = t; msg.classList.toggle('err', !!bad); }
   function from() { try { return sessionStorage.getItem('src') || ''; } catch (e) { return ''; } }
   form.addEventListener('submit', function (ev) {
@@ -139,7 +139,7 @@
     if (!first) { f.setAttribute('aria-invalid', 'true'); say('Please enter your first name.', true); f.focus(); return; }
     if (!MAIL.test(email)) { e.setAttribute('aria-invalid', 'true'); say('Please enter a full email address, like name@example.com.', true); e.focus(); return; }
     go.disabled = true; say('Sending…');
-    fetch('/api/start', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ firstName: first, email: email, company: form.elements.company.value, reviews: '', app: 'yes', source: s ? 'the-app&' + s : 'the-app', page: '/the-app' }) })
+    fetch('/api/start', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ firstName: first, email: email, company: form.elements.company.value, reviews: '', app: 'yes', source: s ? as + '&' + s : as, page: '/the-app' }) })
       .then(function (r) { return r.json(); }).then(function (j) {
         go.disabled = false;
         if (!j.ok) { say(j.message || 'That did not go through. Please check your email address and try again.', true); return; }
@@ -148,6 +148,9 @@
         var t = $('.thanks'); $('[data-name]').textContent = first; $('[data-mailed]').hidden = !j.emailed; t.hidden = false; t.focus(); count('App page: will be told');
       }).catch(function () { go.disabled = false; say('The connection dropped. Please try again.', true); });
   });
+
+  // The doors into the app itself, when it is open.
+  all('a[href="/app"]').forEach(function (a) { a.addEventListener('click', function () { count('App page: opened the app', { from: (a.closest('section') || a).id }); }); });
 
   // Words to send. They go from the visitor's own phone; nothing is sent from here.
   var text = $('.bubble').textContent.trim().replace(' howtopray', ' https://howtopray'), did = $('[data-did]'), send = $('[data-send]'), copy = $('[data-copy]');

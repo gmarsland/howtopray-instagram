@@ -1,4 +1,4 @@
-// Writes page.html, the app's own page. Run: node make.mjs . The words are here; the look is files/app.css; what moves is files/app.js.
+// Writes the app's own page twice: page.html while the app opens soon, open.html for when it is open. Run: node make.mjs . The words are here; the look is files/app.css; what moves is files/app.js.
 import { writeFileSync } from 'node:fs';
 const F = '/films/app-v1/', HOST = 'https://howtoprayforthesickandexpectamiracle.com';
 const svg = (vb, d, w = 1.8) => `<svg viewBox="0 0 ${vb} ${vb}" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -42,19 +42,22 @@ const first = [
   ['chapel', 72, 'I lead a church.', 'Bring everybody.', 'A place for churches that join. There, a person will be able to ask only their own church.', '/church?utm_source=app', 'See it for churches'],
 ];
 
-const page = `<!DOCTYPE html>
+// One line to the course, only on the page for when the app is open. The words come from the people who make the course.
+const course = ['Learn to pray for the sick.', 'A course in fourteen short lessons, with new lessons on Fridays from 1 January 2027.', 'See the course'];
+
+const page = (open) => `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>You do not have to pray alone · The free prayer app</title>
-<meta name="description" content="A free app for the sick, and for everyone who loves them. Ask for prayer in a short video, and people you have never met will pray for you. It opens soon.">
+<meta name="description" content="A free app for the sick, and for everyone who loves them. Ask for prayer in a short video, and people you have never met will pray for you. ${open ? 'It is open now, on the web, in Australia and New Zealand first.' : 'It opens soon.'}">
 <link rel="canonical" href="${HOST}/the-app">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${HOST}/the-app">
 <meta property="og:title" content="You do not have to pray alone.">
-<meta property="og:description" content="A free prayer app for the sick, and for everyone who loves them. It opens soon.">
+<meta property="og:description" content="A free prayer app for the sick, and for everyone who loves them. ${open ? 'It is open now.' : 'It opens soon.'}">
 <meta property="og:image" content="${HOST}${F}share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A woman sits awake in bed at night. Her bed is high above a city full of lit windows. The words say: You do not have to pray alone.">
@@ -64,12 +67,12 @@ const page = `<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400;1,700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="${F}app.css?2">
+<link rel="stylesheet" href="${F}app.css?3">
 <script>document.documentElement.classList.add('js')</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-<a class="skip" href="#start">Skip to: tell me when it opens</a>
+<a class="skip" href="#start">Skip to: ${open ? 'open the app' : 'tell me when it opens'}</a>
 <header class="head">
   <a class="home" href="/?utm_source=app" style="color:#f5f0e4">${sun}<span>How to Pray for the Sick</span></a>
   <nav aria-label="Site" style="color:#f5f0e4"><a href="/pray?utm_source=app">Pray now, free</a><a href="/#book">The book</a><a href="/films">The films</a><a href="/church?utm_source=app">For churches</a></nav>
@@ -80,9 +83,9 @@ const page = `<!DOCTYPE html>
   <div class="scene">${film('night', { small: 'night-s', first: true })}</div>
   <div class="say">
     <h1>You do not have to pray alone.</h1>
-    <p class="lede">A free app for the sick, and for everyone who loves them. It opens soon.</p>
-    <div class="row"><button type="button" class="btn gold" data-film="${F}nothing-at-all-wide.mp4" data-tall="${F}nothing-at-all-tall.mp4" data-words="${F}nothing-at-all.vtt" hidden>${tri}<span data-play>Play the film</span></button><a class="btn line" href="#start">Tell me when it opens</a></div>
-    <p class="fine true">90 seconds, with a song. Jesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.</p>
+    <p class="lede">A free app for the sick, and for everyone who loves them. ${open ? 'Open now, in Australia and New Zealand first.' : 'It opens soon.'}</p>
+    <div class="row">${open ? `<a class="btn gold" href="/app">Open the app</a><button type="button" class="btn line" data-film="${F}its-open-wide.mp4" data-tall="${F}its-open-tall.mp4" data-words="${F}its-open.vtt" hidden>${tri}<span data-play>Play the film</span></button>` : `<button type="button" class="btn gold" data-film="${F}nothing-at-all-wide.mp4" data-tall="${F}nothing-at-all-tall.mp4" data-words="${F}nothing-at-all.vtt" hidden>${tri}<span data-play>Play the film</span></button><a class="btn line" href="#start">Tell me when it opens</a>`}</div>
+    <p class="fine true">${open ? 'Free, on the web. The film: ' : ''}90 seconds, with a song. Jesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.</p>
   </div>
 </section>
 
@@ -137,7 +140,7 @@ ${first.map(([scene, low, words, now, more, to, go]) => `        <li><button typ
       <li data-in><img src="${F}screen-say.webp" alt="The app is recording. It says: Tell us what you need Jesus to do." width="640" height="1385" loading="lazy" decoding="async"><div><h3>Say it to your phone.</h3><p>Up to 60 seconds. You can watch it first, and film it again.</p></div></li>
       <li data-in><img src="${F}screen-up.webp" alt="The app says: Your request is up. Ask your family and your church to pray with you." width="640" height="1385" loading="lazy" decoding="async"><div><h3>It is up for a week.</h3><p>One tap keeps it up for another week. You can take it down at any time.</p></div></li>
     </ol>
-    <div class="row"><button type="button" class="btn line" data-film="${F}real-app-wide.mp4" data-tall="${F}real-app-tall.mp4" data-words="${F}real-app.vtt" hidden>${tri}<span data-play>See the real app, 48 seconds</span></button></div>
+    <div class="row">${open ? '<a class="btn gold" href="/app">Open the app</a>' : ''}<button type="button" class="btn line" data-film="${F}real-app-wide.mp4" data-tall="${F}real-app-tall.mp4" data-words="${F}real-app.vtt" hidden>${tri}<span data-play>See the real app, 48 seconds</span></button></div>
     <p class="fine">These are screens of the real app, with sample names. Plain colours stand where videos go.</p>
   </div>
 </section>
@@ -184,9 +187,14 @@ ${four.map(card).join('\n')}
 
 <section id="start" class="light" style="padding:clamp(80px,12vw,150px) 0">
   <div class="wrap">
-    <h2>Be told the day it opens.</h2>
-    <p class="lede" style="margin-top:16px">Leave your email. I will write to you on that day.</p>
-    <form action="/api/subscribe" method="post" novalidate data-tell>
+    ${open ? `<h2>It is open.</h2>
+    <p class="lede" style="margin-top:16px">Free for every person, in Australia and New Zealand first. It is on the web, so there is nothing to download. There is no iPhone or Android app yet.</p>
+    <p style="margin-top:26px"><a class="btn navy" href="/app">Open the app</a></p>
+    <p style="margin-top:16px">You join with your mobile number. A code comes to your phone.</p>
+    <h3 style="margin-top:64px">Do you live somewhere else?</h3>
+    <p class="lede" style="margin-top:10px">Leave your email. I will write to you when it opens where you live.</p>` : `<h2>Be told the day it opens.</h2>
+    <p class="lede" style="margin-top:16px">Leave your email. I will write to you on that day.</p>`}
+    <form action="/api/subscribe" method="post" novalidate data-tell="${open ? 'the-app-elsewhere' : 'the-app'}">
       <div class="f2"><div><label for="fn">First name</label><input id="fn" name="firstName" autocomplete="given-name" required maxlength="60"></div>
       <div><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254"></div></div>
       <div class="hp" aria-hidden="true"><label for="co">Company</label><input id="co" name="company" tabindex="-1" autocomplete="off"></div>
@@ -195,13 +203,13 @@ ${four.map(card).join('\n')}
       <p class="msg" role="status" aria-live="polite"></p>
       <p class="fine">Free, with nothing to buy. The whole audiobook, read by me, comes to your email now. Then come seven short emails, one step a day, and one more two weeks later. You can stop them with one press.</p>
     </form>
-    <div class="thanks" tabindex="-1" hidden><h3>Thank you, <span data-name></span>.</h3><p class="lede">I will tell you the day the app opens.</p><p data-mailed>The whole audiobook is on its way to your email now.</p><p>Do you know somebody who should not pray alone? <a href="#send">Send them this page</a>.</p></div>
+    <div class="thanks" tabindex="-1" hidden><h3>Thank you, <span data-name></span>.</h3><p class="lede">${open ? 'I will tell you when the app opens where you live.' : 'I will tell you the day the app opens.'}</p><p data-mailed>The whole audiobook is on its way to your email now.</p><p>Do you know somebody who should not pray alone? <a href="#send">Send them this page</a>.</p></div>
   </div>
 </section>
 
 <section id="today" class="part light">
   <div class="wrap grid">
-    <div data-in><h2>Where it stands today</h2><p>Most of the app is built, and it is running on a test system. The short film higher up shows the real app. It opens soon, on the web first, so there is nothing to download. Apps for iPhone and Android come after.</p><p>A Kickstarter campaign is coming too. A pledge helps build the app, so that every person can use it free. It is not open yet.</p></div>
+    <div data-in><h2>Where it stands today</h2><p>${open ? `The app is open on the web, in Australia and New Zealand first. The United States comes next. The short film higher up shows the real app. There is no iPhone or Android app yet. They come after.` : `Most of the app is built, and it is running on a test system. The short film higher up shows the real app. It opens soon, on the web first, so there is nothing to download. Apps for iPhone and Android come after.`}</p><p>A Kickstarter campaign is coming too. A pledge helps build the app, so that every person can use it free. It is not open yet.</p></div>
     <div data-in><h2>What I do not promise</h2><p>I do not promise that anyone will be healed, and nobody who is still sick is to blame. This app is not medical advice. Keep seeing your doctor, and keep taking what your doctor gives you. In an emergency, call emergency services first.</p><p>Jesus is the healer.</p></div>
     <div data-in><h2>Prayer is not for sale</h2><p>I pray for everyone who asks, whether they give or not. You never need to pay to be prayed for.</p><p>Graham Marsland</p></div>
     <div data-in><h2>How this page was made</h2><p>The moving pictures and the song were made with AI. The people and the places in them are made up. The screens of the app are real.</p></div>
@@ -211,32 +219,33 @@ ${four.map(card).join('\n')}
 <section id="questions" class="part light">
   <div class="wrap">
     <div class="head2"><h2>Before you ask</h2></div>
-    <details><summary>When does it open?</summary><p>Soon. It opens on the web first, in Australia and New Zealand, and then in the United States. Leave your email and I will write to you on the day.</p></details>
-    <details><summary>Who can use it?</summary><p>Every adult, 18 and older. You do not need to belong to a church. You join with your name, the year you were born and your mobile number. A code comes to your phone, so there is no password to remember.</p></details>
+    <details>${open ? `<summary>Is it open?</summary><p>Yes, on the web, in Australia and New Zealand first, and then in the United States. There is no iPhone or Android app yet. Press “Open the app”, and it opens in your browser.</p>` : `<summary>When does it open?</summary><p>Soon. It opens on the web first, in Australia and New Zealand, and then in the United States. Leave your email and I will write to you on the day.</p>`}</details>
+    <details><summary>Who can use it?</summary><p>Every adult, 18 and older. You do not need to belong to a church. ${open ? `For now, you need a mobile number from Australia or New Zealand. You join with your name, the year you were born and that number.` : `You join with your name, the year you were born and your mobile number.`} A code comes to your phone, so there is no password to remember.</p></details>
     <details><summary>Can I ask for somebody else?</summary><p>Yes. You film yourself, and you tell people what you need Jesus to do for them. Please ask them first.</p></details>
     <details><summary>Who sees my request?</summary><p>People who have joined the app. You can also let people outside the app watch that one video with your link, and you can turn that off. You can take your request down at any time.</p></details>
     <details><summary>Who looks after what goes up?</summary><p>Each video goes through an automatic check before other people see it. Any person can report a video.</p></details>
     <details><summary>What if nothing happens?</summary><p>Then ask again. One tap keeps your request up for another week, and people keep praying. Keep seeing your doctor. You are not to blame, and you are not alone.</p></details>
-    <details id="words"><summary>The 90 second film, in words</summary><ol><li>A man stands before a wall of dead telephones. All of them ring. <q>Who would pray for me?</q> <q>Pick one up and see!</q></li><li>A woman sits in a room full of crumpled paper. The paper turns into flowers. <q>What do I write to them?</q> <q>Nothing. Just say it!</q></li><li>An old man sits at the end of a long line. The line turns round, and he is first. <q>What if I’ve been left out?</q> <q>Here, the last comes first!</q></li><li>A camel stands before a needle as tall as a house, and walks through its eye. <q>What’s too hard for God?</q> <q>Nothing! Nothing at all!</q></li><li>A man lies in an empty pool. Water fills it and lifts him up. <q>What if I’m at the bottom?</q> <q>That is where He starts!</q></li><li>A woman taps a triangle, and a whole orchestra wakes up. <q>How can I pray for her?</q> <q>One tap, and you’ve begun!</q></li><li>A museum guard looks up at the bones of a whale. The whale comes alive and swims through the hall. <q>Can these bones come to life?</q> <q>Lord, only You know!</q></li><li>A man stands before a mountain of broken phones. They all light up, and the sun rises behind them. <q>Is it the phone that heals?</q> <q>No! It’s Jesus!</q></li><li>An old woman leans on a stick. The stick becomes a tree in flower. <q>What’s too hard for God?</q> <q>Nothing! Nothing at all!</q></li><li>A window cleaner wipes a grey window. Behind it is a green valley full of people who wave. <q>Who has a story to tell?</q> <q>Swipe across, and see!</q></li><li>A woman stands alone on a stage. The curtain opens on a kitchen full of friends. <q>Must everybody see?</q> <q>No. Just ask your church!</q></li><li>A woman waits in the street outside a hospital. A small church comes to her on wheels. <q>Can my church come to me?</q> <q>It’s on its way!</q></li><li>A driver stops at a toll gate. The gate becomes a tree in flower. <q>Who will pay for all this?</q> <q>It’s free! It’s free for you!</q></li><li>Two women weep at a grave. Lazarus comes out. <q>Why did He come so late?</q> <q>Lazarus, come out!</q></li><li>A clockmaker watches the sand run out. The hourglass turns over by itself. <q>What if I don’t believe?</q> <q>Ask Him anyway!</q></li><li>A baker looks at flat dough. All of it rises. <q>How is that little girl?</q> <q>Your prayer’s been answered!</q></li><li>It is dark in the tomb of Jesus. The stone rolls away. <q>What’s too hard for God?</q> <q>Nothing! Nothing at all!</q></li><li>A man waits beside a giant egg. It opens, and a chick looks out. <q>When does it open?</q> <q>Soon! Very soon!</q></li></ol></details>
+    <details id="words"><summary>The 90 second film, in words</summary><ol><li>A man stands before a wall of dead telephones. All of them ring. <q>Who would pray for me?</q> <q>Pick one up and see!</q></li><li>A woman sits in a room full of crumpled paper. The paper turns into flowers. <q>What do I write to them?</q> <q>Nothing. Just say it!</q></li><li>An old man sits at the end of a long line. The line turns round, and he is first. <q>What if I’ve been left out?</q> <q>Here, the last comes first!</q></li><li>A camel stands before a needle as tall as a house, and walks through its eye. <q>What’s too hard for God?</q> <q>Nothing! Nothing at all!</q></li><li>A man lies in an empty pool. Water fills it and lifts him up. <q>What if I’m at the bottom?</q> <q>That is where He starts!</q></li><li>A woman taps a triangle, and a whole orchestra wakes up. <q>How can I pray for her?</q> <q>One tap, and you’ve begun!</q></li><li>A museum guard looks up at the bones of a whale. The whale comes alive and swims through the hall. <q>Can these bones come to life?</q> <q>Lord, only You know!</q></li><li>A man stands before a mountain of broken phones. They all light up, and the sun rises behind them. <q>Is it the phone that heals?</q> <q>No! It’s Jesus!</q></li><li>An old woman leans on a stick. The stick becomes a tree in flower. <q>What’s too hard for God?</q> <q>Nothing! Nothing at all!</q></li><li>A window cleaner wipes a grey window. Behind it is a green valley full of people who wave. <q>Who has a story to tell?</q> <q>Swipe across, and see!</q></li><li>A woman stands alone on a stage. The curtain opens on a kitchen full of friends. <q>Must everybody see?</q> <q>No. Just ask your church!</q></li><li>A woman waits in the street outside a hospital. A small church comes to her on wheels. <q>Can my church come to me?</q> <q>It’s on its way!</q></li><li>A driver stops at a toll gate. The gate becomes a tree in flower. <q>Who will pay for all this?</q> <q>It’s free! It’s free for you!</q></li><li>Two women weep at a grave. Lazarus comes out. <q>Why did He come so late?</q> <q>Lazarus, come out!</q></li><li>A clockmaker watches the sand run out. The hourglass turns over by itself. <q>What if I don’t believe?</q> <q>Ask Him anyway!</q></li><li>A baker looks at flat dough. All of it rises. <q>How is that little girl?</q> <q>Your prayer’s been answered!</q></li><li>It is dark in the tomb of Jesus. The stone rolls away. <q>What’s too hard for God?</q> <q>Nothing! Nothing at all!</q></li><li>A man waits beside a giant egg. It opens, and a chick looks out. <q>When does it open?</q> <q>${open ? 'It’s open now!' : 'Soon! Very soon!'}</q></li></ol></details>
     <details><summary>The film of the real app, in words</summary><p>A woman stands in the tea fields with a phone. A choir sings: “Who is praying with me? People everywhere!” The hills fill with people who wave to her.</p><p>Then comes the real app, one screen after another. Join with your mobile number. See who is asking for prayer. Tap Pray, and Maria will know. Ask for prayer, for you or for someone you love. Say it in a short video. Your request is up, for seven days. See how many people have prayed for you.</p><p>In a quiet library a man whispers to the woman at the desk. The choir sings: “What if He answers me? Tell the whole wide world!” All the books fly off the shelves.</p><p>At the end it says: Free. No likes. No followers. Nobody is compared. “Jesus Christ is the same yesterday and today and forever.” Hebrews 13:8.</p></details>
   </div>
 </section>
 
 <section id="now" class="part light">
   <div class="wrap">
-    <div class="head2" data-in><h2>You do not have to wait.</h2><p class="lede">He hears you now. These are free, today.</p></div>
+    <div class="head2" data-in>${open ? `<h2>Wherever you live, you can pray now.</h2><p class="lede">He hears you. These are free, today.</p>` : `<h2>You do not have to wait.</h2><p class="lede">He hears you now. These are free, today.</p>`}</div>
     <div class="pair three">
       <a class="door" href="/pray?utm_source=app" data-in><h3>Pray for somebody now</h3><p>Put in their name and pray, one line at a time.</p><p><u>Pray now</u></p></a>
       <a class="door" href="/night?utm_source=app" data-in><h3>Awake at two in the morning</h3><p>A page for the night, when nobody else is up.</p><p><u>Open the night page</u></p></a>
       <a class="door" href="/audiobook?utm_source=app" data-in><h3>Learn how to pray for the sick</h3><p>The whole audiobook, free, read by me.</p><p><u>Listen free</u></p></a>
-    </div>
+    </div>${open ? `
+    <p class="lede" id="course" data-in><strong>${course[0]}</strong> ${course[1]} <a href="/course?utm_source=app&amp;utm_medium=the-app">${course[2]}</a></p>` : ''}
   </div>
 </section>
 
 <section id="send" class="part">
   <div class="wrap">
     <h2>Who should not pray alone tonight?</h2>
-    <p class="bubble">I thought of you. This is a free app where people pray for you when you are sick. It opens soon: <span style="overflow-wrap:anywhere">howtoprayforthesickandexpectamiracle.com/the-app</span></p>
+    <p class="bubble">I thought of you. This is a free app where people pray for you when you are sick. ${open ? 'It is open now, in Australia and New Zealand first:' : 'It opens soon:'} <span style="overflow-wrap:anywhere">howtoprayforthesickandexpectamiracle.com/the-app</span></p>
     <div class="row"><button type="button" class="btn gold" data-send hidden>Send it to them</button><button type="button" class="btn line" data-copy hidden>Copy the words</button></div>
     <p class="msg" role="status" data-did></p>
   </div>
@@ -250,14 +259,16 @@ ${four.map(card).join('\n')}
   <p class="fine">© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia.</p>
 </div></footer>
 
-<aside aria-label="Always near"><a id="pill" class="off" href="#start"><i>${bell}</i>Tell me when it opens</a>
+<aside aria-label="Always near">${open ? `<a id="pill" class="off" href="/app"><i>${hands}</i>Open the app</a>` : `<a id="pill" class="off" href="#start"><i>${bell}</i>Tell me when it opens</a>`}
 <button type="button" id="hold" aria-pressed="false" aria-label="Hold the moving pictures still" hidden><svg class="p1" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg><svg class="p2" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button></aside>
-<div id="film" role="dialog" aria-modal="true" aria-label="The film" hidden><video playsinline controls preload="none"><track kind="captions" src="${F}nothing-at-all.vtt" srclang="en" label="Words of the song"></video><button type="button" id="shut" aria-label="Close the film">${cross}</button></div>
+<div id="film" role="dialog" aria-modal="true" aria-label="The film" hidden><video playsinline controls preload="none"><track kind="captions" src="${F}${open ? 'its-open' : 'nothing-at-all'}.vtt" srclang="en" label="Words of the song"></video><button type="button" id="shut" aria-label="Close the film">${cross}</button></div>
 <script src="/site.js" defer></script>
-<script src="${F}app.js?2" defer></script>
+<script src="${F}app.js?3" defer></script>
 </body>
 </html>
 `;
-if (/\b(don't|can't|won't|isn't|it's|you're|doesn't|I'll)\b|—/i.test(page)) throw new Error('a contraction or a long dash');
-writeFileSync(new URL('./page.html', import.meta.url), page);
-console.log('page.html', page.length);
+for (const [name, html] of [['page.html', page(false)], ['open.html', page(true)]]) {
+  if (/\b(don't|can't|won't|isn't|it's|you're|doesn't|I'll)\b|—/i.test(html)) throw new Error('a contraction or a long dash');
+  writeFileSync(new URL('./' + name, import.meta.url), html); console.log(name, html.length);
+}
+

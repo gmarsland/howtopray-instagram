@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400;1,700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="/films/app-v1/app.css?2">
+<link rel="stylesheet" href="/films/app-v1/app.css?3">
 <script>document.documentElement.classList.add('js')</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
@@ -188,7 +188,7 @@
   <div class="wrap">
     <h2>Be told the day it opens.</h2>
     <p class="lede" style="margin-top:16px">Leave your email. I will write to you on that day.</p>
-    <form action="/api/subscribe" method="post" novalidate data-tell>
+    <form action="/api/subscribe" method="post" novalidate data-tell="the-app">
       <div class="f2"><div><label for="fn">First name</label><input id="fn" name="firstName" autocomplete="given-name" required maxlength="60"></div>
       <div><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254"></div></div>
       <div class="hp" aria-hidden="true"><label for="co">Company</label><input id="co" name="company" tabindex="-1" autocomplete="off"></div>
@@ -256,6 +256,6 @@
 <button type="button" id="hold" aria-pressed="false" aria-label="Hold the moving pictures still" hidden><svg class="p1" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg><svg class="p2" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button></aside>
 <div id="film" role="dialog" aria-modal="true" aria-label="The film" hidden><video playsinline controls preload="none"><track kind="captions" src="/films/app-v1/nothing-at-all.vtt" srclang="en" label="Words of the song"></video><button type="button" id="shut" aria-label="Close the film"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
 <script src="/site.js" defer></script>
-<script src="/films/app-v1/app.js?2" defer></script>
+<script src="/films/app-v1/app.js?3" defer></script>
 </body>
 </html>
