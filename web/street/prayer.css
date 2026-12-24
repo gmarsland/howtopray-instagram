@@ -1,0 +1,18 @@
+/* The short prayers: the same room and the same window as the prayer page (it uses /films/pray-v1/room.css). */
+.room{--paper:#13233f;--mist:#13233f;--warm:#13233f;--text:#f5f0e4;--ink:#fffaf0;--title:#fffaf0;--muted:#d5dcea;--mark:#d6b668;--gold:#d6b668;--gold-ink:#f0d690;--error:#ffd2d2}
+.room .band.band{background:none;border:0;padding-block:0;color:#f5f0e4}
+.room .pn-top .wrap{padding-block:1.1rem .6rem}.room .pn-top h1{font-family:var(--serif);font-weight:700;font-size:clamp(1.9rem,8vw,3.4rem);line-height:1.1;color:#fffaf0;margin:0;text-wrap:balance}
+.room .pn-top .lede{margin:.7rem 0 0;color:#f5f0e4;font-size:1.18rem;line-height:1.5}
+.room .pv .wrap{display:grid;gap:1.7rem;padding-block:1.2rem 3.2rem}.room .pv .wrap>*{margin-block:0!important}
+.room .verse{border-color:#d6b668;color:#fffaf0}.room .verse .ref{color:#f0d690!important}
+.room .who label{display:block;color:#fffaf0;font-weight:700;margin-bottom:.4rem}.room .who input{width:100%;min-height:3.2rem;font-size:1.15rem}
+.room .prayer{background:none!important;border:0!important;padding:0!important;font-family:var(--serif);font-style:italic}.room .prayer p{font-size:clamp(1.4rem,5.9vw,1.75rem);line-height:1.48;color:#fffaf0;margin:0 0 .8em}
+.room .keep{background:#0d1a33b3;border-color:#d6b668;color:#f5f0e4}.room .small,.room .muted{color:#d5dcea}
+.room .say{color:#f7dc93;border-color:#d6b668}
+@media(max-width:860px),(max-aspect-ratio:1/1){.room{--h:min(38svh,80vw)}}
+@media(min-width:861px) and (min-aspect-ratio:1/1){
+  .room .pn-top{grid-row:1;min-height:calc(76svh - 54px);align-items:end}.room .pv{grid-row:2}.room::after{grid-row:3}.room .scene{grid-area:1/1/3/2}
+  .room .pv .wrap{padding-block:7svh 26svh;gap:9svh}.room .who{margin-bottom:0}
+}
+/* room.css makes the page behind the room white; at night the rest of these pages stays dark */
+@media(prefers-color-scheme:dark){body{background:#0e1a30}}

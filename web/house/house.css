@@ -204,3 +204,9 @@ footer nav{flex-wrap:wrap;gap:0 18px;font-weight:400;margin:0 0 1em}footer nav a
 /* the film of the book, on the whole screen */
 #reel{position:fixed;inset:0;z-index:60;background:#060d1a;display:grid;place-items:center}#reel[hidden]{display:none}#reel video{width:100%;height:100%;object-fit:contain}
 #unreel{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));width:52px;height:52px;border:1.5px solid #d6b668;border-radius:50%;background:#0d1a33d9;color:#f5f0e4;cursor:pointer}#unreel svg{width:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+
+/* the course: the hall of the street, once it can be bought */
+#course{display:grid;gap:36px;align-items:center;padding:clamp(72px,9vw,130px) var(--gut);background:linear-gradient(165deg,#1a2b49,#13233f);color:var(--cream)}
+#course h2{margin-bottom:.45em}#course p{max-width:34em;font-size:20px}#course .price{margin:28px 0 14px;font:600 clamp(28px,3.4vw,44px)/1.15 var(--serif);color:var(--light)}#course .small{margin:18px 0 0;font-size:17px;color:#c9cfdb}
+#course img{width:100%;max-height:560px;object-fit:cover;border:1px solid #d6b66866}
+@media(min-width:861px){#course:has(img){grid-template-columns:6fr 5fr;gap:6vw}}

@@ -80,9 +80,10 @@ let tx = null; say.addEventListener('touchstart', e => { tx = [e.touches[0].clie
 addEventListener('resize', () => { if (open >= 0) put_(place()); });
 
 /* ---------- the film of the book: on the whole screen, with its sound, because somebody pressed Play */
-{ const w = $('#watch'), r = $('#reel'); if (w) { const m = r.querySelector('video'), shut = () => { m.pause(); r.hidden = true; root.classList.remove('held'); below.forEach(b => b.inert = false); again(); w.focus({ preventScroll: true }); };
-  w.addEventListener('click', () => { count('Front: film of the book'); if (!m.src) { m.poster = w.dataset.poster; m.src = w.dataset.src; m.append(Object.assign(document.createElement('track'), { kind: 'captions', srclang: 'en', label: 'English', src: w.dataset.captions, default: true })); } r.hidden = false; root.classList.add('held'); below.forEach(b => b.inert = true); wins.forEach(x => x.querySelector('video')?.pause()); m.play().catch(() => {}); $('#unreel').focus({ preventScroll: true }); });
+{ const r = $('#reel'); if (r) { let w; const m = r.querySelector('video'), shut = () => { m.pause(); r.hidden = true; root.classList.remove('held'); below.forEach(b => b.inert = false); again(); w.focus({ preventScroll: true }); };
+  document.querySelectorAll('[data-reel]').forEach(b => b.addEventListener('click', () => { w = b; const d = b.dataset; count(d.reel); r.setAttribute('aria-label', d.what); if (m.getAttribute('src') !== d.src) { m.textContent = ''; m.poster = d.poster; m.src = d.src; m.append(Object.assign(document.createElement('track'), { kind: 'captions', srclang: 'en', label: 'English', src: d.captions, default: true })); } r.hidden = false; root.classList.add('held'); below.forEach(b => b.inert = true); wins.forEach(x => x.querySelector('video')?.pause()); m.play().catch(() => {}); $('#unreel').focus({ preventScroll: true }); }));
   $('#unreel').addEventListener('click', shut); m.addEventListener('ended', shut); addEventListener('keydown', e => { if (e.key === 'Escape' && !r.hidden) shut(); }); } }
+document.querySelectorAll('[data-until]').forEach(p => { if (Date.now() >= Date.parse(p.dataset.until)) p.textContent = p.dataset.after; });
 
 /* ---------- the song: off until somebody asks for it */
 let ac = null, on = false, voice = null; const songs = {}, mute = $('#mute');
