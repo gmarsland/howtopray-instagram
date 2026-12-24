@@ -176,7 +176,8 @@ ${four.map(card).join('\n')}
 <section id="free" class="part light">
   <div class="wrap">
     <h2 class="big" data-in>Free.</h2>
-    <p class="lede" data-in>For every person. You pay nothing to ask, to watch or to pray. There is no advertising in it. A church can have a place of its own, and a church pays for that by its size. When your church joins the app, you will be able to ask only your church.</p>
+    <p class="lede" data-in>Who pays for it? Jesus. He paid for it all, and He gives it to you through His body, the church.</p>
+    <p class="lede" style="margin-top:16px" data-in>You pay nothing to ask, to watch or to pray. There is no advertising in it. A church can have a place of its own, and a church pays for that by its size. When your church joins the app, you will be able to ask only your church.</p>
     <div class="row"><a class="btn line" href="/church?utm_source=app">I am here for my church</a></div>
     <div class="pair">
       <div data-in><h3>Later: pray on video</h3><p>You will be able to answer a request with a short video of your own prayer, so that a person can hear their name in it.</p></div>
