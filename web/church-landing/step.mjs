@@ -27,12 +27,22 @@ export default function (get) {
   // You are the light at the back. Then the rest, from Lois outwards, a little uneven, as people are.
   const you = seats.pop(), far = (p, i) => Math.hypot(p.x - lois.x, p.y - lois.y) + ((i * 37) % 23) * 4;
   const order = [you, ...seats.map((p, i) => ({ ...p, d: far(p, i) })).sort((a, b) => a.d - b.d)];
-  const church = `<svg viewBox="0 0 540 352" role="img" aria-label="A church of 100 people seen from above, as small lights in curved rows. One light is gold."><defs><radialGradient id="g"><stop offset="0" stop-color="#d6b668" stop-opacity=".5"/><stop offset="1" stop-color="#d6b668" stop-opacity="0"/></radialGradient></defs><ellipse class="glow" cx="270" cy="190" rx="266" ry="160" fill="url(#g)"/><g fill="none" stroke="#d6b668" stroke-width="1.8" stroke-linecap="round" transform="translate(238 6)"><circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10"/><path stroke-width="1.3" d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></g>${order.map((p) => `<circle class="p" ${at(p)} r="7"/>`).join('')}<circle class="halo" ${at(lois)} r="13"/><circle class="lois" ${at(lois)} r="8.5"/></svg>`;
+  const wings = '<path d="M0 -20c-3 0 -5 2 -5 5 0 2 1 4 2 5 -5 3 -6 12 -7 34 6 3 14 3 20 0 -1 -22 -2 -31 -7 -34 1 -1 2 -3 2 -5 0 -3 -2 -5 -5 -5z"/><path d="M-5 -6c-12 -14 -24 -20 -34 -20 3 16 10 30 30 34z"/><path d="M5 -6c12 -14 24 -20 34 -20 -3 16 -10 30 -30 34z"/>';
+  const church = `<svg viewBox="0 0 540 352" role="img" aria-label="A church of 100 people seen from above, as small lights in curved rows. One light is gold."><defs><radialGradient id="g"><stop offset="0" stop-color="#d6b668" stop-opacity=".5"/><stop offset="1" stop-color="#d6b668" stop-opacity="0"/></radialGradient><filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2"/></filter></defs><ellipse class="glow" cx="270" cy="190" rx="266" ry="160" fill="url(#g)"/><g fill="none" stroke="#d6b668" stroke-width="1.8" stroke-linecap="round" transform="translate(238 6)"><circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10"/><path stroke-width="1.3" d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></g><g class="lv-near" transform="translate(${lois.x.toFixed(1)} ${(lois.y - 20).toFixed(1)}) scale(1.25)"><g filter="url(#soft)" fill="#f5e6bd">${wings}</g></g>${order.map((p, i) => `<circle class="p${i % 23 === 7 ? ' stir' : ''}" ${at(p)} r="7"/>`).join('')}<circle class="halo" ${at(lois)} r="13"/><circle class="lois" ${at(lois)} r="8.5"/><circle class="lv-hurry" cx="0" cy="0" r="2.6"/></svg>`;
+  // Everyone else: small lights along the edge of the world at night, coming on one after another.
+  let turn = 7; const any = () => (turn = (turn * 16807) % 2147483647) / 2147483647;
+  const world = (x) => 96 + ((x - 600) / 600) ** 2 * 62, towns = [];
+  for (let i = 0; i < 118; i++) { const x = 8 + any() * 1184; towns.push([x, world(x) + 6 + any() ** 1.7 * 74, 1.1 + any() * 1.7]); }
+  const stars = [];
+  for (let i = 0; i < 70; i++) { const x = 8 + any() * 1184, y = 4 + any() * (world(x) - 14); if (Math.hypot(x - 790, (y - 50) * 1.3) > 46) stars.push([x, y, 0.6 + any() * 0.7]); }
+  for (const [x, y] of [[0, -22], [-2, -11], [4, -10], [-3, 4], [6, 6], [-5, 18], [9, 19], [-14, -13], [-24, -20], [-19, -6], [16, -12], [27, -16], [20, -4]]) stars.push([790 + x * 0.98 - y * 0.2, 50 + y * 0.98 + x * 0.2, 0.75 + any() * 0.4]);
+  const dot = ([x, y, r]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" style="--d:${(any() * 9).toFixed(1)}s"/>`;
+  const night = `<svg class="far" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 158Q600 34 1200 158" fill="none" stroke="#d6b668" stroke-opacity=".28"/><g>${stars.map(dot).join('')}</g>${towns.map(dot).join('')}</svg>`;
   // The best church film goes under the first screen once files/film.json is there: { "mp4", "poster", "says", "words" }.
   const f = get('files/film.json'), film = f ? JSON.parse(f) : null;
   const shown = film ? `<section class="film"><div class="wrap"><figure><video controls playsinline preload="none" poster="${film.poster}" src="${film.mp4}"></video><figcaption>${film.says}</figcaption></figure><details><summary>Read the words</summary><p>${film.words}</p></details></div></section>\n` : '';
   let main = get('files/main.html').toString();
-  for (const [mark, to] of [['<!--SIZES-->', rows.join('\n')], ['<!--TELL-->', tell[0]], ['<!--CHURCH-->', church], ['<!--FILM-->', shown]]) main = once(main, mark, to);
+  for (const [mark, to] of [['<!--SIZES-->', rows.join('\n')], ['<!--TELL-->', tell[0]], ['<!--CHURCH-->', church], ['<!--FAR-->', night], ['<!--FILM-->', shown]]) main = once(main, mark, to);
 
   const begin = page.indexOf('<main id="main">'), end = page.indexOf('</main>');
   if (begin < 0 || end < begin) fail('the middle of /church was not found');

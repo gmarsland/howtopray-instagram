@@ -28,6 +28,13 @@
   try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
   choose(asked || (/^(America|US)\/|^Pacific\/Honolulu$/.test(zone) ? 'us' : /^Pacific\/(Auckland|Chatham)$|^NZ/.test(zone) ? 'nz' : 'au'));
 
+  // Small living details, only where motion is welcome. They run while they are on the screen, and never cover a word.
+  if (window.IntersectionObserver && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && !(navigator.connection || {}).saveData) {
+    document.documentElement.classList.add('lv-on');
+    var seen = new IntersectionObserver(function (list) { list.forEach(function (e) { e.target.classList.toggle('lv-in', e.isIntersecting); if (e.isIntersecting) e.target.classList.add('lv-seen'); }); }, { rootMargin: '0px 0px -12% 0px' });
+    all('[data-lv]').forEach(function (e) { seen.observe(e); });
+  }
+
   // The church of 100: press Pray, and the lights come on, one person after another.
   var lights = $('.lights'), pray = $('[data-pray]'), told = $('[data-tell]');
   function count100(n) { told.innerHTML = '<b>' + n + '</b> ' + (n === 1 ? 'person has' : 'people have') + ' prayed for Lois.'; }

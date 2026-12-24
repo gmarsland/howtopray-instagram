@@ -1,7 +1,7 @@
 .pagehead .lede b { color: var(--ink); }
 .phones { list-style: none; padding: 0; margin: 2.2rem auto 1.6rem; display: grid; gap: 2.4rem; }
 .phones li { display: grid; grid-template-columns: 42% 1fr; gap: 1.1rem; align-items: center; max-width: 30rem; margin-inline: auto; }
-.phones img { width: 100%; height: auto; border-radius: 18px; border: 1.5px solid var(--gold-soft); box-shadow: 0 10px 30px rgba(19, 35, 63, 0.18); }
+.phones .glass { border-radius: 18px; border: 1.5px solid var(--gold-soft); box-shadow: 0 10px 30px rgba(19, 35, 63, 0.18); } .glass img { display: block; width: 100%; height: auto; }
 .phones h3 { margin-bottom: 0.4rem; }
 @media (min-width: 56rem) { .phones { grid-template-columns: repeat(4, 1fr); gap: 1.8rem; } .phones li { grid-template-columns: 1fr; align-items: start; align-content: start; } }
 .where { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 0.7rem; }
@@ -52,7 +52,7 @@
 .gets { display: grid; gap: 1.2rem; margin: 2.2rem 0 1.8rem; }
 .get { position: relative; background: var(--paper); border: 1.5px solid var(--rule); border-radius: 10px; padding: 1.5rem 1.3rem; } .get > p + p { margin-top: 0.8rem; } .get h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
 .get .n { width: 2.3rem; height: 2.3rem; display: grid; place-items: center; border: 1.5px solid var(--gold); border-radius: 50%; font-family: var(--serif); font-weight: 700; color: var(--gold); margin-bottom: 0.9rem; }
-.get img { float: right; width: 34%; max-width: 9rem; height: auto; margin: 0 0 0.8rem 1rem; border-radius: 6px; box-shadow: 0 8px 22px rgba(19, 35, 63, 0.22); }
+.get .glass { float: right; width: 34%; max-width: 9rem; margin: 0 0 0.8rem 1rem; border-radius: 6px; box-shadow: 0 8px 22px rgba(19, 35, 63, 0.22); }
 .get.course { background: #13233f; border-color: #d6b668; color: #f5f0e4; } .get.course h3, .get.course .n { color: #d6b668; border-color: #d6b668; } .get .when { font-size: 1rem; color: #dcd8cd; }
 .lessons { padding: 0; margin: 1.3rem 0; list-style: none; counter-reset: l -1; } .lessons li { counter-increment: l; display: flex; gap: 0.9rem; padding: 0.62rem 0; border-top: 1px solid rgba(214, 182, 104, 0.3); font-family: var(--serif); font-size: 1.12rem; line-height: 1.35; } .lessons li::before { content: counter(l); flex: none; width: 1.5rem; text-align: right; color: #d6b668; font-weight: 700; } .lessons .first::before { content: '✦'; font-weight: 400; } .lessons b { color: #d6b668; }
 @media (min-width: 56rem) { .gets { grid-template-columns: repeat(3, 1fr); } .get.course { grid-column: 1 / -1; padding: 2rem; } .lessons { columns: 2; column-gap: 3rem; } .lessons li { break-inside: avoid; } }
@@ -61,3 +61,30 @@
 .get p { color: var(--text); } .get.course p { color: #f5f0e4; } .get.course .n { color: #d6b668; } .get.course .when { color: #dcd8cd; }
 .ask .price b { display: block; font-size: 1.7rem; line-height: 1.25; } .ask .free { margin-top: 0.8rem; font-weight: 700; color: #d6b668; }
 .ask .price span span { display: inline; font: inherit; color: inherit; }
+/* Small living details. Without lv-on (motion turned off, data saver, no script) everything is still. */
+.night { position: relative; overflow: hidden; } .night > .wrap { position: relative; }
+.glass { position: relative; display: block; overflow: hidden; }
+.glass::after, .lv-light { content: ""; position: absolute; inset: -20% -10%; pointer-events: none; opacity: 0; background: linear-gradient(105deg, transparent 38%, rgba(255, 236, 190, 0.17) 50%, transparent 62%); transform: translateX(-90%); }
+.lv-light { background: radial-gradient(closest-side, rgba(226, 200, 140, 0.11), rgba(226, 200, 140, 0.04) 55%, transparent); }
+.lv-near, .lv-hurry { opacity: 0; } .lv-hurry { fill: #fff3cf; }
+.lv-sound { display: none; }
+.far { display: block; width: 100%; height: clamp(8rem, 17vw, 13rem); margin-top: 1.6rem; } .far circle { fill: #f0d694; opacity: 0.75; } .far g circle { opacity: 0.4; } .why { padding-bottom: 0; }
+.lv-on .lv-in .lv-sound, .lv-on .lv-sound { display: inline-flex; align-items: center; gap: 3px; height: 1.1em; margin-left: 0.35rem; vertical-align: -0.12em; }
+.lv-sound b { width: 3px; height: 100%; border-radius: 2px; background: #a98431; transform: scaleY(0.25); }
+.lv-on .get:has(.lv-in) .lv-sound b { animation: lv-hear 2.7s ease-in-out infinite; } .lv-sound b:nth-child(2) { animation-delay: -1.1s !important; } .lv-sound b:nth-child(3) { animation-delay: -2.2s !important; } .lv-sound b:nth-child(4) { animation-delay: -0.6s !important; } .lv-sound b:nth-child(5) { animation-delay: -1.7s !important; }
+.lv-on .lv-in > .lv-light { animation: lv-cross 19s ease-in-out 2s infinite; }
+.lv-on .glass.lv-in::after { animation: lv-cross 15s ease-in-out 1.4s infinite; }
+.lv-on li:nth-child(2) .glass.lv-in::after { animation-duration: 17s; animation-delay: 4.5s; } .lv-on li:nth-child(3) .glass.lv-in::after { animation-duration: 16s; animation-delay: 8s; } .lv-on li:nth-child(4) .glass.lv-in::after { animation-duration: 18s; animation-delay: 11s; }
+.lv-on .lv-in .p.stir { animation: lv-stir 8s ease-in-out infinite; } .lv-on .lv-in .p.stir:nth-of-type(3n) { animation-duration: 7s; animation-delay: -3s; } .lv-on .lv-in .p.stir:nth-of-type(3n + 1) { animation-duration: 9s; animation-delay: -6s; }
+.lv-on .lv-in .lv-hurry { animation: lv-hurry 27s linear 6s infinite; }
+.lv-on .lights.lit .lv-near { animation: lv-near 5.5s ease-in-out 3s 1 both; }
+.lv-on .far circle { opacity: 0.1; } .lv-on .lv-seen .far circle { animation: lv-come 1.6s ease-out var(--d) both; } .lv-on .lv-seen .far g circle { animation-name: lv-star; }
+@keyframes lv-star { from { opacity: 0; } to { opacity: 0.42; } }
+@keyframes lv-cross { 0% { transform: translateX(-90%); opacity: 0; } 12% { opacity: 1; } 34% { opacity: 1; } 46%, 100% { transform: translateX(90%); opacity: 0; } }
+@keyframes lv-hear { 0%, 100% { transform: scaleY(0.25); } 40% { transform: scaleY(0.85); } 70% { transform: scaleY(0.45); } }
+@keyframes lv-stir { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+@keyframes lv-hurry { 0%, 95.4% { opacity: 0; transform: translate(520px, 300px); } 96% { opacity: 0.9; } 98% { opacity: 0.7; transform: translate(300px, 96px); } 99.6%, 100% { opacity: 0; transform: translate(96px, 40px); } }
+@keyframes lv-near { 0%, 100% { opacity: 0; } 35%, 55% { opacity: 0.09; } }
+@keyframes lv-come { from { opacity: 0.1; } to { opacity: 0.85; } }
+/* The phones and covers sit a little nearer than the page as it moves. */
+@supports (animation-timeline: view()) { .lv-on .glass > img { animation: lv-float linear both; animation-timeline: view(); } @keyframes lv-float { from { transform: translateY(1%) scale(1.03); } to { transform: translateY(-1%) scale(1.03); } } }
