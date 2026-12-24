@@ -12,7 +12,7 @@ const bird = '<span class="lv-bird"><svg viewBox="0 0 24 10" fill="none" stroke=
 export const scene = (time, o) => {
   const box = (name, l, t, w, h, css, move) => `<img class="${css}" data-src="${V}/${time}-${name}.webp" alt="" decoding="async" style="left:${l}%;top:${t}%;width:${w}%;height:${h}%;${move}">`;
   const set = (t, name) => `${V}/${t}-${name}-1080.webp 1080w, ${V}/${t}-${name}-1920.webp 1920w`, sizes = 'sizes="(max-width: 47rem) 47rem, 100vw"';
-  const pic = (name, css) => `<picture>${time === 'dawn' ? `<source media="(prefers-color-scheme: dark)" srcset="${set('night', name)}" ${sizes}>` : ''}<img class="${css}" src="${V}/${time}-${name}-1080.webp" srcset="${set(time, name)}" ${sizes} width="1920" height="1080" alt="" decoding="async" loading="lazy" fetchpriority="low"></picture>`;
+  const pic = (name, css) => `<picture>${time === 'dawn' ? `<source media="(prefers-color-scheme: dark)" srcset="${set('night', name)}" ${sizes}>` : ''}<img class="${css}" src="${V}/${time}-${name}-1080.webp" srcset="${set(time, name)}" ${sizes} width="1920" height="1080" alt="" decoding="async" fetchpriority="low"></picture>`;
   const dust = [[33, 88, 0], [41, 80, -3.2], [52, 76, -6.1], [59, 68, -8.4], [47, 90, -4.7], [63, 84, -9.6]].map(([x, y, s]) => `<i class="lv-dust" style="left:${x}%;top:${y}%;animation-delay:${s}s"></i>`).join('');
   return `<div class="lv-ground" aria-hidden="true"><div class="lv-scene">${pic('far', 'lv-far')}`
     + `<div class="lv-moves">${time === 'night' ? stars() : `<i class="lv-sun"></i>${o.angel ? bird.repeat(3) : ''}`}</div>`
