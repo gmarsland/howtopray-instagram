@@ -1114,7 +1114,7 @@
   "slot": "asked for by Graham",
   "due_at": "2026-12-24T21:20:00-05:00",
   "status": "scheduled",
-  "note": "24 Dec 14:30 Melbourne: this booked post was given the new film, new words and AI mark in place of hebrews-13-8-short; asset 6b2c914fa757e353b427401a; read back, equal to the queue"
+  "note": "24 Dec 14:30 Melbourne: this booked post was given the new film, new words and AI mark in place of hebrews-13-8-short; asset 6b2c914fa757e353b427401a; read back, equal to the queue; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
  {
   "queue_id": "somebody-new-90-short",
@@ -1484,7 +1484,7 @@
   "slot": "06:02 Eastern",
   "due_at": "2026-12-24T06:02:00-05:00",
   "status": "scheduled",
-  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue; 24 Dec 18:13 Melbourne: film with mended sound"
  },
  {
   "queue_id": "church-chair",
@@ -1494,7 +1494,7 @@
   "slot": "06:52 Eastern",
   "due_at": "2026-12-24T06:52:00-05:00",
   "status": "scheduled",
-  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
  {
   "queue_id": "church-roster",
@@ -1534,7 +1534,7 @@
   "slot": "21:00 Eastern",
   "due_at": "2027-01-05T21:00:00-05:00",
   "status": "scheduled",
-  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue; 24 Dec 18:13 Melbourne: film with mended sound"
  },
  {
   "queue_id": "real-recording-1",
@@ -1624,7 +1624,7 @@
   "slot": "07:42 Eastern",
   "due_at": "2026-12-24T07:42:00-05:00",
   "status": "scheduled",
-  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
  {
   "queue_id": "five-ask-him-now-short",
@@ -1634,7 +1634,7 @@
   "slot": "16:00 Eastern",
   "due_at": "2027-01-02T16:00:00-05:00",
   "status": "scheduled",
-  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; Look Again and Ask Him Now changed places, so that Look Again is not on both channels on one US day"
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; Look Again and Ask Him Now changed places, so that Look Again is not on both channels on one US day; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
  {
   "queue_id": "five-five-questions",
@@ -1684,7 +1684,7 @@
   "slot": "07:52 Eastern",
   "due_at": "2026-12-24T07:52:00-05:00",
   "status": "scheduled",
-  "note": "24 Dec Melbourne: booked here at 17:24. The film says that the app is coming: if the app has opened, back to draft"
+  "note": "24 Dec Melbourne: booked here at 17:24. The film says that the app is coming: if the app has opened, back to draft; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
  {
   "queue_id": "course-opens",
@@ -1864,7 +1864,7 @@
   "slot": "07:02 Eastern",
   "due_at": "2026-12-24T07:02:00-05:00",
   "status": "scheduled",
-  "note": "released on 24 December at his word; says the app opens soon"
+  "note": "released on 24 December at his word; says the app opens soon; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
  {
   "queue_id": "church-pews",
@@ -1884,7 +1884,7 @@
   "slot": "07:12 Eastern",
   "due_at": "2026-12-24T07:12:00-05:00",
   "status": "scheduled",
-  "note": "released on 24 December at his word; says the app opens soon"
+  "note": "released on 24 December at his word; says the app opens soon; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
  {
   "queue_id": "church-lock",
@@ -1914,7 +1914,7 @@
   "slot": "07:22 Eastern",
   "due_at": "2026-12-24T07:22:00-05:00",
   "status": "scheduled",
-  "note": "released on 24 December at his word; says the app opens soon"
+  "note": "released on 24 December at his word; says the app opens soon; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
  {
   "queue_id": "church-money",
@@ -1924,7 +1924,7 @@
   "slot": "07:32 Eastern",
   "due_at": "2026-12-24T07:32:00-05:00",
   "status": "scheduled",
-  "note": "released on 24 December at his word; says the app opens soon"
+  "note": "released on 24 December at his word; says the app opens soon; 24 Dec 18:13 Melbourne: new version of the film put in, yes of 18:12 on a card"
  },
  {
   "queue_id": "one-two-three-pray-90-short",
