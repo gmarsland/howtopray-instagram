@@ -21,7 +21,7 @@ export default (get, root = './') => {
   // 1. the shelf
   const card = (c) => `<li><a href="${c.href}"${c.first ? ` data-first="${c.first}"` : ''}><span><img src="${c.still}" alt="" width="720" height="1280" loading="lazy" decoding="async"></span><b>${e(c.q)}</b><small>${c.t === c.q ? '' : e(c.t) + '<br>'}${c.long}</small></a></li>`;
   const mine = (f) => ({ href: '/watch/' + f.id, first: file(f, '-first.mp4'), still: file(f, '.webp'), q: f.q, t: f.t, long: long(f.s) });
-  const shelf = (list, h, p, id) => `<section class="fs" id="${id}" aria-labelledby="${id}-h"><div class="fs-in"><h2 id="${id}-h">${h}</h2>${p ? `<p>${p}</p>` : ''}<ul>${list.map(card).join('')}</ul></div></section>`;
+  const shelf = (list, h, p, id, k = 'h2') => `<section class="fs" id="${id}" aria-labelledby="${id}-h"><div class="fs-in"><${k} id="${id}-h">${h}</${k}>${p ? `<p>${p}</p>` : ''}<ul>${list.map(card).join('')}</ul></div></section>`;
   const order = [...P.shelf.map((x) => typeof x === 'string' ? (by[x] ? mine(by[x]) : null) : x), ...all.filter((f) => !P.shelf.includes(f.id)).map(mine)].filter(Boolean);
   let films = read('/films.html');
   const foot = films.slice(films.lastIndexOf('<footer'), films.lastIndexOf('</footer>') + 9), top = films.match(/<header class="top">[\s\S]*?<\/header>/)?.[0], fonts = films.match(/<link rel="stylesheet" href="https:\/\/fonts\.googleapis[^>]*>/)?.[0];
@@ -86,8 +86,9 @@ ${win(f, { h: 'h1', tag: 'div', own: true })}
 </div>
 <section class="wp-words" aria-label="The words of the film">${f.verse ? `<blockquote>“${e(f.verse[0])}”<cite>${e(f.verse[1])}</cite></blockquote>` : ''}${f.from ? `<p>${e(f.from)}</p>` : ''}<p>The people, the places and the song are made with artificial intelligence.</p>
 <details><summary>Read the words of the film</summary><dl>${words.map((w, i) => i % 2 ? `<dd>${e(w)}</dd>` : `<dt>${e(w)}</dt>`).join('')}</dl></details></section>
+<nav class="wp-then" aria-labelledby="then-h"><h2 id="then-h">Where to go from here</h2><p><a class="fh-b" href="${f.home}?utm_source=film&amp;utm_content=${f.id}">${e(f.go)}</a></p><p>${f.then.map(([h, w]) => `<a href="${h}?utm_source=film&amp;utm_content=${f.id}">${e(w)}</a>`).join('')}</p></nav>
 ${shelf(four, 'What else do people ask?', '', 'more')}
-<nav class="wp-all" aria-label="All the films"><a href="/films#songs">See all the films</a></nav>
+<nav class="wp-all" aria-label="All the films"><a href="/watch">See every film</a></nav>
 ${foot}
 <script src="/site.js" defer></script>
 <script src="/films/follow-v1/follow.js?1" defer></script>
@@ -96,7 +97,51 @@ ${js}
 </html>
 `);
   }
-  write('/sitemap.xml', read('/sitemap.xml').replace('</urlset>', all.map((f) => `  <url><loc>${SITE}/watch/${f.id}</loc></url>\n`).join('') + '</urlset>'));
+  // 4. one page with every film
+  const say = 'Every film in one place. Each one asks a question that people ask, and lasts 90 seconds or less.', wall = [...order, ...P.shop];
+  write('/watch.html', `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Which question is yours? Every film</title>
+<meta name="description" content="${say}">
+<link rel="canonical" href="${SITE}/watch">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Which question is yours?">
+<meta property="og:description" content="${say}">
+<meta property="og:url" content="${SITE}/watch">
+<meta property="og:image" content="${SITE}${file(all[0], '-card.jpg')}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A picture from a film, and the question: ${e(all[0].q)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#13233f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+${fonts}
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/films/follow-v1/follow.css?1">
+${css}
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="wp wp-every">
+<a class="skip" href="#main">Skip to the page</a>
+${top.replace(' aria-current="page"', '')}
+<main id="main">
+${shelf(wall, 'Which question is yours?', 'Every film, in one place. <a href="' + wall[0].href + '" data-any>Choose one for me</a>', 'every', 'h1')}
+<nav class="wp-then" aria-labelledby="then-h"><h2 id="then-h">And the oldest stories</h2><p>Bible healings, told in the words of the Bible.</p><p><a class="fh-b" href="/films">See the Bible films</a></p></nav>
+<p class="wp-made">The people, the places and the songs in these films are made with artificial intelligence.</p>
+</main>
+${foot}
+<script src="/site.js" defer></script>
+<script src="/films/follow-v1/follow.js?1" defer></script>
+${js}
+</body>
+</html>
+`);
+  write('/sitemap.xml', read('/sitemap.xml').replace('</urlset>', all.map((f) => `  <url><loc>${SITE}/watch/${f.id}</loc></url>\n`).join('') + `  <url><loc>${SITE}/watch</loc></url>\n` + '</urlset>'));
   mkdirSync(root + 'public' + NEW, { recursive: true });
   for (const f of get.all) if (/^files\/|^watch\.(css|js)$/.test(f)) { const id = f.match(/^files\/(.+)-v(\d+)[.-]/); if (!id || !by[id[1]] || by[id[1]].v === id[2]) write(NEW + f.replace('files/', ''), get(f)); }
   console.log(`Watch: ${all.length} films, each with a page and a place, and ${order.length} on the shelf.`);

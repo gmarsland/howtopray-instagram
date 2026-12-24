@@ -90,5 +90,23 @@
   },
   "a-new-year",
   "what-will-you-get-him"
+ ],
+ "shop": [
+  {
+   "href": "https://jesusisthehealer.shop/somebody-told-me",
+   "first": "/films/watch-v1/somebody-told-me-v1-first.mp4",
+   "still": "/films/watch-v1/somebody-told-me-v1.webp",
+   "q": "Who told you?",
+   "t": "Somebody Told Me",
+   "long": "90 seconds, at our shop"
+  },
+  {
+   "href": "https://jesusisthehealer.shop/impossible",
+   "first": "/films/watch-v1/impossible-v1-first.mp4",
+   "still": "/films/watch-v1/impossible-v1.webp",
+   "q": "What did you catch all day?",
+   "t": "That’s impossible! Not with Jesus!",
+   "long": "90 seconds, at our shop"
+  }
  ]
 }

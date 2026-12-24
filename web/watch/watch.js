@@ -36,6 +36,7 @@
     const a = e.target.closest?.('[data-film]'); if (a) { if (e.metaKey || e.ctrlKey || e.shiftKey || !window.HTMLDialogElement) return; e.preventDefault(); const look = a.classList.contains('fh-look') ? a : a.closest('.fh').querySelector('.fh-look'); return open(look); }
     const s = e.target.closest?.('[data-send]'); if (s && s.closest('.fh')) send(s, s.closest('.fh').querySelector('.fh-said'));
   });
+  const any = d.querySelector('[data-any]'); if (any) { const l = $$('.fs li a').filter((a) => a.host === location.host && a.pathname.startsWith('/watch/')); any.addEventListener('click', () => { any.href = l[Math.floor(Math.random() * l.length)].href; count('Film: choose one for me'); }); }
   if (calm || !window.IntersectionObserver) return;
   /* one scene without sound, once, when the window is in front of somebody */
   const move = (a) => { if (box?.open || a.dataset.seen) return; let v = a.querySelector('video'); if (!v) { v = Object.assign(d.createElement('video'), { muted: true, playsInline: true, src: a.dataset.first }); v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.tabIndex = -1; a.querySelector('img').after(v); v.addEventListener('playing', () => a.classList.add('on')); v.addEventListener('ended', () => { a.dataset.seen = 1; }); } v.play().catch(() => {}); };
