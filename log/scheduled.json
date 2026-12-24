@@ -4551,7 +4551,7 @@
   "buffer_post_id": "6b2d0720b187c1e57cba8503",
   "kind": "reel",
   "due_at": "2026-12-26T01:40Z",
-  "status": "scheduled",
+  "status": "draft",
   "channel": "instagram"
  },
  {
@@ -4575,7 +4575,7 @@
   "buffer_post_id": "6b2d073aa67e7d5caa8d0f54",
   "kind": "short",
   "due_at": "2026-12-27T02:05Z",
-  "status": "scheduled",
+  "status": "draft",
   "channel": "youtube"
  },
  {
@@ -4615,7 +4615,7 @@
   "buffer_post_id": "6b2d07242880381f1953499b",
   "kind": "reel",
   "due_at": "2026-12-28T17:20Z",
-  "status": "scheduled",
+  "status": "draft",
   "channel": "instagram"
  },
  {
@@ -4695,7 +4695,7 @@
   "buffer_post_id": "6b2d072ca67e7d5caa8d0aa7",
   "kind": "reel",
   "due_at": "2027-01-02T06:20Z",
-  "status": "scheduled",
+  "status": "draft",
   "channel": "instagram"
  },
  {
