@@ -26,7 +26,7 @@
     // The pill is there whenever the first screen and the form are not.
     var pill = $('#pill'), near = {}, look = new IntersectionObserver(function (l) { l.forEach(function (e) { near[e.target.id] = e.isIntersecting; }); pill.classList.toggle('off', !!(near.top || near.start)); }, { threshold: 0.12 });
     look.observe($('#top')); look.observe($('#start'));
-    all('main > section').forEach(function (s) { var once = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { once.disconnect(); if (/^(press|answer|four|start)$/.test(s.id)) count('App page: saw ' + s.id); } }, { threshold: 0.2 }); once.observe(s); });
+    all('main > section').forEach(function (s) { var once = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { once.disconnect(); if (/^(you|press|answer|four|start)$/.test(s.id)) count('App page: saw ' + s.id); } }, { threshold: 0.2 }); once.observe(s); });
   }
 
   // The film. A press opens it over the whole screen, with sound. At its end the page comes back.
@@ -59,6 +59,32 @@
   movie.addEventListener('webkitendfullscreen', shut);
   ['fullscreenchange', 'webkitfullscreenchange'].forEach(function (n) { document.addEventListener(n, function () { if (!whole()) shut(); }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') shut(); });
+
+  // Somebody moves over the first picture, or touches it: for two seconds it comes alive. Her lamp goes on and the walls fly away.
+  var bed = $('#top .scene'), awake;
+  function wake() {
+    var v = $('video', bed), t = v.currentTime; if (calm || held || awake || !v.duration) return;
+    if (t < 1.1 || t > 7.6) v.currentTime = 1.1;
+    v.playbackRate = 1.9; run(v); awake = setTimeout(function () { v.playbackRate = 1; awake = 0; }, 2000);
+  }
+  bed.addEventListener('pointerenter', wake); bed.addEventListener('pointerdown', wake);
+
+  // What would you say first? Each line has its own answer, and its own turnaround.
+  var turn = $('.turn'), lines = all('[data-first]'), shown = -1, pic = $('.pic img', turn), move = $('.pic video', turn), words = $('.card', turn);
+  turn.hidden = false;
+  move.addEventListener('playing', function () { move.classList.add('on'); });
+  function answer(i, jump) {
+    var b = lines[i], base = '/films/app-v1/y-' + b.getAttribute('data-first'), low = '50% ' + b.getAttribute('data-low') + '%', quiet = calm || held;
+    lines.forEach(function (o) { o.setAttribute('aria-pressed', String(o === b)); }); shown = i;
+    move.pause(); move.classList.remove('on'); pic.style.objectPosition = move.style.objectPosition = low;
+    pic.src = base + (quiet ? '-2.webp' : '-1.webp');
+    if (!quiet) { move.src = base + '.mp4'; var p = move.play(); if (p) p.catch(function () { pic.src = base + '-2.webp'; }); }
+    words.innerHTML = b.nextElementSibling.innerHTML;
+    if (jump) { var r = turn.getBoundingClientRect(); if (r.top < 0 || r.top > innerHeight * 0.4) turn.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' }); }
+    count('App page: said first', { line: b.textContent });
+  }
+  lines.forEach(function (b, i) { b.addEventListener('click', function () { answer(i, true); }); });
+  $('[data-next]').addEventListener('click', function () { answer((shown + 1) % lines.length); });
 
   // One press. The hills fill with people, the sky grows light, and on Ruth's own phone the number climbs.
   var press = $('#press'), pray = $('#pray'), number = $('[data-n]'), come = $('video.come'), LAST = 214;

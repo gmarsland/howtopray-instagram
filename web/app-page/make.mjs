@@ -26,6 +26,22 @@ const card = ([name, what, line, asked, now, verse, ref], i) => `<li class="one"
     <button type="button" class="btn gold" data-turn aria-label="${name}: see what happened" hidden>See what happened</button></div><i class="rays"></i>
 </li>`;
 
+// What people would say first, and what the app does for each. Scene, how low the picture sits, their words, the answer.
+const first = [
+  ['stage', 100, 'I have nobody.', 'Look behind the curtain.', 'People open the app to find out who is asking. Whoever has had the least prayer today is shown to them first.'],
+  ['dough', 60, 'It is three in the morning.', 'You will not wake anybody.', 'Ask now, in your pyjamas. Somewhere it is the middle of the day.', '/night?utm_source=app', 'Tonight, open the night page'],
+  ['phones', 62, 'Somebody I love is sick.', 'Ask for them.', 'Press “For someone I love” and say it in your own words. Then send your link to the family. They can watch it without joining.'],
+  ['scrap', 100, 'It is my child.', 'Then you do the talking.', 'You film yourself, not your child. And people pray.'],
+  ['window', 60, 'I look after everybody else.', 'Who looks after you?', 'The app asks who the prayer is for. The first answer is “For me”.'],
+  ['paper', 70, 'I would not know what to say.', 'Then say nothing.', 'Watch the person, pray in your own heart, and press Pray. They will know that somebody did.', '/pray?utm_source=app', 'Try it now, free'],
+  ['glass', 70, 'I prayed. Nothing happened.', 'Do not pray alone this time.', 'Your request stays up for a week, and one tap keeps it up for another. You are not to blame.'],
+  ['needle', 60, 'I do not believe any of this.', 'Come anyway.', 'Nobody asks if you go to church, and you do not have to be sure. Ask Him, and see.'],
+  ['toll', 78, 'A Christian hurt me.', 'I am so sorry.', 'Nobody here will ask which church you belong to. And if you never want to see a person here again, you can hide them.'],
+  ['stick', 88, 'I lost somebody.', 'You can cry on this one.', 'Ask for prayer for yourself. You do not have to look brave.'],
+  ['whale', 95, 'He has already healed me.', 'Then you know what He can do.', 'Somebody may be asking for the very thing you were given. Go and pray for them.'],
+  ['chapel', 72, 'I lead a church.', 'Bring everybody.', 'A church can have a place of its own in the app.', '/church?utm_source=app', 'See it for churches'],
+];
+
 const page = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -48,7 +64,7 @@ const page = `<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400;1,700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="${F}app.css?1">
+<link rel="stylesheet" href="${F}app.css?2">
 <script>document.documentElement.classList.add('js')</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
@@ -67,6 +83,22 @@ const page = `<!DOCTYPE html>
     <p class="lede">A free app for the sick, and for everyone who loves them. It opens soon.</p>
     <div class="row"><button type="button" class="btn gold" data-film="${F}real-app-wide.mp4" data-tall="${F}real-app-tall.mp4" hidden>${tri}<span data-play>Play the film</span></button><a class="btn line" href="#start">Tell me when it opens</a></div>
     <p class="fine">48 seconds, with a song. See the real app.</p>
+  </div>
+</section>
+
+<section id="you">
+  <div class="wrap">
+    <div class="ask1">
+      <div><div class="head2" data-in><h2>What would you say first?</h2><p class="lede">Press the one that is true.</p></div>
+      <ul class="lines" role="list">
+${first.map(([scene, low, words, now, more, to, go]) => `        <li><button type="button" data-first="${scene}" data-low="${low}" aria-pressed="false">${words}</button><div class="ans"><h3>${now}</h3><p>${more}</p>${to ? `<p><a href="${to}">${go}</a></p>` : ''}</div></li>`).join('\n')}
+      </ul></div>
+      <div class="turn" hidden>
+        <div class="pic"><img src="${F}y-stage-1.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 100%"><video muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video></div>
+        <div class="card" role="status"><h3>She is alone.</h3><p>Or so she thinks. Press a line, and watch.</p></div>
+        <button type="button" class="btn line" data-next>Another one</button>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -93,7 +125,7 @@ const page = `<!DOCTYPE html>
       <div class="hers"><p class="cap">Ruth sees this.</p><b>214</b></div>
       <div class="others"><p class="cap">Everybody else sees this.</p><p class="cap">Nothing at all.</p></div>
     </div>
-    <p class="lede end" data-in>No likes. No followers. Nobody is compared. The person with two prayers is never placed beside the person with two hundred.</p>
+    <p class="lede end" data-in>No likes. No followers. Nobody is compared. And whoever has had the least prayer today is shown first.</p>
   </div>
 </section>
 
@@ -212,7 +244,7 @@ ${four.map(card).join('\n')}
 <button type="button" id="hold" aria-pressed="false" aria-label="Hold the moving pictures still" hidden><svg class="p1" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg><svg class="p2" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button></aside>
 <div id="film" role="dialog" aria-modal="true" aria-label="The film" hidden><video playsinline controls preload="none"><track kind="captions" src="${F}real-app.vtt" srclang="en" label="Words of the song"></video><button type="button" id="shut" aria-label="Close the film">${cross}</button></div>
 <script src="/site.js" defer></script>
-<script src="${F}app.js?1" defer></script>
+<script src="${F}app.js?2" defer></script>
 </body>
 </html>
 `;

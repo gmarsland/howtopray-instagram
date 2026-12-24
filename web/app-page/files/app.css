@@ -260,3 +260,28 @@ h1,h2,h3,p,q,.btn,summary { overflow-wrap:break-word; min-width:0; }
 #top h1,#top p { text-shadow:0 1px 14px #0b1528; }
 @media (min-width:64rem) { #press .intro h2 { font-size:min(4vw,clamp(2.6rem,3.6vw,3.7rem)); } }
 @media (max-width:26rem) { #pill { font-size:min(1.125rem,5.4vw); } }
+
+/* what would you say first */
+#you { padding:clamp(80px,12vw,150px) 0; background:var(--night); color:var(--cream); }
+#you .head2 p { margin-top:14px; }
+.ask1 { display:grid; grid-template-columns:minmax(0,1fr); gap:32px; }
+#you .lines { margin-top:32px; }
+.lines button { font:italic 400 1.3rem/1.25 var(--serif); text-align:left; color:inherit; background:none; border:0; padding:0; }
+.lines li + li { margin-top:26px; } .ans p { margin-top:6px; } .ans h3 { color:var(--gold); margin-top:4px; }
+.js .lines { display:flex; flex-wrap:wrap; gap:10px; } .js .lines li { margin:0; max-width:100%; } .js .ans { display:none; }
+.js .lines button { min-height:50px; padding:9px 18px; border:1.5px solid #8a94a8; border-radius:28px; cursor:pointer; transition:background-color .25s,color .25s; }
+.js .lines button:hover { border-color:var(--gold); } .js .lines button[aria-pressed=true] { background:var(--gold); border-color:var(--gold); color:var(--navy); }
+.turn { justify-self:center; width:100%; max-width:27rem; border-radius:34px; overflow:hidden; background:var(--panel); scroll-margin-top:12px; display:flex; flex-direction:column; }
+.turn .pic { position:relative; aspect-ratio:4/5; background:#0a1220; }
+.turn .pic img,.turn .pic video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.turn .pic video { opacity:0; } .turn .pic video.on { opacity:1; }
+.turn .card { padding:22px 24px 4px; min-height:12rem; } .turn .card h3 { color:var(--gold); font-size:clamp(1.8rem,1.5rem + 1vw,2.3rem); } .turn .card p { margin-top:8px; }
+.turn .card a { font-weight:700; display:inline-block; padding:6px 0; }
+.turn .btn { margin:10px 24px 26px; align-self:flex-start; min-height:52px; }
+@media (min-width:60rem) {
+  .ask1 { grid-template-columns:minmax(0,1fr) minmax(0,min(25rem,42vw)); gap:clamp(40px,6vw,96px); align-items:center; }
+  .turn .pic { aspect-ratio:auto; height:clamp(240px,46vh,500px); height:clamp(240px,46svh,500px); } #you { padding-block:clamp(56px,8vh,120px); } #you h2 { font-size:clamp(2.4rem,3.6vw,4rem); }
+  .js .lines { flex-direction:column; align-items:flex-start; gap:2px; } .js .lines button { font-size:1.5rem; border-color:transparent; padding:8px 20px; margin-left:-20px; }
+  #you .wrap { max-width:70rem; }
+}
+@media (forced-colors:active) { .lines button[aria-pressed=true] { outline:3px solid Highlight; } }

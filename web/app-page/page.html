@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400;1,700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="/films/app-v1/app.css?1">
+<link rel="stylesheet" href="/films/app-v1/app.css?2">
 <script>document.documentElement.classList.add('js')</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
@@ -39,6 +39,33 @@
     <p class="lede">A free app for the sick, and for everyone who loves them. It opens soon.</p>
     <div class="row"><button type="button" class="btn gold" data-film="/films/app-v1/real-app-wide.mp4" data-tall="/films/app-v1/real-app-tall.mp4" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg><span data-play>Play the film</span></button><a class="btn line" href="#start">Tell me when it opens</a></div>
     <p class="fine">48 seconds, with a song. See the real app.</p>
+  </div>
+</section>
+
+<section id="you">
+  <div class="wrap">
+    <div class="ask1">
+      <div><div class="head2" data-in><h2>What would you say first?</h2><p class="lede">Press the one that is true.</p></div>
+      <ul class="lines" role="list">
+        <li><button type="button" data-first="stage" data-low="100" aria-pressed="false">I have nobody.</button><div class="ans"><h3>Look behind the curtain.</h3><p>People open the app to find out who is asking. Whoever has had the least prayer today is shown to them first.</p></div></li>
+        <li><button type="button" data-first="dough" data-low="60" aria-pressed="false">It is three in the morning.</button><div class="ans"><h3>You will not wake anybody.</h3><p>Ask now, in your pyjamas. Somewhere it is the middle of the day.</p><p><a href="/night?utm_source=app">Tonight, open the night page</a></p></div></li>
+        <li><button type="button" data-first="phones" data-low="62" aria-pressed="false">Somebody I love is sick.</button><div class="ans"><h3>Ask for them.</h3><p>Press “For someone I love” and say it in your own words. Then send your link to the family. They can watch it without joining.</p></div></li>
+        <li><button type="button" data-first="scrap" data-low="100" aria-pressed="false">It is my child.</button><div class="ans"><h3>Then you do the talking.</h3><p>You film yourself, not your child. And people pray.</p></div></li>
+        <li><button type="button" data-first="window" data-low="60" aria-pressed="false">I look after everybody else.</button><div class="ans"><h3>Who looks after you?</h3><p>The app asks who the prayer is for. The first answer is “For me”.</p></div></li>
+        <li><button type="button" data-first="paper" data-low="70" aria-pressed="false">I would not know what to say.</button><div class="ans"><h3>Then say nothing.</h3><p>Watch the person, pray in your own heart, and press Pray. They will know that somebody did.</p><p><a href="/pray?utm_source=app">Try it now, free</a></p></div></li>
+        <li><button type="button" data-first="glass" data-low="70" aria-pressed="false">I prayed. Nothing happened.</button><div class="ans"><h3>Do not pray alone this time.</h3><p>Your request stays up for a week, and one tap keeps it up for another. You are not to blame.</p></div></li>
+        <li><button type="button" data-first="needle" data-low="60" aria-pressed="false">I do not believe any of this.</button><div class="ans"><h3>Come anyway.</h3><p>Nobody asks if you go to church, and you do not have to be sure. Ask Him, and see.</p></div></li>
+        <li><button type="button" data-first="toll" data-low="78" aria-pressed="false">A Christian hurt me.</button><div class="ans"><h3>I am so sorry.</h3><p>Nobody here will ask which church you belong to. And if you never want to see a person here again, you can hide them.</p></div></li>
+        <li><button type="button" data-first="stick" data-low="88" aria-pressed="false">I lost somebody.</button><div class="ans"><h3>You can cry on this one.</h3><p>Ask for prayer for yourself. You do not have to look brave.</p></div></li>
+        <li><button type="button" data-first="whale" data-low="95" aria-pressed="false">He has already healed me.</button><div class="ans"><h3>Then you know what He can do.</h3><p>Somebody may be asking for the very thing you were given. Go and pray for them.</p></div></li>
+        <li><button type="button" data-first="chapel" data-low="72" aria-pressed="false">I lead a church.</button><div class="ans"><h3>Bring everybody.</h3><p>A church can have a place of its own in the app.</p><p><a href="/church?utm_source=app">See it for churches</a></p></div></li>
+      </ul></div>
+      <div class="turn" hidden>
+        <div class="pic"><img src="/films/app-v1/y-stage-1.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 100%"><video muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video></div>
+        <div class="card" role="status"><h3>She is alone.</h3><p>Or so she thinks. Press a line, and watch.</p></div>
+        <button type="button" class="btn line" data-next>Another one</button>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -65,7 +92,7 @@
       <div class="hers"><p class="cap">Ruth sees this.</p><b>214</b></div>
       <div class="others"><p class="cap">Everybody else sees this.</p><p class="cap">Nothing at all.</p></div>
     </div>
-    <p class="lede end" data-in>No likes. No followers. Nobody is compared. The person with two prayers is never placed beside the person with two hundred.</p>
+    <p class="lede end" data-in>No likes. No followers. Nobody is compared. And whoever has had the least prayer today is shown first.</p>
   </div>
 </section>
 
@@ -219,6 +246,6 @@
 <button type="button" id="hold" aria-pressed="false" aria-label="Hold the moving pictures still" hidden><svg class="p1" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg><svg class="p2" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button></aside>
 <div id="film" role="dialog" aria-modal="true" aria-label="The film" hidden><video playsinline controls preload="none"><track kind="captions" src="/films/app-v1/real-app.vtt" srclang="en" label="Words of the song"></video><button type="button" id="shut" aria-label="Close the film"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
 <script src="/site.js" defer></script>
-<script src="/films/app-v1/app.js?1" defer></script>
+<script src="/films/app-v1/app.js?2" defer></script>
 </body>
 </html>
