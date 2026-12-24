@@ -2,6 +2,7 @@
 //   await up0(); await up1('k-dogs')  ->  await up2()  ->  await step(3);await d1()
 //   ->  type the date, Return  ->  await d2()  ->  type "6:15 PM", Return  ->  await book()
 // up1 reads the words from meta.json. book() presses the button only when it reads "Schedule" with the right day and time.
+// Sung clips: set the language to English and add our own subtitles (log/learning.md, 25 December 2026).
 // "Daily upload limit reached" is written at the foot of the window: look at a picture of the page after up1.
 window.deep=(s,r=document)=>{const o=[...r.querySelectorAll(s)];for(const e of r.querySelectorAll('*'))if(e.shadowRoot)o.push(...deep(s,e.shadowRoot));return o};
 window.vis=e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0};
