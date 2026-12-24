@@ -23,6 +23,7 @@ export default (get, root = '') => {
     ['\n    <li>If you are the one who is caring, pray it for yourself. It is not selfish.</li>', ''],
     [TODO, CARER + TODO.replace('band mist', 'band').replace('What you can do now', 'What you can do for them')],
   ]);
+  edit('night/lamp', 'a line that listens in New Zealand', [['<li>United States and Canada: call or text <a href="tel:988">988</a></li>', '<li>New Zealand: call or text <a href="tel:1737">1737</a></li>\n      <li>United States and Canada: call or text <a href="tel:988">988</a></li>'], ['000 in Australia, 911 in the United States', '000 in Australia, 111 in New Zealand, 911 in the United States']]);
   edit('jesus', 'whoever does not believe', [
     ['and you are wondering who we are praying to.</p>', "and you are wondering who we are praying to.</p><p>You do not have to believe anything to read this page. Look at what He did, and then decide.</p>"],
     ["<p class='loud'>That is what God is like.</p>", "<p class='loud'>That is what God is like.</p><p><a href='/prayer/when-you-have-doubts'>Not sure? A father once said so too.</a></p>"],
@@ -31,10 +32,18 @@ export default (get, root = '') => {
   // the search: the shared list and engine of both websites, with new numbers so that no old copy stays in a browser
   const P = root + 'public/', R = P + 'films/right-v1/', C = P + 'films/onward-v1/tonight.js';
   writeFileSync(R + 'find.js', get('files/right/find.js')); writeFileSync(P + 'find.json', get('files/find.json'));
-  { const t = readFileSync(R + 'menu.js', 'utf8'), n = t.replace("'find.js?2'", "'find.js?3'"); if (n === t) console.log('Gentle: menu.js NOT FOUND: find.js?2'); else { writeFileSync(R + 'menu.js', n); done.push('the search'); } }
+  { let t = readFileSync(R + 'menu.js', 'utf8'), ok = true;
+    for (const [a, b] of [
+      ["'find.js?2'", "'find.js?4'"],
+      // for somebody who does not want to live: the lines that listen, with one press to call (the card is made in find.js)
+      [/<p class="mn-danger" hidden>[^<]*<\/p>/, '<div class="mn-danger" hidden></div>'],
+      ['dan.hidden = !r.danger;', 'if (r.danger) f.listen(dan); dan.hidden = !r.danger;'],
+      ["const a = $('.mn-found a'); if (a && !matchMedia", "const a = $('.mn-found a'), to = $('.mn-danger:not([hidden]) a'); if (to) to.focus(); else if (a && !matchMedia"],
+    ]) { const n = t.replace(a, b); if (n === t) { ok = false; console.log('Gentle: menu.js NOT FOUND:', String(a)); } t = n; }
+    if (ok) { writeFileSync(R + 'menu.js', t); done.push('the search, with the lines that listen'); } }
   if (existsSync(C)) { const t = readFileSync(C, 'utf8'), n = t.replace("'.mn-pray,#house #light'", "'.mn-pray,#house #light,#house #words'"); if (n === t) console.log('Gentle: tonight.js NOT FOUND: #house #light'); else { writeFileSync(C, n); done.push('the flame'); } }
   let pages = 0, walls = 0;
-  for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html'))) { const t = readFileSync(P + f, 'utf8'); let n = t.replaceAll('right-v1/menu.js?2', 'right-v1/menu.js?3').replaceAll('onward-v1/tonight.js?2', 'onward-v1/tonight.js?3');
+  for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html'))) { const t = readFileSync(P + f, 'utf8'); let n = t.replaceAll('right-v1/menu.js?2', 'right-v1/menu.js?4').replaceAll('onward-v1/tonight.js?2', 'onward-v1/tonight.js?3');
     n = n.replace(/<link rel="preload" as="image" (href="\/films\/(?:front-v3\/brick|pray-v1\/room)-night[^>]*>)/g, (x, rest) => { walls++; return '<link rel="preload" as="image" fetchpriority="high" ' + rest; }); // the first picture comes first on a slow phone
     if (n !== t) { writeFileSync(P + f, n); pages++; } }
   done.push(`new numbers on ${pages} pages, the first picture first on ${walls}`);

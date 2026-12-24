@@ -121,13 +121,15 @@ function link(txt,href,cls,num){var a=el('a','b '+(cls||''),txt);a.href=href;if(
 // ---------------------------------------------------------------- which country's numbers come first
 function where(){var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
  if(/^Australia\//.test(z))return 'au';
+ if(/^Pacific\/(Auckland|Chatham)$/.test(z))return 'nz';
  if(/^Europe\/(London|Belfast|Jersey|Guernsey|Isle_of_Man)$/.test(z))return 'uk';
  if(z==='Europe/Dublin')return 'ie';
  if(/^(US|Canada)\//.test(z)||/^America\/(New_York|Detroit|Kentucky|Indiana|Chicago|Menominee|North_Dakota|Denver|Boise|Phoenix|Los_Angeles|Anchorage|Juneau|Sitka|Nome|Adak|Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Moncton|St_Johns|Regina|Whitehorse|Yellowknife|Iqaluit)/.test(z)||z==='Pacific/Honolulu')return 'us';
  return ''}
-// Read on their own pages on 25 December 2026: Lifeline, Samaritans, Red Nose, The Compassionate Friends (tcf.org.uk/helpline: closed until 4 January 2027; after that take the words "from 4 January" away).
+// Read on their own pages on 25 December 2026: Lifeline, 1737 (mentalhealth.org.nz), Samaritans, Red Nose, The Compassionate Friends (tcf.org.uk/helpline: closed until 4 January 2027; after that take the words "from 4 January" away).
 var P={
  au:{n:'Australia',sos:'000',call:[['Lifeline, any hour','13 11 14','131114']],child:[['Red Nose, if a baby or a child has died, any hour','1300 308 307','1300308307']]},
+ nz:{n:'New Zealand',sos:'111',call:[['Call 1737, any hour, free','1737','1737']],text:['Text 1737 instead','1737'],child:[]},
  us:{n:'United States and Canada',sos:'911',call:[['Call 988, any hour','988','988']],text:['Text 988 instead','988'],child:[]},
  uk:{n:'United Kingdom',sos:'999',call:[['Samaritans, any hour','116 123','116123']],child:[['The Compassionate Friends, if your child has died. In the daytime, Monday to Friday, from 4 January','0345 123 2304','03451232304']]},
  ie:{n:'Ireland',sos:'112',call:[['Samaritans, any hour','116 123','116123']],child:[]}
