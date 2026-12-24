@@ -89,6 +89,15 @@ if (process.env.PAGES_ONLY) { console.log('Course: pages only'); } else {
   // The line below the player shows itself only when the server says that the course is on sale, and at which price.
   const player = SITE + '/audiobook/listen.html', before = '<p>Would you like a copy to underline, or to give to a friend?';
   writeFileSync(player, put(put(readFileSync(player, 'utf8'), before, `<p id="learn" hidden>Would you like to be shown how? <span></span> <b><a href="/course?utm_source=listen">See the course.</a></b></p>\n      ` + before), '</body>', `<style>.more a{overflow-wrap:anywhere}</style>\n<script>${here('./listen.js')}</script>\n</body>`));
+  // The page after the sign-up (/free, for somebody who has signed up) asks the same, below the player and above the seven days.
+  const thanks = SITE + '/free.html', seven = '<section class="band mist"><div class="wrap narrow stack-lg">';
+  writeFileSync(thanks, put(put(readFileSync(thanks, 'utf8'), seven, `<section class="band" id="learn" data-signed hidden><div class="wrap narrow center stack">
+  <h2>Would you like to be shown how?</h2>
+  <p class="lede"><span></span></p>
+  <p><a class="btn navy" href="/course?utm_source=free&amp;utm_content=after-signup">See the course</a> <a class="btn line" href="/course/sheets/sheet-1-a4.pdf">Print one free page</a></p>
+</div></section>
+
+` + seven), '</body>', `<script>${here('./listen.js')}</script>\n</body>`));
   renameSync(ROOT + '/lib/gift.js', ROOT + '/lib/gift-before-course.js');
   writeFileSync(ROOT + '/lib/gift.js', here('./gift.js'));
   // Each sign-up form says what the emails tell about. The course belongs in that line.
