@@ -1,0 +1,517 @@
+diff --git a/build.py b/build.py
+index d9f7b9a..bd0afc2 100644
+--- a/build.py
++++ b/build.py
+@@ -25,6 +25,10 @@ LENS_ORDER = list('ABCDEFGH')
+ def esc(s):
+     return html.escape(s, quote=True)
+ 
++def gleam(img):
++    """A slow light over the cover. living.js on the main site starts it, and never for less motion or data."""
++    return f'<span class="lv-pic lv-frame">{img}<i class="lv-gleam" aria-hidden="true"></i></span>'
++
+ def book_parts(parts):
+     names = []
+     for p in parts:
+@@ -72,7 +76,17 @@ STYLE = """
+ .pc-list .pc-t { display: block; font-family: var(--serif); font-size: 1.2rem; line-height: 1.3; color: var(--title); margin: 0.1rem 0 0.3rem; }
+ .pc-list a:hover .pc-t { text-decoration: underline; }
+ .pc-list .pc-d { display: block; font-size: 0.95rem; color: var(--muted); }
+-.pc-ep { display: grid; gap: 1.6rem; }
++.lv-pic { position: relative; }
++.lv-pic:not(.lv-go) * { animation-play-state: paused !important; }
++.lv-gleam { display: none; }
++.lv-frame { display: block; width: fit-content; max-width: 100%; justify-self: center; }
++.lv-frame > img { display: block; }
++.lv-on .lv-frame .lv-gleam { display: block; position: absolute; inset: 0; overflow: hidden; border-radius: 6px; pointer-events: none; }
++.lv-frame .lv-gleam::before { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 36%, rgba(255, 240, 200, .2) 50%, transparent 64%); transform: translateX(-100%); animation: lv-gleam 15s 1.2s ease-in-out infinite; }
++.lv-frame:not(.lv-go) .lv-gleam::before { animation-play-state: paused; }
++@keyframes lv-gleam { 24%, to { transform: translateX(100%); } }
++@media (prefers-reduced-motion: reduce), print { .lv-gleam { display: none !important; } }
++.pc-ep { display: grid; gap: 1.6rem; grid-template-columns: minmax(0, 1fr); }
+ .pc-ep img { width: 100%; max-width: 22rem; height: auto; border-radius: 6px; box-shadow: 0 6px 24px rgba(19, 35, 63, 0.18); justify-self: center; }
+ @media (min-width: 46rem) { .pc-ep { grid-template-columns: 20rem 1fr; align-items: start; } }
+ .pc-player audio { width: 100%; margin: 0.2rem 0 0.8rem; }
+@@ -89,7 +103,7 @@ STYLE = """
+ .pc-choice { display: flex; align-items: center; min-height: 48px; padding: 0.75rem 1rem; border: 1px solid var(--rule); border-radius: 8px;
+   background: var(--paper); color: var(--title); font-family: var(--serif); font-size: 1.1rem; line-height: 1.3; text-decoration: none; }
+ .pc-choice:hover { border-color: var(--mark); }
+-.pc-choice[aria-pressed="true"] { background: var(--btn-bg); color: var(--btn-fg); border-color: var(--btn-bg); }
++.pc-choice[aria-current="true"] { background: var(--btn-bg); color: var(--btn-fg); border-color: var(--btn-bg); }
+ .pc-foryou { background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; padding: 1.2rem 1.1rem; scroll-margin-top: 1rem; }
+ .pc-foryou h3 { margin: 0 0 0.9rem; }
+ .pc-start { border-left: 3px solid var(--mark); padding-left: 1rem; }
+@@ -97,17 +111,171 @@ STYLE = """
+ .pc-st { font-family: var(--serif); font-size: 1.3rem; line-height: 1.3; margin: 0 0 0.4rem; }
+ .pc-st a { color: var(--title); }
+ .pc-start audio { width: 100%; margin: 0.4rem 0; }
++.pc-player .pc-step { margin: 1.1rem 0 1.2rem; }
+ .pc-then { margin: 1.2rem 0 0.4rem; font-weight: 700; }
++.pc-follow { margin-top: 1.2rem; }
++.pc-follow .pc-flag { margin-bottom: 0.6rem; }
++.pc-player .pc-film { margin: 0.9rem 0; }
++.stack > .pc-chapters, .stack > .pc-list, .stack > .pc-choose { margin-top: 0.9rem; }
++/* on a phone the player stands in the first screen, so the cover is small */
++@media (max-width: 45.99rem) { .pc-ep img { max-width: 9.5rem; } .pc-ep { gap: 1rem; } .pagehead + .band { padding-top: 1.6rem; } }
++.pc-chapters { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
++.pc-chapters li { border-bottom: 1px solid var(--rule); }
++.pc-at { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 0.8rem; overflow-wrap: anywhere; width: 100%; min-height: 48px; align-items: center; padding: 0.55rem 0.1rem; background: none; border: 0; font: inherit; font-size: 1.05rem; line-height: 1.35; color: var(--text); text-align: left; cursor: pointer; }
++.pc-at span { min-width: 2.9rem; color: var(--mark); font-variant-numeric: tabular-nums; }
++.pc-at:hover { text-decoration: underline; }
++.pc-words summary { cursor: pointer; min-height: 48px; display: flex; align-items: center; font-weight: 700; color: var(--title); }
++.pc-words summary::before { content: '+'; width: 1.6rem; font-size: 1.4rem; color: var(--mark); }
++.pc-words[open] summary::before { content: '\\2212'; }
++.pc-words h3 { margin: 1.6rem 0 0.5rem; }
++.pc-words p + p { margin-top: 0.8rem; }
++/* The two follow buttons in the foot, as on the rest of the website (films/follow-v1/follow.css) */
++.follow-us.follow-us{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem .7rem;margin:1.1rem 0;max-width:none;font-size:1.05rem;line-height:1.3}
++.follow-us span{flex-basis:100%;font-weight:700}
++.follow-us.follow-us a{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;margin:0;padding:.5rem 1.05rem;border:1.5px solid currentColor;border-radius:6px;font-weight:700;text-decoration:none;background:none}
++.follow-us svg{flex:none;width:22px;height:22px}
++.follow-us.follow-us a:hover{text-decoration:underline;text-underline-offset:.2em}
++.follow-us a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
++.follow-us.mid.mid{justify-content:center}.follow-us.mid span{text-align:center}
++@media(min-width:34rem){.follow-us span{flex-basis:auto;margin-right:.4rem}}
++@media print{.follow-us{display:none!important}}
++/* very large letters on a small screen: a long word breaks and stays inside, as on the rest of the website */
++@media (max-width:30rem){body{overflow-wrap:anywhere}i,svg{overflow-wrap:normal}.on-h h2,.on-h button,.on-h button span{min-width:0;max-width:100%}.btn{max-width:100%;white-space:normal}}
++.skip:focus{z-index:60}
++@media (orientation:landscape) and (max-height:480px){header.top>.wrap>nav{display:none}main h1{font-size:clamp(1.7rem,9vh,2.3rem)!important;line-height:1.14!important}}
+ """
+ 
+ WHO = ('Each episode opens and closes with Graham. The two voices in between are made with artificial intelligence. '
+        'They are not Graham, and they have no stories of their own. Everything they say comes from the book and from the Bible.')
+ 
++WHO_LINKED = WHO.replace('comes from the book', f'comes from <a href="{SITE}/?utm_source=podcast#book">the book</a>')
++
+ CLOSE = '<p class="pc-close">If you are still sick, you are not to blame, and you are not forgotten. Keep seeing your doctor.</p>'
+ 
+-WAYS = (f'<div class="pc-ways"><a class="btn navy" href="{SITE}/pray">Pray tonight</a>'
+-        f'<a class="btn line" href="{SITE}/#start">Read Chapter One free</a>'
+-        f'<a class="btn line" href="{SITE}/#book">Get the book</a></div>')
++# Two quiet ways on. The one next step is the door at the end of the page (DOORS). Nothing for sale beside a prayer: the
++# book is linked beside the player instead (WHO_LINKED).
++WAYS = (f'<div class="pc-ways"><a class="btn line" href="{SITE}/next?utm_source=podcast">What now? Choose one step</a>'
++        f'<a class="btn line" href="{SITE}/free-copy?utm_source=podcast">Listen to the whole book free</a></div>')
++
++# A quiet line, only where the voices speak of finding a friend to pray with
++TOGETHER_IN = {7}
++TOGETHER = f'<p>Praying with a friend? <a href="{SITE}/together?utm_source=podcast">Pray for one person, at the same hour</a></p>'
++
++APPLE = 'https://podcasts.apple.com/us/podcast/how-to-pray-for-the-sick-and-expect-a-miracle/id6841931465'
++SPOTIFY = 'https://open.spotify.com/show/0FoLgqJFaYOGPjuS9TTMEM'
++YOUTUBE = 'https://www.youtube.com/@HowtoPrayfortheSick'
++GOODREADS = 'https://www.goodreads.com/book/show/261299477-how-to-pray-for-the-sick-and-expect-a-miracle'
++# Where to follow (23 December 2026). On YouTube the episodes are full length videos, never called a podcast.
++FOLLOW = ('<div class="pc-follow"><p class="pc-flag">Follow, and a new one comes to you</p><div class="pc-ways">'
++          f'<a class="btn line" href="{APPLE}" rel="noopener">Apple Podcasts</a>'
++          f'<a class="btn line" href="{SPOTIFY}" rel="noopener">Spotify</a>'
++          f'<a class="btn line" href="{YOUTUBE}" rel="noopener">YouTube</a></div></div>')
++
++# One page to read next, for each listener
++NEXT = {
++    'A': ('/is-it-gods-will-to-heal-me', 'Is it God’s will to heal me? What Jesus said'),
++    'B': ('/prayer-for-my-sick-child', 'A prayer for my sick child'),
++    'C': ('/someone-i-love-is-sick', 'Someone I love is sick'),
++    'D': ('/how-to-pray-for-a-sick-friend', 'How to pray for a sick friend'),
++    'E': ('/healing-scriptures', 'Bible verses on healing to pray aloud'),
++    'F': ('/films', 'Watch it happen: four short films in the words of the Bible'),
++    'G': ('/church', 'For churches: what is free, and how to begin'),
++    'H': ('/crowd', 'Where are you in the crowd? A gentle quiz about meeting Jesus'),
++}
++
++CHURCH = ('<div class="pc-start stack"><p>A sermon outline, slides, six Sunday guides and forty daily messages. Free, with no email needed.</p>'
++          '<p><a class="btn navy" href="' + SITE + '/church/kit?utm_source=podcast&amp;utm_content=episode-%d">Open the free church kit</a></p></div>')
++
++
++# Seven Days, for those who care for somebody or want to pray for a friend (25 December 2026). Day one is open to all.
++SEVEN_FOR = 'CD'
++SEVEN_NAME = 'Seven Days to Pray for Someone You Love'
++SEVEN = (f'<div class="pc-start stack"><p>{SEVEN_NAME}: one short email a day, free. You can read day one now, without signing up.</p>'
++         f'<p><a class="btn navy" href="{SITE}/seven?utm_source=podcast&amp;utm_content=episode-%d">Read day one</a></p></div>')
++
++
++def words(n):
++    """The corrected words of an episode by chapter, its checked verses and its film, or None (words/NN.json)."""
++    f = HERE / 'words' / ('%02d.json' % n)
++    return json.load(open(f)) if f.exists() else None
++
++
++# The one thing to do that the voices say near the end of each episode, in one written line, checked against its words
++# (25 December 2026, words/steps.json). A new episode without a line shows nothing.
++STEPS = json.load(open(HERE / 'words' / 'steps.json')) if (HERE / 'words' / 'steps.json').exists() else {}
++
++
++def step(e):
++    return STEPS.get('%02d' % e['number'], '')
++
++
++def step_html(e):
++    if not step(e):
++        return ''
++    return ('<section class="pc-start pc-step"><h2 class="pc-flag">One thing to do this week</h2>'
++            f'<p class="pc-st">{esc(step(e))}</p><p>Keep seeing your doctor. <a href="{SITE}/next?utm_source=podcast">Did you do it? What now?</a></p></section>')
++
++
++def clock(t):
++    return '%d:%02d' % (int(t) // 60, int(t) % 60)
++
++
++# In these episodes the voices say that nobody is ever sick because of sin. That is right to say to a sick person, and more
++# than the Bible says as a rule for everybody (John 5:14, James 5:15). The recordings stay; the page says what is meant
++# (the Bible review of 25 December 2026: plan/bible-review/5-podcast-pages.md).
++SIN_NOTE_IN = {2, 3, 8, 9, 10, 12, 16, 17, 19, 21, 22, 23, 24}
++SIN_NOTE = ('<div class="pc-who"><p><b>What the voices mean about sickness and sin:</b> never tell a sick person that it is their fault. '
++            'When the disciples asked whose sin it was, Jesus said, “Neither this man nor his parents sinned” (John 9:3). '
++            'And if something does weigh on you, James 5:15 promises, “If he has sinned, he will be forgiven.”</p></div>')
++
++
++def words_html(e):
++    """Chapters that play from their place, the Bible verses, and every word, for reading and for searching."""
++    w = words(e['number'])
++    if not w or not e['has_audio']:
++        return ''
++    ch = w['chapters']
++    toc = ''.join(f'<li><button type="button" class="pc-at" data-t="{c["t"]:.0f}"><span>{clock(c["t"])}</span> {esc(c["title"])}</button></li>' for c in ch[1:-1])
++    out = [f'<section class="band mist"><div class="wrap narrow stack"><h2>In this episode</h2>'
++           f'<p class="muted">Press a line to listen from there.</p><ul class="pc-chapters">{toc}</ul></div></section>']
++    if w['verses']:
++        vs = ''.join(f'<blockquote class="verse"><p>{esc(v["text"])}</p><cite class="ref">{esc(v["ref"])}</cite></blockquote>' for v in w['verses'])
++        out.append(f'<section class="band"><div class="wrap narrow stack"><h2>Bible verses to read aloud</h2>{vs}'
++                   '<p class="small muted">From the Berean Standard Bible.</p></div></section>')
++    body = ''.join(f'<h3>{esc(c["title"])}</h3>' + ''.join(f'<p>{esc(p)}</p>' for p in c['words']) for c in ch if c['words'])
++    out.append('<section class="band mist"><div class="wrap narrow stack"><h2>Read the whole conversation</h2>'
++               f'<details class="pc-words"><summary>Every word of this episode, to read</summary><p class="small muted">{WHO} '
++               'The words were written down with the help of artificial intelligence. Bible words here are as the voices said them. '
++               'Read them in your own Bible too.</p>' + body + '</details>'
++               + (SIN_NOTE if e['number'] in SIN_NOTE_IN else '') + '</div></section>')
++    return ''.join(out)
++
++
++def film_link(e):
++    """The button to the full length video. It shows itself from the hour the video is public."""
++    w = words(e['number'])
++    if not w or not w.get('film'):
++        return ''
++    return (f'<p class="pc-film" data-from="{w["film"]["from"]}" hidden><a class="btn line" href="https://youtu.be/{w["film"]["id"]}" rel="noopener">'
++            'Watch the full length video</a></p>')
++
++
++EP_JS = """<script>
++(function () {
++  var a = document.querySelector('.pc-player audio');
++  document.querySelectorAll('.pc-at').forEach(function (b) {
++    b.addEventListener('click', function () {
++      if (!a) return;
++      var t = +b.getAttribute('data-t');
++      function go() { a.currentTime = t; }
++      if (a.readyState > 0) go(); else a.addEventListener('loadedmetadata', go, { once: true });
++      var p = a.play(); if (p && p.catch) p.catch(function () {});
++      a.scrollIntoView({ behavior: 'smooth', block: 'center' });
++    });
++  });
++  document.querySelectorAll('.pc-film').forEach(function (f) { if (Date.now() >= Date.parse(f.getAttribute('data-from'))) f.hidden = false; });
++})();
++</script>"""
+ 
+ def head(title, desc, path, image, extra=''):
+     url = SITE + path
+@@ -128,18 +296,22 @@ def head(title, desc, path, image, extra=''):
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="theme-color" content="#ffffff">
+ {'<meta name="robots" content="noindex">' if PREVIEW else ''}
+-<link rel="preconnect" href="https://fonts.googleapis.com">
+-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,500;0,700;1,400;1,700&amp;family=Carlito:ital,wght@0,400;0,700;1,400&amp;display=swap">
++<link rel="stylesheet" href="{SITE}/films/near-v1/fonts.css?1">
+ <link rel="stylesheet" href="{SITE}/site.css">
++<link rel="stylesheet" href="/podcast/media/end-5/tonight.css">
++<link rel="stylesheet" href="/podcast/media/end-5/onward.css">
++<link rel="stylesheet" href="/podcast/media/end-5/menu.css">
++<script src="{SITE}/living/2/living.js" defer></script>
+ <style>{STYLE}</style>
+ {extra}
+-</head>
++{FRIEND}
++<script defer src="/_vercel/insights/script.js"></script>
++{OLD}</head>
+ <body>
+ <a class="skip" href="#main">Skip to the page</a>
+ <header class="top"><div class="wrap">
+   <a class="brand" href="{SITE}/" aria-label="How to Pray for the Sick and Expect a Miracle, home">{MARK}<span>How to Pray for the Sick<span class="long"> and Expect a Miracle</span></span></a>
+-  <nav aria-label="Site"><a href="{SITE}/pray"><span class="wide">Free prayer</span><span class="tight">Prayer</span></a><a href="{SITE}/cards"><span class="wide">Prayer cards</span><span class="tight">Cards</span></a><a href="{SITE}/films"><span class="wide">The films</span><span class="tight">Films</span></a><a href="{SITE}/#book"><span class="wide">The book</span><span class="tight">Book</span></a><a href="{SITE}/audiobook"><span class="wide">The audiobook</span><span class="tight">Audiobook</span></a><a href="{SITE}/podcast" aria-current="page"><span class="wide">The podcast</span><span class="tight">Podcast</span></a></nav>
++  <nav aria-label="Site"><a href="{SITE}/pray"><span class="wide">Free prayer</span><span class="tight">Prayer</span></a><a href="{SITE}/#book"><span class="wide">The book</span><span class="tight">Book</span></a><a href="{SITE}/audiobook"><span class="wide">Audiobook</span><span class="tight">Audiobook</span></a><a href="{SITE}/podcast" aria-current="page"><span class="wide">Podcast</span><span class="tight">Podcast</span></a><a href="{SITE}/watch"><span class="wide">Films</span><span class="tight">Films</span></a><a href="{SITE}/course"><span class="wide">Course</span><span class="tight">Course</span></a><a href="https://jesusisthehealer.shop/?utm_source=book-site&amp;utm_medium=menu"><span class="wide">Shop</span><span class="tight">Shop</span></a></nav><a class="mn-btn mn-head menubtn" href="{SITE}/home" data-menu><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</a>
+ </div></header>
+ {preview_bar()}<main id="main">
+ """
+@@ -150,16 +322,58 @@ def preview_bar():
+     return ('<div class="pc-preview"><div class="wrap narrow"><p><b>Preview for Graham.</b> These pages are not on the live site. '
+             'Only the episodes you approve will appear there.</p></div></div>\n')
+ 
++# Two small lines from the head of the website's own pages (25 December 2026), word for word. FRIEND: a sent link ends with
++# "?friend", and the visitor count still knows where it came from. OLD: telephones that stopped before the autumn of 2022
++# get the website's helper /films/old-v1/old.js; new ones never load it.
++FRIEND = "<script>(function(l){var s={'?friend':'friend','?church':'church-chat','?member':'member','?pastor':'pastor','?leaders':'leaders'}[l.search];if(s)history.replaceState(null,'',l.pathname+'?utm_source='+s+l.hash)})(location)</script>"
++OLD = "<script>if(!(window.CSS&&CSS.supports&&CSS.supports('height','1svh')&&CSS.supports('selector(:has(a))')&&CSS.supports('overflow','clip'))){document.write('<script src=/films/old-v1/old.js?1><\\/script>')}</script>"
++
++# The end of every page is the same as on the rest of the website (25 December 2026, copied from the live /films):
++# one door to the right next page, the street of four houses with every other way, the foot, and the candle. The Menu at
++# the top, with its search over both websites, is copied from /films/right-v1/ (find.json stays the website's own).
++# Made by web/onward/step.mjs of howtopray-instagram. When it changes there, copy it again. Its styles, scripts and
++# pictures are kept here, in end/, because the website takes an old version away when a new one comes.
++END = '/podcast/media/end-5'
++STREET = f"""<div class="on-row" data-n="4"><div class="on-h" data-h="pray"><h2 id="on-pray"><span class="on-w" aria-hidden="true"><i class="on-n"></i><i class="on-g"></i><i class="on-f"></i><i class="on-f on-l"></i></span><span>Pray</span></h2><ul id="on-u-pray" aria-labelledby="on-pray"><li><a href="{SITE}/pray">Free prayer</a></li><li><a href="{SITE}/send">Send a prayer</a></li><li><a href="{SITE}/40">Forty days of prayer</a></li><li><a href="{SITE}/cards">Prayer cards</a></li><li><a href="{SITE}/the-app">The free prayer app</a></li><li><a href="{SITE}/next">What now?</a></li><li><a href="{SITE}/prayer-for-healing">A sick loved one</a></li><li><a href="{SITE}/how-to-pray-for-a-sick-friend">A sick friend</a></li><li><a href="{SITE}/prayer-for-my-sick-child">A sick child</a></li><li><a href="{SITE}/prayer/before-an-operation">Someone having surgery</a></li><li><a href="{SITE}/prayer/beside-a-hospital-bed">Someone in hospital</a></li><li><a href="{SITE}/healing-scriptures">Healing, from the Bible</a></li><li><a href="{SITE}/es" lang="es" hreflang="es">Español</a></li><li><a href="{SITE}/pt" lang="pt" hreflang="pt">Português</a></li></ul></div>
++<div class="on-h here" data-h="read"><h2 id="on-read"><span class="on-w" aria-hidden="true"><i class="on-n"></i><i class="on-g"></i><i class="on-f"></i><i class="on-f on-l"></i></span><span>Read, hear, watch</span></h2><ul id="on-u-read" aria-labelledby="on-read"><li><a href="{SITE}/read">The first chapter, free</a></li><li><a href="{SITE}/#book">The book</a></li><li><a href="{SITE}/audiobook">The audiobook</a></li><li><a href="{SITE}/podcast">The podcast</a></li><li><a href="{SITE}/watch">The films</a></li><li><a href="{SITE}/course">The course</a></li></ul></div>
++<div class="on-h" data-h="wear"><h2 id="on-wear"><span class="on-w" aria-hidden="true"><i class="on-n"></i><i class="on-g"></i><i class="on-f"></i><i class="on-f on-l"></i></span><span>Wear it</span></h2><ul id="on-u-wear" aria-labelledby="on-wear"><li><a href="https://jesusisthehealer.shop/?utm_source=book-site&amp;utm_medium=foot">The shop</a></li><li><a href="https://jesusisthehealer.shop/gifts-for-someone-who-is-sick?utm_source=book-site&amp;utm_medium=foot">Gifts for someone who is sick</a></li><li><a href="https://jesusisthehealer.shop/somebody-told-me?utm_source=book-site&amp;utm_medium=foot">Thank the one who told you</a></li></ul></div>
++<div class="on-h" data-h="who"><h2 id="on-who"><span class="on-w" aria-hidden="true"><i class="on-n"></i><i class="on-g"></i><i class="on-f"></i><i class="on-f on-l"></i></span><span>Who we are</span></h2><ul id="on-u-who" aria-labelledby="on-who"><li><a href="{SITE}/jesus">Who is Jesus?</a></li><li><a href="{SITE}/about">Who is Graham?</a></li><li><a href="{SITE}/church">For churches</a></li><li><a href="{SITE}/help">Help</a></li><li><a href="{SITE}/">Home</a></li><li><a href="{SITE}/privacy">Privacy</a></li></ul></div></div></div></nav>"""
++CANDLE = f"""<aside aria-label="Free prayer"><a class="tn" data-first="small" href="{SITE}/pray#them"><span>Free prayer for someone sick</span><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><defs><radialGradient id="tn-g"><stop stop-color="#ffd98a" stop-opacity=".95"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient></defs><circle class="tn-gl" cx="19" cy="17" r="17" fill="url(#tn-g)"/><path d="M14.5 25h9v9.5h-9z" fill="#f5f0e4"/><path d="M19 25v-3" stroke="#3a2a12" stroke-width="1.4"/><g class="tn-fl"><path d="M19 7c3.2 4.300 4.800 6.800 4.800 10.200a4.800 4.800 0 0 1-9.600 0C14.200 13.800 15.800 11.300 19 7z" fill="#f3b54a"/><path d="M19 13c1.700 2.200 2.400 3.500 2.400 5a2.400 2.400 0 0 1-4.800 0c0-1.500.7-2.800 2.400-5z" fill="#fff3cf"/></g></svg></a></aside>"""
++DOORS = {   # (page, words, the line under them, the picture in the window)
++    None: ('/pray', 'Pray tonight', 'Short and slow, with a place for their name.', 'prayer'),
++    'A': ('/pray', 'Pray with me now', 'Short and slow. You can stop at any line.', 'prayer', '#me'),
++    'G': ('/church/kit', 'Take the free kit for Sunday', 'Everything for this Sunday, in ten minutes.', 'stage'),
++    'H': ('/jesus', 'Who is Jesus?', 'Who He is, and how to begin with Him today.', None),   # no person in this window
++}
++
++
++def foot(lens=None):
++    to, words, line, picture, *part = DOORS.get(lens, DOORS[None])
++    seen = (f'<span class="on-p"><img src="{END}/w/{picture}.webp" alt="" width="240" height="360" loading="lazy" decoding="async"></span>'
++            if picture else '')
++    glass = f'<span class="on-w" aria-hidden="true"><i class="on-n"></i><i class="on-g"></i>{seen}<i class="on-f"></i><i class="on-f on-l"></i></span>'
++    door = (f'<a class="on-door" href="{SITE}{to}?utm_source=podcast&amp;utm_medium=door{"".join(part)}">{glass}'
++            f'<span class="on-t"><small>Next door</small><b>{words}</b><span>{line}</span></span></a>')
++    return FOOT.replace('<!--door-->', door)
++
++
+ FOOT = f"""</main>
++<nav class="onw" aria-label="Where to go next"><div class="on-in"><!--door-->
++{STREET}
+ <footer><div class="wrap">
+   <p class="glory">Jesus is the healer.</p>
++  <p class="follow-us mid"><span>Follow along</span><a href="https://www.instagram.com/howtoprayforthesick/" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="16.8" cy="7.2" r=".6" fill="currentColor"/></svg>Instagram</a><a href="https://www.youtube.com/@HowtoPrayfortheSick" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4.5"/><path d="M10 9.2v5.6l5-2.8z" fill="currentColor" stroke-linejoin="round"/></svg>YouTube</a></p>
+   <p class="care">This site and the book are not medical advice. Please keep seeing your doctor and following any treatment you have been prescribed. In an emergency, call emergency services first. And find a Bible-believing local church where the sick are prayed for: you were never meant to do this alone.</p>
+   <p class="sendpage"><button class="btn sendbtn" type="button" data-send-page="">Send this page to someone</button><span class="sendmsg" role="status" aria-live="polite"></span></p>
+-  <nav aria-label="Footer"><a href="{SITE}/">Home</a><a href="{SITE}/pray">Free prayer</a><a href="{SITE}/cards">Prayer cards</a><a href="{SITE}/films">The films</a><a href="{SITE}/#book">The book</a><a href="{SITE}/audiobook">The audiobook</a><a href="{SITE}/podcast">The podcast</a><a href="{SITE}/privacy">Privacy</a></nav>
+-  <p class="follow">Follow: <a href="https://www.instagram.com/howtoprayforthesick/" rel="noopener">Instagram</a> <a href="https://www.youtube.com/@HowtoPrayfortheSick" rel="noopener">YouTube</a></p>
+-  <p class="fine">© 2026 Graham Marsland. Scripture quotations from the Berean Standard Bible.</p>
++  <p class="follow">Also on: <a href="https://www.facebook.com/profile.php?id=61597386930428" rel="noopener">Facebook</a> <a href="https://www.pinterest.com/howtoprayforthesick/" rel="noopener">Pinterest</a> <a href="{APPLE}" rel="noopener">Apple Podcasts</a> <a href="{SPOTIFY}" rel="noopener">Spotify</a></p>
++  <p class="fine">© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia. Scripture quotations from the Berean Standard Bible.</p>
+ </div></footer>
+ <script src="{SITE}/site.js" defer></script>
++<script src="{END}/follow.js" defer></script>
++{CANDLE}
++<script src="{END}/tonight.js" defer></script>
++<script src="{END}/onward.js" defer></script>
++<script src="{END}/menu.js" defer></script>
+ </body>
+ </html>
+ """
+@@ -209,7 +423,7 @@ def chooser(lenses):
+                           'pic': e['picture'][0].lower() + e['picture'][1:]}
+                          for e in sorted(by_lens[k], key=lambda e: e['number'])],
+         }
+-    items = ''.join(f'<li><a class="pc-choice" href="#{lens_id(k)}" data-for="{k.lower()}" aria-pressed="false">{esc(CHOICES[k])}</a></li>'
++    items = ''.join(f'<li><a class="pc-choice" href="#{lens_id(k)}" data-for="{k.lower()}" aria-current="false">{esc(CHOICES[k])}</a></li>'
+                     for k in lenses)
+     js = """
+ (function () {
+@@ -219,7 +433,7 @@ def chooser(lenses):
+   function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+   function show(k, scroll) {
+     var p = P[k]; if (!p) return;
+-    links.forEach(function (a) { a.setAttribute('aria-pressed', a.getAttribute('data-for') === k ? 'true' : 'false'); });
++    links.forEach(function (a) { a.setAttribute('aria-current', a.getAttribute('data-for') === k ? 'true' : 'false'); });
+     var f = p.episodes[0], rest = p.episodes.slice(1);
+     var h = '<h3>For you: ' + esc(p.lens) + '</h3>';
+     h += '<div class="pc-start"><p class="pc-flag">Start here</p>';
+@@ -247,7 +461,7 @@ def chooser(lenses):
+   box.addEventListener('click', function (ev) {
+     if (ev.target.classList && ev.target.classList.contains('pc-again')) {
+       ev.preventDefault(); box.hidden = true;
+-      links.forEach(function (a) { a.setAttribute('aria-pressed', 'false'); });
++      links.forEach(function (a) { a.setAttribute('aria-current', 'false'); });
+       try { localStorage.removeItem('podcastFor'); } catch (e) {}
+       if (history.replaceState) { try { history.replaceState(null, '', location.pathname); } catch (e) {} }
+       document.getElementById('choose').scrollIntoView({behavior: 'smooth', block: 'start'});
+@@ -259,7 +473,7 @@ def chooser(lenses):
+   if (saved && P[saved]) show(saved, false);
+ })();
+ """ % json.dumps(pick, ensure_ascii=False)
+-    return ('<section class="band mist" id="choose"><div class="wrap narrow stack">'
++    return ('<section class="band" id="choose"><div class="wrap narrow stack">'
+             '<h2>What describes your situation best?</h2>'
+             '<p class="muted">Choose the answer closest to yours, and the episodes for you appear here.</p>'
+             f'<ul class="pc-choose">{items}</ul>'
+@@ -285,27 +499,51 @@ def podcast_page():
+                 '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>')]
+     out.append('<section class="pagehead"><div class="wrap narrow"><h1>The podcast</h1>'
+                '<p class="lede">One question at a time, for the person asking it.</p></div></section>')
+-    out.append('<section class="band"><div class="wrap narrow stack-lg"><div class="pc-intro">'
+-               '<img src="/podcast/media/covers/1000/show.jpg" width="1000" height="1000" '
+-               'alt="The podcast cover: the gold sun and cross on navy, with the words Jesus is the healer.">'
++    out.append(chooser(lenses))   # the question comes first: it is what a person on a phone came for
++    out.append('<section class="band mist"><div class="wrap narrow stack-lg"><div class="pc-intro">'
++               + gleam('<img src="/podcast/media/covers/1000/show.jpg" width="1000" height="1000" '
++                       'alt="The podcast cover: the gold sun and cross on navy, with the words Jesus is the healer.">') +
+                '<p>Each episode is for someone in particular: the one who is sick, a frightened parent, a tired carer, '
+                'someone who has never prayed for anyone, someone still waiting, someone not sure God still heals, '
+                'someone who leads others, someone getting to know Jesus. It answers one question that person is already asking, '
+                'from the book and the Bible, and ends with a prayer you can pray aloud. Start with the one that is yours.</p></div>'
+-               f'<div class="pc-who"><p>{WHO}</p></div></div></section>')
+-    out.append(chooser(lenses))
++               f'{FOLLOW}<div class="pc-who"><p>{WHO_LINKED}</p></div></div></section>')
+     for i, k in enumerate(lenses):
+         cls = 'band' if i % 2 == 0 else 'band mist'
+         out.append(f'<section class="{cls}" id="{lens_id(k)}"><div class="wrap narrow stack"><h2>{esc(data["lenses"][k])}</h2><ul class="pc-list">')
+         out += [item(e) for e in sorted(by_lens[k], key=lambda e: e['number'])]
+-        out.append('</ul></div></section>')
+-    out.append('<section class="band mist"><div class="wrap narrow stack"><h2>Every episode</h2><ol class="finder pc-all">')
++        out.append('</ul>' + (f'<p>Do you lead a church or a group? <a href="{SITE}/church?utm_source=podcast">The free kit is ready for you.</a></p>' if k == 'G' else '') + '</div></section>')
++    out.append('<section class="band mist"><div class="wrap narrow stack"><h2>Every episode</h2><details class="pc-words">'
++               f'<summary>All {len(eps)}, in order</summary><ol class="finder pc-all">')
+     out += [f'<li><a href="/podcast/{e["slug"]}"><span class="pc-count">{e["number"]}.</span> {esc(e["title"])}</a></li>' for e in sorted(eps, key=lambda e: e['number'])]
+-    out.append('</ol></div></section>')
++    out.append('</ol></details></div></section>')
+     out.append(f'<section class="band"><div class="wrap narrow stack"><h2>Where to go from here</h2>{WAYS}{CLOSE}</div></section>')
+-    out.append(FOOT)
++    out.append(foot())
+     return '\n'.join(out)
+ 
++# The small film for somebody who still waits: on the page of Episode 5 only (the film ends with this address). Copied from
++# web/short-films/step.mjs and films.json of howtopray-instagram, words and all.
++FILM_ON = 5
++FILM_PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.600v16.800L20.400 12z"/></svg>'
++FILM_LD = {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': 'Where did He blame the sick?',
++           'description': 'Not one single time (John 9:3).', 'thumbnailUrl': [SITE + END + '/waiting-v1.webp'],
++           'uploadDate': '2026-12-25T01:00:00+11:00', 'duration': 'PT13S', 'contentUrl': SITE + END + '/waiting-v1.mp4'}
++
++
++def film_html(e):
++    if e['number'] != FILM_ON:
++        return ''
++    return (f'<section class="sf" id="short" style="--still:url({END}/waiting-v1.webp)" aria-labelledby="sf-h"><div class="sf-in">'
++            f'<div class="sf-w"><img src="{END}/waiting-v1.webp" alt="" width="720" height="1280" loading="lazy" decoding="async">'
++            f'<button type="button" class="sf-p" data-sf="waiting" aria-label="Play with sound, 12 seconds: Where did He blame the sick?">{FILM_PLAY}</button></div>'
++            '<div class="sf-say"><p class="sf-len">A small film, 12 seconds</p><h2 id="sf-h">Where did He blame the sick?</h2>'
++            '<p>Not one single time (John 9:3).</p><p>We made the room, the ship and the night. The Bible says only that Paul left '
++            'Trophimus sick in Miletus (2 Timothy 4:20).</p>'
++            f'<p><button type="button" class="sf-b" data-sf-send="waiting" data-u="/podcast/{e["slug"]}" '
++            'data-w="Where did He blame the sick? Not one single time (John 9:3).">Send it to somebody who is still waiting</button></p>'
++            '<p class="sf-said" role="status"></p><p class="sf-ai">The pictures and the song are made with AI.</p></div></div></section>')
++
++
+ def episode_page(e):
+     path = '/podcast/' + e['slug']
+     desc = e['description']
+@@ -318,7 +556,9 @@ def episode_page(e):
+         'associatedMedia': {'@type': 'MediaObject', 'contentUrl': audio(e), 'encodingFormat': 'audio/mpeg'},
+         'partOfSeries': {'@type': 'PodcastSeries', 'name': data['show']['title'], 'url': SITE + '/podcast'},
+     }
+-    out = [head(title, desc, path, big(e), '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>')]
++    out = [head(title, desc, path, big(e), '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
++                + ('<script type="application/ld+json">' + json.dumps(dict(FILM_LD, url=SITE + path), ensure_ascii=False) + '</script>'
++                   f'<link rel="stylesheet" href="{END}/short.css"><script src="{END}/short.js" defer></script>' if e['number'] == FILM_ON else ''))]
+     out.append(f'<section class="pagehead"><div class="wrap narrow"><p class="pc-lensname"><a href="/podcast#{lens_id(e["lens"])}">{esc(e["lensTitle"])}</a></p>'
+                f'<h1>{esc(e["title"])}</h1><p class="lede">{esc(desc)}</p></div></section>')
+     if e['has_audio']:
+@@ -328,20 +568,25 @@ def episode_page(e):
+         player = ('<p class="pc-preview" style="padding:0.8rem 1rem;border-radius:6px">Preview: the finished episode, '
+                   'with your opening and closing, goes here once you attach the file.</p>')
+     out.append(f'<section class="band"><div class="wrap stack-lg" style="max-width:56rem"><div class="pc-ep">'
+-               f'<img src="{big(e)}" width="1000" height="1000" alt="Cover of Episode {e["number"]}: {esc(e["picture"][0].lower() + e["picture"][1:])}">'
++               + gleam(f'<img src="{big(e)}" width="1000" height="1000" alt="Cover of Episode {e["number"]}: {esc(e["picture"][0].lower() + e["picture"][1:])}">') +
+                f'<div class="pc-player"><h2 class="vh">Listen</h2>{player}'
+-               f'<p class="muted">Episode {e["number"]} · {minutes(e["seconds"])}</p>'
++               f'<p class="muted">Episode {e["number"]} · {minutes(e["seconds"])}</p>{film_link(e)}{step_html(e)}'
+                f'<p><b>Stand on this:</b> {esc(e["scripture"])}</p>'
+                f'<p><b>From the book:</b> {esc(book_parts(e["fromTheBook"]))}</p>'
+-               f'<div class="pc-who" style="margin-top:1.2rem"><p>{WHO}</p></div></div></div></div></section>')
+-    out.append(f'<section class="band mist"><div class="wrap narrow stack"><h2>Where to go from here</h2>{WAYS}</div></section>')
++               f'{FOLLOW}<div class="pc-who" style="margin-top:1.2rem"><p>{WHO_LINKED}</p></div></div></div></div></section>')
++    path_, name = NEXT[e['lens']]
++    out.append(film_html(e))
++    out.append(words_html(e))
++    out.append(f'<section class="band"><div class="wrap narrow stack"><h2>Where to go from here</h2>{CHURCH % e["number"] if e["lens"] == "G" else ""}{SEVEN % e["number"] if e["lens"] in SEVEN_FOR else ""}{WAYS}{TOGETHER if e["number"] in TOGETHER_IN else ""}'
++               f'<p>Read next: <a href="{SITE}{path_}?utm_source=podcast">{esc(name)}</a></p></div></section>')
+     more = [x for x in by_lens[e['lens']] if x['number'] != e['number']]
+     if more:
+-        out.append(f'<section class="band"><div class="wrap narrow stack"><h2>More for you</h2><ul class="pc-list">')
++        out.append(f'<section class="band mist"><div class="wrap narrow stack"><h2>More for you</h2><ul class="pc-list">')
+         out += [item(x) for x in sorted(more, key=lambda x: x['number'])]
+         out.append('</ul></div></section>')
+     out.append(f'<section class="band"><div class="wrap narrow stack">{CLOSE}<p><a href="/podcast">Every episode of the podcast</a></p></div></section>')
+-    out.append(FOOT)
++    out.append(EP_JS)
++    out.append(foot(e['lens']))
+     return '\n'.join(out)
+ 
+ 
+@@ -349,14 +594,17 @@ def episode_page(e):
+ # The podcast feed for Apple Podcasts, Spotify and YouTube (2 December 2026). One feed; the apps read it.
+ FEED_URL = SITE + '/podcast/feed.xml'
+ OWNER_EMAIL = 'graham@howtoprayforthesickandexpectamiracle.com'   # Graham, 2 December 2026: the book's address
++# The audiobook on Spotify, on sale since 3 December 2026 (its page read on 24 December). Say no price, and not that it
++# is free or included there. It stays beside the free copy, so that nobody pays without knowing of that.
++SPOTIFY_BOOK = 'https://open.spotify.com/show/790OirnWwm9Nc6jfLx2PYZ'
+ SHOW_DESCRIPTION = (
+     'One question at a time, from the book How to Pray for the Sick and Expect a Miracle by Graham Marsland. '
+     'Each episode is for someone in particular: the one who is sick, a frightened parent, a tired carer, someone who has '
+     'never prayed for anyone, someone still waiting, someone not sure God still heals, someone who leads others, someone '
+     'getting to know Jesus. Graham opens and closes every episode. The two voices in between are made with artificial '
+     'intelligence from the text of the book: they talk it through from the book and the Bible, and end with a prayer you '
+-    'can pray aloud. Jesus is the healer. Keep seeing your doctor. A free prayer, and the first chapter of the book free: '
+-    'https://howtoprayforthesickandexpectamiracle.com')
++    'can pray aloud. Jesus is the healer. Keep seeing your doctor. A free prayer, and the whole audiobook free: '
++    'https://howtoprayforthesickandexpectamiracle.com The whole book, read by Graham, is on Spotify too: ' + SPOTIFY_BOOK)
+ AI_LINE = ('Each episode opens and closes with Graham Marsland. The two voices in between are made with artificial '
+            'intelligence from the text of the book How to Pray for the Sick and Expect a Miracle. They are not Graham, and '
+            'they have no stories of their own.')
+@@ -397,13 +645,18 @@ def feed():
+         n = e['number']
+         mp3 = HERE / 'media' / 'audio' / ('episode-%02d.mp3' % n)
+         page = SITE + '/podcast/' + e['slug']
+-        text = (f"{e['description']}\n\nStand on this: {e['scripture']}. From the book: {book_parts(e['fromTheBook'])}.\n\n"
+-                f"{AI_LINE}\n\nJesus is the healer. If you are still sick, you are not to blame, and you are not forgotten. "
+-                f"Keep seeing your doctor.\n\nA free prayer to pray tonight, and the first chapter of the book free: "
+-                f"https://howtoprayforthesickandexpectamiracle.com")
+-        rich = ''.join('<p>' + x(par) + '</p>' for par in text.split('\n\n')[:-1]) + \
+-            '<p>A free prayer to pray tonight, and the first chapter of the book free: ' \
+-            '<a href="https://howtoprayforthesickandexpectamiracle.com">HowToPrayForTheSickAndExpectAMiracle.com</a></p>' \
++        seven = f'After this episode: {SEVEN_NAME}. One short email a day, free: {SITE}/seven\n\n' if e['lens'] in SEVEN_FOR else ''
++        # the step stands second: the first line must say what the episode is about, for people who are choosing one
++        do = f'One thing to do this week: {step(e)}\n\n' if step(e) else ''
++        text = (f"{e['description']}\n\n{do}Stand on this: {e['scripture']}. From the book: {book_parts(e['fromTheBook'])}.\n\n"
++                f"{AI_LINE}\n\n{seven}Jesus is the healer. If you are still sick, you are not to blame, and you are not forgotten. "
++                f"Keep seeing your doctor.\n\nThe whole book, read by Graham, free: {SITE}/free-copy\n\nIt is on Spotify too: {SPOTIFY_BOOK}\n\nA free prayer to pray tonight: {SITE}/pray\n\n"
++                f"Have you read the book? An honest rating on Goodreads helps the next person find it: {GOODREADS}")
++        rich = ''.join('<p>' + x(par) + '</p>' for par in text.split('\n\n')[:-4]).replace(f'{SITE}/seven</p>', f'<a href="{SITE}/seven">HowToPrayForTheSickAndExpectAMiracle.com/seven</a></p>') + \
++            f'<p>The whole book, read by Graham, free: <a href="{SITE}/free-copy">HowToPrayForTheSickAndExpectAMiracle.com/free-copy</a></p>' \
++            f'<p>It is on Spotify too: <a href="{SPOTIFY_BOOK}">the whole book on Spotify</a></p>' \
++            f'<p>A free prayer to pray tonight: <a href="{SITE}/pray">HowToPrayForTheSickAndExpectAMiracle.com/pray</a></p>' \
++            f'<p>Have you read the book? An honest rating on Goodreads helps the next person find it: <a href="{GOODREADS}">the book on Goodreads</a></p>' \
+             f'<p>This episode on the website: <a href="{page}">{x(page)}</a></p>'
+         items.append(f"""    <item>
+       <title>{x(e['title'])}</title>
+@@ -474,6 +727,22 @@ def build():
+         for name in names:
+             if (HERE / 'media' / 'covers' / size / name).exists():
+                 shutil.copy(HERE / 'media' / 'covers' / size / name, m / 'covers' / size)
++    shutil.copytree(HERE / 'end', m / 'end-5')   # the end of the page and the candle (END)
++    for f in ('onward.css', 'onward.js', 'tonight.js', 'menu.js', 'short.js'):
++        w = m / 'end-5' / f
++        w.write_text(w.read_text().replace('/films/front-v3/', END + '/').replace('/films/onward-v1/', END + '/')
++                     .replace('/films/right-v1/', END + '/').replace('/films/short-v1/', END + '/')
++                     .replace("e.matches('button,a,input')", "e.matches('button,a,input,audio')")   # nor on the player
++                     # a number to ring opens the telephone itself, in the same press; no script stands between
++                     .replace("if (!a) return; count(a.closest('.mn-found')", "if (!a || a.protocol === 'tel:') return; count(a.closest('.mn-found')")
++                     .replace('!save && !v)', "!save && !v && d.querySelector('img'))"))   # a window without a picture
++    # when the list of the search cannot be fetched, the first prayers still stand there, and so does the card with the
++    # telephone numbers for somebody who does not want to live
++    w = m / 'end-5' / 'find.js'
++    t, a = w.read_text(), "  function search(q) {\n"
++    assert t.count(a) == 1, 'the search has changed: look at it again'
++    w.write_text(t.replace(a, a + "    if (!LIST) return { hard: true, danger: DANGER.test(q.replace(/\\u2019/g, \"'\")), list: ["
++                           f"['A free prayer for tonight', '{SITE}/pray#tonight', 'pray'], ['Awake in the night', '{SITE}/night', 'pray']] }};\n"))
+     (m / 'audio').mkdir()
+     for e in eps:
+         if e['has_audio']:

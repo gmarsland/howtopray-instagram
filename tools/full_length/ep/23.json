@@ -1,0 +1,166 @@
+{
+ "pic": "gate",
+ "close": 517.76,
+ "chapters": [
+  {
+   "t": 25.59,
+   "title": "Who gets the glory?",
+   "pics": [
+    [
+     25.59,
+     "people"
+    ],
+    [
+     68.15,
+     "shield"
+    ]
+   ]
+  },
+  {
+   "t": 98.09,
+   "title": "The gate called Beautiful",
+   "pics": [
+    [
+     98.09,
+     "gate"
+    ],
+    [
+     124.67,
+     "eye"
+    ]
+   ]
+  },
+  {
+   "t": 157.7,
+   "title": "Waiting at the curb",
+   "pics": [
+    [
+     157.7,
+     "curb"
+    ],
+    [
+     200.57,
+     "upright"
+    ]
+   ]
+  },
+  {
+   "t": 218.98,
+   "title": "It is Jesus’ name",
+   "pics": [
+    [
+     218.98,
+     "crown"
+    ],
+    [
+     260.51,
+     "letter"
+    ]
+   ]
+  },
+  {
+   "t": 301.96,
+   "title": "Not a magic word",
+   "pics": [
+    [
+     301.96,
+     "shield"
+    ],
+    [
+     335.31,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 343.95,
+   "title": "Ask, and then speak",
+   "pics": [
+    [
+     343.95,
+     "kneel"
+    ],
+    [
+     365.84,
+     "voice"
+    ]
+   ]
+  },
+  {
+   "t": 380.72,
+   "title": "No pressure on the sick",
+   "pics": [
+    [
+     380.72,
+     "hand-in-hand"
+    ]
+   ]
+  },
+  {
+   "t": 409.07,
+   "title": "One sentence about Jesus",
+   "pics": [
+    [
+     409.07,
+     "voice"
+    ]
+   ]
+  },
+  {
+   "t": 428.43,
+   "title": "The Nazareth problem",
+   "pics": [
+    [
+     428.43,
+     "door"
+    ]
+   ]
+  },
+  {
+   "t": 466.83,
+   "title": "One thing to do this week",
+   "pics": [
+    [
+     466.83,
+     "letter"
+    ]
+   ]
+  },
+  {
+   "t": 479.23,
+   "title": "Pray with us",
+   "pics": [
+    [
+     479.23,
+     "kneel"
+    ]
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "t": 196,
+   "d": 14.23076923076923,
+   "text": "But Peter said, “Silver or gold I do not have, but what I have I give you: In the name of Jesus Christ of Nazareth, get up and walk!”",
+   "ref": "Acts 3:6"
+  },
+  {
+   "t": 240,
+   "d": 18,
+   "text": "By faith in the name of Jesus, this man whom you see and know has been made strong. It is Jesus’ name and the faith that comes through Him that has given him this complete healing in your presence.",
+   "ref": "Acts 3:16"
+  },
+  {
+   "t": 369,
+   "d": 17.46153846153846,
+   "text": "Then Peter sent them all out of the room. He knelt down and prayed, and turning toward her body, he said, “Tabitha, get up!” She opened her eyes, and seeing Peter, she sat up.",
+   "ref": "Acts 9:40"
+  },
+  {
+   "t": 444,
+   "d": 9,
+   "text": "And He was amazed at their unbelief.",
+   "ref": "From Mark 6:6"
+  }
+ ]
+}
