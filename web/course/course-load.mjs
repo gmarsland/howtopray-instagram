@@ -1,7 +1,7 @@
 // The course: reads its pages, pictures and functions from one fixed commit, checks each one, and puts them on the site.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/1dd4a18275535171b2743b2528cb3e9701329d21/web/course/';
+const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/c7e1cfaf92b3eb1013a43dcf57fc9c2dccb8fcb3/web/course/';
 for (const d of ['public/films/course-v1', 'public/course', 'api/course', 'lib', 'scripts/course']) mkdirSync(d, { recursive: true });
 await Promise.all([
   ['lib/course.js', 'lib/course.js', 'f6a54874b5bc0f638f590ca316f40dd1e7348766'],
@@ -11,8 +11,8 @@ await Promise.all([
   ['api/status.js', 'api/course/status.js', '81d4ddaa70ebc19ff01320ed3c81d3a868935521'],
   ['step.mjs', 'scripts/course/step.mjs', '48397a742aac06e1ebd18c4f674e380a95601252'],
   ['films.json', 'scripts/course/films.json', '5df00a15160e0ce6cb9f3eac2788fecbf1de6f27'],
-  ['page.html', 'scripts/course/page.html', 'e631d1e39da5b545c529799a7630e7eeb9b789e7'],
-  ['page.js', 'scripts/course/page.js', '2fa66541a6cc76621805586545ff4d4448ed405a'],
+  ['page.html', 'scripts/course/page.html', '55c83566e7715651b2e01d46fe47e1a18280516c'],
+  ['page.js', 'scripts/course/page.js', 'ebac9ccdf804e9639bda9236382cde9e7f4fc38b'],
   ['watch.html', 'scripts/course/watch.html', 'a80d680c14d303ee773efb87c75bff23606680fb'],
   ['watch.js', 'scripts/course/watch.js', 'ba037fabb2f13645e43d54670190d5ecb19313ab'],
   ['common.css', 'scripts/course/common.css', 'a7663575ea370043f83e81f50e543757bd545d1e'],
@@ -61,6 +61,9 @@ await Promise.all([
   ['files/c14-v1.mp4', 'public/films/course-v1/c14-v1.mp4', 'f2e8cb04ac066bc9b033a0efbfff7d6061bde453'],
   ['files/c14-v1.webp', 'public/films/course-v1/c14-v1.webp', 'e96ef498c99888e0c61731a26ca22e206aee1320'],
   ['files/c14-v1s.mp4', 'public/films/course-v1/c14-v1s.mp4', '5ac875b1778927c86b14c9d645c75990c477f247'],
+  ['files/deer-school-v1-first.webp', 'public/films/course-v1/deer-school-v1-first.webp', '4f71ce3664ca35cf72e4113c4f60a52edc29c935'],
+  ['files/deer-school-v1-last.webp', 'public/films/course-v1/deer-school-v1-last.webp', 'fcd17505f194348be39e67c6350352624b37751e'],
+  ['files/deer-school-v1.mp4', 'public/films/course-v1/deer-school-v1.mp4', 'd25354412e74129d0dffd471e9718eeb51a1e69b'],
   ['files/l1.webp', 'public/films/course-v1/l1.webp', '8d86cd33ca6acd3cc0968f7f0f287a580d818b6b'],
   ['files/l10.webp', 'public/films/course-v1/l10.webp', 'c730fa8320936bedf078b88b043eb59b95383372'],
   ['files/l11.webp', 'public/films/course-v1/l11.webp', '28d583143025455326d2fe5d04a1025c81e0328c'],
