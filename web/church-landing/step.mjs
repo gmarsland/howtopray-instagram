@@ -3,7 +3,7 @@
 // Runs last, on the finished files. The build stops if something it needs is not there.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { priceOf } from '../api/church-year.js';
-const SCENES = ['first-tall', 'first-wide', 'alone', 'together', 'board', 'qr', 'kitchen', 'hospital', 'get', 'money', 'turn', 'duel', 'lock'].flatMap((n) => [n + '.mp4', n + '.webp']);
+const SCENES = ['first-tall', 'first-wide', 'alone', 'together', 'board', 'qr', 'kitchen', 'hospital', 'get', 'money', 'turn', 'duel', 'lock'].flatMap((n) => [n + '.mp4', n + '.webp']).concat('still.mp4', 'still-s.mp4', 'still.webp', 'still-last.webp');
 const ROOT = process.env.SITE_DIR || 'public';
 const fail = (m) => { console.error('Church landing: ' + m); process.exit(1); };
 const once = (text, from, to) => { if (text.split(from).length !== 2) fail('expected once: ' + String(from).slice(0, 70)); return text.replace(from, () => to); };

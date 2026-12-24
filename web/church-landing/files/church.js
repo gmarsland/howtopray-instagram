@@ -105,14 +105,54 @@
     (function on() { n += 1; known(n); if (n < most) setTimeout(on, n === 1 ? 900 : Math.max(24, 380 * Math.pow(0.86, n))); else setTimeout(end, 900); })();
   });
 
-  // One minute of stillness. The words leave, the two questions stay, and the light grows. It can be ended at any time.
-  var still = $('[data-still]'), minute = $('[data-minute]'), hush = $('[data-hush]'), clock;
-  function wake(whole) { clearTimeout(clock); still.classList.remove('hush'); minute.textContent = whole ? 'Be still for another minute' : 'Be still for one minute'; hush.textContent = whole ? 'That was one minute. Go on whenever you are ready.' : ''; }
-  minute.addEventListener('click', function () {
-    if (still.classList.contains('hush')) { wake(false); return; }
-    still.classList.add('hush'); minute.textContent = 'Go on'; hush.textContent = 'Be still. Your minute has begun.'; clock = setTimeout(function () { wake(true); }, 60000);
-    if (window.va) window.va('event', { name: 'Church: one minute of stillness' });
-  });
+  // One minute of stillness. A deer stands in the open door of an empty church. While nobody moves it comes nearer, and the sun rises.
+  // When the visitor moves, it waits. The minute goes on by itself, and the deer always arrives: nobody can fail. It can be ended at any time.
+  var minute = $('[data-minute]'), box = $('[data-still-film]');
+  if (box.showModal) (function () {
+    var deer = $('video', box), aisle = $('canvas', box), light = aisle.getContext('2d'), hush = $('[data-hush]', box), MINUTE = 60000, clock, lock, gone, last, begun, rest, from, quiet;
+    function say(words, stay) { if (hush.textContent !== words) hush.textContent = words; hush.classList.add('say'); clearTimeout(quiet); if (!stay) quiet = setTimeout(function () { hush.classList.remove('say'); }, 4000); }
+    function done() { return box.classList.contains('done'); }
+    function arrive() { box.classList.add('there'); }
+    // A phone goes dark when nobody touches it. For this minute it may stay awake.
+    function awake() { if (navigator.wakeLock && !document.hidden) navigator.wakeLock.request('screen').then(function (l) { if (box.open) lock = l; else l.release(); }).catch(function () {}); }
+    function tick() {
+      var now = Date.now(), step = Math.min(now - last, 1000); last = now;
+      if (document.hidden) return;
+      gone += step;
+      if (gone >= MINUTE && !done()) {
+        box.classList.add('done'); arrive(); say('That was one minute. Go on whenever you are ready.', true); minute.textContent = 'Be still for another minute';
+        if (window.va) window.va('event', { name: 'Church: a whole minute of stillness' });
+      }
+      if (calm || deer.ended || done()) return;
+      // It begins after four seconds. If it had to wait, it walks a little faster afterwards, so that it arrives with the end of the minute.
+      if (gone > 4000 && now > rest) {
+        if (deer.duration) deer.playbackRate = Math.min(2.5, Math.max(1, (deer.duration - deer.currentTime) / Math.max(1, (MINUTE - 6000 - gone) / 1000)));
+        if (deer.paused) { var p = deer.play(); if (p) p.catch(function () {}); }
+      } else if (!deer.paused) deer.pause();
+      if (window.innerWidth > window.innerHeight * 0.7 && deer.currentTime) try { light.drawImage(deer, 0, 0, 27, 48); aisle.classList.add('on'); } catch (e) {}
+    }
+    function moved() { if (calm || done() || deer.ended || gone < 4000) return; rest = Date.now() + 1500; deer.pause(); say('You moved, so it waits. Be still.'); }
+    function close() { if (box.open) box.close(); }
+    minute.addEventListener('click', function () {
+      box.className = 'minute' + (calm ? ' there' : ''); aisle.classList.remove('on');
+      [].forEach.call(box.querySelectorAll('img'), function (i) { if (!i.getAttribute('src')) i.src = i.getAttribute('data-src'); });
+      if (!calm) { if (!deer.getAttribute('src')) deer.src = deer.getAttribute(Math.min(window.innerWidth, window.innerHeight) * Math.min(window.devicePixelRatio || 1, 2) < 640 ? 'data-small' : 'data-big'); deer.muted = true; deer.preload = 'auto'; deer.currentTime = 0; }
+      gone = 0; rest = 0; from = null; last = Date.now(); hush.textContent = '';
+      box.showModal(); document.documentElement.classList.add('hushed'); $('[data-go-on]', box).focus({ preventScroll: true });
+      say('Be still. Your minute has begun.'); awake(); clearInterval(clock); clock = setInterval(tick, 200);
+      if (window.va) window.va('event', { name: 'Church: one minute of stillness' });
+    });
+    $('[data-go-on]', box).addEventListener('click', close);
+    box.addEventListener('close', function () { clearInterval(clock); clearTimeout(quiet); deer.pause(); if (lock) { lock.release().catch(function () {}); lock = null; } document.documentElement.classList.remove('hushed'); minute.focus({ preventScroll: true }); });
+    deer.addEventListener('playing', function () { box.classList.add('walks'); });
+    deer.addEventListener('ended', arrive);
+    // A hand that trembles a little is still. Only a real movement counts.
+    box.addEventListener('pointermove', function (e) { if (!from || e.pointerType !== from.t || Date.now() - from.at > 700) { from = { x: e.clientX, y: e.clientY, t: e.pointerType, at: Date.now() }; return; } if (Math.hypot(e.clientX - from.x, e.clientY - from.y) > 24) { from = null; moved(); } });
+    box.addEventListener('pointerdown', function (e) { if (!e.target.closest('button')) moved(); });
+    ['wheel', 'touchmove', 'keydown'].forEach(function (n) { box.addEventListener(n, function (e) { if (e.key !== 'Escape' && e.key !== 'Enter' && e.key !== ' ') moved(); }, { passive: true }); });
+    document.addEventListener('visibilitychange', function () { if (box.open && !document.hidden) awake(); });
+    $('[data-press]').hidden = false;
+  })();
 
   // Words to pass on. The visitor sends them from their own phone; nothing is sent from here.
   all('[data-pass]').forEach(function (box) {
