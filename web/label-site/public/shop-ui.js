@@ -241,7 +241,7 @@
     if (list.length < 3) return '';
     return '<section class="lx-rise" aria-labelledby="rise-h"><div class="lx-rise-w"><blockquote><h2 id="rise-h">\u201cI tell you, get up, pick up your mat, and go home.\u201d</h2><cite>Jesus, to a man carried in on a mat \u00b7 Mark 2:11</cite></blockquote>' +
       '<ul class="lx-rise-pics">' + list.map(function (x) {
-        return '<li><a href="' + esc(groupHref(x.g, x.c.key)) + '" data-piece-link><span class="card-pic lx-rise-pic">' + '<img src="' + esc(x.s.src.replace('/rise/', '/rise/film/').replace('.webp', '-v1.webp')) + '" alt="' + esc(x.s.alt) + '" width="768" height="1344" loading="lazy"></span><b>' + esc(title(x.g)) + '</b><i>' + esc(x.g.kind) + ' \u00b7 ' + priceText(x.g) + '</i></a></li>';
+        return '<li><a href="' + esc(groupHref(x.g, x.c.key)) + '" data-piece-link><span class="card-pic lx-rise-pic">' + '<img src="' + esc(x.s.src.replace('/rise/', '/rise/film/').replace('.webp', '-v1.webp')) + '" alt="' + esc(x.s.alt) + '" width="768" height="1344" loading="lazy"></span><b>' + esc(title(x.g)) + '</b><i>' + esc(kindSay(x.g)) + ' \u00b7 ' + priceText(x.g) + '</i></a></li>';
       }).join('') + '</ul>' +
       '<div class="lx-rise-ask"><p><b>Four people carried him there.</b> Who would you carry?</p><a class="btn lx-btn-gold" href="' + BOOK + '/pray?utm_source=label&amp;utm_content=rise#tonight">Pray for them now, free</a>' +
       '<p class="lx-ai">The people and places are made with artificial intelligence, and show nobody\u2019s real healing. The designs are the real ones.</p></div></div></section>';
@@ -738,7 +738,7 @@
   function heroTags() {
     $$('.lx-hero-pic').forEach(function (a) {
       var w = wearing(a.getAttribute('data-scene')), i = $('.lx-hero-tag i', a);
-      if (w) { a.setAttribute('href', groupHref(w.g, w.c)); i.textContent = w.g.kind + ' \u00b7 ' + priceText(w.g); }
+      if (w) { a.setAttribute('href', groupHref(w.g, w.c)); i.textContent = kindSay(w.g) + ' \u00b7 ' + priceText(w.g); }
       else { a.setAttribute('href', shopHref('', '#shop-all')); i.parentNode.textContent = ''; }
     });
   }
@@ -1149,12 +1149,11 @@
       ['kids', 'Kids', photo("Kids' T-Shirt: Jesus is the healer", 'navy', 0), "The navy kids' T-shirt laid out with shorts and shoes"]
     ].filter(function (t) { return t[2]; });
     if (tiles.length < 3) return '';
-    var count = function (who) { var o = { who: F.who, cat: F.cat, line: F.line }; F.who = who; F.cat = ''; F.line = ''; var n = GROUPS.filter(function (g) { return matches(g) && g.base; }).length; F.who = o.who; F.cat = o.cat; F.line = o.line; return n; };
     return '<section class="lx-sec lx-people" aria-labelledby="ppl-h"><div class="sh-wide">' +
       '<div class="lx-hd"><div><h2 id="ppl-h">Shop by person</h2></div></div>' +
       '<ul class="lx-tiles">' + tiles.map(function (t) {
         return '<li><a class="lx-tile" href="' + esc(shopHref('for=' + t[0], '#shop-all')) + '" data-for="' + t[0] + '"><span class="lx-tile-pic">' +
-          img(t[2].src, t[3], { sizes: '(min-width: 760px) 32vw, 88vw' }) + '</span><span class="lx-tile-t"><b>' + t[1] + '</b><span>' + count(t[0]) + ' pieces ' + ARROW + '</span></span></a></li>';
+          img(t[2].src, t[3], { sizes: '(min-width: 760px) 32vw, 88vw' }) + '</span><span class="lx-tile-t"><b>' + t[1] + '</b><span>See them ' + ARROW + '</span></span></a></li>';
       }).join('') + '</ul></div></section>';
   }
   // The choice of a line, one to a screen (24 December 2026: "Similar standard to the videos"). A person in the piece, the line in large letters, and
@@ -1657,7 +1656,7 @@
   // One true sentence about each line, checked against its passage. A line that is not here is only read aloud.
   var STORY = {
     'It is written': 'Jesus said it to the tempter, when He was hungry in the wilderness.',
-    'I am willing': 'Jesus said it to a man with leprosy. Then He touched him.',
+    'I am willing': 'Jesus touched a man with leprosy, and said it to him.',
     'It is finished': 'Jesus said it on the cross.',
     'Greater things than these': 'Jesus said it about the people who would believe in Him.',
     'By His stripes we are healed': 'Isaiah wrote it, hundreds of years before the cross.',
@@ -1770,7 +1769,7 @@
     shown(media); shown(sc); galWatch(); if (!ci.told) scene(); setPrice(); watchAdd(); teamSum();
     var sb = $('#sh-stick b'); if (sb) sb.textContent = title(g);
     try { history.replaceState(history.state, '', groupHref(g, ch.c && ch.c.key)); } catch (e) { /* sandbox */ }
-    document.title = title(g) + (g.label || g.hero ? ' · ' + g.kind : '') + (title(g) === 'Jesus is the healer' ? '' : ' · Jesus is the healer');
+    document.title = title(g) + (g.label || g.hero ? ' · ' + kindSay(g) : '') + (title(g) === 'Jesus is the healer' || title(g).length > 34 ? '' : ' · Jesus is the healer');
     if (focusSel) { var again = $(focusSel, inf) || $(focusSel, media); if (again) again.focus({ preventScroll: true }); }
   }
   function sameLine(g) {

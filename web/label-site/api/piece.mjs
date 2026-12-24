@@ -26,6 +26,9 @@ const SEARCH = {
   calendar: '2027 Healing Scripture Wall Calendar',
 };
 
+// A title that a search shows whole: the plain name, and the place in the Bible only where there is room for it.
+const short = (g) => { const t = nameOf(g).replace(/\b(Premium|Heavyweight|Relaxed) /g, ''); return t.length > 62 ? t.replace(/ \([^)]*\)$/, '') : t; };
+
 // Everything the page needs to show and sell this one design, carried inside it, so that the button to buy does not wait for the whole
 // list (over 200 KB). Of every other design only the name, for the menus. shop-ui.js (window.lxOne) draws with this, and takes the whole list when it comes.
 const everyPicture = async () => withSets(withWords(withShades(await (await fetch(BOOK + '/api/shop', { signal: AbortSignal.timeout(3000) })).json())));
@@ -84,7 +87,7 @@ export default async function handler(req, res) {
   const picture = mineOwn ? `src="${mineOwn.replace('.webp', '-s.webp')}" srcset="${mineOwn.replace('.webp', '-s.webp')} 600w, ${mineOwn} 1200w" sizes="(min-width: 960px) 28vw, 50vw"`
     : `src="${opt(828)}" srcset="${[384, 640, 828, 1200].map((w) => opt(w) + ' ' + w + 'w').join(', ')}" sizes="(min-width: 960px) 28vw, 70vw"`;
   res.end(page({
-    title: own ? nameOf(g) : SEARCH[x.slug] || named, ogTitle: named, path: g ? g.path : '/shop/' + x.slug, image: x.image,
+    title: own ? short(g) : SEARCH[x.slug] || named, ogTitle: named, path: g ? g.path : '/shop/' + x.slug, image: x.image,
     description: own ? `${nameOf(g)}. ${shown.from ? 'From ' : ''}US$${money(cheapest)}. ${g.base ? 'The code on the back opens a free prayer.' : 'Clothing and gifts that carry the message: Jesus is the healer.'}` : description,
     sale: { price: one ? one.price : cheapest, out: !!g && g.variants.length > 0 && g.variants.every((v) => v.out) }, type: 'product', closedHidden: true, ...share,
     boxAttr: ` data-piece="${esc(x.slug)}"`,

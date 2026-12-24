@@ -55,7 +55,7 @@ ${openBook}
 <p>Every chapter opens the Bible, and ends with scriptures, questions, practical steps and a prayer. Beside each one is a talk that you can hear now, free.</p>
 <ol class="bk-ch">${CHAPTERS.map(([t, w], i) => `<li><b>${esc(t)}</b><span>${esc(w)}</span><a href="${to('/podcast/' + EPISODES[i][0], 'books', 'chapter-' + (i + 1))}">Listen: ${esc(EPISODES[i][1])}</a></li>`).join('')}</ol></section>
 <section class="bk-give" aria-labelledby="bk-give"><h2 id="bk-give">One for you, and one for them</h2><p>You cannot always be in the room. A book can stay beside the bed.</p><p class="bk-go"><a class="btn navy" href="${to('/give', 'books', 'give')}">Send the book to somebody</a><a class="btn line" href="/gifts-for-someone-who-is-sick">Gifts for someone who is sick</a></p></section>
-<p class="gf-care">Nothing sold here is a promise of healing. Jesus is the healer. Keep seeing your doctor.</p>
+<p class="gf-care bk-care">Nothing sold here is a promise of healing. Jesus is the healer. Keep seeing your doctor.</p>
 <p class="bk-go"><a class="btn line" href="/">See the clothes</a></p>
 </div>`,
 });

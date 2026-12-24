@@ -1387,3 +1387,8 @@ footer.ft .ft-find .btn { background: transparent; color: #f5f0e4; }
 .sh-stick.hush { transform: translateY(110%); visibility: hidden; }
 
 .lx-gifts + .lp-tell { padding-bottom: clamp(2rem, 5vw, 3.5rem); }
+main:has(.lx-on) + .tn { margin-top: 0; }
+footer.ft .ft-find { text-align: center; }
+.bk-care, .im-care { text-align: center; }
+.im-care { margin-top: 1.6rem; }
+main div:has(> .lx-pd-after) { padding-bottom: 0; }

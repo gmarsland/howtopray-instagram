@@ -36,6 +36,10 @@ export function helpPage(js) {
 <div class="sh-wide gf help-pg">
 <nav class="hp-nav" aria-label="On this page"><a href="#hp-order">Where is my order?</a><a href="#hp-post">What postage costs</a><a href="#hp-time">How long it takes</a><a href="#hp-size">Size guide</a><a href="#hp-back">If something is wrong</a><a href="#hp-pay">How you pay</a><a href="#hp-write">Write to us</a><a href="#hp-who">Who is behind the shop</a></nav>
 <div class="hp-main">
+<section aria-labelledby="hp-order"><h2 id="hp-order">Where is my order?</h2>
+<p>Look in your email. A message comes when you order, and another when your parcel is posted. The second one has a link that follows the parcel. If you cannot find them, look in the folder for junk mail.</p>
+<p>Did you buy something to print at home? Those files come by email too.</p>
+<p>Still not here? <a href="#hp-write">Write to us</a> with your order number. Books are sold and posted by Amazon, so look for them in your orders at Amazon.</p></section>
 <section aria-labelledby="hp-post"><h2 id="hp-post">What postage costs</h2>
 ${table}
 <p>These are close, not exact, for one piece of printed clothing for adults. A second piece in the same order usually adds less. For gifts, posters, puzzles and every other country, the checkout shows the postage to your address before you pay.</p>
@@ -44,10 +48,6 @@ ${table}
 <p>Each piece is made when you order it. Printed clothes take about 2 to 5 working days to make. After that, delivery takes about 3 to 7 working days inside the United States, and about 2 to 4 weeks to other countries.</p>
 <p>Gifts and knitted pieces have their own times. We cannot promise a day.</p>
 <p>Have you ordered already? While you wait, <a href="https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=label&amp;utm_medium=after-order">pray for someone</a>, or <a href="https://howtoprayforthesickandexpectamiracle.com/send?utm_source=label&amp;utm_medium=after-order">send them a prayer</a>. Both are free.</p></section>
-<section aria-labelledby="hp-order"><h2 id="hp-order">Where is my order?</h2>
-<p>Look in your email. A message comes when you order, and another when your parcel is posted. The second one has a link that follows the parcel. If you cannot find them, look in the folder for junk mail.</p>
-<p>Did you buy something to print at home? Those files come by email too.</p>
-<p>Still not here? <a href="#hp-write">Write to us</a> with your order number. Books are sold and posted by Amazon, so look for them in your orders at Amazon.</p></section>
 <section aria-labelledby="hp-size"><h2 id="hp-size">Size guide</h2>
 <p>Lay something that fits you well on a table. Measure it from the collar to the hem, and across the chest under the arms. Then type the width here, or find it in the tables.</p>
 ${finder}
