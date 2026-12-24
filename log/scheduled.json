@@ -862,14 +862,14 @@
   "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files; in place of film-clip-i-am-willing-a"
  },
  {
-  "queue_id": "film-short-i-am-willing",
+  "queue_id": "film-does-he-want-to",
   "buffer_post_id": "6b2a7197567320170e7926c2",
   "kind": "short",
   "slot": "11:35 Eastern",
   "due_at": "2027-01-03T11:35:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "24 Dec 16:10 Melbourne: this booked post was given film-short-i-am-willing in place of film-clip-i-am-willing-b; time unchanged; words, film and AI mark read back, equal to the queue"
+  "note": "the older film \"I am willing\" was in this post until 24 December"
  },
  {
   "queue_id": "film-i-am-willing",
@@ -877,9 +877,9 @@
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2026-12-29T08:00:00-05:00",
-  "status": "scheduled",
+  "status": "draft",
   "channel": "instagram",
-  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1, asset 6b2a6c177c96926b705e28cb (53.2 s)"
+  "note": "back to draft: the new film \"Does He want to?\" of 24 December tells the same verses with the same pictures"
  },
  {
   "queue_id": "paper-soldier-short",
@@ -907,9 +907,9 @@
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2027-01-01T12:00:00-05:00",
-  "status": "scheduled",
+  "status": "draft",
   "channel": "instagram",
-  "note": "booked in the chat 23 Dec 00:10 Melbourne at Graham's word (Reels too for I am willing and Daughter); whole film 2, Buffer asset 6b2a6c1a05a31d0ef9dbe1dd (1080 x 1920, 55.5 s), cover at 1 s, isAiGenerated true; Mark 5:34 checked word for word against the Berean Standard Bible line on biblehub.com/mark/5-34.htm; second feed post that day (with the book-does-god-still-heal-today Reel and its Story: three)"
+  "note": "back to draft: the new film \"What if I only touch His cloak?\" of 24 December tells the same story"
  },
  {
   "queue_id": "outside-film-call-him",
@@ -971,9 +971,9 @@
   "channel": "instagram",
   "buffer_post_id": "6b2ba835bb9e79a598ea10f4",
   "kind": "reel",
-  "slot": "16:00 Eastern",
-  "due_at": "2026-12-24T16:00:00-05:00",
-  "status": "draft",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-30T12:00:00-05:00",
+  "status": "scheduled",
   "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd218e1a24f9fd67a9cc6; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on"
  },
  {
@@ -1021,8 +1021,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2bb5bcc75a63e3dcea7cc8",
   "kind": "reel",
-  "slot": "08:00 Eastern",
-  "due_at": "2026-12-26T08:00:00-05:00",
+  "slot": "03:12 Eastern",
+  "due_at": "2026-12-24T03:12:00-05:00",
   "status": "scheduled",
   "note": "24 Dec 16:10 Melbourne: this booked post was given somebody-new-90 in place of clothing-roses; time unchanged; words, film and AI mark read back, equal to the queue"
  },
@@ -1091,8 +1091,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2bcc810425e4b2e9324c8a",
   "kind": "reel",
-  "slot": "12:00 Eastern",
-  "due_at": "2026-12-27T12:00:00-05:00",
+  "slot": "03:22 Eastern",
+  "due_at": "2026-12-24T03:22:00-05:00",
   "status": "scheduled",
   "note": "draft 24 Dec 00:28 Melbourne, because Instagram has ten waiting; schedule it for its time as soon as a place opens (daily run of 24 December); isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21373a2d20aa6ce1e26 Draft given its date.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
  },
@@ -1203,8 +1203,8 @@
   "kind": "short",
   "slot": "10:50 Eastern",
   "due_at": "2026-12-31T10:50:00-05:00",
-  "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "status": "draft",
+  "note": "back to draft: the book's channel has Mark 2:1–12 in \"One, two, three, pray!\" on 27 December"
  },
  {
   "queue_id": "paper-mother",
@@ -1303,8 +1303,8 @@
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2026-12-31T08:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "status": "draft",
+  "note": "back to draft: \"One, two, three, pray!\" of 24 December tells Mark 2:1–12; wait until 24 January or later"
  },
  {
   "queue_id": "paper-mother",
@@ -1321,8 +1321,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2c02cbfed5c1156864a079",
   "kind": "reel",
-  "slot": "12:00 Eastern",
-  "due_at": "2027-01-02T12:00:00-05:00",
+  "slot": "02:22 Eastern",
+  "due_at": "2026-12-24T02:22:00-05:00",
   "status": "scheduled",
   "note": "24 Dec 17:34 Melbourne: this booked post was given the film in place of clothing-arcade; read back"
  },
@@ -1461,8 +1461,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2ca67fa67e7d5caa6f5fde",
   "kind": "reel",
-  "slot": "16:00 Eastern",
-  "due_at": "2026-12-28T16:00:00-05:00",
+  "slot": "05:32 Eastern",
+  "due_at": "2026-12-24T05:32:00-05:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
  },
@@ -1471,8 +1471,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2ca67ffbf01ead73eec562",
   "kind": "reel",
-  "slot": "16:00 Eastern",
-  "due_at": "2026-12-30T16:00:00-05:00",
+  "slot": "06:02 Eastern",
+  "due_at": "2026-12-24T06:02:00-05:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
  },
@@ -1481,8 +1481,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2ca67f19ced2050a920a84",
   "kind": "reel",
-  "slot": "16:00 Eastern",
-  "due_at": "2027-01-01T16:00:00-05:00",
+  "slot": "06:22 Eastern",
+  "due_at": "2026-12-24T06:22:00-05:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
  },
@@ -1491,8 +1491,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2ca6802880381f19353ffd",
   "kind": "reel",
-  "slot": "16:00 Eastern",
-  "due_at": "2027-01-03T16:00:00-05:00",
+  "slot": "05:42 Eastern",
+  "due_at": "2026-12-24T05:42:00-05:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
  },
@@ -1501,8 +1501,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2ca680b187c1e57c9b91ea",
   "kind": "reel",
-  "slot": "16:00 Eastern",
-  "due_at": "2027-01-05T16:00:00-05:00",
+  "slot": "06:42 Eastern",
+  "due_at": "2026-12-24T06:42:00-05:00",
   "status": "scheduled",
   "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
  },
@@ -1621,8 +1621,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2cb920fbf01ead73f44a1c",
   "kind": "reel",
-  "slot": "16:00 Eastern",
-  "due_at": "2027-01-04T16:00:00-05:00",
+  "slot": "02:32 Eastern",
+  "due_at": "2026-12-24T02:32:00-05:00",
   "status": "scheduled",
   "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
  },
@@ -1641,8 +1641,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2cb920cf4001168b5b4020",
   "kind": "reel",
-  "slot": "18:00 Eastern",
-  "due_at": "2026-12-25T18:00:00-05:00",
+  "slot": "02:12 Eastern",
+  "due_at": "2026-12-24T02:12:00-05:00",
   "status": "scheduled",
   "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
  },
@@ -1671,8 +1671,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2cba81f3f624c49fc139bb",
   "kind": "reel",
-  "slot": "12:00 Eastern",
-  "due_at": "2026-12-31T12:00:00-05:00",
+  "slot": "02:02 Eastern",
+  "due_at": "2026-12-24T02:02:00-05:00",
   "status": "scheduled",
   "note": "24 Dec Melbourne: booked here at 17:24, in the place of on-spotify, which moved to 6 January"
  },
@@ -1681,8 +1681,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2cba82f4651c6202dbc986",
   "kind": "reel",
-  "slot": "12:00 Eastern",
-  "due_at": "2027-01-04T12:00:00-05:00",
+  "slot": "02:52 Eastern",
+  "due_at": "2026-12-24T02:52:00-05:00",
   "status": "scheduled",
   "note": "24 Dec Melbourne: booked here at 17:24. The film says that the app is coming: if the app has opened, back to draft"
  },
@@ -1705,5 +1705,235 @@
   "due_at": "2026-12-24T07:30:00-05:00",
   "status": "scheduled",
   "note": "scheduled on YouTube itself (Posts, Scheduled), not in Buffer; link /course with utm_content=course-opens; picture media/course/course-question-square.jpg"
+ },
+ {
+  "queue_id": "gift-01",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1c9fbf01ead73f69479",
+  "kind": "reel",
+  "slot": "03:32 Eastern",
+  "due_at": "2026-12-24T03:32:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "gift-12",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1c919ced2050a9a539f",
+  "kind": "reel",
+  "slot": "03:42 Eastern",
+  "due_at": "2026-12-24T03:42:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "gift-02",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1ca19ced2050a9a542c",
+  "kind": "reel",
+  "slot": "03:52 Eastern",
+  "due_at": "2026-12-24T03:52:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "gift-11",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1cab187c1e57ca3b26b",
+  "kind": "reel",
+  "slot": "04:02 Eastern",
+  "due_at": "2026-12-24T04:02:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "gift-03",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1ca2880381f193d0979",
+  "kind": "reel",
+  "slot": "04:12 Eastern",
+  "due_at": "2026-12-24T04:12:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "gift-05",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1cba67e7d5caa7736bb",
+  "kind": "reel",
+  "slot": "04:22 Eastern",
+  "due_at": "2026-12-24T04:22:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "gift-06",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1cbf4651c6202ddf435",
+  "kind": "reel",
+  "slot": "04:32 Eastern",
+  "due_at": "2026-12-24T04:32:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "gift-07",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1cba67e7d5caa7736bc",
+  "kind": "reel",
+  "slot": "04:42 Eastern",
+  "due_at": "2026-12-24T04:42:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "gift-08",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1cc2880381f193d097a",
+  "kind": "reel",
+  "slot": "04:52 Eastern",
+  "due_at": "2026-12-24T04:52:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "gift-09",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1ccf3f624c49fc38b3d",
+  "kind": "reel",
+  "slot": "05:02 Eastern",
+  "due_at": "2026-12-24T05:02:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "gift-10",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1cdf4651c6202ddf438",
+  "kind": "reel",
+  "slot": "05:12 Eastern",
+  "due_at": "2026-12-24T05:12:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "gift-04",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1cda67e7d5caa7736bd",
+  "kind": "reel",
+  "slot": "05:22 Eastern",
+  "due_at": "2026-12-24T05:22:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "one-two-three-pray-90",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc0c0b187c1e57ca37d27",
+  "kind": "reel",
+  "slot": "01:54 Eastern",
+  "due_at": "2026-12-24T01:54:00-05:00",
+  "status": "sent",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "film-touch-his-cloak-reel",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc16ff4651c6202dde949",
+  "kind": "reel",
+  "slot": "02:42 Eastern",
+  "due_at": "2026-12-24T02:42:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "film-does-he-want-to-reel",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc1c919ced2050a9a539d",
+  "kind": "reel",
+  "slot": "03:02 Eastern",
+  "due_at": "2026-12-24T03:02:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word"
+ },
+ {
+  "queue_id": "church-hospital",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc24fb187c1e57ca3d522",
+  "kind": "reel",
+  "slot": "05:52 Eastern",
+  "due_at": "2026-12-24T05:52:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word; says the app opens soon"
+ },
+ {
+  "queue_id": "church-pews",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc24f2880381f193d1dda",
+  "kind": "reel",
+  "slot": "06:12 Eastern",
+  "due_at": "2026-12-24T06:12:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word; says the app opens soon"
+ },
+ {
+  "queue_id": "church-kitchen",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc250f3f624c49fc3b24b",
+  "kind": "reel",
+  "slot": "06:32 Eastern",
+  "due_at": "2026-12-24T06:32:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word; says the app opens soon"
+ },
+ {
+  "queue_id": "church-lock",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc2502880381f193d1ddb",
+  "kind": "reel",
+  "slot": "06:52 Eastern",
+  "due_at": "2026-12-24T06:52:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word; says the app opens soon"
+ },
+ {
+  "queue_id": "church-qr",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc25119ced2050a9a736c",
+  "kind": "reel",
+  "slot": "07:02 Eastern",
+  "due_at": "2026-12-24T07:02:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word; says the app opens soon"
+ },
+ {
+  "queue_id": "church-get",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc251cf4001168b5dcbc7",
+  "kind": "reel",
+  "slot": "07:12 Eastern",
+  "due_at": "2026-12-24T07:12:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word; says the app opens soon"
+ },
+ {
+  "queue_id": "church-money",
+  "channel": "instagram",
+  "buffer_post_id": "6b2cc251b187c1e57ca3d70e",
+  "kind": "reel",
+  "slot": "07:22 Eastern",
+  "due_at": "2026-12-24T07:22:00-05:00",
+  "status": "scheduled",
+  "note": "released on 24 December at his word; says the app opens soon"
+ },
+ {
+  "queue_id": "one-two-three-pray-90-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2cc2e0f3f624c49fc3ca9c",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-27T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "in the free place of the evening of 27 December"
  }
 ]
