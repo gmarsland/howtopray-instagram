@@ -862,14 +862,14 @@
   "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1 (Film and Animation), notifySubscribers true; 24 h 15 min after the 26 Dec Short (09:35 Eastern by the rule); asset 6b2a71816b687b80131e99a9 (25.1 s, MD5 05e3843c58b279de6514b6775521da74); Mark 1:40 checked word for word against the Berean Standard Bible line on biblehub.com/mark/1-40.htm; replaces the stand-10 Short; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
  },
  {
-  "queue_id": "film-clip-i-am-willing-b",
+  "queue_id": "film-short-i-am-willing",
   "buffer_post_id": "6b2a7197567320170e7926c2",
   "kind": "short",
   "slot": "11:35 Eastern",
   "due_at": "2027-01-03T11:35:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1, notifySubscribers true; first booked for 10:35 Eastern on 30 Dec; moved at 13:10 UTC on 22 Dec to 11:35 Eastern on 3 Jan (a still day with no Short; 24 h 15 min after the 2 Jan Short at 11:20 by the rule), because another chat had booked the whole film as a Short on 29 Dec; asset 6b2a718313dd7b0da5c36d57 (35.26 s, MD5 51e06a80a362adaef39e77153334ebde); Mark 1:40–42 checked word for word against the Berean Standard Bible lines on biblehub.com/mark/1-40.htm, 1-41.htm and 1-42.htm; the numbers-23-19 Short on 30 Dec is back in the plan; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
+  "note": "24 Dec 16:10 Melbourne: this booked post was given film-short-i-am-willing in place of film-clip-i-am-willing-b; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
   "queue_id": "film-i-am-willing",
@@ -882,14 +882,14 @@
   "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1, asset 6b2a6c177c96926b705e28cb (53.2 s)"
  },
  {
-  "queue_id": "film-short-i-am-willing",
+  "queue_id": "paper-soldier-short",
   "buffer_post_id": "6b2a6c987e85aa5318d39f18",
   "kind": "short",
   "slot": "10:20 Eastern",
   "due_at": "2026-12-29T10:20:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1 as a Short, AI Yes, category 1; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
+  "note": "24 Dec 16:10 Melbourne: this booked post was given paper-soldier-short in place of film-short-i-am-willing; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
   "queue_id": "film-it-is-all-free-70",
@@ -1017,14 +1017,14 @@
   "note": "shop film, booked 23 Dec 22:10 Melbourne; isAiGenerated true; asset 6b2b6e5bbd43c3e6cdf82b57; words equal to the queue and to post-words.md; moved to draft 22:51 the same evening: Graham wants it much cooler; do not book this version"
  },
  {
-  "queue_id": "clothing-roses",
+  "queue_id": "somebody-new-90",
   "channel": "instagram",
   "buffer_post_id": "6b2bb5bcc75a63e3dcea7cc8",
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2026-12-26T08:00:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a446c136d10037d793; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9345c537528cc4f0246; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21265fde7a3937a3f5f; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
+  "note": "24 Dec 16:10 Melbourne: this booked post was given somebody-new-90 in place of clothing-roses; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
   "queue_id": "clothing-disco-short",
@@ -1117,14 +1117,14 @@
   "note": "24 Dec 14:30 Melbourne: this booked post was given the new film, new words and AI mark in place of hebrews-13-8-short; asset 6b2c914fa757e353b427401a; read back, equal to the queue"
  },
  {
-  "queue_id": "paper-soldier-short",
+  "queue_id": "somebody-new-90-short",
   "channel": "youtube",
   "buffer_post_id": "6b2be6acff3a78fdea5adab9",
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2026-12-25T21:00:00-05:00",
   "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "note": "24 Dec 16:10 Melbourne: this booked post was given somebody-new-90-short in place of paper-soldier-short; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
   "queue_id": "film-touch-his-cloak",
@@ -1337,14 +1337,14 @@
   "note": "Booked 24 Dec 04:20 Melbourne and read back."
  },
  {
-  "queue_id": "clothing-film-30",
+  "queue_id": "clothing-roses",
   "channel": "instagram",
   "buffer_post_id": "6b2c02ccc2a283d4c6686e9d",
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2027-01-04T08:00:00-05:00",
   "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
+  "note": "24 Dec 16:10 Melbourne: this booked post was given clothing-roses in place of clothing-film-30; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
   "queue_id": "paper-simons-house",

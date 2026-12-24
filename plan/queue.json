@@ -1660,7 +1660,7 @@
  {
   "id": "clothing-roses",
   "kind": "reel",
-  "day": "2026-12-26",
+  "day": "2027-01-04",
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -1677,7 +1677,7 @@
   ],
   "caption": "Who came to see you?\n\nSomebody sat with you when you were sick. Put this in your story, thank them by name, and ask everybody the same question.\n\nThe T-shirt is “Moved with compassion”, for women, in pink. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 12; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. Moved from 30 to 26 December in place of the drawn shop film. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. Moved from 30 to 26 December in place of the drawn shop film. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\"). Moved on 24 December 2026 from 26 December to 4 January, for the new 90 second film.",
   "channels": [
    "instagram"
   ]
@@ -1914,14 +1914,14 @@
   "channels": [
    "youtube"
   ],
-  "day": "2026-12-29",
+  "day": "2027-01-03",
   "series": "film",
   "ai": true,
   "verses": [
    "From Mark 1:40–42"
   ],
   "topic": "I am willing",
-  "note": "Booked by another chat at 12:27 UTC on 22 December 2026 (not recorded in this repository by that chat); recorded here by the chat that cut the film clips, so the daily task knows of it. The whole film 1 (upright, 53.2 s) as a Short; it replaces the Short of book-does-god-want-me-well that day.",
+  "note": "Booked by another chat at 12:27 UTC on 22 December 2026 (not recorded in this repository by that chat); recorded here by the chat that cut the film clips, so the daily task knows of it. The whole film 1 (upright, 53.2 s) as a Short; it replaces the Short of book-does-god-want-me-well that day. Moved on 24 December 2026 from 29 December to 3 January, in place of its own clip b.",
   "media": [
    {
     "type": "video",
@@ -2204,7 +2204,6 @@
   "channels": [
    "youtube"
   ],
-  "day": "2027-01-03",
   "series": "film-clip",
   "ai": true,
   "verses": [
@@ -2231,7 +2230,10 @@
     ],
     "until_then": "https://youtu.be/3oUM_6GyFCk"
    }
-  }
+  },
+  "was_day": "2027-01-03",
+  "held": true,
+  "held_note": "24 December 2026: the whole film took its place on 3 January; the same story. February at the earliest."
  },
  {
   "id": "luke-6-19",
@@ -2256,7 +2258,6 @@
  {
   "id": "clothing-film-30",
   "kind": "reel",
-  "day": "2027-01-04",
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2276,7 +2277,10 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
-  ]
+  ],
+  "was_day": "2027-01-04",
+  "held": true,
+  "held_note": "24 December 2026: the older cut; the new 90 second film of the same song is on Instagram on 26 December. Not to be posted unless the film thread has a new 30 seconds and Graham has said yes."
  },
  {
   "id": "clothing-bumper-short",
@@ -5963,7 +5967,7 @@
  {
   "id": "paper-soldier-short",
   "kind": "short",
-  "day": "2026-12-25",
+  "day": "2026-12-29",
   "series": "story-film",
   "layout": "paper-world",
   "ai": true,
@@ -5994,11 +5998,10 @@
    }
   },
   "words_source": "plan/story-films/posts.json (project files): read again before booking",
-  "note": "Version 2 since 24 December 2026: opens close to the people with one large line, and the voice begins at once. Never book the old file. Moved to the evening place on 24 December 2026 (two Shorts a day to 6 January).",
+  "note": "Version 2 since 24 December 2026: opens close to the people with one large line, and the voice begins at once. Never book the old file. Moved to the evening place on 24 December 2026 (two Shorts a day to 6 January). Moved on 24 December 2026 from the evening of 25 December to 29 December for the new \"Somebody Told Me\".",
   "channels": [
    "youtube"
-  ],
-  "slot": "evening"
+  ]
  },
  {
   "id": "on-spotify",
@@ -6410,5 +6413,61 @@
    "madeForKids": false
   },
   "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). Last version, said by \"Make 5 second ministry ads\" at 15:01 Melbourne. YouTube only until he says otherwise. CHECK IN THE RUN OF 1 JANUARY: the film says twice that the prayer app is coming; if the app has opened by then, move this post to draft and ask that thread for a new cut."
+ },
+ {
+  "id": "somebody-new-90-short",
+  "kind": "short",
+  "day": "2026-12-25",
+  "series": "clothing",
+  "layout": "somebody-told-me-living",
+  "ai": true,
+  "verses": [],
+  "topic": "Somebody Told Me, the new film",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca5b32b17905d139d9868",
+    "cover_offset_ms": 1500,
+    "seconds": 90,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/1ade296a14220bb7fe6fbad5d0ce389fbf43e96c/media/clothing-youtube/somebody-told-me/new90.mp4"
+   }
+  ],
+  "youtube": {
+   "title": "Who told you about Jesus? Eighteen people, one song",
+   "description": "The clothes in this film: https://jesusisthehealer.shop/?utm_source=youtube&utm_medium=short&utm_content=somebody-new-90\nA link cannot be pressed in a Short, so type JesusIsTheHealer.shop into your phone.\n\nSomebody told somebody, who told somebody, who told you. Who is next?\n\nPlay it at the table today, and go round: who told you about Jesus?\n\nThe free audiobook and a free prayer: https://howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, animals, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #gospelmusic #prayforthesick #christianstreetwear",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "words_source": "media/clothing-youtube/somebody-told-me/meta.json, entry new90, on branch claude/project-thread-zpll3q",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, on a decision card: \"Yes, put it out\" (the shop's YouTube on Christmas Day, \"then our other channels\"). A new cut, not the film of 23 December. The shop's channel shows it on 24 December US, so here the evening of 25 December.",
+  "channels": [
+   "youtube"
+  ],
+  "slot": "evening"
+ },
+ {
+  "id": "somebody-new-90",
+  "kind": "reel",
+  "day": "2026-12-26",
+  "series": "clothing",
+  "layout": "somebody-told-me-living",
+  "ai": true,
+  "verses": [],
+  "topic": "Somebody Told Me, the new film",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca5b32b17905d139d9868",
+    "cover_offset_ms": 1500,
+    "seconds": 90,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/1ade296a14220bb7fe6fbad5d0ce389fbf43e96c/media/clothing-youtube/somebody-told-me/new90.mp4"
+   }
+  ],
+  "caption": "Who told you about Jesus?\n\nSomebody told somebody, who told somebody, who told you. Eighteen people, one song.\n\nPlay it for the whole family, or put it in your church chat, and go round: who told you? Every name is a story.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, animals, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #gospelmusic #prayforthesick #christianstreetwear",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, on a decision card: \"Yes, put it out\" (the shop's YouTube on Christmas Day, \"then our other channels\"). A new cut, not the film of 23 December. In place of clothing-roses, which moved to 4 January.",
+  "channels": [
+   "instagram"
+  ]
  }
 ]
