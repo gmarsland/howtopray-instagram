@@ -1123,3 +1123,15 @@ main > .bk:first-child { margin-top: 0; }
   .bk-li:hover .bk-sp + .bk-fr, .bk-li:focus-within .bk-sp + .bk-fr { transform: rotateY(-4deg); }
   .bk-li:hover :is(.bk-heirloom, .bk-kindle, .bk-audio) .bk-fr { transform: translateY(-5px); }
 }
+
+/* the deer in the shop (24 December 2026) */
+.dr { background: #f5f0e4; color: #262a31; padding-block: clamp(2rem, 5vw, 4rem); }
+.dr-in { display: grid; gap: 1.4rem; justify-items: center; text-align: center; }
+.dr-pic { position: relative; width: min(100%, 15rem); aspect-ratio: 9 / 16; border-radius: 8px; overflow: hidden; }
+.dr-pic[data-deer] { cursor: pointer; }
+.dr-pic img, .dr-pic video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.dr-pic video { opacity: 0; } .dr-pic video.on { opacity: 1; }
+.dr h2 { font-family: var(--serif); color: #13233f; font-size: clamp(1.9rem, 4.4vw, 3.2rem); line-height: 1.08; text-wrap: balance; }
+.dr-c { margin: 0.6rem 0 1.2rem; }
+.dr .sh-small { margin-top: 1.2rem; color: #4a4f59; }
+@media (min-width: 760px) { .dr-pic { width: 19rem; } .dr-in { grid-template-columns: 19rem minmax(0, 30rem); justify-content: center; align-items: center; justify-items: start; text-align: left; gap: clamp(2rem, 6vw, 5rem); } }

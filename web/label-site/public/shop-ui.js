@@ -1075,6 +1075,25 @@
     };
     fetch('/api/now', { cache: 'no-store' }).then(function (x) { return x.json(); }).then(function (x) { off = x.now - Date.now(); }).catch(function () { /* the device's own clock, then */ }).then(turn);
   }
+  // The deer in the shop. Graham said yes to it on 24 December 2026 ("Yes, all twelve": one deer runs from page to page of our websites).
+  // It waits on its first picture until somebody presses, plays once without sound, and rests on its last. With less movement only the last one shows.
+  function deer() {
+    var at = '/films/deer-coat-v1-', alt = 'A shopkeeper hangs hats and jumpers on a coat stand that turns out to be a living deer. It walks off with the clothes, and she runs after it, laughing.';
+    var pic = '<img src="' + at + (REDUCE ? 'last' : 'first') + '.webp" width="720" height="1280" loading="lazy" decoding="async" alt="' + alt + '">';
+    return '<section class="dr" aria-labelledby="deer-h"><div class="sh-wide dr-in"><div class="dr-pic"' + (REDUCE ? '' : ' data-deer') + '>' + pic + '</div>' +
+      '<div class="dr-t"><h2 id="deer-h">Gladness and joy will overtake them.</h2><p class="dr-c">Isaiah 35:10</p>' +
+      (REDUCE ? '' : '<button type="button" class="btn navy" data-deer>Press the hat</button>') +
+      '<p class="sh-small">The deer, the lady and her shop are made with artificial intelligence.</p></div></div></section>';
+  }
+  function deerRuns() {
+    var box = $('.dr-pic'), im = box && $('img', box), b = $('button[data-deer]'); if (!im || $('video', box)) return;
+    var v = document.createElement('video'); v.muted = true; v.defaultMuted = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('muted', ''); v.setAttribute('aria-hidden', 'true');
+    v.disablePictureInPicture = true; v.tabIndex = -1; v.src = '/films/deer-coat-v1' + (window.innerWidth < 760 ? 's' : '') + '.mp4';
+    v.addEventListener('playing', function () { v.classList.add('on'); im.src = im.src.replace('first', 'last'); });
+    v.addEventListener('ended', function () { if (b) b.textContent = 'See it again'; setTimeout(function () { v.remove(); }, 300); });
+    v.addEventListener('error', function () { v.remove(); });
+    box.appendChild(v); start(v); count('Deer: hat pressed');
+  }
   // The puzzles, and the things that were really there. In this order; anything new goes last.
   var PUZZLES = [/ninety-nine/i, /what does it say/i, /last piece/i, /every word of mark/i, /not by sight/i, /where jesus healed/i];
   var THERE = [/^the cushion/i, /^the hem/i, /^come, have breakfast/i, /^the mat\b/i, /^the crumbs/i, /someone sick/i];
@@ -1125,7 +1144,7 @@
     var books = kept(box, 'books'), course = kept(box, 'course');
     var hero = $('.lx-hero', box); while (hero.nextSibling) hero.nextSibling.remove();
     heroTags();
-    hero.insertAdjacentHTML('afterend', (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') + (FROM_FILM ? inTheFilm() + doors() + startHere() : startHere() + doors()) + course + people() + wornFilm() + linesRail() + books + catalogue() + getUp() + sickGift() + thereRail() + giftsRail() + passOn() + trust() + verse());
+    hero.insertAdjacentHTML('afterend', (S.sample ? '<div class="sh-wide">' + SAMPLE_NOTE + '</div>' : '') + (FROM_FILM ? inTheFilm() + doors() + startHere() : startHere() + doors()) + course + deer() + people() + wornFilm() + linesRail() + books + catalogue() + getUp() + sickGift() + thereRail() + giftsRail() + passOn() + trust() + verse());
     // the first four stand on the page already (lib/front.mjs): the same pictures stay, so nothing goes blank when the list comes
     $$('#start .lx-card').forEach(function (li) {
       var now = $('.card-pic img', li), was = early.filter(function (e) { return e[0] === $('.lx-lk', li).getAttribute('href'); })[0];
@@ -1683,6 +1702,7 @@
       return;
     }
     if ((b = c('[data-book]'))) { count('Book: ' + b.getAttribute('data-book')); return; }
+    if (c('[data-deer]')) { deerRuns(); return; }
     if (c('[data-course]')) { count('Course: opened from the shop'); return; }
     if ((b = c('a[href^="' + BOOK + '"]'))) { if (/#book|\/(audiobook|free-copy|read|buy|give)\b/.test(b.href)) count(/\/buy\/paperback/.test(b.href) ? 'To the book: paperback' : 'To the book'); return; }
     if (!ST) return;
