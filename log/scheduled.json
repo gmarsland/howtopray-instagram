@@ -2513,7 +2513,7 @@
   "kind": "short",
   "slot": "mixed",
   "due_at": "2026-12-26T19:40Z",
-  "status": "draft",
+  "status": "scheduled",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -2633,7 +2633,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-30T01:07Z",
-  "status": "draft",
+  "status": "scheduled",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
@@ -3183,7 +3183,7 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2026-12-28T14:20Z",
-  "status": "draft",
+  "status": "scheduled",
   "note": "four day mix of 24 December; words in log/posts.json"
  },
  {
