@@ -1748,6 +1748,7 @@
     });
     return Promise.race([backs, new Promise(function (ok) { setTimeout(ok, 400, {}); })]).then(put);
   }
+  if ($('.gf-open')) scene(); // the gifts page is written by the server, its film included
   // a piece's page carries its own design inside it, and shows it at once
   if (ON_PIECE && window.lxOne && !ASK && $('[data-piece]')) {
     try {
