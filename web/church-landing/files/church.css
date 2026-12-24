@@ -230,3 +230,4 @@ body:has(.stage.playing) > .top { visibility: hidden; }
 .run { position: absolute; inset: 0; width: 100%; border: 0; background: none; cursor: pointer; display: grid; place-items: end; padding: 0.7rem; } .run svg { width: 3.4rem; padding: 0.85rem; background: #d6b668; color: #13233f; fill: currentColor; border-radius: 50%; box-shadow: 0 4px 16px rgba(3, 7, 15, 0.6); transition: transform 0.25s; } .run:hover svg { transform: scale(1.1); } .run:focus-visible { outline: 3px solid #f5f0e4; outline-offset: -5px; border-radius: 8px; }
 .screens .btn[disabled] { opacity: 0.4; cursor: default; } .screens [data-move] { min-width: 3.4rem; font-size: 1.3rem; } @media (hover: none) { .screens [data-move] { display: none; } } @media (prefers-reduced-motion: reduce) { .run svg { transition: none; } }
 @media (max-width: 40rem) { .rail { align-items: start; } }
+.still p.soft > a { color: #f1d894; }

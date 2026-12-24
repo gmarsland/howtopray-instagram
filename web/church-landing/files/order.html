@@ -5,7 +5,7 @@
     <h1 data-ask>A year for <span data-church>your church</span></h1>
     <h1 data-done hidden>Thank you. The year for <span data-church>your church</span> is paid.</h1>
     <h1 data-yes hidden>Say yes to an amount</h1>
-    <p class="lede" data-ask>In this year, every person in your church learns how to pray for the sick.</p>
+    <p class="lede" data-ask>In this year, every person in your church can learn how to pray for the sick.</p>
     <p class="lede" data-done hidden>I will write to you on the day your church’s own place in the app is open. Your year starts on that day.</p>
   </div>
   <div class="scene o-sign" aria-hidden="true"><img src="/church/app/scenes/board.webp" width="768" height="1000" alt=""><p class="letters" data-letters></p></div>
@@ -73,9 +73,9 @@
       <label class="tick" data-pay><input type="checkbox" name="agree"><span>We have read the terms for a church’s year, and we have seen what is not open yet. <span data-for="au">Each person whose number we send is 18 or older and has said yes. </span>I may act for this church, and it accepts this order.</span></label>
       <p class="msg" role="alert"></p>
       <button class="btn big" type="submit" data-pay><span data-button>Pay A$4,125 by card</span></button>
-      <p class="small" data-pay>You pay on the page of Stripe, our payment service. Your tax invoice comes at once.</p>
-      <div class="o-later"><h2 data-pay>Not today?</h2>
-        <p data-pay><span data-low>Reserve your place before 7 pm on Friday 1 January, Melbourne time, and this price is yours until 31 January. </span>You pay nothing now. We send you this order as a link. You can pass it on to your treasurer or your leaders.</p>
+      <p class="small" data-pay>You pay on the page of Stripe, our payment service. Your tax invoice comes by email at once.</p>
+      <div class="o-later" id="later"><h2 data-pay>Pray first, and pay later</h2>
+        <p data-pay><span data-low>Reserve your place before 7 pm on Friday 1 January, Melbourne time, and this price is yours until 31 January. If the answer is no, you owe nothing. </span>You pay nothing now. We send you this order as a link. You can pass it on to your treasurer or your leaders.</p>
         <button type="button" class="btn line" data-reserve>Reserve our place</button>
         <details class="more" id="less"><summary>Is this price too much for your church?</summary><div class="f"><label for="op">What could your church pay this year?</label><input id="op" name="pays" maxlength="40"></div><p class="small">Tell us, and press Reserve. I will write to you, and we will agree one amount. You will have all of it. We do not ask for proof.</p></details></div>
       <p class="small">We use these details only for your church’s year. <a href="/privacy">Privacy</a>. If your church can only pay by bank transfer, write to <a href="mailto:graham@howtoprayforthesickandexpectamiracle.com?subject=A%20year%20for%20our%20church">graham@howtoprayforthesickandexpectamiracle.com</a>.</p>
@@ -89,13 +89,13 @@
     <p class="sum" aria-live="polite"><span data-sumsay>In all, with GST</span><b data-total>A$4,125</b></p>
     <p class="why-low" data-low>25% less for your first year, if you reserve or pay before <b data-ends>7 pm on Friday 1 January, Melbourne time</b>. After that it is the ordinary price.</p>
     <p class="why-low" data-agreed hidden>The amount we agreed. You have all of it, the same as every other church.</p>
-    <p class="calm">There is no hurry in God. Yes, no and not now are all good answers. <a href="/church#pray">Pray about it first</a>.</p>
+    <p class="calm"><span data-low>Would you like to pray about it first? <a href="#later">Reserve the price now</a>, and take until <span data-for="au">31 January</span><span data-for="nz" hidden>30 days after we send your order</span><span data-for="us" hidden>30 days after we send your order</span>. If the answer is no, you owe nothing. </span>Yes, no and not now are all good answers. <a href="/church#pray">Two questions to pray about</a>.</p>
   </div></aside>
 </div></form>
 
 <section class="leaf o-paid" data-done hidden><div class="wrap narrow stack">
-  <p class="acts first"><a class="btn" data-invoice target="_blank" rel="noopener">Open your tax invoice</a><a class="btn line" data-page href="/church/gift">Open your people’s page</a></p>
-  <p class="small" data-written>Both are also in the letter we have sent to <b data-email></b>. It has your whole order in it, so please keep it.</p>
+  <p class="acts first"><a class="btn" data-invoice target="_blank" rel="noopener">Open the receipt</a><a class="btn line" data-page href="/church/gift">Open your people’s page</a></p>
+  <p class="small" data-written>Your tax invoice, your whole order and this page are in the letter we have sent to <b data-email></b>. Please keep it.</p>
   <h2>Ready now, for every person</h2>
   <p>The audiobook is open. This is your church’s code:</p>
   <p class="plate-code" data-code></p>

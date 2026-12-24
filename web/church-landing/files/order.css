@@ -29,3 +29,5 @@
 .o-amount { display: grid; gap: 0.8rem; max-width: 24rem; }
 .o [hidden] { display: none !important; }
 @media print { body:has(.o) > *:not(main), .o-top, .o-right, .o-form fieldset:not(:has(#terms[open])), .o-form fieldset:has(#terms[open]) > *:not(details), .terms .acts, #terms > summary { display: none !important; } .o-form, .o-form .wrap { display: block; background: #fff; padding: 0; } .terms { font-size: 10.5pt; line-height: 1.4; } .terms h3 { break-after: avoid; } }
+.o-form:has(.o-later[hidden]) .calm > span { display: none; } /* a church on its own link has reserved already */
+.o-later [data-reserve] { background: #d6b668; border-color: #d6b668; color: #13233f; } .o-later [data-reserve]:hover { background: #e2c67f; }

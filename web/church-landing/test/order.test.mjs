@@ -32,7 +32,7 @@ test('the pay page: the buyer, the tax invoice, GST, and nothing that Stripe sel
   assert.equal(calls[0].params.name, 'Grace and Hope Incorporated'); assert.equal(calls[0].params.email, 'ann@example.com');
   assert.deepEqual(made.line_items[0].tax_rates, ['txr_new']); assert.equal(made.line_items[0].price_data.unit_amount, 375000); assert.equal(made.managed_payments.enabled, 'false');
   assert.deepEqual(made.invoice_creation.invoice_data.metadata, { church: 'Grace & Hope', town: 'Geelong, Victoria', country: 'AU', people: '100' });
-  assert.equal(made.invoice_creation.invoice_data.custom_fields[0].name, 'Tax invoice'); assert.match(made.invoice_creation.invoice_data.custom_fields[1].value, /Grace and Hope Incorporated/);
+  assert.equal(made.invoice_creation.invoice_data.custom_fields[0].name, 'Seller'); assert.match(made.invoice_creation.invoice_data.custom_fields[1].value, /Grace and Hope Incorporated/);
   for (const f of made.invoice_creation.invoice_data.custom_fields) assert.ok(f.name.length <= 40 && f.value.length <= 140);
   for (const v of Object.values(made.metadata)) assert.ok(String(v).length <= 500);
   assert.equal(made.expires_at, undefined); assert.match(made.line_items[0].price_data.product_data.description, /not open yet/);
@@ -58,7 +58,7 @@ test('only Australia pays, and the sale can be closed', async () => {
   clock(BEFORE); for (const country of ['nz', 'us']) { const [s, j] = await post(order, { ...form, country, cents: 375000 }); assert.equal(s, 409); assert.ok(j.closed); }
   const g = async () => (await (await order.GET(new Request(HOME + '/api/church-order'))).json()); assert.deepEqual((await g()).pays, ['au']); assert.equal((await g()).early, true);
   process.env.CHURCH_ORDERS = 'off'; assert.equal((await post(order, form))[0], 409); assert.deepEqual((await g()).pays, []); delete process.env.CHURCH_ORDERS;
-  process.env.VERCEL_ENV = 'preview'; for (const country of ['nz', 'us']) { const [s] = await post(order, { ...form, country, cents: 375000 }); assert.equal(s, 200); assert.equal(made.line_items[0].tax_rates, undefined); assert.equal(made.invoice_creation.invoice_data.custom_fields[0].name, 'Invoice from'); } process.env.VERCEL_ENV = 'production';
+  process.env.VERCEL_ENV = 'preview'; for (const country of ['nz', 'us']) { const [s] = await post(order, { ...form, country, cents: 375000 }); assert.equal(s, 200); assert.equal(made.line_items[0].tax_rates, undefined); assert.equal(made.invoice_creation.invoice_data.custom_fields[0].name, 'Seller'); } process.env.VERCEL_ENV = 'production';
 });
 test('nothing half filled, nobody else’s page, no links on an invoice', async () => {
   clock(BEFORE); for (const bad of [{ church: '' }, { town: '' }, { name: '' }, { role: '' }, { email: 'x' }, { size: '0' }, { size: '20001' }, { size: '1e3' }, { country: 'ca' }, { country: 'constructor' }, { agree: false }, { agree: 'true' }, { church: 'Win at www.x.y' }, { town: '0412 345 678 Perth' }, { legal: 'evil.com' }]) assert.equal((await post(order, { ...form, ...bad }))[0], 400, JSON.stringify(bad));
@@ -72,7 +72,7 @@ test('after the payment: one letter to the church, one to Graham, the invoice, t
   box.answer = (c) => { if (c.method === 'GET' && c.path.startsWith('/checkout/sessions/')) return { ok: true, data: state }; if (c.method === 'POST' && c.path.startsWith('/checkout/sessions/')) { marks.push(c.params); return { ok: true, data: {} }; } return before(c); };
   sent.length = 0; let [s, j] = await post(order, { done: 'cs_test_abcdefghijkl' }); assert.equal(s, 200); assert.equal(sent.length, 2); assert.equal(j.total, 'A$4,125'); assert.match(j.code, /^[2-9A-HJKMNP-Z]{8}$/); assert.equal(j.letters, undefined);
   const [church, graham] = [sent.find((m) => m.to === 'ann@example.com'), sent.find((m) => m.to === 'graham@example.com')];
-  for (const must of ['A$4,125', 'https://invoice.stripe.com/i/1', j.code, 'Not open yet', '28 February 2027', '60 days after your first day', 'ABN 24 684 260 366', 'Grace and Hope Incorporated', 'A$3,750 plus GST of A$375', 'the law of Victoria', 'keep seeing their doctor', 'One of the first ten churches: Yes']) assert.ok(church.text.includes(must), must);
+  for (const must of ['A$4,125', 'https://invoice.stripe.com/i/1', j.code, 'Not open yet', '28 February 2027', '60 days after your first day', 'ABN 24 684 260 366', 'Grace and Hope Incorporated', 'Tax invoice, number', 'One year for a church of 100 people', 'GST applies to the whole of this order. GST: A$375.00', 'A$3,750.00', 'A$4,125.00, with GST', 'the law of Victoria', 'keep seeing their doctor', 'One of the first ten churches: Yes']) assert.ok(church.text.includes(must), must);
   assert.ok(!/undefined|null|NaN|\[object/.test(church.html + church.text + graham.html + graham.text)); assert.ok(church.html.includes('Grace &amp; Hope') && !church.html.includes('Grace & Hope'));
   assert.deepEqual(marks[0], { metadata: { letters: 'sent' } });
   const gift = async (c) => { const r = await order.GET(new Request(HOME + '/api/church-order?gift=' + c, { headers: { 'x-real-ip': '9.9.9.9' } })); return [r.status, await r.json()]; };
@@ -111,6 +111,6 @@ test('a key of Stripe with few rights: the order still goes through, and the let
   box.answer = (c) => (c.path.startsWith('/checkout/sessions/') && c.params?.expand ? no : { ok: true, data: { id: 'cs_live_abcdefghijkl', plain: true } }); assert.equal((await L.readSession('cs_live_abcdefghijkl')).data.plain, true);
   const state = { ...paidSession(), metadata: made.metadata, amount_subtotal: 412500, amount_total: 412500, invoice: null, created: BEFORE / 1000 }; box.answer = before;
   const { paid, letters } = await L.settle({ ...state, metadata: { ...made.metadata } }, HOME); assert.deepEqual([paid.net, paid.gst, paid.total], [375000, 37500, 412500]);
-  const t = L.paidEmail(paid, HOME).text; assert.match(t, /This letter is your tax invoice/); assert.match(t, /YOUR ORDER AND TAX INVOICE/); assert.match(t, /plus GST of A\$375/); assert.match(t, /24 684 260 366/); assert.match(t, /Grace and Hope Incorporated/);
+  const t = L.paidEmail(paid, HOME).text; assert.match(t, /This letter is your tax invoice/); assert.match(t, /YOUR TAX INVOICE, AND YOUR ORDER/); assert.match(t, /GST: A\$375\.00/); assert.match(t, /24 684 260 366/); assert.match(t, /Grace and Hope Incorporated/);
   box.answer = before;
 });

@@ -71,7 +71,7 @@ const API = { version: '2025-09-30.clover' };
 const LOOK = { display_name: 'How to Pray for the Sick', background_color: '#f5f0e4', button_color: '#13233f', font_family: 'lora', border_style: 'rectangular' };
 export const SELLER = 'Infinite Intelligence Pty Ltd', ABN = '24 684 260 366', SEAT = 'Level 23, 727 Collins Street, Melbourne, Victoria 3008, Australia';
 // The live key of Stripe may not be allowed to write customers, tax rates or invoices. The order must still go through: then the buyer and the GST
-// stand on the pay page as lines of their own, and our letter is the tax invoice.
+// stand on the pay page as lines of their own. Our letter is always the tax invoice, so that a treasurer has one; Stripe's paper is the receipt.
 const refused = (r) => !r.ok && r.status === 403;
 async function gstRate() {
   const all = await stripe('GET', '/tax_rates', { active: 'true', inclusive: 'false', limit: 100 }, API);
@@ -98,8 +98,8 @@ export async function payPage(o, price, origin, back, now = Date.now()) {
       name: 'A year for your church: How to Pray for the Sick',
       description: `${line} The audiobook today. The course from 1 January 2027.${o.country === 'au' ? ' From the same day, the day we plan to open it: the app itself, for up to twelve adults from your church, by invitation.' : ''} The ebook from 14 January 2027. A place of its own in the app: not open yet, by 28 February 2027.${price.early ? ` 25% less for the first year. The ordinary price is ${money(o.country, price.full)}${price.gst ? ' plus GST' : ''}.` : ''}` } } }, ...(price.gst && !tax ? [{ quantity: 1, price_data: { currency: LANDS[o.country].currency, unit_amount: price.gst, product_data: { name: 'GST, 10%', description: 'Australian goods and services tax' } } }] : [])],
     invoice_creation: { enabled: 'true', invoice_data: {
-      metadata: facts, description: `${line} The year starts on the day the church’s own place in the app is open.`,
-      custom_fields: [{ name: o.country === 'au' ? 'Tax invoice' : 'Invoice from', value: `${SELLER}, ABN ${ABN}` }, { name: 'Buyer', value: `${o.legal}, ${o.town}`.slice(0, 140) }, ...(o.ref ? [{ name: 'Your reference', value: o.ref }] : [])],
+      metadata: facts, description: `${line} The year starts on the day the church’s own place in the app is open.${o.country === 'au' ? ' The tax invoice is in our letter to the church.' : ''}`,
+      custom_fields: [{ name: 'Seller', value: `${SELLER}, ABN ${ABN}` }, { name: 'Buyer', value: `${o.legal}, ${o.town}`.slice(0, 140) }, ...(o.ref ? [{ name: 'Your reference', value: o.ref }] : [])],
       footer: 'This is a purchase, not a gift, and it is not tax deductible as a gift. If your people cannot use their own place by 28 February 2027, all of the money comes back within 14 days. You may also have all of it back for any reason, from the day you pay until 60 days after your first day. Write to graham@howtoprayforthesickandexpectamiracle.com.' } },
     success_url: origin + '/church/order?paid={CHECKOUT_SESSION_ID}', cancel_url: origin + '/church/order' + (back ? '#' + back : ''),
     metadata: kept, payment_intent_data: { description: `A year for ${o.church}, ${o.town}`, metadata: { product: 'church-year', ...facts } },
@@ -251,19 +251,27 @@ export const orderRows = (p) => [
   ['Who buys', `${p.legal}, ${p.town}, ${LANDS[p.land].name}`],
   ['For', `${p.church}, ${people(p.size)} on a usual Sunday`],
   ['Accepted by', `${p.name}, ${p.role}, on ${new Date(p.accepted).toLocaleString('en-AU', { timeZone: 'Australia/Melbourne', day: 'numeric', month: 'long', year: 'numeric', hour: 'numeric', minute: '2-digit' })}, Melbourne time`],
-  ['Price for one year', p.gst ? `${money(p.land, p.net)} plus GST of ${money(p.land, p.gst)}` : money(p.land, p.net)],
-  ['Paid, in all', [{ b: money(p.land, p.total) }]],
   ...(p.price.startsWith('first') ? [['The ordinary price', `${money(p.land, p.full)}${p.gst ? ' plus GST' : ''}. You paid 25% less, for the first year.`]] : []),
   ...(p.first === null ? [] : [['One of the first ten churches', p.first ? 'Yes. You may renew at the ordinary price for each person, 50 and then 25, for as long as you do not miss a year.' : 'No']]),
   ...(p.ref ? [['Your reference', p.ref]] : []),
 ];
-const INVOICE = (p) => (p.land === 'au' ? 'Your order and tax invoice' : 'Your order and invoice');
+const INVOICE = (p) => (p.land === 'au' ? 'Your tax invoice, and your order' : 'Your invoice, and your order');
+// What the tax office asks for from A$1,000: the words "tax invoice", a number and a day, the seller and its ABN, the buyer, what was sold with its number and price, the GST, and what has GST on it.
+const day = (at) => new Date(at).toLocaleDateString('en-AU', { timeZone: 'Australia/Melbourne', day: 'numeric', month: 'long', year: 'numeric' }), exact = (p, cents) => LANDS[p.land].sign + (cents / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+export const billRows = (p) => [
+  [p.land === 'au' ? 'Tax invoice, number' : 'Invoice, number', p.payment.slice(-8).toUpperCase()],
+  ['Day', day(p.at)],
+  ['What was sold', `One year for a church of ${people(p.size)}: How to Pray for the Sick. ${exact(p, p.net)}`],
+  ...(p.gst ? [['GST', `GST applies to the whole of this order. GST: ${exact(p, p.gst)}`]] : []),
+  ['In all', [{ b: `${exact(p, p.total)}${p.gst ? ', with GST' : ''}` }, ', paid']],
+];
 export function paidEmail(p, origin = SITE) {
   const page = `${origin}/church/gift#${p.code}`;
   return letter(`A year for ${p.church}: paid, and what comes next`, [
     `Dear ${p.name},`,
     `Thank you. ${p.church} has paid ${money(p.land, p.total)} for its year.`,
-    ...(p.invoice ? [{ button: 'Open your tax invoice', to: p.invoice }] : [`This letter is your ${p.land === 'au' ? 'tax invoice' : 'invoice'}. You find it below, under “${INVOICE(p)}”.`]),
+    `This letter is your ${p.land === 'au' ? 'tax invoice' : 'invoice'}. You find it below, under “${INVOICE(p)}”.`,
+    ...(p.invoice ? [['Stripe, our payment service, also has ', { a: 'a receipt for the payment', to: p.invoice }, '.']] : []),
     { head: 'Ready today, for every person in your church' },
     ['The audiobook. I read the whole book to them, in a little under four hours. It is on your church’s own page, and this code opens it:'],
     { code: p.code },
@@ -281,13 +289,13 @@ export function paidEmail(p, origin = SITE) {
     ['You do not have to wait for the app. The free kit has a sermon outline, slides and Sunday guides: ', { a: 'open the kit', to: origin + '/church/kit' }, '. And if someone in your church is sick tonight, here is ', { a: 'a prayer you can use now', to: origin + '/pray' }, '.'],
     'I cannot promise that anyone will be healed. Jesus is the healer. Please ask everyone to keep seeing their doctor.',
     'Graham Marsland',
-    { head: p.invoice ? 'Your order' : INVOICE(p) }, { rows: [...(p.invoice ? [] : [['Number and day', `${p.payment.slice(-8).toUpperCase()}, ${new Date(p.at).toLocaleDateString('en-AU', { timeZone: 'Australia/Melbourne', day: 'numeric', month: 'long', year: 'numeric' })}`], ['What it is for', 'A year for your church: How to Pray for the Sick']]), ...orderRows(p), ...(p.number ? [['Invoice', p.number]] : [])] },
+    { head: INVOICE(p) }, { rows: [...billRows(p), ...orderRows(p), ...(p.number ? [['Stripe’s receipt', p.number]] : [])] },
   ], ['You have this letter because this address was given when the church paid. Keep it: it holds your order and the terms your church agreed to.'], [['Terms for a church’s year', [`These are the words your church accepted (version ${p.terms}).`]], ...TERMS.map(([h, l], i) => [`${i + 1}. ${h}`, l])]);
 }
 export function tellGraham(p) {
   return letter(`${p.church} has paid ${money(p.land, p.total)} for its year`, [
     `${p.church}, ${p.town}, has paid. It has its letter, its tax invoice and its page for the audiobook. You do not have to do anything today.`,
-    { rows: [...orderRows(p), ['Email', p.email], ['Invoice', p.number || 'see Stripe'], ['Its code', p.code], ['Payment', p.payment]] },
+    { rows: [...billRows(p), ...orderRows(p), ['Email', p.email], ['Stripe’s receipt', p.number || 'see Stripe'], ['Its code', p.code], ['Payment', p.payment]] },
     'We promised: all of the money comes back within 14 days if its people cannot use their own place by 28 February 2027, or if the church changes its mind, until 60 days after its first day. So please do not spend this money before its place is open.',
   ], ['Sent by /church/order.']);
 }
