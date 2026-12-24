@@ -52,7 +52,7 @@ html{scroll-padding-bottom:76px}
 .tn-n small{font-size:.9375rem;color:#c3ccda}
 .tn-l{font:400 clamp(1.375rem,min(5.8vw,8svh),1.75rem)/1.42 Gelasio,Georgia,serif;color:#a9b6cc;margin:1.15em 0 0;padding-left:16px;border-left:2px solid rgba(214,182,104,.22);transition:color .7s,border-color .7s;text-wrap:pretty}
 .tn-l.now{color:#fff;border-color:#d6b668}
-.tn-l b{font-weight:600;color:inherit;border-bottom:2px solid rgba(214,182,104,.75)}
+.tn-l b{font-weight:600;color:inherit}.tn-l .tn-nm{border-bottom:2px solid rgba(214,182,104,.75)}
 .tn-l small{display:block;font:400 1.0625rem/1.45 Carlito,Calibri,sans-serif;margin-top:8px;color:#c3ccda}
 .tn-e{min-height:56svh;margin:44px 0 0;padding-top:26px;border-top:1px solid rgba(214,182,104,.4)}
 .tn-e p{margin:0 0 14px;color:#dfe4ec}
@@ -87,3 +87,16 @@ html{scroll-padding-bottom:76px}
 }
 
 .tnd .tn-how .tn-q{display:block;padding:8px 0 4px}
+
+/* the button beside each prayer */
+.tn-go{display:inline-flex;align-items:center;gap:10px;min-height:52px;margin:1rem 0 0;padding:.55rem 1.3rem .55rem 1rem;border:1.5px solid #d6b668;border-radius:6px;justify-self:start;background:#13233f;color:#f5f0e4;font:700 1.08rem/1.2 Carlito,Calibri,sans-serif;cursor:pointer;transition:background .25s,scale .15s}
+.tn-go::before{content:"";width:14px;height:22px;flex:none;background:radial-gradient(circle at 50% 66%,#fff3cf 0 22%,#f3b54a 52%,#d98a3c);border-radius:50% 50% 50% 50%/68% 68% 32% 32%;transform-origin:50% 90%;animation:tn-fl 3.4s ease-in-out infinite}
+.tn-go:hover{background:#1f3a63}.tn-go:active{scale:.98}.tn-go:focus-visible{outline:3px solid #a98431;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.tn-go,.tn-go::before{animation:none;transition:none}}
+/* where a page already led to the slow prayer, one button is enough */
+.tn-go+.acts a[href*="news-page#them"]{display:none}
+/* warm paper in place of cold grey, by day */
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--mist:#f8f3e8}}
+:root[data-theme=light]{--mist:#f8f3e8}
+.stand .label{color:#80611c}
+.printset .btn,.offer .btn{white-space:normal;max-width:100%}.printset>*,.offer-two>*{min-width:0}

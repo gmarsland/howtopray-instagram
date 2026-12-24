@@ -48,3 +48,4 @@ html:not(.is-church) .on-door[data-only=church],.is-church .on-door[data-only=me
 
 /* on a phone the film and its two buttons fit in one screen, above the candle */
 @media(max-width:45.99rem){.wp-top .fh .fh-look{width:clamp(50vw,calc((100svh - 412px)*.5625),76vw)}}
+
