@@ -231,3 +231,4 @@ body:has(.stage.playing) > .top { visibility: hidden; }
 .screens .btn[disabled] { opacity: 0.4; cursor: default; } .screens [data-move] { min-width: 3.4rem; font-size: 1.3rem; } @media (hover: none) { .screens [data-move] { display: none; } } @media (prefers-reduced-motion: reduce) { .run svg { transition: none; } }
 @media (max-width: 40rem) { .rail { align-items: start; } }
 .still p.soft > a { color: #f1d894; }
+.end .last .small a { color: #f1d894; }
