@@ -62,8 +62,24 @@ export default function (get) {
   if (/<!--|Twelve Pack|pay nothing, ever|donat/i.test(main)) fail('a word that should not be there is on /church');
   writeFileSync(`${ROOT}/church.html`, page);
 
+  // The page a church's people open for the book and the course. It has the same head, header and footer as /church.
+  const lessons = main.match(/ *<ol class="lessons"[\s\S]*?<\/ol>/);
+  if (!lessons) fail('the lessons are not on /church');
+  let gift = get('files/gift.html').toString();
+  for (const [mark, to] of [['<!--CHURCH-->', church.replace('A church of 100 people seen from above, as small lights in curved rows. One light is gold.', 'A church of 100 people seen from above, as small lights in curved rows. One light is gold, and it is you.')], ['<!--LESSONS-->', lessons[0]], ['<!--FAR-->', night]]) gift = once(gift, mark, to);
+  let own = page.slice(0, page.indexOf('<main id="main">')) + '<main id="main">\n' + gift + '\n' + page.slice(page.indexOf('</main>'));
+  const change = (re, to) => { if ((own.match(re) || []).length !== 1) fail('expected once for /church/gift: ' + re); own = own.replace(re, () => to); };
+  change(/<title>[^<]*<\/title>/g, '<title>For you, from your church</title>\n<meta name="robots" content="noindex">');
+  change(/<meta name="description" content="[^"]*">/g, '<meta name="description" content="The book and the course on praying for the sick, from your church.">');
+  change(/<link rel="canonical" href="[^"]*">\n/g, '');
+  change(/<meta property="og:url" content="[^"]*">/g, '<meta property="og:url" content="https://howtoprayforthesickandexpectamiracle.com/church/gift">');
+  change(/<meta property="og:title" content="[^"]*">/g, '<meta property="og:title" content="For you, from your church">');
+  change(/<meta property="og:description" content="[^"]*">/g, '<meta property="og:description" content="The book and the course on praying for the sick.">');
+  mkdirSync(`${ROOT}/church`, { recursive: true });
+  writeFileSync(`${ROOT}/church/gift.html`, own);
+
   mkdirSync(`${ROOT}/church/app`, { recursive: true });
-  for (const f of ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js']) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
+  for (const f of ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js', 'gift.js', 'gifts.json']) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
 
   let privacy = readFileSync(`${ROOT}/privacy.html`, 'utf8');
   const forty = privacy.match(/ *<li>If you join the forty days of prayer:[^\n]*\n/);

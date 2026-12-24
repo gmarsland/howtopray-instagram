@@ -6,3 +6,5 @@
 - `files/film.json` ({"mp4","poster","says","words"}), when it is there, puts a film under the first screen; add it to the list in the loader.
 - `step.mjs` puts the page together on the finished files. `files/` holds the words, the style, the script and the pictures.
 - Never remove a commit that the website's `scripts/church-landing-load.mjs` names.
+- `/church/gift` is the page a church's people open for the book and the course (`files/gift.html`, `files/gift.js`). `/church/gift#example` shows it for a church that is made up. `node make-gift.mjs '{"church":"..."}'` makes a church's code and adds its locked box to `files/gifts.json`; then release. The code is printed once: put it in the email to the church, never in this repository, which is public. The app's own code is another one, and neither opens the other.
+- The small moving details begin with `lv-`, and run only where motion is welcome. Do not point out the hidden ones, on the page or in posts.

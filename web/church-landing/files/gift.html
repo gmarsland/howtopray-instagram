@@ -1,0 +1,51 @@
+<p class="example" data-show="example" hidden>This is an example. Hope Church is made up. When your church has its year, its name stands here. <a href="/church">Back to the church page</a></p>
+<section class="night" id="see" data-lv><i class="lv-light" aria-hidden="true"></i><div class="wrap">
+  <div class="say">
+    <p class="eyebrow" data-show="open example" hidden><span data-church>Your church</span></p>
+    <p class="eyebrow" data-show="ask">From your church</p>
+    <h1 data-show="open example" hidden>This is for you, from your church.</h1>
+    <h1 data-show="ask">Open what your church has for you.</h1>
+    <p class="lede" data-show="open example" hidden>The book and the course are yours. So when someone you love is sick, you will know how to pray.</p>
+    <p class="lede" data-show="ask">Scan the code your church shows on the screen, or type it here.</p>
+    <form class="codeform" id="codeform" data-show="ask" novalidate>
+      <label for="code">Your church’s code</label>
+      <input id="code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24">
+      <button class="btn go" type="submit">Open it</button>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form>
+    <p class="acts" data-show="open example" hidden><a class="btn" href="#hear">Hear the book</a><a class="btn line" href="#course">See the course</a></p>
+  </div>
+  <div class="lights">
+    <!--CHURCH-->
+    <p class="count">This is a church of 100. The gold light is you.</p>
+  </div>
+</div></section>
+
+<section class="band" id="gets" data-show="open example" hidden><div class="wrap">
+  <h2 class="center">Three things to keep near you</h2>
+  <div class="gets">
+    <div class="get" id="hear"><p class="n">1</p><span class="glass" data-lv><img src="/audiobook-cover.webp" width="640" height="640" alt="The cover of the audiobook, How to Pray for the Sick and Expect a Miracle."></span><h3>Hear the book <i class="lv-sound" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></i></h3>
+      <p>I read all of it to you. A little under four hours, for the car, the kitchen or a hospital chair.</p>
+      <p class="acts"><a class="btn navy" data-link="hear" href="/audiobook">Hear the book</a></p></div>
+    <div class="get" id="read"><p class="n">2</p><span class="glass" data-lv><img src="/ebook-cover.webp" width="420" height="672" alt="The cover of the ebook." loading="lazy"></span><h3>Read the book</h3>
+      <p data-later="read">The whole book opens here on 14 January 2027. Until then, begin with Chapter One.</p>
+      <p data-now="read" hidden>All fourteen chapters. Each one ends with Scriptures, questions and a prayer.</p>
+      <p class="acts"><a class="btn navy" data-later="read" href="/read">Read Chapter One</a><a class="btn navy" data-now="read" data-link="read" href="/read" hidden>Read the book</a></p></div>
+    <div class="get course" id="course"><p class="n">3</p><h3>Take the course</h3>
+      <p>A welcome and fourteen lessons. I will show you how to pray for a sick person, one lesson at a time.</p>
+      <!--LESSONS-->
+      <p class="when" data-later="course">It is not recorded yet. I have written it, and I will read it to you myself. Your church will hear from us the day it opens, and then you will find it on this page, for a full year.</p>
+      <p class="acts" data-now="course" hidden><a class="btn" data-link="course" href="#course">Begin the course</a></p></div>
+  </div>
+  <p class="center">Keep this page. On most phones you can add it to your home screen. We do not ask for your name or your email here.</p>
+</div></section>
+
+<section class="night why" data-lv data-show="open example" hidden><div class="wrap narrow">
+  <h2>Is someone sick today?</h2>
+  <p>You do not have to finish the book first. Put your hand on theirs, or say their name, and ask Jesus. Here is a prayer you can use now.</p>
+  <p class="acts"><a class="btn" href="/pray">Pray now</a></p>
+  <p class="small quiet">Nobody can promise that a person will be healed. Jesus is the healer. Please keep seeing your doctor.</p>
+</div>
+<!--FAR-->
+</section>
+<script src="/church/app/gift.js" defer></script>
