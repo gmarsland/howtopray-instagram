@@ -1,7 +1,7 @@
 // New cuts of films that already have a page (25 December 2026): the page stays, the file changes. A new cut takes a new number, because browsers keep the old file for a year.
 // In FILMS: the name, the number that stands on the pages now, the new number. Only a file that lies in files/ is changed; the words (.vtt) stay the old ones where the words did not change.
 import { writeFileSync, readFileSync, readdirSync, mkdirSync } from 'node:fs';
-const FILMS = [['one-two-three-pray', 2, 4], ['what-do-i-bring', 1, 2], ['who-pays', 1, 3], ['what-will-you-get-him', 1, 2], ['ask-him-now', 1, 2], ['a-new-year', 1, 2]], AT = '/films/watch-v1/';
+const FILMS = [['one-two-three-pray', 2, 4], ['what-do-i-bring', 1, 3], ['rise-up', 1, 2], ['how-do-i-pray-for-them', 1, 2], ['who-pays', 1, 3], ['what-will-you-get-him', 1, 2], ['ask-him-now', 1, 2], ['a-new-year', 1, 2]], AT = '/films/watch-v1/';
 export default (get, root = '') => {
   const P = root + 'public/', T = P + AT.slice(1); mkdirSync(T, { recursive: true });
   const have = get.all.filter((f) => f.startsWith('files/')).map((f) => f.slice(6)); for (const f of have) writeFileSync(T + f, get('files/' + f));
