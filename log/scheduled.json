@@ -772,14 +772,14 @@
   "url": "https://www.instagram.com/reel/DhS0qa_h3NX/"
  },
  {
-  "queue_id": "matthew-8-17-short",
+  "queue_id": "film-get-up-and-walk",
   "channel": "youtube",
   "buffer_post_id": "6b27218c8853afb10bf7bada",
   "kind": "short",
-  "slot": "21:00 Eastern",
-  "due_at": "2026-12-24T16:00:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-23T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); draft, planned for 28 Jan Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 Dec 12:41 Melbourne: moved by \"Grow followers and book sales\" from 02:00 UTC to 21:00 UTC, for the new laundromat clip"
+  "slot": "asked for by Graham",
+  "due_at": "2026-12-23T22:10:00-05:00",
+  "status": "sent",
+  "note": "24 Dec 13:53 Melbourne: this booked post was given the new film, new words and AI mark in place of matthew-8-17-short; asset 6b2c890fa2e584b19b54d6d3; read back, equal to the queue; sent 03:10 UTC, https://www.youtube.com/shorts/yDElvFFgUeI; 24 Dec 17:01 Melbourne: the public page shows \"Made with AI\"; 54 views, 5 likes after about 3 hours"
  },
  {
   "queue_id": "story-stand-12",
@@ -802,14 +802,14 @@
   "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02); to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue Repaired video, new words, AI mark; draft given its date."
  },
  {
-  "queue_id": "stand-12-short",
+  "queue_id": "real-recording-2-short",
   "channel": "youtube",
   "buffer_post_id": "6b2871cc1ade8fa540d3cb23",
-  "kind": "reel",
+  "kind": "short",
   "slot": "morning",
   "due_at": "2026-12-30T10:35:00-05:00",
   "status": "scheduled",
-  "note": "daily task 21 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b2871cc69ca630ae25fc0c6, same day; asset 6b2871bfcbd811272168ae4d; description and title equal to the queue; may fail with the daily posting limit if the 23 Dec Short goes out (see learning.md, 21 Dec); growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-24T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\") from 24 Dec 09:05 Eastern"
+  "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files; in place of stand-12-short"
  },
  {
   "queue_id": "story-book-is-it-my-fault",
@@ -832,14 +832,14 @@
   "note": "daily task 22 Dec 09:35 Melbourne; Reel, isAiGenerated false, thumbnailOffset 90133; Matthew 17:20 (on screen: The disciples. “Because you have so little faith,” He told them. Matthew 17:20.) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/17-20.htm (“Because you have so little faith,” He answered. ...; the quoted words match exactly; “He told them” is Graham's own reading, outside the quotation marks); cover and a sheet of frames looked at (arch layout): never blame the sick, no promise, nothing against treatment (“Never suggest they stop their treatment to prove their faith.”); video committed on main, 1080 x 1920, H.264 and AAC, 93.63 s, uploaded to Buffer as asset 6b29aa522c2725a38c571fd0; goes with story-book-is-it-my-fault (6b2871cd544619e1604b4f03) and its Short 6b29aa66de49ca2bc5fe21c1, same day; caption equal to the queue; one of the videos Graham was asked to look at before it goes out (claude/status-instagram-2026-12-02.md; no answer found); repaired 23 Dec 23:48 Melbourne: the 19 second \"Never blame the sick\" (6b2bc3067ed41666992291fd) and new caption, isAiGenerated true, thumbnailOffset 500, read back; moved to 17:00 UTC for the Christmas film"
  },
  {
-  "queue_id": "book-is-it-my-fault",
+  "queue_id": "film-what-do-you-want",
   "channel": "youtube",
   "buffer_post_id": "6b29aa66de49ca2bc5fe21c1",
-  "kind": "reel",
-  "slot": "morning",
+  "kind": "short",
+  "slot": "asked for by Graham",
   "due_at": "2026-12-25T09:20:00-05:00",
   "status": "scheduled",
-  "note": "daily task 22 Dec 09:35 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b29aa5fde49ca2bc5fe201c, same day; 09:20 Eastern = 24 h 15 min after the stand-12 Short (09:05 Eastern on 24 Dec); asset 6b29aa522c2725a38c571fd0; description and title equal to the queue; repaired 23 Dec 23:48 Melbourne: the same 19 second video, new title and description, isAiGenerated true, read back"
+  "note": "24 Dec 13:53 Melbourne: this booked post was given the new film, new words and AI mark in place of book-is-it-my-fault; asset 6b2c8910e38776fb6ffd2aaf; read back, equal to the queue"
  },
  {
   "queue_id": "story-matthew-10-8-1226",
@@ -852,24 +852,24 @@
   "note": "daily task 22 Dec 09:35 Melbourne; Matthew 10:8 checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/10-8.htm (“Heal the sick, raise the dead, cleanse the lepers, drive out demons. Freely you have received; freely give.”, exact match with the picture and alt text); picture looked at (modern layout); link /pray?utm_source=instagram&utm_medium=story; picture committed on main, 1080 x 1920, uploaded to Buffer as asset 6b29aa54ef79ff36acfc5ac0; alt text equal to the queue; its Reel and Short (matthew-10-8, 26 Dec, headline layout) are next to book; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); Story, draft, no new day: Stories reach nobody"
  },
  {
-  "queue_id": "film-clip-i-am-willing-a",
+  "queue_id": "real-recording-1-short",
   "buffer_post_id": "6b2a7196567320170e7926c0",
   "kind": "short",
   "slot": "09:50 Eastern",
   "due_at": "2026-12-27T09:50:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1 (Film and Animation), notifySubscribers true; 24 h 15 min after the 26 Dec Short (09:35 Eastern by the rule); asset 6b2a71816b687b80131e99a9 (25.1 s, MD5 05e3843c58b279de6514b6775521da74); Mark 1:40 checked word for word against the Berean Standard Bible line on biblehub.com/mark/1-40.htm; replaces the stand-10 Short; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
+  "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files; in place of film-clip-i-am-willing-a"
  },
  {
-  "queue_id": "film-clip-i-am-willing-b",
+  "queue_id": "film-short-i-am-willing",
   "buffer_post_id": "6b2a7197567320170e7926c2",
   "kind": "short",
   "slot": "11:35 Eastern",
   "due_at": "2027-01-03T11:35:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1, notifySubscribers true; first booked for 10:35 Eastern on 30 Dec; moved at 13:10 UTC on 22 Dec to 11:35 Eastern on 3 Jan (a still day with no Short; 24 h 15 min after the 2 Jan Short at 11:20 by the rule), because another chat had booked the whole film as a Short on 29 Dec; asset 6b2a718313dd7b0da5c36d57 (35.26 s, MD5 51e06a80a362adaef39e77153334ebde); Mark 1:40–42 checked word for word against the Berean Standard Bible lines on biblehub.com/mark/1-40.htm, 1-41.htm and 1-42.htm; the numbers-23-19 Short on 30 Dec is back in the plan; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
+  "note": "24 Dec 16:10 Melbourne: this booked post was given film-short-i-am-willing in place of film-clip-i-am-willing-b; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
   "queue_id": "film-i-am-willing",
@@ -882,24 +882,24 @@
   "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1, asset 6b2a6c177c96926b705e28cb (53.2 s)"
  },
  {
-  "queue_id": "film-short-i-am-willing",
+  "queue_id": "paper-soldier-short",
   "buffer_post_id": "6b2a6c987e85aa5318d39f18",
   "kind": "short",
   "slot": "10:20 Eastern",
   "due_at": "2026-12-29T10:20:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1 as a Short, AI Yes, category 1; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
+  "note": "24 Dec 16:10 Melbourne: this booked post was given paper-soldier-short in place of film-short-i-am-willing; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
-  "queue_id": "film-short-daughter",
+  "queue_id": "film-it-is-all-free-70",
   "buffer_post_id": "6b2a6c987e85aa5318d39fd4",
   "kind": "short",
-  "slot": "11:05 Eastern",
+  "slot": "asked for by Graham",
   "due_at": "2027-01-01T11:05:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 2 as a Short, AI Yes, category 1; related video to set: Film 2 https://youtu.be/5osmNP008wc; 24 Dec 00:30 Melbourne: new title, equal to the queue"
+  "note": "24 Dec 15:03 Melbourne: this booked post was given the new film, new words and AI mark in place of film-short-daughter; asset 6b2c9937a8521f015f9ac731; read back, equal to the queue"
  },
  {
   "queue_id": "film-daughter",
@@ -967,14 +967,14 @@
   "sent_at": "2026-12-23T21:03:22Z"
  },
  {
-  "queue_id": "clothing-laundry",
+  "queue_id": "ad-book",
   "channel": "instagram",
   "buffer_post_id": "6b2ba835bb9e79a598ea10f4",
   "kind": "reel",
   "slot": "16:00 Eastern",
   "due_at": "2026-12-24T16:00:00-05:00",
   "status": "draft",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd218e1a24f9fd67a9cc6"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd218e1a24f9fd67a9cc6; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on"
  },
  {
   "queue_id": "clothing-prayer",
@@ -1017,14 +1017,14 @@
   "note": "shop film, booked 23 Dec 22:10 Melbourne; isAiGenerated true; asset 6b2b6e5bbd43c3e6cdf82b57; words equal to the queue and to post-words.md; moved to draft 22:51 the same evening: Graham wants it much cooler; do not book this version"
  },
  {
-  "queue_id": "clothing-roses",
+  "queue_id": "somebody-new-90",
   "channel": "instagram",
   "buffer_post_id": "6b2bb5bcc75a63e3dcea7cc8",
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2026-12-26T08:00:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a446c136d10037d793; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9345c537528cc4f0246; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21265fde7a3937a3f5f"
+  "note": "24 Dec 16:10 Melbourne: this booked post was given somebody-new-90 in place of clothing-roses; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
   "queue_id": "clothing-disco-short",
@@ -1074,7 +1074,7 @@
   "slot": "morning",
   "due_at": "2026-12-25T07:00:00-05:00",
   "status": "scheduled",
-  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); thumbnailOffset 4200; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:41 Melbourne: the video with the shop's button, asset 6b2bcf49e1a24f9fd67a980b"
+  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); thumbnailOffset 4200; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:41 Melbourne: the video with the shop's button, asset 6b2bcf49e1a24f9fd67a980b; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
  },
  {
   "queue_id": "wear-film-short",
@@ -1094,7 +1094,7 @@
   "slot": "12:00 Eastern",
   "due_at": "2026-12-27T12:00:00-05:00",
   "status": "scheduled",
-  "note": "draft 24 Dec 00:28 Melbourne, because Instagram has ten waiting; schedule it for its time as soon as a place opens (daily run of 24 December); isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21373a2d20aa6ce1e26 Draft given its date."
+  "note": "draft 24 Dec 00:28 Melbourne, because Instagram has ten waiting; schedule it for its time as soon as a place opens (daily run of 24 December); isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21373a2d20aa6ce1e26 Draft given its date.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
  },
  {
   "queue_id": "christmas-prayer",
@@ -1107,34 +1107,34 @@
   "note": "booked by the journal thread 24 Dec 01:22 Melbourne; read back 01:26: three pictures looked at, prayer equal to number 79 on the page Graham approved, Matthew 1:23 is in no other post"
  },
  {
-  "queue_id": "hebrews-13-8-short",
+  "queue_id": "film-it-is-all-free-30",
   "channel": "youtube",
   "buffer_post_id": "6b2be670371954722007befa",
   "kind": "short",
-  "slot": "21:00 Eastern",
+  "slot": "asked for by Graham",
   "due_at": "2026-12-24T21:20:00-05:00",
   "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 Dec 12:45 Melbourne: 20 minutes later, so that no more than three Shorts fall in 24 hours"
+  "note": "24 Dec 14:30 Melbourne: this booked post was given the new film, new words and AI mark in place of hebrews-13-8-short; asset 6b2c914fa757e353b427401a; read back, equal to the queue"
  },
  {
-  "queue_id": "paper-soldier-short",
+  "queue_id": "somebody-new-90-short",
   "channel": "youtube",
   "buffer_post_id": "6b2be6acff3a78fdea5adab9",
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2026-12-25T21:00:00-05:00",
   "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "note": "24 Dec 16:10 Melbourne: this booked post was given somebody-new-90-short in place of paper-soldier-short; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
-  "queue_id": "reel-1-john-5-14-15-short",
+  "queue_id": "film-touch-his-cloak",
   "channel": "youtube",
   "buffer_post_id": "6b2be6aeff3a78fdea5adbbc",
   "kind": "short",
-  "slot": "21:00 Eastern",
+  "slot": "asked for by Graham",
   "due_at": "2026-12-26T21:00:00-05:00",
   "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "note": "24 Dec 13:53 Melbourne: this booked post was given the new film, new words and AI mark in place of reel-1-john-5-14-15-short; asset 6b2c8912a2e584b19b54d6d7; read back, equal to the queue"
  },
  {
   "queue_id": "jeremiah-17-14-short",
@@ -1157,14 +1157,14 @@
   "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne. Moved 20 minutes later on 24 Dec 08:50 Melbourne: \"Call him\" goes out at 16:00, and Buffer lets three out in any 24 hours."
  },
  {
-  "queue_id": "ephesians-3-20-short",
+  "queue_id": "church-board-short",
   "channel": "youtube",
   "buffer_post_id": "6b2be6af99c01d442d620a9d",
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2026-12-29T21:00:00-05:00",
   "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue; this booked post was ephesians-3-20-short before"
  },
  {
   "queue_id": "psalm-103-3-short",
@@ -1264,7 +1264,7 @@
   "slot": "12:00 Eastern",
   "due_at": "2026-12-28T12:00:00-05:00",
   "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
  },
  {
   "queue_id": "clothing-prayer",
@@ -1287,14 +1287,14 @@
   "note": "Booked 24 Dec 04:20 Melbourne and read back."
  },
  {
-  "queue_id": "clothing-laundry",
+  "queue_id": "ad-book",
   "channel": "instagram",
   "buffer_post_id": "6b2ba835bb9e79a598ea10f4",
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2026-12-30T12:00:00-05:00",
   "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on"
  },
  {
   "queue_id": "paper-four-friends",
@@ -1324,7 +1324,7 @@
   "slot": "12:00 Eastern",
   "due_at": "2027-01-02T12:00:00-05:00",
   "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
  },
  {
   "queue_id": "reel-1-john-5-14-15",
@@ -1337,14 +1337,14 @@
   "note": "Booked 24 Dec 04:20 Melbourne and read back."
  },
  {
-  "queue_id": "clothing-film-30",
+  "queue_id": "clothing-roses",
   "channel": "instagram",
   "buffer_post_id": "6b2c02ccc2a283d4c6686e9d",
   "kind": "reel",
   "slot": "08:00 Eastern",
   "due_at": "2027-01-04T08:00:00-05:00",
   "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "note": "24 Dec 16:10 Melbourne: this booked post was given clothing-roses in place of clothing-film-30; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
   "queue_id": "paper-simons-house",
@@ -1364,7 +1364,7 @@
   "slot": "12:00 Eastern",
   "due_at": "2027-01-05T12:00:00-05:00",
   "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
  },
  {
   "queue_id": "clothing-greeting",
@@ -1387,24 +1387,24 @@
   "note": "Booked 24 Dec 04:20 Melbourne and read back."
  },
  {
-  "queue_id": "clothing-laundry-short",
+  "queue_id": "ad-book",
   "channel": "youtube",
   "buffer_post_id": "6b2c02cefc91ca55f422ba29",
   "kind": "short",
   "slot": "12:20 Eastern",
   "due_at": "2027-01-06T12:20:00-05:00",
   "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on"
  },
  {
-  "queue_id": "film-call-him-short",
+  "queue_id": "film-my-friend-is-sick",
   "channel": "youtube",
   "buffer_post_id": "6b2c41ad19ced2050a731890",
   "kind": "short",
-  "slot": "16:00 Eastern",
+  "slot": "asked for by Graham",
   "due_at": "2026-12-28T16:00:00-05:00",
   "status": "scheduled",
-  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 08:48 Melbourne; read back here: public, AI mark on, not for children. After it is out, set its related video to the night prayer."
+  "note": "24 Dec 13:56 Melbourne: this booked post was given the new film, new words and AI mark in place of film-call-him-short; asset 6b2c895ba058d7495b461494; read back, equal to the queue"
  },
  {
   "queue_id": "outside-film-90",
@@ -1433,7 +1433,7 @@
   "kind": "reel",
   "slot": "asked for by Graham",
   "due_at": "2026-12-23T20:52:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:41 Melbourne at Graham's word (the new laundromat clip everywhere today). That thread owns it. Asset 6b2c77f2a757e353b42723e0."
  },
  {
@@ -1443,7 +1443,117 @@
   "kind": "short",
   "slot": "asked for by Graham",
   "due_at": "2026-12-23T20:56:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:41 Melbourne at Graham's word (the new laundromat clip everywhere today). That thread owns it. Asset 6b2c77f2a757e353b42723e0."
+ },
+ {
+  "queue_id": "episode-want-me-well",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c78a8f4651c6202c9b3cf",
+  "kind": "carousel",
+  "slot": "12:00 Eastern (second post of the day)",
+  "due_at": "2027-01-03T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:43 Melbourne, moved forward from 9 January; words read back here, equal to the queue."
+ },
+ {
+  "queue_id": "church-board",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca67fa67e7d5caa6f5fde",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2026-12-28T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-duel",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca67ffbf01ead73eec562",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2026-12-30T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-turn",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca67f19ced2050a920a84",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2027-01-01T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-chair",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca6802880381f19353ffd",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2027-01-03T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-roster",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca680b187c1e57c9b91ea",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2027-01-05T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-duel-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2ca681a67e7d5caa6f5fdf",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2027-01-03T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "ephesians-3-20-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2ca681f3f624c49fbb28e8",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2027-01-04T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "moved here on 24 Dec from 29 Dec 21:00 Eastern (new booking); words, film and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "church-turn-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2ca681f3f624c49fbb28ea",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2027-01-05T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked 24 Dec 16:00 Melbourne on Graham's yes to the twelve church clips; words, film, time and AI mark read back, equal to the queue"
+ },
+ {
+  "queue_id": "real-recording-1",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca932a67e7d5caa70628e",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-26T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files"
+ },
+ {
+  "queue_id": "real-recording-2",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ca933a67e7d5caa70628f",
+  "kind": "reel",
+  "slot": "16:00 Eastern",
+  "due_at": "2026-12-29T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "24 Dec 16:12 Melbourne: AI mark OFF on purpose (a real recording with only the real voice); words and film read back, equal to posts.md in the project files"
  }
 ]

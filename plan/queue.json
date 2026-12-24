@@ -1554,7 +1554,11 @@
    }
   ],
   "caption": "Is it my fault I am still sick?\n\n“Never blame the sick. There is not a single place in the Gospels where someone came to Jesus for healing, and He sent them away, telling them their faith was too small to be healed. Not one.”\n\nSend it to someone who needs to hear it.\n\nFrom my book, How to Pray for the Sick and Expect a Miracle, read by me (Chapter Thirteen). Jesus is the healer. Keep seeing your doctor. The pictures are made with AI.\n\n#HowToPrayForTheSick #JesusHeals #PrayerForHealing #PrayForTheSick #ChristianEncouragement",
-  "youtube": {
+  "text_source": "the recording's word-timing file, checked against the reading (the book's own text for Chapter Thirteen is not on the website)",
+  "repaired": true,
+  "note": "Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/.",
+  "time_eastern": "12:00",
+  "youtube_held": {
    "title": "Is it my fault I am still sick?",
    "description": "A free prayer for tonight: https://howtoprayforthesickandexpectamiracle.com/pray\n\n“Never blame the sick. There is not a single place in the Gospels where someone came to Jesus for healing, and He sent them away, telling them their faith was too small to be healed. Not one.”\n\nSend it to someone who needs to hear it.\n\nFrom How to Pray for the Sick and Expect a Miracle (Chapter Thirteen: When You Do Not See It Yet), read by Graham Marsland from the audiobook. The pictures are made with AI.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#JesusHeals #PrayerForHealing #PrayForTheSick",
    "categoryId": "22",
@@ -1567,10 +1571,7 @@
     "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
    }
   },
-  "text_source": "the recording's word-timing file, checked against the reading (the book's own text for Chapter Thirteen is not on the website)",
-  "repaired": true,
-  "note": "Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/.",
-  "time_eastern": "12:00"
+  "youtube_held_note": "24 December 2026: its Short gave its place to film-what-do-you-want. The video is ready for a later place (a new post is needed, the old one is used)."
  },
  {
   "id": "clothing-prayer",
@@ -1659,7 +1660,7 @@
  {
   "id": "clothing-roses",
   "kind": "reel",
-  "day": "2026-12-26",
+  "day": "2027-01-04",
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -1674,9 +1675,9 @@
     "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/button/somebody-12-roses.mp4"
    }
   ],
-  "caption": "Who came to see you?\n\nThink of the one who sat with you when you were sick. Send them this.\n\nThe T-shirt is “Moved with compassion”, for women, in pink. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "caption": "Who came to see you?\n\nSomebody sat with you when you were sick. Put this in your story, thank them by name, and ask everybody the same question.\n\nThe T-shirt is “Moved with compassion”, for women, in pink. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 12; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. Moved from 30 to 26 December in place of the drawn shop film.",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. Moved from 30 to 26 December in place of the drawn shop film. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\"). Moved on 24 December 2026 from 26 December to 4 January, for the new 90 second film.",
   "channels": [
    "instagram"
   ]
@@ -1721,7 +1722,6 @@
   "channels": [
    "youtube"
   ],
-  "day": "2026-12-27",
   "series": "film-clip",
   "ai": true,
   "verses": [
@@ -1747,7 +1747,10 @@
     ],
     "until_then": "https://youtu.be/3oUM_6GyFCk"
    }
-  }
+  },
+  "was_day": "2026-12-27",
+  "held": true,
+  "held_note": "24 December 2026: gave its place to real-recording-1-short; the whole film is a Short on 3 January. February at the earliest."
  },
  {
   "id": "clothing-film-90",
@@ -1780,7 +1783,7 @@
  {
   "id": "hebrews-13-8-repaired",
   "kind": "reel",
-  "slot": "12:00 Eastern (second post of the day)",
+  "slot": "morning",
   "topic": "Does Jesus still heal today?",
   "layout": "person",
   "media": [
@@ -1803,7 +1806,7 @@
    "instagram"
   ],
   "repaired": true,
-  "note": "Added 24 December 2026 in place of clothing-film-90. Last on Instagram 30 November. Book after 6 January, once the repaired look has been judged."
+  "note": "Added 24 December 2026 in place of clothing-film-90. Last on Instagram 30 November. Book after 6 January, once the repaired look has been judged. Now the first post of that day, because the podcast pictures moved to 3 January."
  },
  {
   "id": "stand-12",
@@ -1873,9 +1876,9 @@
     "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/clothing/button/somebody-15-falls.mp4"
    }
   ],
-  "caption": "Where will you wear it?\n\nIt goes with you to the shops, to the school gate and under a waterfall. The words on the back are what Jesus said to a man with leprosy.\n\nSend this to somebody who wonders if Jesus is willing. Ask how you can pray.\n\nThe jumper is “I am willing”, in cream. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "caption": "Where will you wear it?\n\nIt goes with you to the shops, to the school gate and under a waterfall. The words on the back are what Jesus said to a man with leprosy.\n\nPut it in your story, and ask everybody the same question: where would you wear it?\n\nThe jumper is “I am willing”, in cream. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): scene 15; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
   ],
@@ -1913,14 +1916,14 @@
   "channels": [
    "youtube"
   ],
-  "day": "2026-12-29",
+  "day": "2027-01-03",
   "series": "film",
   "ai": true,
   "verses": [
    "From Mark 1:40–42"
   ],
   "topic": "I am willing",
-  "note": "Booked by another chat at 12:27 UTC on 22 December 2026 (not recorded in this repository by that chat); recorded here by the chat that cut the film clips, so the daily task knows of it. The whole film 1 (upright, 53.2 s) as a Short; it replaces the Short of book-does-god-want-me-well that day.",
+  "note": "Booked by another chat at 12:27 UTC on 22 December 2026 (not recorded in this repository by that chat); recorded here by the chat that cut the film clips, so the daily task knows of it. The whole film 1 (upright, 53.2 s) as a Short; it replaces the Short of book-does-god-want-me-well that day. Moved on 24 December 2026 from 29 December to 3 January, in place of its own clip b.",
   "media": [
    {
     "type": "video",
@@ -1972,7 +1975,7 @@
  {
   "id": "stand-12-short",
   "kind": "short",
-  "day": "2026-12-30",
+  "day": "2027-01-09",
   "series": "verse",
   "layout": "person",
   "ai": true,
@@ -2005,7 +2008,7 @@
   "channels": [
    "youtube"
   ],
-  "note": "Its Reel kept its day; the Short gave way to the clothing clips on 23 December 2026. Repaired video and new words since 24 December 2026.",
+  "note": "Its Reel kept its day; the Short gave way to the clothing clips on 23 December 2026. Repaired video and new words since 24 December 2026. Moved on 24 December 2026 from 30 December to 9 January; real-recording-2-short has its place. Not yet in Buffer: book it when its day is near.",
   "repaired": true
  },
  {
@@ -2032,7 +2035,9 @@
   "channels": [
    "instagram"
   ],
-  "slot": "12:00 Eastern (second post of the day)"
+  "slot": "12:00 Eastern (second post of the day)",
+  "held": true,
+  "held_note": "24 December 2026: the new laundromat clip (living-laundry) went out that day in its place, and the book film took its booking in Buffer. Do not book it."
  },
  {
   "id": "paper-four-friends",
@@ -2102,7 +2107,6 @@
   "channels": [
    "youtube"
   ],
-  "day": "2027-01-01",
   "series": "film",
   "ai": true,
   "verses": [
@@ -2128,7 +2132,10 @@
     ],
     "until_then": "https://youtu.be/3oUM_6GyFCk"
    }
-  }
+  },
+  "was_day": "2027-01-01",
+  "held": true,
+  "held_note": "24 December 2026: gave its place to film-it-is-all-free-70; film-touch-his-cloak shows the same story and pictures on 26 December. The whole film is already on this channel. February at the earliest."
  },
  {
   "id": "paper-mother",
@@ -2185,9 +2192,9 @@
     "seconds": 5
    }
   ],
-  "caption": "Where did you read it?\n\nYou read a back when you are standing behind somebody. That is why the rest of it is written there.\n\nSend this to the friend who always stands behind you.\n\nThe hoodie is “Jesus Christ is the same yesterday and today and forever”, in navy. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "caption": "Where did you read it?\n\nYou read a back when you are standing behind somebody. That is why the rest of it is written there.\n\nPut it in your story, and ask everybody: what would you like to read on the back in front of you?\n\nThe hoodie is “Jesus Christ is the same yesterday and today and forever”, in navy. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files), scene 2; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
   ],
@@ -2199,7 +2206,6 @@
   "channels": [
    "youtube"
   ],
-  "day": "2027-01-03",
   "series": "film-clip",
   "ai": true,
   "verses": [
@@ -2226,7 +2232,10 @@
     ],
     "until_then": "https://youtu.be/3oUM_6GyFCk"
    }
-  }
+  },
+  "was_day": "2027-01-03",
+  "held": true,
+  "held_note": "24 December 2026: the whole film took its place on 3 January; the same story. February at the earliest."
  },
  {
   "id": "luke-6-19",
@@ -2251,7 +2260,6 @@
  {
   "id": "clothing-film-30",
   "kind": "reel",
-  "day": "2027-01-04",
   "series": "clothing",
   "layout": "somebody-told-me",
   "ai": true,
@@ -2266,12 +2274,15 @@
     "buffer_asset": "6b2bd54be1a24f9fd67aa29a"
    }
   ],
-  "caption": "Somebody told you. Who will you tell?\n\nThink of one person you know who is sick. Go and see them, and ask, \"Can I pray for you?\"\n\nIf you cannot go today, send them this first.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "caption": "Somebody told you. Who will you tell?\n\nAsk your church chat, with this film on top: who told you about Jesus? Every name is a story.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files): its ending and hashtags. The title and first words were written by the daily task; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
-  ]
+  ],
+  "was_day": "2027-01-04",
+  "held": true,
+  "held_note": "24 December 2026: the older cut; the new 90 second film of the same song is on Instagram on 26 December. Not to be posted unless the film thread has a new 30 seconds and Graham has said yes."
  },
  {
   "id": "clothing-bumper-short",
@@ -2395,12 +2406,14 @@
   "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". On another day than its Reel, so that the same clip is not on both channels on one day. 24 December: a new laundromat clip went out on this channel that day, so put another clip in this place (Buffer 6b2c02cefc91ca55f422ba29) in the daily run of 25 December.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "held_note": "24 December 2026: the new laundromat clip (living-laundry) went out that day in its place, and the book film took its booking in Buffer. Do not book it."
  },
  {
   "id": "ad-book",
   "kind": "reel",
-  "day": "2027-01-07",
+  "day": "2026-12-30",
   "series": "advertisement",
   "layout": "book-advertisement",
   "ai": true,
@@ -2428,7 +2441,8 @@
    }
   },
   "words_source": "plan/book-advertisement/post-words.md (project files): read again before booking",
-  "note": "Moved from 2027-01-06 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md)."
+  "note": "Moved from 2027-01-06 on 23 December 2026: the clothing takes four of seven days from 4 January (plan/growth-plan.md). 24 December: booked for 30 December on Instagram and 6 January on YouTube (US days). It names no price and no date, so it needs no remake.",
+  "slot": "12:00 Eastern (second post of the day)"
  },
  {
   "id": "clothing-bumper",
@@ -2448,9 +2462,9 @@
     "buffer_asset": "6b2c029a2ceabc4fb0938e85"
    }
   ],
-  "caption": "Who you gonna tell?\n\nThink of one person who needs to hear it today. Then think of a second.\n\nSend it to the first one now.\n\nThe jumper is “Heal the sick”, in pink. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "caption": "Who you gonna tell?\n\nThink of one person who needs to hear it today. Then think of a second.\n\nAsk it in your church chat, with this on top: who are you going to tell?\n\nThe jumper is “Heal the sick”, in pink. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files), scene 14; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
   ]
@@ -2550,8 +2564,10 @@
    }
   ],
   "caption": "Does God want me well?\n\nAt Marah the water was too bitter to drink. There God told His people one of His names: “I am the LORD who heals you.” (From Exodus 15:26)\n\nOne thing to do this week: write that verse on a card, put it where you will see it, and read it aloud every morning.\n\nIf you are still sick, you are not to blame.\n\nHear this question talked through, free, on the podcast at the link in my profile. Its two voices are made with artificial intelligence.\n\nJesus is the healer. Keep seeing your doctor.\n\n#HowToPrayForTheSick #PrayerForHealing #HealingPrayer #ChristianEncouragement #JesusHeals",
-  "day": "2027-01-09",
-  "words_source": "plan/episode-pictures/posts.json (project files)"
+  "day": "2027-01-03",
+  "words_source": "plan/episode-pictures/posts.json (project files)",
+  "slot": "12:00 Eastern (second post of the day)",
+  "note": "Moved forward from 9 January on 24 December 2026."
  },
  {
   "id": "clothing-stage",
@@ -2570,9 +2586,9 @@
     "seconds": 5
    }
   ],
-  "caption": "Who's coming with you?\n\nAt a concert, you spend two hours looking at the back in front of you. Give the row behind you something to read.\n\nSend this to the one you would take with you.\n\nThe hoodie is “Let us fix our eyes on Jesus”, in pink. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "caption": "Who's coming with you?\n\nAt a concert, you spend two hours looking at the back in front of you. Give the row behind you something to read.\n\nPut it in your story, and ask everybody the same question: who is coming with you?\n\nThe hoodie is “Let us fix our eyes on Jesus”, in pink. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files), scene 16; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
   ]
@@ -2766,9 +2782,9 @@
     "seconds": 5
    }
   ],
-  "caption": "Who told him?\n\nYou are never too old for a ball pit, and you are never the first to hear it. Who told you about Jesus?\n\nSend this to the one who told you.\n\nThe T-shirt is “Taking Jesus at His word”, in navy. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "caption": "Who told him?\n\nYou are never too old for a ball pit, and you are never the first to hear it. Who told you about Jesus?\n\nGo round the whole table tonight, and let everybody say one name.\n\nThe T-shirt is “Taking Jesus at His word”, in navy. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files), scene 3; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
   ]
@@ -3207,9 +3223,9 @@
     "seconds": 5
    }
   ],
-  "caption": "Say it louder!\n\nSome songs you sing under your breath. This is not one of them.\n\nSend this to the friend who sings with you.\n\nThe hoodie is “At the name of Jesus every knee should bow”, in pink. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "caption": "Say it louder!\n\nSome songs you sing under your breath. This is not one of them.\n\nUse our sound, and film the people you sing with.\n\nThe hoodie is “At the name of Jesus every knee should bow”, in pink. To find it, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
   "words_source": "shop-reels/somebody-told-me/moving/posts.md (project files), scene 5; read again before booking",
-  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening.",
+  "note": "Graham, 23 December 2026: \"we need to start putting the 5 second clips on socials\", \"replace things with them now\", \"Mix it up\". Day changed that evening. 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
   "channels": [
    "instagram"
   ]
@@ -3415,7 +3431,6 @@
    },
    "madeForKids": false
   },
-  "day": "2026-12-23",
   "verses": [
    "From Matthew 8:17"
   ],
@@ -3423,8 +3438,10 @@
    "youtube"
   ],
   "note": "Its Reel kept its day; the Short gave way to the clothing clips on 23 December 2026. In Buffer as draft 6b27218c8853afb10bf7bada: give the draft its date rather than make a second post. Repaired video since 23 December 2026. Moved to the evening place on 24 December 2026 (two Shorts a day to 6 January).",
-  "buffer_draft": "6b27218c8853afb10bf7bada",
-  "repaired": true
+  "repaired": true,
+  "was_day": "2026-12-23",
+  "held": true,
+  "held_note": "24 December 2026: its Short gave its place to film-get-up-and-walk. The video is ready for a later place (a new post is needed, the old one is used)."
  },
  {
   "id": "matthew-10-8",
@@ -5209,7 +5226,6 @@
  {
   "id": "reel-1-john-5-14-15-short",
   "kind": "short",
-  "day": "2026-12-26",
   "slot": "evening",
   "topic": "Does God hear me when I pray?",
   "layout": "person",
@@ -5245,7 +5261,10 @@
   "channels": [
    "youtube"
   ],
-  "repaired": true
+  "repaired": true,
+  "was_day": "2026-12-26",
+  "held": true,
+  "held_note": "24 December 2026: its Short gave its place to film-touch-his-cloak. The video is ready for a later place (a new post is needed, the old one is used)."
  },
  {
   "id": "christmas-film-short",
@@ -5286,7 +5305,7 @@
    "instagram"
   ],
   "time_eastern": "07:00",
-  "caption": "Whose birthday is it?\n\nAn angel told the shepherds: “Do not be afraid!” (From Luke 2:10) And they told everybody.\n\nWhat can you give Him? Pray for somebody who is sick today.\n\nSing it with us, then sign His card. Type this into your phone: JesusIsTheHealer.shop/christmas\n\nSend this to the one who told you about Him.\n\nMade with artificial intelligence. The people and the voices are not real. The birthday is.\n\nJesus is the healer. Keep seeing your doctor.\n\n#HappyBirthdayJesus #ChristmasDay #ChristianChristmas #JesusIsTheHealer #PrayForTheSick",
+  "caption": "Whose birthday is it?\n\nAn angel told the shepherds: “Do not be afraid!” (From Luke 2:10) And they told everybody.\n\nPut it in your story, and let everybody who follows you sing to Him today. Use our sound, and film your own table.\n\nThen put your whole family on His card. Type this into your phone: JesusIsTheHealer.shop/christmas\n\nAnd what can you give Him? Pray for somebody who is sick today.\n\nMade with artificial intelligence. The people and the voices are not real. The birthday is.\n\nJesus is the healer. Keep seeing your doctor.\n\n#HappyBirthdayJesus #ChristmasDay #ChristianChristmas #JesusIsTheHealer #PrayForTheSick",
   "series": "christmas",
   "layout": "birthday-film",
   "ai": true,
@@ -5303,7 +5322,7 @@
     "seconds": 35
    }
   ],
-  "note": "Graham, 23 December 2026, 11.54 pm Sydney, on a decision card: \"Yes, put it out\". From /mnt/project-files/shop-reels/christmas/."
+  "note": "Graham, 23 December 2026, 11.54 pm Sydney, on a decision card: \"Yes, put it out\". From /mnt/project-files/shop-reels/christmas/. 24 December 2026: words changed by \"Grow followers and book sales\", equal to Buffer."
  },
  {
   "id": "wear-film",
@@ -5328,8 +5347,8 @@
    }
   ],
   "words_source": "shop-reels/wear/words-and-posts.md (project files); read again before booking",
-  "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\".",
-  "caption": "What did you say?\n\nThink of the last back you stood behind. Now think of what yours could say.\n\nSend this to somebody who is braver on the back than out loud.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
+  "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\". 24 December 2026: words changed by \"Grow followers and book sales\", equal to Buffer.",
+  "caption": "What did you say?\n\nThink of the last back you stood behind. Now think of what yours could say.\n\nPut it in your story, and ask everybody the same question: what would yours say?\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
  },
  {
   "id": "wear-film-short",
@@ -5385,8 +5404,8 @@
    }
   ],
   "words_source": "shop-reels/wear/words-and-posts.md (project files); read again before booking",
-  "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\".",
-  "caption": "What did you say?\n\nYou can be shy and still say it.\n\nSend this to the quiet one in your family.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
+  "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\". 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
+  "caption": "What did you say?\n\nYou can be shy and still say it.\n\nAsk it in your family chat: if your back could say one thing, what would it say?\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
  },
  {
   "id": "wear-scene-1-short",
@@ -5499,8 +5518,8 @@
    }
   ],
   "words_source": "shop-reels/wear/words-and-posts.md (project files); read again before booking",
-  "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\".",
-  "caption": "Who's behind you?\n\nIn the queue, on the escalator, at the school gate: somebody is always behind you.\n\nSend this to the friend who always stands behind you.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
+  "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\". 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
+  "caption": "Who's behind you?\n\nIn the queue, on the escalator, at the school gate: somebody is always behind you.\n\nPut it in your story, and ask everybody: what do you want the person behind you to read?\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
  },
  {
   "id": "wear-scene-2-short",
@@ -5613,8 +5632,8 @@
    }
   ],
   "words_source": "shop-reels/wear/words-and-posts.md (project files); read again before booking",
-  "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\".",
-  "caption": "What will you do?\n\nSomebody asks about your back. That is the moment to turn around.\n\nSend this to somebody who would turn around.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
+  "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\". 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
+  "caption": "What will you do?\n\nSomebody asks about your back. That is the moment to turn around.\n\nAsk it in your church chat: has a stranger ever asked you about Jesus?\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
  },
  {
   "id": "wear-scene-5-short",
@@ -5735,7 +5754,6 @@
     "until_then": "https://youtu.be/3oUM_6GyFCk"
    }
   },
-  "day": "2026-12-24",
   "verses": [
    "Hebrews 13:8"
   ],
@@ -5743,7 +5761,10 @@
    "youtube"
   ],
   "repaired": true,
-  "note": "New on 24 December 2026 for the evening place (two Shorts a day to 6 January; README)."
+  "note": "New on 24 December 2026 for the evening place (two Shorts a day to 6 January; README).",
+  "was_day": "2026-12-24",
+  "held": true,
+  "held_note": "24 December 2026: gave its place to film-it-is-all-free-30; film-what-do-you-want carries the same verse on 25 December."
  },
  {
   "id": "jeremiah-17-14-short",
@@ -5815,7 +5836,7 @@
     "until_then": "https://youtu.be/3oUM_6GyFCk"
    }
   },
-  "day": "2026-12-29",
+  "day": "2027-01-04",
   "verses": [
    "From Ephesians 3:20"
   ],
@@ -5823,7 +5844,7 @@
    "youtube"
   ],
   "repaired": true,
-  "note": "New on 24 December 2026 for the evening place (two Shorts a day to 6 January; README)."
+  "note": "New on 24 December 2026 for the evening place (two Shorts a day to 6 January; README). Moved on 24 December 2026 from 29 December to 4 January; church-board has its place."
  },
  {
   "id": "psalm-103-3-short",
@@ -5948,7 +5969,7 @@
  {
   "id": "paper-soldier-short",
   "kind": "short",
-  "day": "2026-12-25",
+  "day": "2026-12-29",
   "series": "story-film",
   "layout": "paper-world",
   "ai": true,
@@ -5979,11 +6000,10 @@
    }
   },
   "words_source": "plan/story-films/posts.json (project files): read again before booking",
-  "note": "Version 2 since 24 December 2026: opens close to the people with one large line, and the voice begins at once. Never book the old file. Moved to the evening place on 24 December 2026 (two Shorts a day to 6 January).",
+  "note": "Version 2 since 24 December 2026: opens close to the people with one large line, and the voice begins at once. Never book the old file. Moved to the evening place on 24 December 2026 (two Shorts a day to 6 January). Moved on 24 December 2026 from the evening of 25 December to 29 December for the new \"Somebody Told Me\".",
   "channels": [
    "youtube"
-  ],
-  "slot": "evening"
+  ]
  },
  {
   "id": "on-spotify",
@@ -6182,7 +6202,6 @@
  {
   "id": "film-call-him-short",
   "kind": "short",
-  "day": "2026-12-28",
   "series": "film",
   "layout": null,
   "ai": true,
@@ -6207,6 +6226,781 @@
   "channels": [
    "youtube"
   ],
-  "note": "Booked by \"Grow followers and book sales\"."
+  "note": "Booked by \"Grow followers and book sales\".",
+  "was_day": "2026-12-28",
+  "held": true,
+  "held_note": "24 December 2026: gave its place to film-my-friend-is-sick; film-what-do-you-want tells the same verses on 25 December and paper-blind-man on 28 January, so February at the earliest. Afterwards set its related video to the night prayer."
+ },
+ {
+  "id": "film-get-up-and-walk",
+  "kind": "short",
+  "day": "2026-12-23",
+  "series": "film",
+  "layout": "gospel-film",
+  "ai": true,
+  "topic": "He asked for a coin. He got up and walked!",
+  "verses": [
+   "Acts 3:6"
+  ],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/get-up-and-walk-14s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c890fa2e584b19b54d6d3",
+    "seconds": 13.75
+   }
+  ],
+  "youtube": {
+   "title": "He asked for a coin. He got up and walked! | Acts 3:6",
+   "description": "Pray for somebody who is sick, tonight and free: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=get-up-and-walk\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nHe asked for a coin. He got up and walked.\n\n“Silver or gold I do not have, but what I have I give you: In the name of Jesus Christ of Nazareth, get up and walk!” (Acts 3:6)\n\nPut this in your church chat, and ask everybody: who can we pray for today?\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle. The people, the pictures and the music are made with AI. The words are from the Bible (Berean Standard Bible).\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#Jesus #BibleStory #PrayForTheSick",
+   "categoryId": "1",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). From /mnt/project-files/shop-reels/vision-film/gospel-films/; last version, said by its film thread. YouTube only until he says otherwise. Took the place of matthew-8-17-short."
+ },
+ {
+  "id": "film-what-do-you-want",
+  "kind": "short",
+  "day": "2026-12-25",
+  "series": "film",
+  "layout": "gospel-film",
+  "ai": true,
+  "topic": "What do you want Me to do for you?",
+  "verses": [
+   "Mark 10:51",
+   "Hebrews 13:8"
+  ],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/what-do-you-want-me-to-do-for-you-30s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c8910e38776fb6ffd2aaf",
+    "seconds": 30
+   }
+  ],
+  "youtube": {
+   "title": "“What do you want Me to do for you?” Jesus is still asking | Mark 10:51",
+   "description": "Tell Him tonight, with a free prayer: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=what-do-you-want\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nImagine you cannot see. Then you hear Him ask you: “What do you want Me to do for you?” (Mark 10:51)\n\n“Jesus Christ is the same yesterday and today and forever.” (Hebrews 13:8) He is still asking.\n\nWhat would you say to Him? Ask everybody at your table the same question.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle. The people, the pictures and the music are made with AI. The words are from the Bible (Berean Standard Bible).\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#Jesus #BibleStory #PrayForTheSick",
+   "categoryId": "1",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). From /mnt/project-files/shop-reels/vision-film/gospel-films/; last version, said by its film thread. YouTube only until he says otherwise. Took the place of book-is-it-my-fault."
+ },
+ {
+  "id": "film-touch-his-cloak",
+  "kind": "short",
+  "day": "2026-12-26",
+  "series": "film",
+  "layout": "gospel-film",
+  "ai": true,
+  "topic": "What if I only touch His cloak?",
+  "verses": [
+   "Mark 5:34"
+  ],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/what-if-i-only-touch-his-cloak-10s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c8912a2e584b19b54d6d7",
+    "seconds": 10
+   }
+  ],
+  "youtube": {
+   "title": "What if I only touch His cloak? | Mark 5:34",
+   "description": "Are you the one who is sick? Pray here, free: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=touch-his-cloak\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nWhat if I only touch His cloak?\n\n“Daughter,” said Jesus, “your faith has healed you. Go in peace and be free of your affliction.” (Mark 5:34)\n\nSend this to someone who has been sick for a long time, and pray for them by name.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle. The people, the pictures and the music are made with AI. The words of Jesus are from the Bible (Berean Standard Bible).\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#Jesus #BibleStory #PrayForTheSick",
+   "categoryId": "1",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). From /mnt/project-files/shop-reels/vision-film/gospel-films/; last version, said by its film thread. YouTube only until he says otherwise. Took the place of reel-1-john-5-14-15-short."
+ },
+ {
+  "id": "film-my-friend-is-sick",
+  "kind": "short",
+  "day": "2026-12-28",
+  "series": "living-film",
+  "layout": "living-film",
+  "ai": true,
+  "topic": "My friend is sick. What do I say?",
+  "verses": [],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/410e850289ee4406718bf846282b7dcb6fdd1fdc/media/clothing-youtube/somebody-told-me/friend.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c895ba058d7495b461494",
+    "seconds": 30
+   }
+  ],
+  "youtube": {
+   "title": "My friend is sick. What do I say?",
+   "description": "Somebody you love is sick? Pray here, free: https://howtoprayforthesickandexpectamiracle.com/someone-i-love-is-sick?utm_source=youtube&utm_medium=short&utm_content=my-friend-is-sick\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nMy friend is sick. What do I bring her? What do I say? What if I’m frightened?\n\nBring a prayer. Go anyway.\n\nPut this where all your friends will see it, and ask them: who can we go and see this week?\n\nThe people, places and song are made with AI. The book, the cards and the clothes are real.\n\nIf you are still sick, you are not to blame. This is not a promise of healing.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#PrayForTheSick #Jesus #ChristianFriends",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). The shop's channel shows it on 24 December US; that channel leaves 28 December US free of it. Took the place of film-call-him-short."
+ },
+ {
+  "id": "film-it-is-all-free-30",
+  "kind": "short",
+  "day": "2026-12-24",
+  "series": "living-film",
+  "layout": "living-film",
+  "ai": true,
+  "topic": "What does a prayer cost me?",
+  "verses": [
+   "From John 19:30"
+  ],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/it-is-all-free-30s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c914fa757e353b427401a",
+    "seconds": 31.5
+   }
+  ],
+  "youtube": {
+   "title": "What does a prayer cost me?",
+   "description": "A prayer for tonight, and it costs nothing: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=it-is-all-free\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nWhat does a prayer cost me? What if I can’t sleep now? What do I send to her?\n\nA prayer, a page for the night, prayer cards to send and the whole audiobook are on our website, free.\n\nWho paid for all of this? “It is finished.” (From John 19:30)\n\nPut this where everybody will see it, and ask them: who needs a prayer today?\n\nThe people, places and song are made with AI.\n\nIf you are still sick, you are not to blame. This is not a promise of healing.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#Jesus #GospelMusic #PrayForTheSick",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). Last version, said by \"Make 5 second ministry ads\" at 14:27 Melbourne. YouTube only until he says otherwise. The 70 seconds takes the place of film-short-daughter on 1 January once its last version is ready. When the app opens, this film needs a new cut (it says that the app is coming)."
+ },
+ {
+  "id": "film-it-is-all-free-70",
+  "kind": "short",
+  "day": "2027-01-01",
+  "series": "living-film",
+  "layout": "living-film",
+  "ai": true,
+  "topic": "Who is praying with me?",
+  "verses": [
+   "From John 4:50"
+  ],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/it-is-all-free-70s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c9937a8521f015f9ac731",
+    "seconds": 71.5
+   }
+  ],
+  "youtube": {
+   "title": "Who is praying with me? Fourteen questions, one answer",
+   "description": "Pray with us tonight, free: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=it-is-all-free-70\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nWho is praying with me? What if I have questions? What did the father hear? Fourteen people ask, and every one of them gets an answer.\n\n“Go,” said Jesus, “your son will live.” (From John 4:50)\n\nWho paid for all of this? “It is finished.” (From John 19:30)\n\nAsk it in your church chat: which one of the fourteen is you?\n\nThe people, places and song are made with AI.\n\nIf you are still sick, you are not to blame. This is not a promise of healing.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#Jesus #GospelMusic #PrayForTheSick",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). Last version, said by \"Make 5 second ministry ads\" at 15:01 Melbourne. YouTube only until he says otherwise. CHECK IN THE RUN OF 1 JANUARY: the film says twice that the prayer app is coming; if the app has opened by then, move this post to draft and ask that thread for a new cut."
+ },
+ {
+  "id": "somebody-new-90-short",
+  "kind": "short",
+  "day": "2026-12-25",
+  "series": "clothing",
+  "layout": "somebody-told-me-living",
+  "ai": true,
+  "verses": [],
+  "topic": "Somebody Told Me, the new film",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca5b32b17905d139d9868",
+    "cover_offset_ms": 1500,
+    "seconds": 90,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/1ade296a14220bb7fe6fbad5d0ce389fbf43e96c/media/clothing-youtube/somebody-told-me/new90.mp4"
+   }
+  ],
+  "youtube": {
+   "title": "Who told you about Jesus? Eighteen people, one song",
+   "description": "The clothes in this film: https://jesusisthehealer.shop/?utm_source=youtube&utm_medium=short&utm_content=somebody-new-90\nA link cannot be pressed in a Short, so type JesusIsTheHealer.shop into your phone.\n\nSomebody told somebody, who told somebody, who told you. Who is next?\n\nPlay it at the table today, and go round: who told you about Jesus?\n\nThe free audiobook and a free prayer: https://howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, animals, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #gospelmusic #prayforthesick #christianstreetwear",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "words_source": "media/clothing-youtube/somebody-told-me/meta.json, entry new90, on branch claude/project-thread-zpll3q",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, on a decision card: \"Yes, put it out\" (the shop's YouTube on Christmas Day, \"then our other channels\"). A new cut, not the film of 23 December. The shop's channel shows it on 24 December US, so here the evening of 25 December.",
+  "channels": [
+   "youtube"
+  ],
+  "slot": "evening"
+ },
+ {
+  "id": "somebody-new-90",
+  "kind": "reel",
+  "day": "2026-12-26",
+  "series": "clothing",
+  "layout": "somebody-told-me-living",
+  "ai": true,
+  "verses": [],
+  "topic": "Somebody Told Me, the new film",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca5b32b17905d139d9868",
+    "cover_offset_ms": 1500,
+    "seconds": 90,
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/1ade296a14220bb7fe6fbad5d0ce389fbf43e96c/media/clothing-youtube/somebody-told-me/new90.mp4"
+   }
+  ],
+  "caption": "Who told you about Jesus?\n\nSomebody told somebody, who told somebody, who told you. Eighteen people, one song.\n\nPlay it for the whole family, or put it in your church chat, and go round: who told you? Every name is a story.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, animals, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #gospelmusic #prayforthesick #christianstreetwear",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, on a decision card: \"Yes, put it out\" (the shop's YouTube on Christmas Day, \"then our other channels\"). A new cut, not the film of 23 December. In place of clothing-roses, which moved to 4 January.",
+  "channels": [
+   "instagram"
+  ]
+ },
+ {
+  "id": "church-board",
+  "kind": "reel",
+  "day": "2026-12-28",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "When do you pray for someone who is sick?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/board.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca600a058d7495b46324f"
+   }
+  ],
+  "caption": "When do you pray for someone who is sick?\n\nSunday at ten is a good time. So is Tuesday at two in the morning.\n\nPut this in your church chat and ask: who needs prayer tonight?\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "church-board-short",
+  "kind": "short",
+  "day": "2026-12-29",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "When do you pray for someone who is sick?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/board.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca600a058d7495b46324f"
+   }
+  ],
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "youtube"
+  ],
+  "youtube": {
+   "title": "When do you pray for someone who is sick?",
+   "description": "For your church: https://howtoprayforthesickandexpectamiracle.com/church?utm_source=youtube&utm_medium=short&utm_content=church-board\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nSunday at ten is a good time. So is Tuesday at two in the morning.\n\nPut this in your church chat and ask: who needs prayer tonight?\n\nThis is from the prayer app we are building for churches. It opens soon.\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#PrayForTheSick #Church #Jesus",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "slot": "evening"
+ },
+ {
+  "id": "church-duel",
+  "kind": "reel",
+  "day": "2026-12-30",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "Two churches. One phone. Who will be first?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/duel.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca6012b17905d139d98b7"
+   }
+  ],
+  "caption": "Two churches. One phone. Who will be first?\n\nOne minister is quick. The other one is quicker.\n\nSend this to the church across the road, and to your own pastor.\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "church-duel-short",
+  "kind": "short",
+  "day": "2027-01-03",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "Two churches. One phone. Who will be first?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/duel.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca6012b17905d139d98b7"
+   }
+  ],
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "youtube"
+  ],
+  "youtube": {
+   "title": "Two churches, one phone. Who will be first?",
+   "description": "For your church: https://howtoprayforthesickandexpectamiracle.com/church?utm_source=youtube&utm_medium=short&utm_content=church-duel\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nOne minister is quick. The other one is quicker.\n\nSend this to the church across the road, and to your own pastor.\n\nThis is from the prayer app we are building for churches. It opens soon.\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#PrayForTheSick #Church #Jesus",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "slot": "evening"
+ },
+ {
+  "id": "church-turn",
+  "kind": "reel",
+  "day": "2027-01-01",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "Whose turn is it?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/turn.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca603a2e584b19b54f4d4"
+   }
+  ],
+  "caption": "Whose turn is it?\n\nThe biker. The nurse. The man with the flowers. You.\n\n“Every one of them is someone Jesus loves.” From Chapter Fourteen of my book, read by me.\n\nPut this where all your friends will see it, and ask: which one are you?\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI. The voice is mine.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "church-turn-short",
+  "kind": "short",
+  "day": "2027-01-05",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "Whose turn is it?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/turn.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca603a2e584b19b54f4d4"
+   }
+  ],
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "youtube"
+  ],
+  "youtube": {
+   "title": "Whose turn is it with Jesus?",
+   "description": "For your church: https://howtoprayforthesickandexpectamiracle.com/church?utm_source=youtube&utm_medium=short&utm_content=church-turn\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nThe biker. The nurse. The man with the flowers. You.\n\n“Every one of them is someone Jesus loves.” From Chapter Fourteen of my book, read by me.\n\nPut this where all your friends will see it, and ask: which one are you?\n\nThis is from the prayer app we are building for churches. It opens soon.\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI. The voice is mine.\n\n#PrayForTheSick #Church #Jesus",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "slot": "evening"
+ },
+ {
+  "id": "church-chair",
+  "kind": "reel",
+  "day": "2027-01-03",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "Who was not there on Sunday?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/chair.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca604a2e584b19b54f4d7"
+   }
+  ],
+  "caption": "Who was not there on Sunday?\n\nA name came to you just now. Pray for that person today, and then tell them that you did.\n\nPut this in your church chat and ask: who are we missing?\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "church-roster",
+  "kind": "reel",
+  "day": "2027-01-05",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "Who is on the roster today?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/roster.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca605e38776fb6ffd48be"
+   }
+  ],
+  "caption": "Who is on the roster today?\n\nJoan did the flowers. Bill did the tea. One name never comes off.\n\n“If Jesus healed yesterday, He heals today.” From Chapter One of my book, read by me.\n\nSend this to everybody on a roster at your church.\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI. The voice is mine.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "church-roster-short",
+  "kind": "short",
+  "day": "2027-01-07",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "Who is on the roster today?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/roster.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca605e38776fb6ffd48be"
+   }
+  ],
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "youtube"
+  ],
+  "youtube": {
+   "title": "Does Jesus still heal today?",
+   "description": "For your church: https://howtoprayforthesickandexpectamiracle.com/church?utm_source=youtube&utm_medium=short&utm_content=church-roster\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nJoan did the flowers. Bill did the tea. One name never comes off.\n\n“If Jesus healed yesterday, He heals today.” From Chapter One of my book, read by me.\n\nSend this to everybody on a roster at your church.\n\nThis is from the prayer app we are building for churches. It opens soon.\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI. The voice is mine.\n\n#PrayForTheSick #Church #Jesus",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  }
+ },
+ {
+  "id": "church-hospital",
+  "kind": "reel",
+  "day": "2027-01-07",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "Who keeps it free for him?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/hospital.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca606a8521f015f9ad3d8"
+   }
+  ],
+  "caption": "Who keeps it free for him?\n\nHe is in a hospital bed, and his church is across the water. With the app, he could ask his church to pray, from that bed.\n\nA church like yours keeps it free. Its year helps pay for the app, so that every person can use it free.\n\nSend this to the people who visit the sick in your church.\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "church-pews",
+  "kind": "reel",
+  "day": "2027-01-09",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "Who in your church is sick, and has told nobody?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/pews.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca607a757e353b4275509"
+   }
+  ],
+  "caption": "Who in your church is sick, and has told nobody?\n\nYou can sit in a full church and carry it alone. It does not have to be so.\n\nAsk your small group this week: what can we pray for?\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "church-lock",
+  "kind": "reel",
+  "day": "2027-01-11",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "Is church over when the door is locked?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/lock.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca6092549fc126c0d0673"
+   }
+  ],
+  "caption": "Is church over when the door is locked?\n\nNo. All over town there is a light on in a window, and somebody there can pray.\n\nSend this to everybody who locks up, stacks chairs or turns off the lights.\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "church-kitchen",
+  "kind": "reel",
+  "day": "2027-01-13",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "What can she do from her kitchen table?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/kitchen.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca60a6d3bd61a1126cb6f"
+   }
+  ],
+  "caption": "What can she do from her kitchen table?\n\nShe can pray. That is not a small job.\n\nSend this to everybody you know who cannot get to church now. They are still needed.\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "church-qr",
+  "kind": "reel",
+  "day": "2027-01-15",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "How does a church begin?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/qr.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca60ba2e584b19b54f4db"
+   }
+  ],
+  "caption": "How does a church begin?\n\nYou point your phone. You reserve a place. Nobody pays yet.\n\nSend this to the people who work the screen on Sunday.\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "church-get",
+  "kind": "reel",
+  "day": "2027-01-17",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "What does a church get?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/get.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca60ca8521f015f9ad3dc"
+   }
+  ],
+  "caption": "What does a church get?\n\nA place of its own in the app. And for each person: the book, the audiobook, and the course as soon as it is recorded.\n\nShow this to the people who decide things at your church.\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "church-money",
+  "kind": "reel",
+  "day": "2027-01-19",
+  "series": "church",
+  "layout": "church-clip",
+  "ai": true,
+  "verses": [],
+  "topic": "How much is it for a church?",
+  "media": [
+   {
+    "type": "video",
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/church/money.mp4",
+    "seconds": 5,
+    "cover_offset_ms": 4500,
+    "buffer_asset": "6b2ca60ee38776fb6ffd48c3"
+   }
+  ],
+  "caption": "How much is it for a church?\n\nAbout a dollar a week, for each person. A church pays for its year, and that year helps pay for the app, so that every person can use it free. Nobody pays yet. You only reserve a place.\n\nSend this to the people who look after the money at your church. They will be glad that you asked first.\n\nThis is from the prayer app we are building for churches. It opens soon. To see it, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforthesick #church #pastor #churchlife #jesusisthehealer",
+  "words_source": "plan/posts/church-clips/posts.md (project files)",
+  "note": "Graham, 24 December 2026, 3.52 pm Melbourne, decision card: \"Yes, the twelve clips\" (the church clips, on social media, from Tuesday 29 December). The words say the app opens soon: check that before booking and on the day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern (third post of the day)"
+ },
+ {
+  "id": "real-recording-1",
+  "kind": "reel",
+  "day": "2026-12-26",
+  "series": "real-recording",
+  "layout": "real-recording",
+  "ai": false,
+  "verses": [],
+  "topic": "A real recording",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca8eaa757e353b42757b8",
+    "seconds": 5
+   }
+  ],
+  "words_source": "project files, brian-testimony/five-second-clips/posts.md",
+  "note": "Graham, 24 December 2026: his yes to 5 second clips of this real recording, mixed with the others (his words are in the project memory, brian-testimony.md). A real recording with only the real voice: AI mark OFF. The film and the words are NOT kept in this public repository: project files, brian-testimony/five-second-clips/posts.md. If the person ever asks, delete the posts the same day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "12:00 Eastern"
+ },
+ {
+  "id": "real-recording-1-short",
+  "kind": "short",
+  "day": "2026-12-27",
+  "series": "real-recording",
+  "layout": "real-recording",
+  "ai": false,
+  "verses": [],
+  "topic": "A real recording",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca8eaa757e353b42757b8",
+    "seconds": 5
+   }
+  ],
+  "words_source": "project files, brian-testimony/five-second-clips/posts.md",
+  "note": "Graham, 24 December 2026: his yes to 5 second clips of this real recording, mixed with the others (his words are in the project memory, brian-testimony.md). A real recording with only the real voice: AI mark OFF. The film and the words are NOT kept in this public repository: project files, brian-testimony/five-second-clips/posts.md. If the person ever asks, delete the posts the same day.",
+  "channels": [
+   "youtube"
+  ],
+  "slot": "09:50 Eastern"
+ },
+ {
+  "id": "real-recording-2",
+  "kind": "reel",
+  "day": "2026-12-29",
+  "series": "real-recording",
+  "layout": "real-recording",
+  "ai": false,
+  "verses": [],
+  "topic": "A real recording",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca8eaa2e584b19b54f77a",
+    "seconds": 5
+   }
+  ],
+  "words_source": "project files, brian-testimony/five-second-clips/posts.md",
+  "note": "Graham, 24 December 2026: his yes to 5 second clips of this real recording, mixed with the others (his words are in the project memory, brian-testimony.md). A real recording with only the real voice: AI mark OFF. The film and the words are NOT kept in this public repository: project files, brian-testimony/five-second-clips/posts.md. If the person ever asks, delete the posts the same day.",
+  "channels": [
+   "instagram"
+  ],
+  "slot": "16:00 Eastern"
+ },
+ {
+  "id": "real-recording-2-short",
+  "kind": "short",
+  "day": "2026-12-30",
+  "series": "real-recording",
+  "layout": "real-recording",
+  "ai": false,
+  "verses": [],
+  "topic": "A real recording",
+  "media": [
+   {
+    "type": "video",
+    "buffer_asset": "6b2ca8eaa2e584b19b54f77a",
+    "seconds": 5
+   }
+  ],
+  "words_source": "project files, brian-testimony/five-second-clips/posts.md",
+  "note": "Graham, 24 December 2026: his yes to 5 second clips of this real recording, mixed with the others (his words are in the project memory, brian-testimony.md). A real recording with only the real voice: AI mark OFF. The film and the words are NOT kept in this public repository: project files, brian-testimony/five-second-clips/posts.md. If the person ever asks, delete the posts the same day.",
+  "channels": [
+   "youtube"
+  ],
+  "slot": "10:35 Eastern"
  }
 ]
