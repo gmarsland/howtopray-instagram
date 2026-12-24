@@ -1,7 +1,7 @@
 // The course: reads its pages, pictures and functions from one fixed commit, checks each one, and puts them on the site.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/8f9bf17238fe49c75809f9e1914e9da6a713e19a/web/course/';
+const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/2c565f6001b8a6800773587788484d70056462d4/web/course/';
 for (const d of ['public/films/course-v1', 'public/course', 'api/course', 'lib', 'scripts/course']) mkdirSync(d, { recursive: true });
 await Promise.all([
   ['lib/course.js', 'lib/course.js', 'a2ef7c5a18940f17e04b73d03aa6880fa72db88f'],
@@ -9,7 +9,7 @@ await Promise.all([
   ['api/open.js', 'api/course/open.js', 'ec99e8b1c6567395312bc374a7d2d289c3199ffe'],
   ['api/send-link.js', 'api/course/send-link.js', '8bb456ae92602f2ef400343bb4ce1fdd32359904'],
   ['api/status.js', 'api/course/status.js', '81d4ddaa70ebc19ff01320ed3c81d3a868935521'],
-  ['step.mjs', 'scripts/course/step.mjs', 'a04d35be230812cfbf9cd236deed0ead03667a91'],
+  ['step.mjs', 'scripts/course/step.mjs', 'd29ace4fc30b5a8623c39693ee8e695eb8525a03'],
   ['films.json', 'scripts/course/films.json', '5df00a15160e0ce6cb9f3eac2788fecbf1de6f27'],
   ['film.json', 'scripts/course/film.json', '3f1009bc5f1308aad60dc329a21621a7e6e2ecc3'],
   ['hall.html', 'scripts/course/hall.html', 'eb6764bbecac79dba3618b375fd9410f9c3493e9'],
@@ -18,6 +18,8 @@ await Promise.all([
   ['watch.html', 'scripts/course/watch.html', '92d723d461631825e0b14119e1c21edceb8b09d0'],
   ['watch.js', 'scripts/course/watch.js', '7a23e773fe6dbab9243e8c228f2b568ff21ffc30'],
   ['common.css', 'scripts/course/common.css', 'a7663575ea370043f83e81f50e543757bd545d1e'],
+  ['gift.js', 'scripts/course/gift.js', '636d2bba6195d660f05aba58b3413edd868137f8'],
+  ['listen.js', 'scripts/course/listen.js', 'cb06f3a531d43c566316af3dc7850a37a271ab62'],
   ['files/c00-v1.mp4', 'public/films/course-v1/c00-v1.mp4', '75c4a10681f2b4d21d216d355ffb5f7718c38f12'],
   ['files/c00-v1.webp', 'public/films/course-v1/c00-v1.webp', '997f801416c507250eeead5523cf6360ea9e29a2'],
   ['files/c00-v1s.mp4', 'public/films/course-v1/c00-v1s.mp4', '2225bf874a8890cf92d824bbe04c383c75c8984a'],
