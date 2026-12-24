@@ -3,7 +3,7 @@
 // This step runs last, because it borrows the finished shell of /start (switch, follow buttons, foot). If a place it looks for is gone, the build stops.
 // To take it away: take gaps-load.mjs out of patch-last.mjs, and its redirects out of vercel.json.
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, renameSync } from 'node:fs';
-const NEW = '/films/gaps-v1/', V = '1', SITE = 'https://howtoprayforthesickandexpectamiracle.com';
+const NEW = '/films/gaps-v2/', V = '1', SITE = 'https://howtoprayforthesickandexpectamiracle.com';
 const SHOP = 'https://jesusisthehealer.shop/?utm_source=book-site&amp;utm_medium=foot';
 const fail = (m) => { console.error('Gaps: ' + m); process.exit(1); };
 const swap = (t, a, b, what) => { if (t.split(a).length !== 2) fail(what); return t.replace(a, () => b); };
@@ -57,9 +57,12 @@ export default async (get, root = './', words = './pages.mjs', open = false) => 
     for (const re of [/(<link rel='canonical' href=')[^']*/, /(<meta property='og:url' content=')[^']*/]) h = h.replace(re, (m, a) => { k++; return a + SITE + p.path; });
     h = h.replace('<a href="/start" aria-current="true">', () => { k++; return `<a href="${p.path}" aria-current="true">`; });
     if (k !== 7) fail('the head of /start');
-    let i = 0; const ids = [...row[0].matchAll(/data-id="([a-z]+)"/g)].map((x) => x[1]); if (ids.length !== 3) fail('the three windows of /start');
-    const win = !p.windows ? row[0].slice(row[0].indexOf('<div class="s-band"')) : ids.reduce((r, id) => { const to = p.windows[i++]; return r.replace(`data-id="${id}"`, `data-id="@${to}"`).replace(`/w/${id}.webp`, `/w/@${to}.webp`); }, row[0]).replace(/@/g, '');
-    writeFileSync(at(p.path), `${h}<main id="main" class="gp">\n<section class='ph st '><div class='wrap'>\n<p class='kicker'>${p.kicker}</p>\n<h1>${p.h1}</h1>\n<p class='lede'>${p.lede}</p>\n</div>${win}</section>\n${p.main.join('\n')}\n${tail}`);
+    const ids = [...row[0].matchAll(/data-id="([a-z]+)"/g)].map((x) => x[1]); if (ids.length !== 3) fail('the three windows of /start');
+    const band = row[0].slice(row[0].indexOf('<div class="s-band"'));
+    const top = p.head || `<section class='ph st gp-${p.path.slice(1)}'><div class='wrap'>\n<p class='kicker'>${p.kicker}</p>\n<h1>${p.h1}</h1>\n<p class='lede'>${p.lede}</p>\n</div>${p.scene || band}</section>`;
+    /* street.js needs the street; /jesus has a road of its own */
+    const end = p.head ? swap(tail, '<script src="/films/street-v1/street.js?2"></script>\n', '', 'the street on /start') : tail;
+    writeFileSync(at(p.path), `${h}<main id="main" class="gp">\n${top}\n${p.main.join('\n')}\n${end}`);
   }
   /* the app, in the words of the day */
   const app = `<b>The free prayer app</b><span>Ask for prayer by video, and pray for others. ${DAY[+open]}</span>`;
