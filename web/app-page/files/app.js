@@ -63,13 +63,16 @@
   // One press. The hills fill with people, the sky grows light, and on Ruth's own phone the number climbs.
   var press = $('#press'), pray = $('#pray'), number = $('[data-n]'), come = $('video.come'), LAST = 214;
   number.textContent = '0';
+  if (!calm && window.IntersectionObserver) { var soon = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { soon.disconnect(); load(come); come.preload = 'auto'; } }, { threshold: 0.3 }); soon.observe($('.phone')); }
   pray.addEventListener('click', function () {
     if (press.classList.contains('lit')) return;
     count('App page: pressed Pray');
     press.classList.add('lit'); pray.setAttribute('aria-disabled', 'true'); $('[data-word]').textContent = 'Prayed';
     $('[data-toast]').textContent = 'You prayed for Ruth. They will know.';
     come.removeAttribute('data-wait'); run(come);
-    if (calm) { number.textContent = LAST; $('img.come').style.opacity = 1; return; }
+    function still() { $('img.come').style.opacity = 1; }
+    if (calm) { number.textContent = LAST; still(); return; }
+    setTimeout(function () { if (!come.classList.contains('on')) still(); }, 2500);   // held still, or a slow connection: the picture instead
     var t0 = performance.now(), LONG = 5200;
     (function on(now) { var x = Math.min(1, Math.max(0, (now - t0 - 700) / LONG)); number.textContent = Math.max(1, Math.round(LAST * x * x * (3 - 2 * x))); if (x < 1) requestAnimationFrame(on); })(t0);
   });
