@@ -97,3 +97,20 @@ test('reserving: the letter has the price, the end and the link; New Zealand and
 test('a church’s letters never say what we may not say', async () => {
   clock(BEFORE); for (const f of [{}, { country: 'us' }, { pays: '100' }]) { sent.length = 0; await post(year, { church: 'Hope', town: 'Perth', country: 'au', size: '100', name: 'Jo', email: 'a@b.co', ...f }); for (const m of sent) assert.ok(!/—|–|you save|donat|charity|solicitor has|approved by|private|secure|free for ever|won’t|don’t|can’t|we’ll/i.test(m.text), m.text); }
 });
+
+test('a key of Stripe with few rights: the order still goes through, and the letter is the tax invoice', async () => {
+  clock(BEFORE); const before = box.answer, no = { ok: false, status: 403, data: { error: { message: 'Permission denied' } } }; let tries = 0;
+  box.answer = (c) => {
+    if (c.path === '/customers' || c.path === '/tax_rates') return no;
+    if (c.path === '/checkout/sessions') { tries++; if (c.params.invoice_creation) return no; made = c.params; return { ok: true, data: { id: 'cs_1', url: 'https://pay', amount_total: made.line_items.reduce((n, l) => n + l.price_data.unit_amount, 0) } }; }
+    return before(c);
+  };
+  const [s, j] = await post(order, form); assert.equal(s, 200, JSON.stringify(j)); assert.equal(tries, 3);
+  assert.equal(made.customer, undefined); assert.equal(made.customer_email, 'ann@example.com');
+  assert.deepEqual(made.line_items.map((l) => l.price_data.unit_amount), [375000, 37500]); assert.match(made.line_items[1].price_data.product_data.name, /GST/); assert.equal(made.line_items[0].tax_rates, undefined);
+  box.answer = (c) => (c.path.startsWith('/checkout/sessions/') && c.params?.expand ? no : { ok: true, data: { id: 'cs_live_abcdefghijkl', plain: true } }); assert.equal((await L.readSession('cs_live_abcdefghijkl')).data.plain, true);
+  const state = { ...paidSession(), metadata: made.metadata, amount_subtotal: 412500, amount_total: 412500, invoice: null, created: BEFORE / 1000 }; box.answer = before;
+  const { paid, letters } = await L.settle({ ...state, metadata: { ...made.metadata } }, HOME); assert.deepEqual([paid.net, paid.gst, paid.total], [375000, 37500, 412500]);
+  const t = L.paidEmail(paid, HOME).text; assert.match(t, /This letter is your tax invoice/); assert.match(t, /YOUR ORDER AND TAX INVOICE/); assert.match(t, /plus GST of A\$375/); assert.match(t, /24 684 260 366/); assert.match(t, /Grace and Hope Incorporated/);
+  box.answer = before;
+});

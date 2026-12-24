@@ -70,28 +70,33 @@ export function readOrder(body, key) {
 const API = { version: '2025-09-30.clover' };
 const LOOK = { display_name: 'How to Pray for the Sick', background_color: '#f5f0e4', button_color: '#13233f', font_family: 'lora', border_style: 'rectangular' };
 export const SELLER = 'Infinite Intelligence Pty Ltd', ABN = '24 684 260 366', SEAT = 'Level 23, 727 Collins Street, Melbourne, Victoria 3008, Australia';
+// The live key of Stripe may not be allowed to write customers, tax rates or invoices. The order must still go through: then the buyer and the GST
+// stand on the pay page as lines of their own, and our letter is the tax invoice.
+const refused = (r) => !r.ok && r.status === 403;
 async function gstRate() {
   const all = await stripe('GET', '/tax_rates', { active: 'true', inclusive: 'false', limit: 100 }, API);
+  if (refused(all)) return null;
   if (!all.ok) throw new Error('the tax rates could not be read: ' + all.data?.error?.message);
   const ours = all.data.data.find((t) => t.metadata?.use === 'church-year' && t.percentage === 10);
   if (ours) return ours.id;
   const made = await stripe('POST', '/tax_rates', { display_name: 'GST', percentage: 10, inclusive: 'false', country: 'AU', description: 'Australian goods and services tax', metadata: { use: 'church-year' } }, API);
+  if (refused(made)) return null;
   if (!made.ok) throw new Error('the GST rate could not be made: ' + made.data?.error?.message);
   return made.data.id;
 }
 export async function payPage(o, price, origin, back, now = Date.now()) {
   const facts = { church: o.church, town: o.town, country: o.country.toUpperCase(), people: String(o.size) };
-  const kept = { product: 'church-year', ...facts, legal: o.legal, name: o.name, role: o.role, ref: o.ref, price: price.early ? 'first year, 25% less' : price.agreed ? 'agreed' : 'ordinary', full: String(price.full), terms: VERSION, accepted: new Date(now).toISOString() };
+  const kept = { product: 'church-year', ...facts, legal: o.legal, name: o.name, role: o.role, ref: o.ref, price: price.early ? 'first year, 25% less' : price.agreed ? 'agreed' : 'ordinary', full: String(price.full), net: String(price.net), terms: VERSION, accepted: new Date(now).toISOString() };
   const line = `One year for ${o.church}, ${o.town}. For ${people(o.size)}.`;
   // The church itself stands on the invoice as the buyer, whoever holds the card. The tax office asks for that from A$1,000.
   const buyer = await stripe('POST', '/customers', { name: o.legal, email: o.email, address: { country: o.country.toUpperCase(), line1: o.town }, metadata: facts }, API);
-  if (!buyer.ok) throw new Error('the church could not be written down: ' + buyer.data?.error?.message);
-  const tax = price.gst ? [await gstRate()] : undefined;
+  if (!buyer.ok && !refused(buyer)) throw new Error('the church could not be written down: ' + buyer.data?.error?.message);
+  const rate = price.gst ? await gstRate() : null, tax = rate ? [rate] : undefined;
   const params = {
-    mode: 'payment', customer: buyer.data.id, submit_type: 'pay', payment_method_types: ['card'], locale: 'en',
+    mode: 'payment', ...(buyer.ok ? { customer: buyer.data.id } : { customer_email: o.email, customer_creation: 'always' }), submit_type: 'pay', payment_method_types: ['card'], locale: 'en',
     line_items: [{ quantity: 1, tax_rates: tax, price_data: { currency: LANDS[o.country].currency, unit_amount: price.net, tax_behavior: 'exclusive', product_data: {
       name: 'A year for your church: How to Pray for the Sick',
-      description: `${line} The audiobook today. The course from 1 January 2027.${o.country === 'au' ? ' From the same day, the day we plan to open it: the app itself, for up to twelve adults from your church, by invitation.' : ''} The ebook from 14 January 2027. A place of its own in the app: not open yet, by 28 February 2027.${price.early ? ` 25% less for the first year. The ordinary price is ${money(o.country, price.full)}${price.gst ? ' plus GST' : ''}.` : ''}` } } }],
+      description: `${line} The audiobook today. The course from 1 January 2027.${o.country === 'au' ? ' From the same day, the day we plan to open it: the app itself, for up to twelve adults from your church, by invitation.' : ''} The ebook from 14 January 2027. A place of its own in the app: not open yet, by 28 February 2027.${price.early ? ` 25% less for the first year. The ordinary price is ${money(o.country, price.full)}${price.gst ? ' plus GST' : ''}.` : ''}` } } }, ...(price.gst && !tax ? [{ quantity: 1, price_data: { currency: LANDS[o.country].currency, unit_amount: price.gst, product_data: { name: 'GST, 10%', description: 'Australian goods and services tax' } } }] : [])],
     invoice_creation: { enabled: 'true', invoice_data: {
       metadata: facts, description: `${line} The year starts on the day the church’s own place in the app is open.`,
       custom_fields: [{ name: o.country === 'au' ? 'Tax invoice' : 'Invoice from', value: `${SELLER}, ABN ${ABN}` }, { name: 'Buyer', value: `${o.legal}, ${o.town}`.slice(0, 140) }, ...(o.ref ? [{ name: 'Your reference', value: o.ref }] : [])],
@@ -105,6 +110,7 @@ export async function payPage(o, price, origin, back, now = Date.now()) {
   if (price.early && now < EARLY_ENDS && EARLY_ENDS - now < 24 * 3600e3) params.expires_at = Math.floor(Math.max(EARLY_ENDS, now + 31 * 60e3) / 1000);
   let r = await stripe('POST', '/checkout/sessions', { ...params, branding_settings: LOOK }, API);
   if (!r.ok) { console.error('church-order: the look was refused', r.status, r.data?.error?.message); r = await stripe('POST', '/checkout/sessions', params, API); }
+  if (refused(r)) { console.error('church-order: Stripe may not make the invoice, so our letter is the invoice', r.data?.error?.message); const { invoice_creation, ...rest } = params; r = await stripe('POST', '/checkout/sessions', rest, API); }
   if (!r.ok || !r.data?.url) throw new Error('the pay page was not made: ' + r.status + ' ' + r.data?.error?.message);
   if (r.data.amount_total !== price.total) throw new Error(`the pay page says ${r.data.amount_total}, and the order says ${price.total}`);
   return r.data;
@@ -114,7 +120,10 @@ export async function payPage(o, price, origin, back, now = Date.now()) {
 export const isChurchYear = (session) => session?.metadata?.product === 'church-year';
 // In a test version, an order with the reference NO COST TEST goes through without a card, so that everything after a payment can be looked at.
 export const isPaid = (session) => isChurchYear(session) && session.status === 'complete' && (session.payment_status === 'paid' || (!live() && session.payment_status === 'no_payment_required'));
-export const readSession = (id) => stripe('GET', '/checkout/sessions/' + encodeURIComponent(id), { expand: ['invoice'] }, API);
+export async function readSession(id) {
+  const at = '/checkout/sessions/' + encodeURIComponent(id), r = await stripe('GET', at, { expand: ['invoice'] }, API);
+  return refused(r) ? stripe('GET', at, {}, API) : r; // without the right to read invoices, the payment itself can still be read
+}
 
 // What the webhook asks: read the payment again, and send the letters. false asks Stripe to tell us again later.
 export async function churchPaid(id, origin) {
@@ -157,7 +166,7 @@ export async function settle(session, origin) {
   let first = null;
   try { const before = await keepGift(code, { church: m.church, session: session.id, at: new Date().toISOString() }); first = before < 10; } catch (e) { console.error('church-order: the page for its people was not kept: ' + e.message); }
   const paid = { church: m.church, legal: m.legal, town: m.town, land, size: Number(m.people), name: m.name, role: m.role, ref: m.ref || '', full: Number(m.full), price: m.price, terms: m.terms, accepted: m.accepted,
-    email: session.customer_details?.email || session.customer_email, net: session.amount_subtotal, total: session.amount_total, gst: session.amount_total - session.amount_subtotal, code, first,
+    email: session.customer_details?.email || session.customer_email, net: session.amount_total ? Number(m.net) || session.amount_subtotal : 0, total: session.amount_total, gst: session.amount_total ? session.amount_total - (Number(m.net) || session.amount_subtotal) : 0, code, first, at: new Date((session.created || Date.now() / 1000) * 1000).toISOString(),
     number: invoice?.number || '', invoice: invoice?.hosted_invoice_url || '', pdf: invoice?.invoice_pdf || '', payment: session.id, test: !session.livemode };
   if (m.letters === 'sent') return { paid, emailed: true };
   const letters = { church: paidEmail(paid, origin), graham: tellGraham(paid) };
@@ -248,12 +257,13 @@ export const orderRows = (p) => [
   ...(p.first === null ? [] : [['One of the first ten churches', p.first ? 'Yes. You may renew at the ordinary price for each person, 50 and then 25, for as long as you do not miss a year.' : 'No']]),
   ...(p.ref ? [['Your reference', p.ref]] : []),
 ];
+const INVOICE = (p) => (p.land === 'au' ? 'Your order and tax invoice' : 'Your order and invoice');
 export function paidEmail(p, origin = SITE) {
   const page = `${origin}/church/gift#${p.code}`;
   return letter(`A year for ${p.church}: paid, and what comes next`, [
     `Dear ${p.name},`,
     `Thank you. ${p.church} has paid ${money(p.land, p.total)} for its year.`,
-    ...(p.invoice ? [{ button: 'Open your tax invoice', to: p.invoice }] : ['Your tax invoice comes in a separate email from Stripe. If you do not have it tomorrow, reply to this letter.']),
+    ...(p.invoice ? [{ button: 'Open your tax invoice', to: p.invoice }] : [`This letter is your ${p.land === 'au' ? 'tax invoice' : 'invoice'}. You find it below, under “${INVOICE(p)}”.`]),
     { head: 'Ready today, for every person in your church' },
     ['The audiobook. I read the whole book to them, in a little under four hours. It is on your church’s own page, and this code opens it:'],
     { code: p.code },
@@ -271,7 +281,7 @@ export function paidEmail(p, origin = SITE) {
     ['You do not have to wait for the app. The free kit has a sermon outline, slides and Sunday guides: ', { a: 'open the kit', to: origin + '/church/kit' }, '. And if someone in your church is sick tonight, here is ', { a: 'a prayer you can use now', to: origin + '/pray' }, '.'],
     'I cannot promise that anyone will be healed. Jesus is the healer. Please ask everyone to keep seeing their doctor.',
     'Graham Marsland',
-    { head: 'Your order' }, { rows: [...orderRows(p), ...(p.number ? [['Invoice', p.number]] : [])] },
+    { head: p.invoice ? 'Your order' : INVOICE(p) }, { rows: [...(p.invoice ? [] : [['Number and day', `${p.payment.slice(-8).toUpperCase()}, ${new Date(p.at).toLocaleDateString('en-AU', { timeZone: 'Australia/Melbourne', day: 'numeric', month: 'long', year: 'numeric' })}`], ['What it is for', 'A year for your church: How to Pray for the Sick']]), ...orderRows(p), ...(p.number ? [['Invoice', p.number]] : [])] },
   ], ['You have this letter because this address was given when the church paid. Keep it: it holds your order and the terms your church agreed to.'], [['Terms for a church’s year', [`These are the words your church accepted (version ${p.terms}).`]], ...TERMS.map(([h, l], i) => [`${i + 1}. ${h}`, l])]);
 }
 export function tellGraham(p) {

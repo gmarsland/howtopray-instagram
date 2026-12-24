@@ -117,7 +117,7 @@
       }
       top(j.test ? 'This is a test. No money has moved.' : ''); root.setAttribute('data-state', 'done');
       f.church.value = j.church; $('[data-numbers]').href = 'mailto:graham@howtoprayforthesickandexpectamiracle.com?subject=' + encodeURIComponent('Numbers for the app, from ' + j.church); if (MONEY[j.land]) { form.querySelector('input[name="country"][value="' + j.land + '"]').checked = true; show(); } each('[data-ask]', false); each('[data-done]', true); sign(true);
-      var inv = $('[data-invoice]'); if (j.invoice) inv.href = j.invoice; else inv.hidden = true;
+      var inv = $('[data-invoice]'); if (j.invoice) inv.href = j.invoice; else { inv.hidden = true; $('[data-written]').firstChild.textContent = 'Your tax invoice, your whole order and this page are in the letter we have sent to '; $('[data-written]').lastChild.textContent = '. Please keep it.'; }
       $('[data-page]').href = '/church/gift#' + j.code; $('[data-code]').textContent = j.code; $('[data-email]').textContent = j.email;
       if (!j.emailed && !j.test) $('[data-written]').textContent = 'Please keep this page open, or save the invoice. Our letter to you did not go yet, and I will write to you myself.';
       $('[data-words]').textContent = 'Our church has a gift for you: the audiobook How to Pray for the Sick and Expect a Miracle, and from 1 January a course. Open this page: https://howtoprayforthesickandexpectamiracle.com/church/gift#' + j.code;
