@@ -12,7 +12,7 @@ Updated 24 December 2026, 11:40 Melbourne (23 December, 19:40 US Eastern), by th
 
 **Why, as far as it can be seen**
 - Not a penalty: Instagram's own "Profile status" page was read today. Removed content, limits to your reach and features are all green.
-- One post breaks an Instagram rule: the 90 second film that was posted by hand on 23 December has "Add AI label" off. Realistic AI without the label is not recommended to new people, and repeating it can cost the whole profile its recommendations (thenextweb.com and techcrunch.com, December 2026). The label itself does not lower reach. Everything this task books carries it. Graham is asked on a card.
+- One post broke an Instagram rule: the 90 second film that was posted by hand on 23 December had "Add AI label" off. Realistic AI without the label is not recommended to new people, and repeating it can cost the whole profile its recommendations (thenextweb.com and techcrunch.com, December 2026). The label itself does not lower reach. Everything this task books carries it. Graham said yes on a card, and the label is on since 11:32 Melbourne, 24 December.
 - To watch: since 31 August 2026 Instagram also has an "AI-generated profile" label, for a profile whose person is made with AI. Ours is run by a person, in his own voice, but shows many AI people. It is not clear that it applies, and the status page shows no limit, so nothing is changed. Look at the status page every Monday (Settings, Profile status).
 
 **Numbers so far** (posts at least 48 hours old; Buffer)
