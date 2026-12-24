@@ -1,0 +1,15 @@
+{
+ "title": "Whose door will you knock on?",
+ "long": "11 minutes",
+ "say": "It is three in the morning, and one light is still on. A film of 11 minutes. Watch it with somebody you love.",
+ "parts": [
+  { "t": "The night", "q": "Who is awake?", "s": 55, "w": "A knock in the dark: “I stand at the door and knock” (Revelation 3:20). It is three in the morning, and in one house a light is still on. The telephone rings. Her friend is sick. All over the world other people are awake too, on a balcony, in a hospital corridor, on a mountain. Somebody is awake with them, and He never sleeps." },
+  { "t": "The morning", "q": "Who told her?", "s": 30, "w": "The sun reaches the house. Somebody has told her the good news about Jesus, and now she wants to pass it on. What if I’m frightened? Go anyway." },
+  { "t": "The visit", "q": "What do I bring?", "s": 75, "w": "So she goes to see her friend. She sits beside the bed and does not know what to say. What do I bring? She brings her questions, her tears and her friends, and every answer is the same: bring it to Jesus." },
+  { "t": "The hospital", "q": "How do I pray?", "s": 71.267, "w": "That night they take her friend to hospital. “What do you want Me to do for you?” Jesus asked a man that once (Mark 10:51). “My name is Ruth,” she says. “I want to see my roses again.” A child prays first. Then her friend prays, and her hands are shaking. A nurse who is passing stops at the door." },
+  { "t": "The friends", "q": "Who carries her with me?", "s": 110, "w": "She cannot carry Ruth on her own. So four of them climb the stairs, as four friends once carried a man to Jesus (Mark 2:3). A church prays. People far away pray. Nobody has to do this alone." },
+  { "t": "Friday", "q": "Is it impossible?", "s": 113.5, "w": "Then they are told that it is impossible. She prays again, and nothing has changed. She stays. “Jesus wept” (John 11:35). It grows dark, and Jesus dies for them (Romans 5:8). One spark is left. “The Light shines in the darkness, and the darkness has not overcome it” (John 1:5)." },
+  { "t": "Sunday", "q": "What comes after Friday?", "s": 122.533, "w": "Sunday morning. Jesus is alive! Ruth opens the curtains. The dead roses on the house are in flower, and the two friends walk out of the front door together. Who did this? Jesus! Then we stand in a river with Him, and hear His Father say: “This is My beloved Son” (Matthew 3:17)." },
+  { "t": "Next door", "q": "Who can’t sleep tonight?", "s": 86, "w": "Somebody else can’t sleep tonight. The two friends knock on the next door, and an old man takes the candle into his hands. We rise above the street until we see the whole earth, full of small lights. “Come to Me, all you who are weary and burdened, and I will give you rest” (Matthew 11:28). Whose door will you knock on?" }
+ ]
+}
