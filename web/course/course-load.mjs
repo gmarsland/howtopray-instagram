@@ -1,7 +1,7 @@
 // The course: reads its pages, pictures and functions from one fixed commit, checks each one, and puts them on the site.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/eeeec8472bbee31d7dff29eb5fd5ee06719eef36/web/course/';
+const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/1dd4a18275535171b2743b2528cb3e9701329d21/web/course/';
 for (const d of ['public/films/course-v1', 'public/course', 'api/course', 'lib', 'scripts/course']) mkdirSync(d, { recursive: true });
 await Promise.all([
   ['lib/course.js', 'lib/course.js', 'f6a54874b5bc0f638f590ca316f40dd1e7348766'],
@@ -10,7 +10,7 @@ await Promise.all([
   ['api/send-link.js', 'api/course/send-link.js', '8bb456ae92602f2ef400343bb4ce1fdd32359904'],
   ['api/status.js', 'api/course/status.js', '81d4ddaa70ebc19ff01320ed3c81d3a868935521'],
   ['step.mjs', 'scripts/course/step.mjs', '48397a742aac06e1ebd18c4f674e380a95601252'],
-  ['films.json', 'scripts/course/films.json', 'de64d37966888040f9533ac956ef9170b36216ec'],
+  ['films.json', 'scripts/course/films.json', '5df00a15160e0ce6cb9f3eac2788fecbf1de6f27'],
   ['page.html', 'scripts/course/page.html', 'e631d1e39da5b545c529799a7630e7eeb9b789e7'],
   ['page.js', 'scripts/course/page.js', '2fa66541a6cc76621805586545ff4d4448ed405a'],
   ['watch.html', 'scripts/course/watch.html', 'a80d680c14d303ee773efb87c75bff23606680fb'],
@@ -40,9 +40,27 @@ await Promise.all([
   ['files/c07-v1.mp4', 'public/films/course-v1/c07-v1.mp4', '1fc8cde029847dcc4a7457016b79b0eab79e3862'],
   ['files/c07-v1.webp', 'public/films/course-v1/c07-v1.webp', '69372bc7dd36e23140b1a50164d5e1dc7c57be79'],
   ['files/c07-v1s.mp4', 'public/films/course-v1/c07-v1s.mp4', 'ac69c5218b3ddbc0f93c43e8695f867a2a825844'],
+  ['files/c08-v1.mp4', 'public/films/course-v1/c08-v1.mp4', 'f66bb6506d2fb6330568678e7fa2d49df3f96a98'],
+  ['files/c08-v1.webp', 'public/films/course-v1/c08-v1.webp', 'a28a67f15740ed9ee442da6598fdee9152f3e380'],
+  ['files/c08-v1s.mp4', 'public/films/course-v1/c08-v1s.mp4', '7cfd9de2a8f542919f7bc4886c1b5309f7b5890c'],
+  ['files/c09-v1.mp4', 'public/films/course-v1/c09-v1.mp4', 'b524d4c852953070eb5b0b8aed51bd4b8ac46dd6'],
+  ['files/c09-v1.webp', 'public/films/course-v1/c09-v1.webp', '3ffb883400a7bc2eb1a41c49380dfe8293b78227'],
+  ['files/c09-v1s.mp4', 'public/films/course-v1/c09-v1s.mp4', 'e92ddf033646f6c703d8b21880d1b44ffa6cf07c'],
   ['files/c10-v1.mp4', 'public/films/course-v1/c10-v1.mp4', '3d61d60ab12a7e4ae3776c609f231f3adc49d723'],
   ['files/c10-v1.webp', 'public/films/course-v1/c10-v1.webp', '8bb60d65c58d3d16ae5ffd246645805ef0f6b98b'],
   ['files/c10-v1s.mp4', 'public/films/course-v1/c10-v1s.mp4', '36ef0f6331757e388531dd41c25efaaec42144de'],
+  ['files/c11-v1.mp4', 'public/films/course-v1/c11-v1.mp4', 'c0f4dc559c49847605efb4d5669556059e61fc6e'],
+  ['files/c11-v1.webp', 'public/films/course-v1/c11-v1.webp', 'f282e8e7bfa39cf69903923ffd64230a064b2b9e'],
+  ['files/c11-v1s.mp4', 'public/films/course-v1/c11-v1s.mp4', 'f5b5983aa21e1f75b3d706b2430b69d475216bc5'],
+  ['files/c12-v1.mp4', 'public/films/course-v1/c12-v1.mp4', '779000c733b50a16de05d8e7495d0f28d6e5fc8c'],
+  ['files/c12-v1.webp', 'public/films/course-v1/c12-v1.webp', 'ac566bfde1839c2c4c45bf240162f0218f9c48df'],
+  ['files/c12-v1s.mp4', 'public/films/course-v1/c12-v1s.mp4', '693c52f2c32d24c7895ba6f28f36fda5de8d23be'],
+  ['files/c13-v1.mp4', 'public/films/course-v1/c13-v1.mp4', '2c6c1db8e78f41eb62c9b9f80c2344135e90634c'],
+  ['files/c13-v1.webp', 'public/films/course-v1/c13-v1.webp', 'e706abc2962349b6b56d2b6aa68e32c517ce5578'],
+  ['files/c13-v1s.mp4', 'public/films/course-v1/c13-v1s.mp4', '7aa2a1a8eae841e29c2bea735ddd265f52557624'],
+  ['files/c14-v1.mp4', 'public/films/course-v1/c14-v1.mp4', 'f2e8cb04ac066bc9b033a0efbfff7d6061bde453'],
+  ['files/c14-v1.webp', 'public/films/course-v1/c14-v1.webp', 'e96ef498c99888e0c61731a26ca22e206aee1320'],
+  ['files/c14-v1s.mp4', 'public/films/course-v1/c14-v1s.mp4', '5ac875b1778927c86b14c9d645c75990c477f247'],
   ['files/l1.webp', 'public/films/course-v1/l1.webp', '8d86cd33ca6acd3cc0968f7f0f287a580d818b6b'],
   ['files/l10.webp', 'public/films/course-v1/l10.webp', 'c730fa8320936bedf078b88b043eb59b95383372'],
   ['files/l11.webp', 'public/films/course-v1/l11.webp', '28d583143025455326d2fe5d04a1025c81e0328c'],
