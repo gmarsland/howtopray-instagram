@@ -1,0 +1,179 @@
+{
+ "pic": "jug",
+ "close": 653.08,
+ "chapters": [
+  {
+   "t": 24.71,
+   "title": "Does God want me well?",
+   "pics": [
+    [
+     24.71,
+     "table"
+    ],
+    [
+     73.75,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 97.33,
+   "title": "Keep seeing your doctor",
+   "pics": [
+    [
+     97.33,
+     "doctor"
+    ]
+   ]
+  },
+  {
+   "t": 143.21,
+   "title": "The coin flip",
+   "pics": [
+    [
+     143.21,
+     "coin"
+    ],
+    [
+     185.49,
+     "jug"
+    ]
+   ]
+  },
+  {
+   "t": 219.25,
+   "title": "I am the LORD who heals you",
+   "pics": [
+    [
+     219.25,
+     "marah"
+    ],
+    [
+     255.57,
+     "sunrise"
+    ]
+   ]
+  },
+  {
+   "t": 268.21,
+   "title": "He forgives, and He heals",
+   "pics": [
+    [
+     268.21,
+     "cross"
+    ],
+    [
+     340.61,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 378.33,
+   "title": "Look at Jesus",
+   "pics": [
+    [
+     378.33,
+     "eye"
+    ],
+    [
+     397.61,
+     "hand"
+    ]
+   ]
+  },
+  {
+   "t": 468.17,
+   "title": "You are not to blame",
+   "pics": [
+    [
+     468.17,
+     "hand-in-hand"
+    ],
+    [
+     532.58,
+     "shield"
+    ]
+   ]
+  },
+  {
+   "t": 582.24,
+   "title": "One thing to do this week",
+   "pics": [
+    [
+     582.24,
+     "letter"
+    ]
+   ]
+  },
+  {
+   "t": 613.28,
+   "title": "Pray with us",
+   "pics": [
+    [
+     613.28,
+     "kneel"
+    ]
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "t": 236,
+   "d": 9,
+   "text": "For I am the LORD who heals you.",
+   "ref": "From Exodus 15:26"
+  },
+  {
+   "t": 314,
+   "d": 13.846153846153847,
+   "text": "Bless the LORD, O my soul, and do not forget all His kind deeds— He who forgives all your iniquities and heals all your diseases",
+   "ref": "Psalm 103:2–3"
+  },
+  {
+   "t": 388,
+   "d": 9,
+   "text": "Anyone who has seen Me has seen the Father.",
+   "ref": "From John 14:9"
+  },
+  {
+   "t": 453,
+   "d": 12.23076923076923,
+   "text": "Moved with compassion, Jesus reached out His hand and touched the man. “I am willing,” He said. “Be clean!”",
+   "ref": "Mark 1:41"
+  },
+  {
+   "t": 464,
+   "d": 9,
+   "text": "Jesus Christ is the same yesterday and today and forever.",
+   "ref": "Hebrews 13:8"
+  },
+  {
+   "t": 526,
+   "d": 9,
+   "text": "Neither this man nor his parents sinned",
+   "ref": "From John 9:3"
+  }
+ ],
+ "film": {
+  "file": "/home/user/work/film/f1.mp4",
+  "clips": [
+   [
+    404,
+    421,
+    2.1
+   ],
+   [
+    424,
+    437,
+    9.9
+   ],
+   [
+    440,
+    452.5,
+    16.6
+   ]
+  ],
+  "speed": 0.5
+ }
+}
