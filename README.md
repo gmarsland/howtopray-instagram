@@ -76,7 +76,7 @@ These come from the project's lens (`claude/launch-plan-summary.md`) and Instagr
 4. **Freely given.** Each post is whole: the whole verse or passage used, the whole prayer.
 5. **Loves the person.** "Keep seeing your doctor." in every caption. No blame for anyone still sick.
 6. **No pressure.** No promise of a result or a date. No "Type Amen", "Share if", "Do not scroll", or "follow for part two". At most five hashtags.
-7. **Only what is in `plan/queue.json`,** on either channel. Never post Brian's video, a film that is not already public on Graham's YouTube channel, or anything else. Films carry `isAiGenerated: true` on both channels. Never use `shareNow` or `shareNext`; schedule with `customScheduled` and a `dueAt`. Never edit or delete a post that has already gone out.
+7. **Only what is in `plan/queue.json`,** on either channel. Never post the full real recording or the longer testimony film (only its 5 second clips, see "Real recordings"), a film that is not already public on Graham's YouTube channel, or anything else. Films carry `isAiGenerated: true` on both channels. Never use `shareNow` or `shareNext`; schedule with `customScheduled` and a `dueAt`. Never edit or delete a post that has already gone out.
 8. **Captions in Graham's voice:** no contractions and no abbreviations.
 
 Every feed item in `plan/queue.json` already carries its caption, and every Reel item its `youtube` title and description, written by `tools/youtube_text.py` and the batch script; use them as they are. A "Stand on this" caption gives the chapter's statement, the verse, "From Chapter <n> of my book … read by me"; a "From the book" caption gives the question, a short exact line from the passage and "If you are still sick, you are not to blame."
