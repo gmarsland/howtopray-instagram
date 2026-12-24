@@ -39,6 +39,13 @@ test('links: only the right one opens, and only for a paid course', async () => 
   assert.equal((await post('course/open', {})).status, 403); assert.equal((await post('course/open', { session_id: '../customers' })).status, 403);
   box.answer = () => ({ ok: false, status: 500 }); assert.equal((await post('course/open', { key: k })).status, 503);
 });
+test('a given place opens without Stripe, until it is switched off', async () => {
+  const id = 'given_church_example9', k = course.makeKey(id); calls.length = 0; mails.length = 0; box.answer = () => { throw new Error('Stripe was asked'); }; clock(O - 1e6);
+  let r = await post('course/open', { key: k }), d = await r.json(); assert.equal(r.status, 200); assert.equal(d.given, 'church'); assert.equal(d.key, k); assert.equal(d.lessons.length, 15); assert.ok(d.lessons.every((l) => l.state === 'soon' && !l.video)); assert.equal(calls.length + mails.length, 0);
+  assert.equal((await post('course/open', { key: id + '.' + 'A'.repeat(43) })).status, 403); assert.equal((await post('course/open', { key: k.replace('example9', 'example8') })).status, 403); assert.equal((await post('course/open', { session_id: id })).status, 403);
+  process.env.COURSE_GIVEN_OFF = 'given_church_other77, ' + id; r = await post('course/open', { key: k }); assert.equal(r.status, 403); assert.equal((await r.json()).why, 'closed'); assert.equal((await post('course/open', { key: course.makeKey('given_church_example8') })).status, 200); delete process.env.COURSE_GIVEN_OFF; done();
+  assert.equal(course.givenFrom(ID), null); box.answer = () => ({ ok: true, data: session() }); assert.equal((await (await post('course/open', { key: course.makeKey(ID) })).json()).given, undefined);
+});
 test('lessons open by day, and a missing one says that it is late', async () => {
   const have = new Map(['00', '02'].map((n) => ['course/' + n + '.mp4', { pathname: 'course/' + n + '.mp4', url: 'https://a.private.blob.vercel-storage.com/' }])), signWith = async (p) => 'signed:' + p;
   const s = async (t) => (await course.lessons(t, { have, signWith })).map((l) => l.state);

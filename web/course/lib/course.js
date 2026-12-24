@@ -5,6 +5,7 @@
 // course/words.json holds what stands beside each lesson: its verse, its questions, more to try. A buyer gets the words of open lessons only.
 // A lesson opens when its day has come AND its file is there. If the day comes without the file, the page says so and offers the money back.
 //   COURSE_SALE=off   closes the sale (Vercel, Settings, Environment Variables, then a new release)
+//   COURSE_GIVEN_OFF=given_church_abc,given_church_xyz   closes given places (the same way). Never write an id here: this code is public.
 import { esc, secretFor, sign, safeEqual } from './util.js';
 import { stripe, stripeReady } from './stripe.js';
 import { resendReady, sendEmail } from './resend.js';
@@ -33,6 +34,10 @@ export function checkKey(key) {
   const id = key.slice(0, i);
   return safeEqual(key.slice(i + 1), sign(s, 'course:' + id)) ? id : null;
 }
+
+// A given place has no payment behind it: its id is made by us, given_<from>_<id>, and one key may serve a whole church. The signature is the proof.
+export const givenFrom = (id) => /^given_([a-z]+)_[A-Za-z0-9_-]{4,80}$/.exec(id || '')?.[1] || null;
+export const givenClosed = (id) => (process.env.COURSE_GIVEN_OFF || '').split(/[\s,]+/).includes(id);
 
 export const isCourse = (session) => session?.metadata?.product === 'course';
 export const isPaid = (session) => isCourse(session) && session.status === 'complete' && ['paid', 'no_payment_required'].includes(session.payment_status);

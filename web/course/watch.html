@@ -31,7 +31,9 @@ form div{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}form input{flex:1 1
   <p id="next" role="status">One moment. We are opening your page.</p>
   <noscript><p>This page needs JavaScript to open your course.</p></noscript>
   <div id="yours" hidden>
-    <p class="keep" id="keep">Your link is also in the email we sent you. Keep that email, or save this page. If it is not there in a few minutes, look in your junk folder.</p>
+    <p class="keep" data-for="buyer">Your link is also in the email we sent you. Keep that email, or save this page. If it is not there in a few minutes, look in your junk folder.</p>
+    <p class="keep" data-for="church" hidden>From your church. Save this page, or come back to it with the button on the page your church gave you.</p>
+    <p class="keep" data-for="given" hidden>This place in the course was given to you. Save this page, so that you can come back.</p>
     <section id="player" hidden aria-labelledby="now"><video controls playsinline preload="metadata"></video><h2 id="now"></h2><p id="step"></p><div id="words"></div></section>
     <ol id="list"></ol>
     <div id="beside">
@@ -43,7 +45,7 @@ form div{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}form input{flex:1 1
         <p>They see the public page of the course. Your own link stays with you.</p>
         <button type="button" class="btn" id="send">Send the course page</button><p id="sent" role="status"></p></section>
     </div>
-    <p class="keep">Please keep seeing your doctor, and ask everyone you pray for to do the same. For any question, or to have your money back, reply to the email with your link.</p>
+    <p class="keep">Please keep seeing your doctor, and ask everyone you pray for to do the same. <span data-for="buyer">For any question, or to have your money back, reply to the email with your link.</span><span data-for="church given" hidden>For any question, <a href="/help?utm_source=course">write to us</a>.</span></p>
   </div>
   <form id="again" action="/api/course/send-link" method="post" hidden><label for="em">Type the email address you paid with, and we will send your link again.</label><div><input id="em" name="email" type="email" autocomplete="email" required maxlength="254"><button class="btn" type="submit">Send my link</button></div><p role="status"></p></form>
 </div></main>
