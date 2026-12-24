@@ -1,3 +1,5 @@
+// A word typed from a film, with a capital letter or a full stop after it (/Elephant, /lift.): the same word in small letters, once.
+(function () { var p = location.pathname, q = p.replace(/[.,!\s]+$|(%20)+$/g, '').toLowerCase(); if (q !== p && q.length > 1) location.replace(q + location.search + location.hash); }());
 // The lost sheep: a lamp follows the hand, and the one is somewhere new each time. After a while the lamp finds the way by itself.
 (function () {
   'use strict';
