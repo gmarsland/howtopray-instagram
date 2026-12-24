@@ -8,7 +8,13 @@
     { "source": "/(wear|pray|cards|films|audiobook|podcast|app|free-copy|privacy|church|40)", "destination": "https://howtoprayforthesickandexpectamiracle.com/$1", "permanent": false },
     { "source": "/(night|evening|crowd|hand|healings|send)", "destination": "https://howtoprayforthesickandexpectamiracle.com/$1?utm_source=label", "permanent": false },
     { "source": "/free", "destination": "https://howtoprayforthesickandexpectamiracle.com/free?utm_source=film&utm_medium=short", "permanent": false },
-    { "source": "/book", "destination": "/books", "permanent": false }
+    { "source": "/book", "destination": "/books", "permanent": false },
+    { "source": "/(help|faq|returns|refunds)", "destination": "/postage-and-returns", "permanent": false },
+    { "source": "/(delivery|shipping|postage)", "destination": "/postage-and-returns#hp-post", "permanent": false },
+    { "source": "/(size-guide|sizes|sizing)", "destination": "/postage-and-returns#hp-size", "permanent": false },
+    { "source": "/contact", "destination": "/postage-and-returns#hp-write", "permanent": false },
+    { "source": "/gifts", "destination": "/gifts-for-someone-who-is-sick", "permanent": false },
+    { "source": "/(about|course|jesus|next|the-app)", "destination": "https://howtoprayforthesickandexpectamiracle.com/$1?utm_source=label", "permanent": false }
   ],
   "rewrites": [
     { "source": "/gifts-for-someone-who-is-sick", "destination": "/api/gifts" },
