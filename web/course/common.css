@@ -12,7 +12,7 @@ p{margin:0 0 1em;text-wrap:pretty}a{color:inherit;text-underline-offset:.2em}img
 #bar{position:absolute;z-index:5;left:0;right:0;top:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px var(--gut) 0}
 #bar+main #top{padding-top:64px}
 .brand{display:flex;align-items:center;gap:9px;min-height:44px;font:500 16px/1.1 var(--serif);text-decoration:none}.brand svg{width:28px;flex:none;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round}
-#bar nav{display:flex;gap:4px;font-weight:700}#bar nav a{display:grid;place-items:center;min-height:44px;padding:0 8px;text-decoration:none;white-space:nowrap}#bar nav a:hover{color:var(--light)}
+#bar nav{display:flex;flex:none;gap:4px;font-weight:700}#bar nav a{display:grid;place-items:center;min-height:44px;padding:0 8px;text-decoration:none;white-space:nowrap}#bar nav a:hover{color:var(--light)}
 footer{background:var(--navy);color:var(--cream);font-size:17px}footer .wrap{padding-block:44px}footer .glory{font:italic 600 26px/1.2 var(--serif);color:var(--light)}footer nav{display:flex;flex-wrap:wrap;gap:2px 18px;margin:0 0 14px}footer nav a{min-height:44px;display:inline-flex;align-items:center}footer p{max-width:46em}
-@media(max-width:360px){h1,h2,#top h1{overflow-wrap:anywhere;hyphens:auto}}
+@media(max-width:360px){#bar nav a{padding:0 5px;font-size:17px}h1,h2,#top h1{overflow-wrap:anywhere;hyphens:auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
