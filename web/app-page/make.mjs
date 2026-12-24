@@ -67,7 +67,7 @@ const page = (open) => `<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400;1,700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="${F}app.css?6">
+<link rel="stylesheet" href="${F}app.css?7">
 <script>document.documentElement.classList.add('js')</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>

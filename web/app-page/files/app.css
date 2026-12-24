@@ -327,3 +327,5 @@ h1,h2,h3,p,q,.btn,summary { overflow-wrap:break-word; min-width:0; }
 .js .btn[data-film][hidden] { display:inline-flex !important; visibility:hidden; }
 /* the first light fades before the next part, without an edge */
 #press::before { -webkit-mask:linear-gradient(#000 72%,#0000); mask:linear-gradient(#000 72%,#0000); }
+/* on a wide screen the links stand beside the Menu, not beside the name */
+@media (min-width:60rem) { .head nav { margin-left:auto; } .head .mn-head { margin-left:14px; } }
