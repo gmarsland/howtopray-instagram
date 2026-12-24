@@ -1,0 +1,40 @@
+// 25 December 2026, from the twelve helpers: (1) the carer finds a place for themselves, before one more job; (2) somebody who does not believe is welcome on /jesus; (3) the prayer on the front page stands upright, like every long prayer, and no flame lies on its words; (4) the search shows our own page first when somebody has died.
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+const CARER = `<section class="band mist" id="carer"><div class="wrap narrow stack">
+  <h2>Are you the one who cares for them?</h2>
+  <p>Sit down for one minute. This is for you.</p>
+  <blockquote class="verse">Come to Me, all you who are weary and burdened, and I will give you rest.<cite class="ref">Matthew 11:28</cite></blockquote>
+  <p>You may pray for yourself. It is not selfish. And let somebody bring the dinner.</p>
+  <p class="acts"><a class="btn navy" href="/prayer/when-worry-will-not-leave">A prayer when worry will not leave</a> <a class="btn line" href="/night">Awake in the night</a></p>
+</div></section>
+`;
+export default (get, root = '') => {
+  const done = [];
+  const edit = (page, name, list) => {
+    const p = `${root}public/${page}.html`; let t = readFileSync(p, 'utf8'); const lost = list.filter(([a]) => !t.includes(a));
+    if (lost.length) { console.log(`Gentle: ${name} NOT FOUND: ${lost[0][0].slice(0, 60)}`); return; }
+    for (const [a, b] of list) t = t.replace(a, () => b);
+    writeFileSync(p, t); done.push(name);
+  };
+  const ME = '<p class="lede">Everybody asks how the sick person is. Few people ask about the one who makes the meals and gets up in the night.</p>';
+  const TODO = '<section class="band mist"><div class="wrap narrow stack">\n  <h2>What you can do now</h2>\n  <ul class="todo">\n    <li>Send this to them, and do not ask for anything back.</li>';
+  edit('prayer/for-a-carer', 'the carer', [
+    [ME, ME + '\n  <p class="lede"><a href="#carer">I am the one who cares for them</a></p>'],
+    ['\n    <li>If you are the one who is caring, pray it for yourself. It is not selfish.</li>', ''],
+    [TODO, CARER + TODO.replace('band mist', 'band').replace('What you can do now', 'What you can do for them')],
+  ]);
+  edit('jesus', 'whoever does not believe', [
+    ['and you are wondering who we are praying to.</p>', "and you are wondering who we are praying to.</p><p>You do not have to believe anything to read this page. Look at what He did, and then decide.</p>"],
+    ["<p class='loud'>That is what God is like.</p>", "<p class='loud'>That is what God is like.</p><p><a href='/prayer/when-you-have-doubts'>Not sure? A father once said so too.</a></p>"],
+  ]);
+  edit('index', 'the prayer on the front page', [['</head>', '<style>#words .verse p{font-style:normal}</style>\n</head>']]);
+  // the search: the shared list and engine of both websites, with new numbers so that no old copy stays in a browser
+  const P = root + 'public/', R = P + 'films/right-v1/', C = P + 'films/onward-v1/tonight.js';
+  writeFileSync(R + 'find.js', get('files/right/find.js')); writeFileSync(P + 'find.json', get('files/find.json'));
+  { const t = readFileSync(R + 'menu.js', 'utf8'), n = t.replace("'find.js?2'", "'find.js?3'"); if (n === t) console.log('Gentle: menu.js NOT FOUND: find.js?2'); else { writeFileSync(R + 'menu.js', n); done.push('the search'); } }
+  if (existsSync(C)) { const t = readFileSync(C, 'utf8'), n = t.replace("'.mn-pray,#house #light'", "'.mn-pray,#house #light,#house #words'"); if (n === t) console.log('Gentle: tonight.js NOT FOUND: #house #light'); else { writeFileSync(C, n); done.push('the flame'); } }
+  let pages = 0;
+  for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html'))) { const t = readFileSync(P + f, 'utf8'), n = t.replaceAll('right-v1/menu.js?2', 'right-v1/menu.js?3').replaceAll('onward-v1/tonight.js?2', 'onward-v1/tonight.js?3'); if (n !== t) { writeFileSync(P + f, n); pages++; } }
+  done.push(`new numbers on ${pages} pages`);
+  console.log(`Gentle: ${done.join('; ')}.`);
+};
