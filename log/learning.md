@@ -1,42 +1,42 @@
 # What is working on howtoprayforthesick
 
 ## Latest
-Updated 23 December 2026, 11:35 Melbourne (22 December, 19:35 US Eastern), by the daily task. Next weekly read: Monday 28 December. The fuller tables of 22 December are in this file's history.
+Updated 24 December 2026, 11:40 Melbourne (23 December, 19:40 US Eastern), by the daily task. Next weekly read: Monday 28 December. The longer notes of 23 December are in this file's history.
 
-**Next time**
-- Tried: "Stand on this" Nine, 20 December: 109 views on YouTube with 18 likes, reach 8 on Instagram with the account's first save (Buffer, 22 December). The series still sits below the verses on YouTube (154 against 202).
-- Keep: verses, "Stand on this" and Bible story films, on both channels.
-- Stop: new "From the book" passages (17 views each) and new Stories (26 measured, none reached anybody).
-- Change: verse titles now go in turn, a question and then a moment, from 28 December.
-- The 24 hours 15 minutes rule has passed once (20 to 21 December). The failure of 22 December was a lost YouTube permission, not the limit. The next test of it is 24 December, 09:05 Eastern.
+**What the day showed**
+- Sends for each 100 reached: 0. No post so far has a send that can be seen.
+- "Do I have to stop seeing my doctor?" (80 s, old look, 21 December): Instagram reach 6, watched 4.6 s on average; YouTube 6 views. Our weakest kind again.
+- "Call him", the whole film as a Reel (22 December, sent outside this task): reach 5, watched 5.4 s of 56.
+- The newest Reels are hardly shown yet: "Is somebody you love sick?" (repaired look) 1 view after 10 hours, hoodie clip 2 after 13 hours, pink T-shirt clip 0 after 3 hours, the 90 second film 0 after 10 hours. Older Reels had 5 or 6 after a day. Too early to call; read them at 48 hours.
+- YouTube, the 90 second film: 10 views after 13 hours.
+
+**Why, as far as it can be seen**
+- Not a penalty: Instagram's own "Profile status" page was read today. Removed content, limits to your reach and features are all green.
+- One post breaks an Instagram rule: the 90 second film that was posted by hand on 23 December has "Add AI label" off. Realistic AI without the label is not recommended to new people, and repeating it can cost the whole profile its recommendations (thenextweb.com and techcrunch.com, December 2026). The label itself does not lower reach. Everything this task books carries it. Graham is asked on a card.
+- To watch: since 31 August 2026 Instagram also has an "AI-generated profile" label, for a profile whose person is made with AI. Ours is run by a person, in his own voice, but shows many AI people. It is not clear that it applies, and the status page shows no limit, so nothing is changed. Look at the status page every Monday (Settings, Profile status).
 
 **Numbers so far** (posts at least 48 hours old; Buffer)
 
 | Series | Instagram reach a post | YouTube views a post |
 |---|---|---|
-| Film (1 / 1) | 103 | 546 |
+| Film (2 / 1) | 54 | 546 |
 | Stand on this (5 / 4) | 17.0 | 154 |
 | Verse Reels and Shorts (5 / 5) | 12.6 | 202 |
-| From the book (4 / 4) | 4.0 | 17 |
+| From the book, old look (5 / 5) | 4.4 | 14 |
 | Pictures and carousels (11) | 2.0 | none |
-| Stories (26) | 0 | none |
+| Stories (27) | 0 | none |
 
-- Best three on Instagram: film 3 (103), "No Doubt" (50), Jeremiah 33:3 (27). On YouTube: film 3 (546), Jeremiah 33:3 (526), "No Doubt" (265).
-- Not yet 48 hours old, so not in the table: film 4 "Call him" as a Reel (22 December, 5 views after a day; it was sent outside this task) and "Keep seeing your doctor" (6 views on each channel after a day).
+- Best three on Instagram: film 3 (103), "No Doubt" (50), Jeremiah 33:3 (27). On YouTube: film 3 (546), Jeremiah 33:3 (526), "No Doubt" (268).
 - Small numbers: one to five posts of a kind. Strong hints, not proof.
+- Followers on Instagram: 4.
 
-**Booked in Buffer:** Instagram 10 of 10 (to 1 January), YouTube 9 of 10 (to 9 January). Next to book, as places open at 08:00 Eastern on 23 December: the shop film "Someone is reading your back" with its Short (26 December), then Stand on this Ten (27 December). The shop film was remade with the new shop address (Buffer asset 6b2b6e5bbd43c3e6cdf82b57, last picture checked) and is ready to book. The Christmas prayer pictures are on hold until Graham has read the prayer, so no place is kept for them.
+**Booked in Buffer:** every day on both channels to 6 January, and nothing more until the test is judged that day (ten waiting posts a channel at most, because the trial ends about 7 January).
 
-**Changed later on 23 December:** the shop film moved from 15 January to 26 December, because the clothing leads (Graham, 23 December; plan/growth-plan.md). "When you are sent" (Matthew 10:8) moved to 29 January, not 15 January: its Story is booked for 26 December, and no verse returns inside 30 days. "Stand on this" Chapter Two took 15 January. Book nine at most on Instagram, so that one place stays free for a short shop offer.
+**Changed today:** the 90 second film does not go out on Instagram a second time on 9 January, because it is already there since 23 December. "Does Jesus still heal today?" (Hebrews 13:8, repaired look) takes the place.
 
-**Clothing clips from 23 December (Graham's word that evening).** Instagram: navy hoodie and pink T-shirt on 23 December, "It is finished" T-shirt on 24, the free prayer on 25, the shop film on 26, the 90 second film on 27, then a clip on most days. YouTube: the 90 second film on 23 December, the navy hoodie on 24, the shop film on 26, then from 4 January. To make room, four Stories and the Shorts of Matthew 8:17 and "Stand on this" Eight went to draft, and the Short of "Stand on this" Twelve moved to 30 December. Six verse and "Stand on this" videos stand between 30 January and 6 February, two more on 8 and 10 February; none was dropped.
-**Changed at 22:51 Melbourne:** Graham on the drawn shop film: "this needs to be much cooler". It is off both channels (drafts, held in the queue) until the remade one is here. In its place on 26 December: the roses clip on Instagram, the pink T-shirt clip on YouTube; "Who you gonna tell?" (bumper) takes 4 January on YouTube.
-**Christmas film (waits for Graham's own yes and the file, from "Make reels for every shop item").** Places promised: YouTube 24 December 14:05 UTC in place of the hoodie Short, if both are here by 13:00 UTC that day, otherwise 25 December 14:20 UTC in place of "Is it my fault"; Instagram 25 December 12:00 UTC in place of "Is it my fault", which then moves to 28 December (Reel) and, if needed, 11 January (Short). Caption: plan/christmas/README.md, post C.
-- To learn: compare clips, the 90 second film and the shop film with films (546 views on YouTube) and verses (202) once they are 48 hours old; shop visits are in Vercel Analytics by the marks `somebody-...`.
+**Planned:** every day to 10 February 2027.
 
-**Planned:** every day to 4 February 2027.
-
-**Related video to set in YouTube Studio:** none new. No Short from the queue has gone out since 21 December.
+**Related video to set in YouTube Studio:** "Call him" (Short of 28 December) gets the night prayer, on 29 December.
 
 ## Starting point (26 November 2026)
 - 27 posts ready: 4 carousels (the approved prayer cards), 9 single-verse posts, 14 Stories.
@@ -77,6 +77,7 @@ Updated 23 December 2026, 11:35 Melbourne (22 December, 19:35 US Eastern), by th
   - README point 7 now says how the daily task treats clip items (`kind: "short"`) and the Reels whose Short was replaced (`youtube_replaced`).
 
 ## Run notes
+- 2026-12-24 11:40 Melbourne (daily task): all 51 booked posts in Buffer agree with the log; both channels connected; no post in error. Pink T-shirt Reel recorded as sent (21:03:22 UTC, 23 December). Two posts made by hand on Instagram recorded (outside-film-90, outside-story-1223). Four rows added to `log/results.csv`. No post booked, changed or removed in Buffer.
 - 2026-12-23 11:21 Melbourne (daily task): website live (`misconfigured: false`). All channels connected. No post in error. Reconciled: both Psalm 147:3 posts sent (13:08 UTC, 22 December); two Shorts rebooked by another thread recorded (Isaiah 53:5 on 28 December, Stand on this Eight on 9 January); the Galatians 6:9 Story is a draft; the 26 December book post and the film 4 Reel recorded. Three rows added to `results.csv` (Stand on this Nine). **Nothing booked at this run:** Instagram held 10 of 10, and a Short is booked only with its Reel. A second look is set for just after 08:00 Eastern, when two places open.
 - 2026-12-21 19:45 Melbourne (growth chat, not the daily task; Graham: "run all the socials and other things needed to keep this channel growing now"): the four booked Shorts were moved so that each is due 24 hours 15 minutes or more after the one before: Keep seeing your doctor 08:20 Eastern on 21 December, Stand on this Eight 08:35 on 22 December (its one retry; a still day), From Matthew 8:17 08:50 on 23 December, Stand on this Twelve 09:05 on 24 December. Rule added to the README, step 6. The test: the last Short went out at 13:03:30 UTC on 20 December, so if tonight's goes out at 13:20 UTC the 24 hour reading holds; if it fails, take the rule out and write down the error. Isaiah 53:5 (failed 19 December) still waits for its one retry. The related video was set in YouTube Studio to film 3 on all seven Shorts of 11 to 20 December.
 - 2026-11-26 05:53 (setup chat, not the daily task): the run fired at 05:30 at Graham's request finished at 05:34 without scheduling anything or pushing a note. Cause not visible from the setup chat. So that the first Story was not missed, the setup chat scheduled the first two queue items by hand, exactly as queued: story-mark-1-41 at 07:30 today (Buffer 6b072e8bf5be12bac95f8b4b) and week-1-when-you-wonder-if-he-is-willing at 19:30 today (Buffer 6b072e8ba8c1747ec750b3d7). Both are in log/scheduled.json. The next run starts from queue item 3. If any step of a run fails, write the exact error here and in the run's summary.

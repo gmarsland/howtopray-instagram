@@ -962,8 +962,9 @@
   "kind": "reel",
   "slot": "16:00 Eastern",
   "due_at": "2026-12-23T16:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:41 Melbourne: the video with the shop's button, asset 6b2bcf48ab1f9c7965065d74"
+  "status": "sent",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:41 Melbourne: the video with the shop's button, asset 6b2bcf48ab1f9c7965065d74; sent 2026-12-23T21:03:22Z, https://www.instagram.com/reel/DhTjBSgOKu5/",
+  "sent_at": "2026-12-23T21:03:22Z"
  },
  {
   "queue_id": "clothing-laundry",
@@ -1404,5 +1405,25 @@
   "due_at": "2026-12-28T16:00:00-05:00",
   "status": "scheduled",
   "note": "Booked by \"Grow followers and book sales\" on 24 Dec 08:48 Melbourne; read back here: public, AI mark on, not for children. After it is out, set its related video to the night prayer."
+ },
+ {
+  "queue_id": "outside-film-90",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c13215dd941e72e9495ca",
+  "kind": "reel",
+  "slot": "outside the queue",
+  "due_at": "2026-12-23T09:16:59-05:00",
+  "status": "sent",
+  "note": "The whole 90 second film \"Somebody Told Me\", posted on Instagram itself, not by this task; https://www.instagram.com/reel/DhS0bMLBi1s/. Read in the post's Edit window on 24 Dec: \"Add AI label\" is off, and the caption is five hashtags only. Nothing changed; Graham asked on a card."
+ },
+ {
+  "queue_id": "outside-story-1223",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c1e7a3d67252634ddde25",
+  "kind": "story",
+  "slot": "outside the queue",
+  "due_at": "2026-12-23T09:07:44-05:00",
+  "status": "sent",
+  "note": "Story of 60 s, posted on Instagram itself, not by this task."
  }
 ]

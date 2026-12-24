@@ -1773,7 +1773,37 @@
   "channels": [
    "instagram"
   ],
-  "slot": "12:00 Eastern (second post of the day)"
+  "slot": "12:00 Eastern (second post of the day)",
+  "held": true,
+  "held_note": "24 December 2026: the same 90 second film is already on Instagram since 23 December (posted there by hand, reel/DhS0bMLBi1s). Never the same cut twice, so not booked."
+ },
+ {
+  "id": "hebrews-13-8-repaired",
+  "kind": "reel",
+  "slot": "12:00 Eastern (second post of the day)",
+  "topic": "Does Jesus still heal today?",
+  "layout": "person",
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/repaired/hebrews-13-8_does-jesus-still-heal-today.mp4",
+    "type": "video",
+    "buffer_asset": "6b2be60fe1a24f9fd67ac2ea",
+    "cover_offset_ms": 300,
+    "seconds": 7.97
+   }
+  ],
+  "caption": "Does Jesus still heal today?\n\n“Jesus Christ is the same yesterday and today and forever.” (Hebrews 13:8)\n\nSend this to someone who is sitting beside a bed.\n\nJesus is the healer. Keep seeing your doctor. The voice is Graham Marsland, reading his own audiobook. The person and place are made with AI.\n\n#PrayerForHealing #PrayForTheSick #HealingScripture #BibleVerse #JesusHeals",
+  "series": "verse",
+  "ai": true,
+  "day": "2027-01-09",
+  "verses": [
+   "Hebrews 13:8"
+  ],
+  "channels": [
+   "instagram"
+  ],
+  "repaired": true,
+  "note": "Added 24 December 2026 in place of clothing-film-90. Last on Instagram 30 November. Book after 6 January, once the repaired look has been judged."
  },
  {
   "id": "stand-12",
