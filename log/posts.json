@@ -5961,7 +5961,7 @@
  {
   "key": "d-lunch",
   "channel": "instagram",
-  "due_at": "2027-01-08T02:08Z",
+  "due_at": "2027-01-31T09:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c1fbf01ead7307361d",
   "asset": "6b2d35c305ee39ca3ea66901",
@@ -7544,7 +7544,7 @@
  {
   "key": "sf-wallmen",
   "channel": "youtube",
-  "due_at": "2027-01-11T23:00Z",
+  "due_at": "2027-01-26T23:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27ac19ced2050abcf06f",
   "asset": "6b2d25c1e38776fb6ffdf58c",
