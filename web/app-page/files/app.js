@@ -42,7 +42,7 @@
     setTimeout(function () { play.focus({ preventScroll: true }); }, 80);
   }
   plays.forEach(function (one) { one.hidden = false; one.addEventListener('click', function () {
-    play = one; var which = plays.indexOf(one) ? 'the real app' : 'the film';
+    play = one; var which = one.getAttribute('data-name') || 'the film';
     var src = window.matchMedia('(orientation: portrait)').matches ? play.getAttribute('data-tall') : play.getAttribute('data-film');
     if (movie.what !== one) { movie.what = one; track.src = one.getAttribute('data-words'); movie.src = src; }
     if (movie.ended) movie.currentTime = 0;
@@ -55,7 +55,7 @@
     if (!one.counted) { one.counted = 1; count('App page: played ' + which); }
   }); });
   $('#shut').addEventListener('click', shut);
-  movie.addEventListener('ended', function () { count('App page: ' + (plays.indexOf(play) ? 'the real app' : 'film') + ' to the end'); shut(); });
+  movie.addEventListener('ended', function () { count('App page: ' + (play.getAttribute('data-name') || 'film') + ' to the end'); shut(); });
   movie.addEventListener('webkitendfullscreen', shut);
   ['fullscreenchange', 'webkitfullscreenchange'].forEach(function (n) { document.addEventListener(n, function () { if (!whole()) shut(); }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') shut(); });
