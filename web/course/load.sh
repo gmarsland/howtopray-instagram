@@ -14,7 +14,7 @@ await Promise.all([
 X
 row lib/course.js lib/course.js
 for f in checkout open send-link status; do row api/$f.js api/course/$f.js; done
-for f in step.mjs page.html page.js watch.html watch.js common.css; do row $f scripts/course/$f; done
+for f in step.mjs films.json page.html page.js watch.html watch.js common.css; do row $f scripts/course/$f; done
 for f in $(git ls-tree --name-only $C files/); do row $f public/films/course-v1/${f#files/}; done
 cat <<X
 ].map(async ([from, to, sha]) => {

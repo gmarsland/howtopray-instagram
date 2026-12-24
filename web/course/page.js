@@ -20,9 +20,23 @@
   if (from.get('checkout') === 'unavailable') $('[data-checkout] .msg')[0].textContent = 'The pay page did not open. Please try again in a minute.';
   $('[data-again]').forEach(f => f.addEventListener('submit', async e => { e.preventDefault(); const p = f.querySelector('p'); p.textContent = 'One moment.';
     try { p.textContent = (await (await fetch(f.action, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: f.email.value }) })).json()).message; } catch { p.textContent = 'That did not work. Please try again in a minute.'; } }));
-  // The shutters open as each week comes into view.
+  // The shutters open as each week comes into view. A window that has a film plays it once, and rests on its last picture, which stays hidden until then.
+  const quiet = calm || thin, panes = $('button.pane');
+  const ready = p => { if (quiet || p.film) return; const v = p.film = Object.assign(document.createElement('video'), { muted: true, playsInline: true, preload: 'auto', src: p.dataset.film + 's.mp4' });
+    v.setAttribute('aria-hidden', 'true'); const still = $('img', p)[0], drop = p.drop = () => { still.style.opacity = ''; v.remove(); };
+    still.style.opacity = 0; v.addEventListener('ended', () => still.style.opacity = ''); v.addEventListener('error', drop); $('.g', p)[0].append(v); };
+  const open = w => { w.classList.add('on'); $('button.pane', w).forEach((p, i) => { ready(p); setTimeout(() => p.film && p.film.play().catch(p.drop), quiet ? 0 : 450 + i * 700); }); };
   if (calm || !('IntersectionObserver' in window)) root.classList.add('still');
-  else { const o = new IntersectionObserver(l => l.forEach(x => { if (x.isIntersecting) { x.target.classList.add('on'); o.unobserve(x.target); } }), { rootMargin: '0px 0px -28% 0px' }); $('.week').forEach(w => o.observe(w)); }
+  else { const see = (margin, f) => { const o = new IntersectionObserver(l => l.forEach(x => { if (x.isIntersecting) { f(x.target); o.unobserve(x.target); } }), { rootMargin: margin }); $('.week').forEach(w => o.observe(w)); };
+    see('0px 0px 60% 0px', w => $('button.pane', w).forEach(ready)); see('0px 0px -28% 0px', open); }
+  // A press makes a window large.
+  const big = document.querySelector('#big');
+  if (big && big.showModal) { const v = big.querySelector('video'); let at = 0;
+    const put = i => { at = (i + panes.length) % panes.length; const p = panes[at], li = p.closest('li'), f = p.dataset.film; $('.show', big)[0].style.backgroundImage = `url(${f}.webp)`;
+      $('#bigt')[0].textContent = $('h4', li)[0].lastChild.textContent; $('#bigs')[0].textContent = $('p', li)[0].textContent; v.controls = quiet; v.setAttribute('aria-hidden', String(!quiet)); v.setAttribute('aria-label', 'The film of this window, without sound'); v.poster = f + '.webp'; v.src = f + '.mp4'; if (!quiet) { v.removeAttribute('poster'); v.play().catch(() => {}); } };
+    panes.forEach((p, i) => p.addEventListener('click', () => { put(i); big.showModal(); count('Course: window ' + p.dataset.film.slice(-6)); }));
+    $('#bign')[0].hidden = panes.length < 2; $('#bign')[0].addEventListener('click', () => put(at + 1)); $('#bigc')[0].addEventListener('click', () => big.close());
+    big.addEventListener('click', e => e.target === big && big.close()); big.addEventListener('close', () => { v.pause(); panes[at].focus({ preventScroll: true }); }); }
   // The street moves only for those who want it to.
   const s = document.querySelector('.scene');
   if (s && !calm && !thin) { const v = Object.assign(document.createElement('video'), { muted: true, loop: true, playsInline: true, src: '/films/course-v1/rain.mp4' }); v.style.opacity = 0;

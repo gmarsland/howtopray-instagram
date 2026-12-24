@@ -25,14 +25,21 @@ const STEPS = [
 ];
 const DAYS = ['1 January', '8 January', '15 January', '22 January', '29 January', '5 February', '12 February', '19 February'];
 const art = (n) => `/films/course-v1/l${n || 'w'}.webp`;
+// The films of the windows, as they come: { "0": { "f": "c00-v1", "alt": "what the last picture shows" } }. Without one, the window shows its drawing.
+const FILMS = JSON.parse(here('./films.json')), film = (n) => `/films/course-v1/${FILMS[n].f}`;
+for (const [n, f] of Object.entries(FILMS)) if (!STEPS[n] || !/^c\d\d-v\d+$/.test(f.f) || !f.alt || /["<>]/.test(f.alt)) stop('the film of window ' + n + ' is not right');
+const glass = (n, title, alt) => FILMS[n]
+  ? `<button class="pane" type="button" data-film="${film(n)}" aria-label="See the window of ${title}, large"><span class="g"><img class="full" src="${film(n)}.webp" alt="" loading="lazy"></span><span class="f"></span><b></b><b></b></button><span class="heard">${FILMS[n].alt}</span>`
+  : `<span class="pane"><span class="g"><img src="${art(n)}" alt="${alt}" loading="lazy"></span><span class="f"></span><b></b><b></b></span>`;
 const weeks = `<ol class="weeks">${DAYS.map((d, w) => `<li class="week"><h3>Friday ${d}</h3><ul>${STEPS.map((s, n) => [s, n]).slice(w * 2, w * 2 + 2).map(([[no, title, step, alt], n]) =>
-  `<li><span class="pane"><span class="g"><img src="${art(n)}" alt="${alt}" loading="lazy"></span><span class="f"></span><b></b><b></b></span><h4><small>${no}</small>${title}</h4><p>${step}</p></li>`).join('')}</ul></li>`).join('')}</ol>`;
+  `<li>${glass(n, title, alt)}<h4><small>${no}</small>${title}</h4><p>${step}</p></li>`).join('')}</ul></li>`).join('')}</ol>${Object.keys(FILMS).length ? `
+<dialog id="big" aria-labelledby="bigt"><div class="show"><video muted playsinline preload="none" aria-hidden="true"></video></div><div class="tell"><p id="bigt"></p><p id="bigs"></p><div class="go"><button type="button" class="btn" id="bign">Next window</button><button type="button" class="btn line" id="bigc">Close</button></div></div></dialog>` : ''}`;
 
 const emblem = '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></svg>';
 const footer = `<footer><div class="wrap"><p class="glory">Jesus is the healer.</p>
 <p>This site and the course are not medical advice. Please keep seeing your doctor and following any treatment you have been prescribed. In an emergency, call emergency services first.</p>
 <nav aria-label="Footer"><a href="/">Home</a><a href="/pray">Free prayer</a><a href="/#book">The book</a><a href="/audiobook">The audiobook</a><a href="/podcast">The podcast</a><a href="/church">For churches</a><a href="https://jesusisthehealer.shop/?utm_source=book-site&amp;utm_medium=course">The shop</a><a href="/privacy">Privacy</a></nav>
-<p>The people and places in the moving picture on this page are made with AI.</p>
+<p>The people and places in the moving pictures on this page are made with AI.</p>
 <p>© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia. Scripture quotations from the Berean Standard Bible.</p></div></footer>`;
 
 const common = here('./common.css');
