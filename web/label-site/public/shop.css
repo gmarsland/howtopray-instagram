@@ -1392,3 +1392,6 @@ footer.ft .ft-find { text-align: center; }
 .bk-care, .im-care { text-align: center; }
 .im-care { margin-top: 1.6rem; }
 main div:has(> .lx-pd-after) { padding-bottom: 0; }
+
+.lx-child { margin: 0.4rem 0 0.8rem; color: var(--ink); }
+.lx-child a { display: inline-flex; align-items: center; min-height: 48px; font-weight: 700; }

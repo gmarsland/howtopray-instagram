@@ -157,8 +157,8 @@
   function fitPick(t, cm, rough) { var w = cm / 2.54 - (rough ? 0 : 0.5); return t.filter(function (x) { return x[2] >= w; })[0] || null; }
   function fitBox(g) {
     var t = chartOf(g);
-    return '<details class="lx-fit"' + (FIT.open ? ' open' : '') + '><summary>Find my size from one that fits me</summary><div class="lx-fit-in">' +
-      '<p>Take a ' + (g.base === 'tee' ? 'T-shirt' : g.base) + ' that you love. Lay it flat. Measure straight across the chest, under the arms.</p>' +
+    return '<details class="lx-fit"' + (FIT.open ? ' open' : '') + '><summary>' + (g.person === 'kids' ? 'Not sure of the size? Measure one that fits now' : 'Find my size from one that fits me') + '</summary><div class="lx-fit-in">' +
+      '<p>Take a ' + (g.base === 'tee' ? 'T-shirt' : g.base) + ' that ' + (g.person === 'kids' ? 'fits the child now' : 'you love') + '. Lay it flat. Measure straight across the chest, under the arms.</p>' +
       '<div class="seg" role="group" aria-label="How do you measure?"><button type="button" class="pill" data-fit-how="tape" aria-pressed="' + (FIT.how === 'tape') + '">With a tape</button><button type="button" class="pill" data-fit-how="card" aria-pressed="' + (FIT.how === 'card') + '">With a bank card</button></div>' +
       '<div class="lx-fit-pic">' + fitSvg(g, t, FIT.cm || t[1][2] * 2.54, (t[1] || t[0])) + '</div>' +
       '<label class="lx-fit-l" for="lx-fit-r"><span id="lx-fit-q"></span><output id="lx-fit-o" for="lx-fit-r"></output></label><input type="range" id="lx-fit-r">' +
@@ -701,7 +701,7 @@
     if (g.hero) return 120 + g.order / 100; // the originals follow the first eight
     if (!g.label) return g.order;
     if (g.quiet) return 290 + g.order / 1000; // they have a row of their own above the catalogue
-    if (g.person === 'kids') return 300 + g.order / 1000;
+    if (g.person === 'kids') return (/little children/i.test(g.words) ? 299 : 300) + g.order / 1000; // His words to the children come first (Matthew 19:14)
     var k = g.person === 'women' ? 1 : g.base === 'hoodie' ? 0 : g.base === 'tee' ? 2 : 3, n = LINES.length || 1;
     var round = ((LINEN[g.lineKey] || 0) - [0, 5, 9, 13][k] + n) % n;
     return 100 + round * 10 + k + (F.who === 'women' && k === 2 ? 200 : 0);
@@ -1577,6 +1577,7 @@
         '<li>' + ICONS.back + '<span>Faulty or damaged? Tell us within 30 days, and it is replaced or refunded.' + (sz.length > 1 ? ' It is made for you, so it cannot be sent back because of its size. If you see a mistake soon after you order, you can still change it.' : '') + '</span></li>') +
       '<li>' + ICONS.lock + 'Secure checkout by Fourthwall, in US dollars</li>' +
       '<li>' + ICONS.who + '<span>From Graham Marsland in Australia, who wrote the book <i>How to Pray for the Sick and Expect a Miracle</i></span></li></ul>' +
+      (g.person === 'kids' ? '<p class="lx-child">Something free for a child: <a href="' + BOOK + '/light-a-window?utm_source=label&amp;utm_medium=piece&amp;utm_content=kids">Light a window</a></p>' : '') +
       '<div class="lx-tell one"><button type="button" class="btn line" data-tell="piece">Tell somebody about this one</button><p class="lx-tell-said" role="status"></p></div>';
     return h;
   }

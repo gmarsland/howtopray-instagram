@@ -799,6 +799,195 @@
    "purpose": "One question, answered in one episode",
    "words": "podcast episode listen",
    "house": "read"
+  },
+  {
+   "path": "/tell",
+   "name": "Tell one friend what happened",
+   "purpose": "One honest letter to a friend, whatever the answer was (Mark 5:19)",
+   "words": "tell testimony healed what happened thank you story share friend witness",
+   "house": "pray"
+  },
+  {
+   "path": "/grief",
+   "name": "Somebody I love has died",
+   "purpose": "A verse and a prayer for the one who grieves, and somebody to talk to. Nothing for sale",
+   "words": "grief grieving died dead death funeral lost loss widow passed away miscarriage mourning",
+   "house": "pray"
+  },
+  {
+   "path": "/light-a-window",
+   "name": "Light a window: for a child",
+   "purpose": "A child lights six windows, one line of a prayer in each, then draws a picture. To print too",
+   "words": "child children kids sick grandma grandad mum dad afraid draw colour print sunday school",
+   "house": "pray"
+  },
+  {
+   "path": "/night/lamp",
+   "name": "The lamp: a quiet page for the night",
+   "purpose": "A lamp, one verse and one short prayer at a time",
+   "words": "night sleep awake lamp quiet insomnia 3am",
+   "house": "pray"
+  },
+  {
+   "path": "/seven",
+   "name": "Seven days to pray for someone you love",
+   "purpose": "One short page for each day of a week",
+   "words": "seven days week email plan daily start",
+   "house": "pray"
+  },
+  {
+   "path": "/81",
+   "name": "Pass it on: sign line 81",
+   "purpose": "The page behind the film \"Eighty People\": sign one line with a first name and pass it on",
+   "words": "eighty people film line 81 82 sign pass on friend chain",
+   "house": "watch"
+  },
+  {
+   "path": "/watch#who",
+   "name": "Is it too late? Is He with me? Twelve short films",
+   "purpose": "Twelve films of a few seconds, each with one question and one answer from the Bible",
+   "words": "short films clips questions fault late alone afraid",
+   "house": "watch"
+  },
+  {
+   "path": "/es/oracion-antes-de-una-operacion",
+   "name": "Oración antes de una operación",
+   "purpose": "En español: one prayer to pray now",
+   "words": "oracion antes de una operacion spanish español",
+   "house": "pray"
+  },
+  {
+   "path": "/es/oracion-cuando-tengo-miedo-de-la-enfermedad",
+   "name": "Oración cuando tienes miedo de la enfermedad",
+   "purpose": "En español: one prayer to pray now",
+   "words": "oracion cuando tengo miedo de la enfermedad spanish español",
+   "house": "pray"
+  },
+  {
+   "path": "/es/oracion-de-gracias-por-la-sanidad",
+   "name": "Oración para dar gracias a Dios por la sanidad",
+   "purpose": "En español: one prayer to pray now",
+   "words": "oracion de gracias por la sanidad spanish español",
+   "house": "pray"
+  },
+  {
+   "path": "/es/oracion-durante-la-quimioterapia",
+   "name": "Oración durante un tratamiento largo",
+   "purpose": "En español: one prayer to pray now",
+   "words": "oracion durante la quimioterapia spanish español",
+   "house": "pray"
+  },
+  {
+   "path": "/es/oracion-para-aliviar-el-dolor",
+   "name": "Oración por alguien que tiene dolor",
+   "purpose": "En español: one prayer to pray now",
+   "words": "oracion para aliviar el dolor spanish español",
+   "house": "pray"
+  },
+  {
+   "path": "/es/oracion-para-dormir-cuando-alguien-esta-enfermo",
+   "name": "Oración cuando no puedes dormir porque alguien está enfermo",
+   "purpose": "En español: one prayer to pray now",
+   "words": "oracion para dormir cuando alguien esta enfermo spanish español",
+   "house": "pray"
+  },
+  {
+   "path": "/es/oracion-por-los-resultados-medicos",
+   "name": "Oración mientras esperas los resultados médicos",
+   "purpose": "En español: one prayer to pray now",
+   "words": "oracion por los resultados medicos spanish español",
+   "house": "pray"
+  },
+  {
+   "path": "/es/oracion-por-mi-hijo-enfermo",
+   "name": "Oración por mi hijo enfermo",
+   "purpose": "En español: one prayer to pray now",
+   "words": "oracion por mi hijo enfermo spanish español",
+   "house": "pray"
+  },
+  {
+   "path": "/es/oracion-por-un-enfermo-en-el-hospital",
+   "name": "Oración por un enfermo en el hospital",
+   "purpose": "En español: one prayer to pray now",
+   "words": "oracion por un enfermo en el hospital spanish español",
+   "house": "pray"
+  },
+  {
+   "path": "/es/oracion-por-un-enfermo-que-esta-lejos",
+   "name": "Oración por un enfermo que está lejos",
+   "purpose": "En español: one prayer to pray now",
+   "words": "oracion por un enfermo que esta lejos spanish español",
+   "house": "pray"
+  },
+  {
+   "path": "/pt/oracao-antes-de-uma-cirurgia",
+   "name": "Oração antes de uma cirurgia",
+   "purpose": "Em português: one prayer to pray now",
+   "words": "oracao antes de uma cirurgia portuguese português",
+   "house": "pray"
+  },
+  {
+   "path": "/pt/oracao-de-agradecimento-pela-cura",
+   "name": "Oração de agradecimento a Deus pela cura",
+   "purpose": "Em português: one prayer to pray now",
+   "words": "oracao de agradecimento pela cura portuguese português",
+   "house": "pray"
+  },
+  {
+   "path": "/pt/oracao-durante-a-quimioterapia",
+   "name": "Oração durante um tratamento longo",
+   "purpose": "Em português: one prayer to pray now",
+   "words": "oracao durante a quimioterapia portuguese português",
+   "house": "pray"
+  },
+  {
+   "path": "/pt/oracao-para-aliviar-a-dor",
+   "name": "Oração por alguém que está com dor",
+   "purpose": "Em português: one prayer to pray now",
+   "words": "oracao para aliviar a dor portuguese português",
+   "house": "pray"
+  },
+  {
+   "path": "/pt/oracao-para-dormir-quando-alguem-esta-doente",
+   "name": "Oração quando você não consegue dormir porque alguém está doente",
+   "purpose": "Em português: one prayer to pray now",
+   "words": "oracao para dormir quando alguem esta doente portuguese português",
+   "house": "pray"
+  },
+  {
+   "path": "/pt/oracao-pelo-meu-filho-doente",
+   "name": "Oração pelo meu filho doente",
+   "purpose": "Em português: one prayer to pray now",
+   "words": "oracao pelo meu filho doente portuguese português",
+   "house": "pray"
+  },
+  {
+   "path": "/pt/oracao-pelo-resultado-dos-exames",
+   "name": "Oração enquanto você espera o resultado dos exames",
+   "purpose": "Em português: one prayer to pray now",
+   "words": "oracao pelo resultado dos exames portuguese português",
+   "house": "pray"
+  },
+  {
+   "path": "/pt/oracao-por-um-enfermo-no-hospital",
+   "name": "Oração por um enfermo no hospital",
+   "purpose": "Em português: one prayer to pray now",
+   "words": "oracao por um enfermo no hospital portuguese português",
+   "house": "pray"
+  },
+  {
+   "path": "/pt/oracao-por-um-enfermo-que-esta-longe",
+   "name": "Oração por um enfermo que está longe",
+   "purpose": "Em português: one prayer to pray now",
+   "words": "oracao por um enfermo que esta longe portuguese português",
+   "house": "pray"
+  },
+  {
+   "path": "/pt/oracao-quando-tenho-medo-da-doenca",
+   "name": "Oração quando você tem medo da doença",
+   "purpose": "Em português: one prayer to pray now",
+   "words": "oracao quando tenho medo da doenca portuguese português",
+   "house": "pray"
   }
  ]
 }
