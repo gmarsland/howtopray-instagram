@@ -30,7 +30,7 @@ const WAYS = {
   '/how-to-pray-for-a-sick-friend': ['/next', 'I have prayed for my friend. What now?'],
 };
 /* Pages that had no way to pass them on. The button is the one other pages have, and site.js makes it work. */
-const SEND = ['/jesus', '/next', '/about', '/read', '/crowd', '/healing-scriptures', '/give', '/prayed', '/quizzes', '/start', '/prayer-for-my-sick-child'];
+const SEND = ['/jesus', '/next', '/about', '/crowd', '/healing-scriptures', '/give', '/prayed', '/quizzes', '/start', '/prayer-for-my-sick-child'];
 const BUTTON = '<p class="sendpage"><button class="btn sendbtn" type="button" data-send-page>Send this page to someone</button><span class="sendmsg" role="status" aria-live="polite"></span></p>\n  ';
 /* What pages outside /the-app say about the app: [until it opens, from opening day]. The loader for opening day passes open = true. */
 const DAY = ['Australia and New Zealand first, in January.', 'Open now in Australia and New Zealand. We will open in more countries when we can.'];
