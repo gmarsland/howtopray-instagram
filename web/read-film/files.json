@@ -1,0 +1,15 @@
+{
+ "files/book-tall-v1.mp4": "8dc0f64eff9d86a8a4d2a85b202b4602c449146f",
+ "files/book-wide-v1.mp4": "501c858c5eda18a43075e30989a3ceb237923650",
+ "files/read-film.css": "1296ea766fa9f680f0a821b4189593bbdd5b20ed",
+ "files/read-film.js": "fda5d861f0ec637e012a819788228e583a3e2a37",
+ "files/tall-lit.webp": "4c60acc1512e407317efbaf93d008d634a84a86c",
+ "files/tall-morning.webp": "c40efcb3f48e45b9e50f8586bb900ac1a8ebc46e",
+ "files/tall-night.webp": "84a75d28de40c5807208354fe893b9abd9544f93",
+ "files/tall-open.webp": "fd15763c7eb8ef8e54bb0fd0d2d3809c0059cbe3",
+ "files/wide-lit.webp": "c1326732c7075cbe70e77f57a9f1c4e6cedec4a2",
+ "files/wide-morning.webp": "70ba877f0521bebdd2f35de60c67e81349718734",
+ "files/wide-night.webp": "1f5fee9bdcd6ad92ec07828137d10cf679be5a09",
+ "files/wide-open.webp": "9b675ecbc5a677b21dd24ec98048e926a49d39cb",
+ "step.mjs": "5ed306bccccc013635333104c0aca6bd13d7729e"
+}
