@@ -138,7 +138,7 @@ export default async (get, root = './', words = './pages.mjs', open = false) => 
     if (!L) { if (JSON.stringify(a) !== JSON.stringify(b)) fail('the email of day ' + d + ' has changed'); continue; }
     const missing = [['subject', b.subject === L.subject], ['greeting', b.html.includes('Dear Reader,') && b.text.startsWith('Dear Reader,')], ['film', b.html.includes(`/seven/${d}.jpg`) && b.text.includes(`/seven/${d}?`)], ['button', b.html.includes('>' + L.button[0] + '</a>') && b.text.includes(L.button[0])],
       ['pass on', b.html.includes('/seven?utm') && b.text.includes('/seven?utm')], ['one thing to buy', b.html.includes(L.ps[2] + '?utm') && b.text.includes(L.ps[2] + '?utm')], ['unsubscribe', b.html.includes(un.replace('&', '&amp;')) && b.text.includes(un)],
-      ['doctor', b.html.includes('please keep seeing your doctor')], ['address', b.text.includes('727 Collins Street')], ['Brian', !/Brian/.test(b.html + b.text)], ['same fields', Object.keys(a).join() === Object.keys(b).join()], ['gaps', !/undefined|\*\*|\[object/.test(b.html + b.text)]].filter((x) => !x[1]).map((x) => x[0]);
+      ['doctor', b.html.includes('please keep seeing your doctor')], ['foot', b.text.endsWith(a.text.slice(a.text.indexOf('You asked for a free copy'))) && b.html.includes(a.html.slice(a.html.indexOf('</td></tr>', a.html.indexOf('padding:28px 28px 8px'))))], ['Brian', !/Brian/.test(b.html + b.text)], ['same fields', Object.keys(a).join() === Object.keys(b).join()], ['gaps', !/undefined|\*\*|\[object/.test(b.html + b.text)]].filter((x) => !x[1]).map((x) => x[0]);
     if (missing.length) fail('the letter of day ' + d + ': ' + missing.join(', '));
   }
   mkdirSync(root + 'public' + NEW, { recursive: true });
