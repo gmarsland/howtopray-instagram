@@ -1077,8 +1077,8 @@ video:focus, video:focus-visible { outline: 3px solid #f0d896; outline-offset: 3
 main > .bk:first-child { margin-top: 0; }
 .bk h1, .bk h2 { font-family: var(--serif); font-size: clamp(1.9rem, 4.4vw, 3.4rem); line-height: 1.08; color: #13233f; text-align: center; text-wrap: balance; }
 .bk-sub { text-wrap: balance; max-width: 40rem; margin: 0.9rem auto 0; text-align: center; font-size: 1.12rem; line-height: 1.55; color: #262a31; }
-.bk-row { list-style: none; margin: clamp(1.6rem, 3vw, 2.6rem) 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 1.1rem; }
-.bk-li { --h: 11.6rem; display: flex; flex-direction: column; min-width: 0; }
+.bk-row { list-style: none; margin: clamp(1.6rem, 3vw, 2.6rem) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8rem, 36%)), 1fr)); gap: 2rem 1.1rem; }
+.bk-li { --h: min(11.6rem, 58vw); display: flex; flex-direction: column; min-width: 0; }
 .bk-3d { position: relative; display: flex; align-items: flex-end; justify-content: center; height: calc(var(--h) + 1rem); perspective: 900px; border-bottom: 3px solid #a98431; }
 .bk-3d::after { content: ''; position: absolute; left: 12%; right: 12%; bottom: 0; height: 14px; background: radial-gradient(50% 100% at 50% 100%, rgba(19, 35, 63, 0.35), transparent); }
 .bk-fr, .bk-sp { display: block; height: var(--h); width: auto; max-width: none; box-shadow: 0 14px 26px rgba(19, 35, 63, 0.3); }
@@ -1117,7 +1117,7 @@ main > .bk:first-child { margin-top: 0; }
 .cs-im { width: min(100%, 20rem); height: auto; margin-inline: auto; border-radius: 8px; aspect-ratio: 1; object-fit: cover; object-position: 50% 30%; }
 .cs :focus-visible { outline: 3px solid #f5f0e4; outline-offset: 3px; }
 @media (max-width: 759px) {
-  .bk-li:first-child { grid-column: 1 / -1; --h: 18.4rem; }
+  .bk-li:first-child { grid-column: 1 / -1; --h: min(18.4rem, 100vw); }
 }
 @media (min-width: 760px) {
   .bk-li { --h: 14rem; }
@@ -1276,7 +1276,7 @@ footer.ft .care { font-size: 1rem; }
 /* the end of every page: a street at night, and the prayer for tonight (lib/tonight.mjs) */
 .tn { position: relative; overflow: hidden; margin-top: clamp(1.5rem, 4vw, 3rem); padding-top: clamp(2.6rem, 7vw, 5rem); background: linear-gradient(#0a1428, #13233f 78%); color: #f5f0e4; text-align: center; }
 .tn-in { position: relative; max-width: 42rem; margin: 0 auto; padding: 0 16px; }
-.tn h2 { font: 700 clamp(2.1rem, 6vw, 3.6rem)/1.06 var(--serif); color: #f0d896; text-wrap: balance; }
+.tn h2 { font: 700 min(clamp(2.1rem, 6vw, 3.6rem), 15vw)/1.06 var(--serif); color: #f0d896; text-wrap: balance; }
 .tn p { margin-top: 0.9rem; font-size: 1.2rem; line-height: 1.5; text-wrap: balance; }
 .tn .tn-go { margin-top: 1.4rem; }
 .tn :focus-visible { outline: 3px solid #f5f0e4; outline-offset: 3px; }

@@ -39,7 +39,7 @@ const PAGES = [
   `<p class="ob-big">Find what God has said in His Word, ask Him to do what He said, and expect Him to do it.</p><p>That is the key to prayer, and the key to this whole book. Everything else unpacks that one sentence.</p>`,
   `<h3>Keep reading</h3><p>The rest of this opening, and all of Chapter One, are free to read.</p><p class="ob-go"><a class="btn navy" href="${to('/read', 'books', 'open-book')}">Read on, free</a></p>`,
 ];
-const openBook = `<link rel="stylesheet" href="/book-open.css"><section class="ob" aria-labelledby="ob-h"><div class="sh-wide"><h2 id="ob-h">Open it.</h2><p class="ob-lede">These are its first pages.</p>
+const openBook = `<link rel="stylesheet" href="/book-open.css"><section class="ob" aria-labelledby="ob-h"><div class="ob-bg" aria-hidden="true"><picture><source media="(min-width: 860px)" srcset="/covers/open/wide-open-v1.webp"><img src="/covers/open/tall-open-v1.webp" alt="" width="900" height="1600" loading="lazy" decoding="async"></picture><i class="ob-dusk"></i></div><div class="sh-wide"><h2 id="ob-h">Open it.</h2><p class="ob-lede">These are its first pages.</p>
 <div class="ob-book" data-open-book><div class="ob-pg ob-end" data-pg="0">${EMB}</div>${PAGES.map((p, i) => `<div class="ob-pg" data-pg="${i + 1}" role="group" aria-label="Page ${i + 1} of ${PAGES.length}">${p}</div>`).join('')}<div class="ob-pg ob-end" data-pg="${PAGES.length + 1}">${EMB}</div></div>
 <p class="ob-turn"><button type="button" class="btn line" data-turn="-1" disabled>Back</button><span role="status" class="ob-n">Page 1 of ${PAGES.length}</span><button type="button" class="btn navy" data-turn="1">Turn the page</button></p></div></section><script src="/book-open.js" defer></script>`;
 
