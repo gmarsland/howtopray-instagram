@@ -991,10 +991,10 @@
     return '<section class="lx-sec" id="in-the-film" aria-labelledby="film-in-h"><div class="sh-wide"><div class="lx-hd"><div><h2 id="film-in-h">The clothes in the film</h2><p class="lx-sub">Each one, in its own scene.</p></div></div>' +
       '<ul class="lx-start-grid">' + list.map(function (x) { return card(songGroup(x), { colour: x[1], sizes: '(min-width: 760px) 23vw, 46vw' }); }).join('') + '</ul></div></section>';
   }
-  var AGAIN = /^(candle|greeting)$/; // these two scenes are still the first ones; every other was filmed again (v2, 24 December 2026)
+  // v3, 24 December 2026: each scene now ends on its own answer; until then its last half second was a blurred change to the next scene
   function sceneTile(name, i) {
     var it = name.indexOf('item/') === 0 && Object.keys(ITEM).map(function (k) { return ITEM[k]; }).filter(function (x) { return 'item/' + x[0] === name; })[0];
-    var file = '/song/' + name + (it || AGAIN.test(name) ? '-v1' : '-v2'), light = it && window.innerWidth < 760 ? 's' : ''; // a phone gets a lighter film
+    var file = '/song/' + name + (it ? '-v1' : '-v3'), light = window.innerWidth < 760 ? 's' : ''; // a phone gets a lighter film
     return '<figure class="lx-gf lx-scene' + (it ? ' item' : '') + '" data-i="' + i + '"' + (it ? ' style="--p:url(' + file + '.webp)"' : '') + '><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="' + file + '.webp" src="' + file + light + '.mp4" aria-label="' + (it ? esc('A film of five seconds, with this piece in it. Somebody asks: ' + it[1] + ' The answer: ' + it[2]) : 'A five second film of this piece, with a line from the song Somebody told me') + '"></video>' +
       '<div class="lx-scene-b"><button type="button" data-scene-play aria-label="Stop the film">Stop</button><button type="button" class="lx-sound" data-scene-sound>' + soundText(false) + '</button></div></figure>';
   }
