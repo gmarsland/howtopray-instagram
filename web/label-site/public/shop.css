@@ -1344,8 +1344,46 @@ footer.ft .ft-find .btn { background: transparent; color: #f5f0e4; }
   .nav-g { display: block; padding: 0.9rem 0.2rem 1.2rem; }
   .nav-find { display: flex; align-items: center; gap: 0.7rem; width: 100%; min-height: 54px; padding: 0 1rem; border: 1.5px solid var(--ink); border-radius: 10px; background: var(--paper); color: var(--ink); font: 400 1.15rem/1.2 var(--sans, Carlito, Calibri, sans-serif); text-align: left; cursor: pointer; }
   html.has-menu header.top nav[aria-label="Site"].open a.nav-pray { justify-content: center; margin-top: 0.7rem; min-height: 54px; border: 0; border-radius: 10px; background: #d6b668; color: #13233f; font-weight: 700; }
+  .nav-who { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; margin-top: 0.7rem; }
+  html.has-menu header.top nav[aria-label="Site"].open .nav-who a { justify-content: center; min-height: 48px; padding: 0.3rem; border: 1px solid var(--rule); border-radius: 10px; }
   .nav-ways { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 1.2rem; margin-top: 1.2rem; }
   .nav-ways b { display: block; font: 700 1.2rem/1.2 var(--serif); color: var(--ink); padding-bottom: 0.35rem; border-bottom: 1px solid var(--rule); }
   html.has-menu header.top nav[aria-label="Site"].open .nav-ways a { min-height: 44px; padding: 0.3rem 0; border: 0; font-size: 1.05rem; line-height: 1.2; }
   html.has-menu header.top nav[aria-label="Site"].open a.nav-help { margin-top: 0.8rem; border-top: 1px solid var(--rule); }
 }
+
+/* 25 December 2026: the size where it is asked, the answer to a stranger, and no price beside grief */
+.lx-fit-now { margin-top: 0.7rem; font-size: 1.02rem; line-height: 1.5; color: var(--ink); }
+.lx-fit-now:empty { display: none; }
+.lx-fit { margin-top: 0.8rem; border: 1.5px solid var(--rule); border-radius: 10px; }
+.lx-fit > summary { list-style: none; cursor: pointer; padding: 0.8rem 1rem; min-height: 48px; font-weight: 700; color: var(--ink); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.lx-fit > summary::-webkit-details-marker { display: none; }
+.lx-fit > summary::after { content: ''; width: 0.55rem; height: 0.55rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); flex: none; margin-right: 0.3rem; }
+.lx-fit[open] > summary::after { transform: rotate(225deg); }
+.lx-fit-in { padding: 0 1rem 1.1rem; }
+.lx-fit-in > p { margin: 0 0 0.9rem; line-height: 1.5; }
+.lx-fit-pic { margin: 1rem 0 0.4rem; background: #f5f0e4; border-radius: 10px; }
+.lx-fit-pic svg { display: block; width: min(100%, 19rem); margin: 0 auto; }
+.lx-fit-pic .o { fill: #1e2b4a; } .lx-fit-pic .r { stroke: #5b6a8c; stroke-width: 0.5; }
+.lx-fit-pic .y { stroke: #d6b668; stroke-width: 0.9; stroke-dasharray: 2.4 1.8; fill: none; } .lx-fit-pic .m { stroke: #f0d896; stroke-width: 0.6; }
+.lx-fit-pic text { font: 700 5px var(--sans, sans-serif); text-anchor: middle; fill: #f0d896; } .lx-fit-pic .u { fill: #f5f0e4; }
+.lx-fit-l { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.2rem 1rem; } .lx-fit-l output { font-weight: 700; color: var(--ink); }
+.lx-fit input[type=range] { width: 100%; height: 48px; margin: 0; accent-color: var(--gold); cursor: pointer; }
+.lx-fit-said p { line-height: 1.5; } .lx-fit-said .btn { margin: 0.8rem 0; width: 100%; }
+.lx-plain { margin-top: 0.8rem; line-height: 1.5; } .lx-plain a { color: var(--ink); }
+.lx-talk { background: #13233f; color: #f5f0e4; padding: clamp(2.6rem, 6vw, 5rem) 16px; }
+.lx-talk-in { max-width: 34rem; margin: 0 auto; text-align: center; }
+.lx-talk h2 { font-size: clamp(1.9rem, 4.6vw, 3.2rem); line-height: 1.08; color: #f0d896; text-wrap: balance; }
+.lx-talk-p { margin-top: 0.9rem; font-size: 1.12rem; }
+.lx-talk-q { display: grid; gap: 0.6rem; margin-top: 1.4rem; }
+.lx-talk-q button { appearance: none; font: inherit; font-size: 1.1rem; min-height: 52px; padding: 0.6rem 1.1rem; text-align: left; color: #f5f0e4; background: #22365c; border: 1.5px solid #4a5f8a; border-radius: 18px 18px 18px 4px; cursor: pointer; justify-self: start; max-width: 88%; }
+.lx-talk-q button[aria-pressed=true] { border-color: #d6b668; }
+.lx-talk-q button:focus-visible { outline: 3px solid #f5f0e4; outline-offset: 3px; }
+.lx-talk-a .you { margin: 1rem 0 0 auto; width: fit-content; max-width: 88%; text-align: left; background: #f0d896; color: #13233f; border-radius: 18px 18px 4px 18px; padding: 0.8rem 1.1rem; font-size: 1.15rem; line-height: 1.45; }
+.lx-talk-a .you i { display: block; font-style: normal; font-weight: 700; font-size: 0.85rem; }
+.lx-talk-a .then { margin: 0.8rem 0 0 auto; max-width: 88%; text-align: left; line-height: 1.5; }
+.lx-talk-shy { margin-top: 1.6rem; line-height: 1.6; }
+.lx-talk .lx-link { display: inline-block; margin-top: 0.8rem; color: #f0d896; }
+.sh-stick.hush { transform: translateY(110%); visibility: hidden; }
+
+.lx-gifts + .lp-tell { padding-bottom: clamp(2rem, 5vw, 3.5rem); }

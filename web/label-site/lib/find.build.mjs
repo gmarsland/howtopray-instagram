@@ -79,6 +79,8 @@ for (const x of BOOK) {
 }
 // more words for the things of the home, by a word in their name
 const MORE = { Mug: 'cup coffee tea gift', Cap: 'hat baseball', Beanie: 'hat winter wool', Socks: 'sock feet', Tote: 'bag shopping', Bottle: 'drink water flask', Candle: 'light smell gift', Coaster: 'drink table gift', Calendar: '2027 year wall date gift', Puzzle: 'jigsaw pieces game hospital gift', Blanket: 'throw warm bed gift', Cushion: 'pillow sofa', Bowl: 'dog pet food', Rug: 'mat door', Sign: 'garden yard front', Poster: 'wall art print picture', Journal: 'notebook diary write', Card: 'cards write envelope church', Case: 'phone samsung cover', prayers: 'cards print download pdf home' };
-const pieces = JSON.parse(await readFile('lib/find-pieces.json', 'utf8')).map(([n, u, w]) => [n, S + u, 'wear', (w + ' ' + Object.keys(MORE).filter((k) => new RegExp('\\b' + k + '\\b', 'i').test(n)).map((k) => MORE[k]).join(' ')).trim()]);
+// the same plain names as on the cards (SAY in public/shop-ui.js)
+const SAY = [['Premium Hoodie', 'Hoodie'], ['Heavyweight Hoodie', 'Hoodie'], ['Premium Crew Jumper', 'Crew jumper'], ['Heavyweight Crew Sweatshirt', 'Crew jumper'], ['Knitted Jumper', 'Knitted jumper'], ['Heavyweight T-Shirt', 'T-shirt'], ["Women's Relaxed T-Shirt", "Women's T-shirt"], ["Kids' Hoodie", "Kids' hoodie"], ["Kids' T-Shirt", "Kids' T-shirt"]];
+const pieces = JSON.parse(await readFile('lib/find-pieces.json', 'utf8')).map(([n, u, w]) => [SAY.reduce((t, [a, b]) => t.endsWith(', ' + a) ? t.slice(0, -a.length) + b : t, n), S + u, 'wear', (w + ' ' + Object.keys(MORE).filter((k) => new RegExp('\\b' + k + '\\b', 'i').test(n)).map((k) => MORE[k]).join(' ')).trim()]);
 await writeFile('public/find.json', JSON.stringify([...PLACES, ...pieces]));
 console.log('find: ' + PLACES.length + ' places, ' + pieces.length + ' pieces');

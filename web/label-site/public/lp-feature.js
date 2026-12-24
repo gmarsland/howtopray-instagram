@@ -39,9 +39,9 @@
     if (TELL) return TELL;
     TELL = document.createElement('form');
     TELL.className = 'sh-wide lp-tell'; TELL.noValidate = true;
-    TELL.innerHTML = '<div><h3 id="lp-tell-h">Now and then, an offer opens here.</h3><p id="lp-tell-p">It is open for less than a day, and we do not say when. Leave your email, and we will write when the next one opens.</p></div>' +
+    TELL.innerHTML = '<div><h3 id="lp-tell-h">Would you like a letter from the shop?</h3><p id="lp-tell-p">Now and then a few pieces cost less for a day. Leave your email, and we will tell you.</p></div>' +
       '<div><label for="lp-email">Your email</label><div class="lp-row"><input id="lp-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="lp-msg">' +
-      '<button type="submit" class="btn line">Tell me when the next one opens</button></div><p class="hp" aria-hidden="true"><label>Leave this empty<input name="company" tabindex="-1" autocomplete="off"></label></p>' +
+      '<button type="submit" class="btn line">Yes, write to me</button></div><p class="hp" aria-hidden="true"><label>Leave this empty<input name="company" tabindex="-1" autocomplete="off"></label></p>' +
       '<p id="lp-msg" class="lp-msg" role="status"></p>' +
       '<p class="lp-small">First look in your email, and press the button there. Then you are on the list. Every offer email has a link that stops them. <a href="/privacy">Privacy</a></p></div>';
     TELL.addEventListener('submit', function (e) {
@@ -71,7 +71,8 @@
         return '<li><a href="' + esc(link(p)) + '"><span>' + esc(p.title + (p.words && p.words !== 'Jesus is the healer' ? ': ' + p.words : '')) + '</span><b>' + esc(price(p)) + '</b></a></li>'; }).join('') + '</ul>' +
         '<p class="lp-small">Put three or more in your bag. The saving comes off at checkout: 34 percent off these pieces, which is never less than the cheapest one free. Postage is extra. When it closes, it closes.</p><p class="lp-go">' + share + '</p>'
         : '<p class="lp-go"><a class="btn navy" href="' + esc(link(one)) + '">See it, ' + esc(price(one).replace('From', 'from')) + '</a>' + share + '</p>') + '</div></div>';
-    if (old) old.remove(); s.appendChild(tell()); hero.insertAdjacentElement('afterend', s);
+    if (old) old.remove(); hero.insertAdjacentElement('afterend', s);
+    var row = [].slice.call(document.querySelectorAll('.lx-gifts')).pop(); if (O.open || !row) s.appendChild(tell()); else row.insertAdjacentElement('afterend', tell()); // never under a piece for somebody who is sick
     s.querySelector('.lp-share').addEventListener('click', function () {
       var say = s.querySelector('.lp-said'), url = location.origin + (O.open ? '/' : link(one)) + '?utm_source=share&utm_medium=friend&utm_content=' + (O.open ? 'offer-' + O.id : 'feature');
       var text = f.share + (O.open ? ' ' + closing() : '');

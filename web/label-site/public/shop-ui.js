@@ -68,6 +68,7 @@
   var EMBLEM = '<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10"/><g stroke-width="1.3"><path d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></g></svg>';
   var BAGICON = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>';
   var ICONS = {
+    cloth: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l8-4 8 4-8 4z"/><path d="M4 12l8 4 8-4M4 16l8 4 8-4"/></svg>',
     who: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.6-4 3.4-6 7.2-6s6.6 2 7.2 6"/></svg>',
     back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5 4.5 9l4 4"/><path d="M4.5 9H14a5.5 5.5 0 0 1 0 11H8"/></svg>',
     made: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l4 2 4-2 4 3-2 4h-2v9H8v-9H6L4 7z"/></svg>',
@@ -125,7 +126,7 @@
     return '<details id="lx-sizes"><summary>Size guide</summary><div><p>' + (t === FLEECE ? 'This one runs small. Order one size up from your usual size.' : 'Lay a ' + (g.base === 'tee' ? 'T-shirt' : g.base) + ' that fits well on a table, and measure it the same way.') + '</p>' +
       '<table class="lx-size"><thead><tr><th scope="col">Size</th><th scope="col">Length</th><th scope="col">Width, laid flat</th></tr></thead><tbody>' +
       t.map(function (x) { return '<tr><th scope="row">' + x[0] + '</th>' + cell(x[1]) + cell(x[2]) + '</tr>'; }).join('') + '</tbody></table>' +
-      finder(t, true) + '<p class="sh-small">Length is from the collar to the hem. Width is across the chest, under the arms. A piece can differ by up to 5 cm (2 in).</p></div></details>';
+      '<p class="sh-small">Length is from the collar to the hem. Width is across the chest, under the arms. A piece can differ by up to 5 cm (2 in).</p></div></details>';
   }
   // Find the size from something that fits: one number, in centimetres or inches. No width of ours is both (15 to 28 in, 38 to 71 cm), so nobody is asked which.
   function finder(t, pick) {
@@ -141,6 +142,65 @@
     out.innerHTML = 'The nearest is our <b>' + got[0] + '</b>, ' + say(got[1]) + ' wide.' + (b ? ' <button type="button" class="btn navy" data-find-pick="' + esc(got[0]) + '">Choose ' + esc(got[0]) + '</button>' : '');
     once('Size: found');
   }
+  // ---------- the size, where it is asked (25 December 2026) ----------
+  // A wrong size cannot be sent back, so the answer stands under the sizes and not in a fold further down.
+  // One thing to do: lay a piece that fits you flat, and measure across the chest. With a tape, or with any bank card: every one is 8.56 cm wide (ISO/IEC 7810, ID-1).
+  // The drawing is to scale: our size in gold, the piece from her own drawer in dashes. Nothing is sent anywhere.
+  var CARD = 8.56, FIT = { cm: 0, how: 'tape' };
+  function both(inch) { return Math.round(inch * 2.54) + ' cm (' + String(Math.round(inch * 10) / 10) + ' in)'; }
+  function fitNow(g) {
+    var t = chartOf(g), i = -1; if (!t || !ST.size) return ''; t.forEach(function (x, k) { if (x[0] === ST.size) i = k; }); if (i < 0) return '';
+    var up = t === FLEECE ? (t[i + 1] ? ' If you usually wear ' + t[i][0] + ', choose ' + t[i + 1][0] + '.' : ' It is our largest.') : '';
+    if (FIT.used && FIT.got === t[i][0]) up = ' It is the nearest to the one that fits you.';
+    return '<b>Our ' + esc(t[i][0]) + '</b> is ' + both(t[i][2]) + ' across the chest, laid flat, and ' + both(t[i][1]) + ' long.' + up;
+  }
+  function fitPick(t, cm, rough) { var w = cm / 2.54 - (rough ? 0 : 0.5); return t.filter(function (x) { return x[2] >= w; })[0] || null; }
+  function fitBox(g) {
+    var t = chartOf(g);
+    return '<details class="lx-fit"' + (FIT.open ? ' open' : '') + '><summary>Find my size from one that fits me</summary><div class="lx-fit-in">' +
+      '<p>Take a ' + (g.base === 'tee' ? 'T-shirt' : g.base) + ' that you love. Lay it flat. Measure straight across the chest, under the arms.</p>' +
+      '<div class="seg" role="group" aria-label="How do you measure?"><button type="button" class="pill" data-fit-how="tape" aria-pressed="' + (FIT.how === 'tape') + '">With a tape</button><button type="button" class="pill" data-fit-how="card" aria-pressed="' + (FIT.how === 'card') + '">With a bank card</button></div>' +
+      '<div class="lx-fit-pic">' + fitSvg(g, t, FIT.cm || t[1][2] * 2.54, (t[1] || t[0])) + '</div>' +
+      '<label class="lx-fit-l" for="lx-fit-r"><span id="lx-fit-q"></span><output id="lx-fit-o" for="lx-fit-r"></output></label><input type="range" id="lx-fit-r">' +
+      '<div class="lx-fit-said" role="status"></div></div></details>';
+  }
+  function fitSvg(g, t, cm, ours) {
+    var W = ours[2] * 2.54, L = ours[1] * 2.54, X = 60, tee = g.base === 'tee', arm = tee ? 20 : 12, hem = tee ? 0 : 4;
+    var shape = function (w, l) {
+      var h = w / 2, n = 9, s = h * 0.86;
+      return tee ? 'M' + (X - n) + ' 6Q' + X + ' 13 ' + (X + n) + ' 6L' + (X + s) + ' 9L' + (X + h + 15) + ' 25L' + (X + h + 5) + ' 34L' + (X + h) + ' 28V' + (6 + l) + 'H' + (X - h) + 'V28L' + (X - h - 5) + ' 34L' + (X - h - 15) + ' 25L' + (X - s) + ' 9Z'
+        : 'M' + (X - n) + ' 6Q' + X + ' 13 ' + (X + n) + ' 6L' + (X + s) + ' 9Q' + (X + h + 7) + ' 13 ' + (X + h + arm) + ' ' + (l * 0.8) + 'L' + (X + h + 3) + ' ' + (l * 0.8 + 2) + 'L' + (X + h) + ' 30V' + (6 + l) + 'H' + (X - h) + 'V30L' + (X - h - 3) + ' ' + (l * 0.8 + 2) + 'L' + (X - h - arm) + ' ' + (l * 0.8) + 'Q' + (X - h - 7) + ' 13 ' + (X - s) + ' 9Z';
+    };
+    var y = 38, a = X - cm / 2, b = X + cm / 2;
+    return '<svg viewBox="0 0 120 ' + (L + 12) + '" role="img" aria-label="Our ' + ours[0] + ' and yours, drawn to the same scale"><path class="o" d="' + shape(W, L) + '"/>' + (hem ? '<path class="r" d="M' + (X - W / 2) + ' ' + (6 + L - hem) + 'H' + (X + W / 2) + '"/>' : '') +
+      '<path class="y" d="M' + a + ' 31V' + (4 + L) + 'M' + b + ' 31V' + (4 + L) + '"/><path class="m" d="M' + a + ' ' + y + 'H' + b + '"/><text x="' + X + '" y="' + (y - 2.5) + '">yours ' + Math.round(cm) + ' cm</text><text class="u" x="' + X + '" y="' + (L - 6) + '">our ' + ours[0] + ' ' + Math.round(W) + ' cm</text></svg>';
+  }
+  // Drawn again in place, so the finger keeps its hold on the slider.
+  function fitDraw(e) {
+    if (!ST) return; var g = ST.g, t = chartOf(g), box = $('.lx-fit'), now = $('#lx-fit-now'); if (now) now.innerHTML = t ? fitNow(g) : ''; if (!t || !box) return;
+    var r = $('#lx-fit-r'), card = FIT.how === 'card', lo = Math.floor(t[0][2] * 2.54 - 8), hi = Math.ceil(t[t.length - 1][2] * 2.54 + 6);
+    if (!e || e.type !== 'input') {
+      if (!FIT.cm) FIT.cm = Math.round(t[1][2] * 2.54);
+      r.min = card ? Math.floor(lo / CARD * 2) / 2 : lo; r.max = card ? Math.ceil(hi / CARD * 2) / 2 : hi; r.step = card ? 0.5 : 1; r.value = card ? Math.round(FIT.cm / CARD * 2) / 2 : Math.round(FIT.cm);
+    }
+    var v = parseFloat(r.value), cm = card ? v * CARD : v, got = fitPick(t, cm, card), n = got ? got : t[t.length - 1], gap = Math.round(n[2] * 2.54 - cm);
+    if (e) { FIT.cm = cm; FIT.used = 1; }
+    $('#lx-fit-q').textContent = card ? 'Lay the card end to end across it. How many cards?' : 'How wide is it?';
+    var tx = card ? String(Math.floor(v) || '') + (v % 1 ? '\u00bd' : '') + ' cards, about ' + Math.round(cm) + ' cm' : v + ' cm, or ' + Math.round(v / 2.54 * 10) / 10 + ' in';
+    $('#lx-fit-o').textContent = tx; r.setAttribute('aria-valuetext', tx);
+    $('.lx-fit-pic').innerHTML = fitSvg(g, t, cm, n);
+    var said = $('.lx-fit-said'); if (!FIT.used) { said.innerHTML = '<p>Move the slider to your number.</p>'; return; }
+    if (!got) { said.innerHTML = '<p><b>Our largest is ' + esc(n[0]) + ',</b> ' + -gap + ' cm narrower than yours. It would be smaller than the one you love.</p>'; return; }
+    var btn = sizeButton(got[0]); FIT.got = got[0];
+    said.innerHTML = '<p><b>Choose ' + esc(got[0]) + '.</b> ' + (Math.abs(gap) < 1 ? 'It is as wide as yours.' : 'It is ' + Math.abs(gap) + ' cm ' + (gap > 0 ? 'wider' : 'narrower') + ' than yours.') + ' You do not need to go up another size. This compares width with width.</p>' +
+      (btn ? '<button type="button" class="btn navy" data-find-pick="' + esc(got[0]) + '">Choose ' + esc(got[0]) + '</button>' : '') + '<p class="sh-small">A piece can differ by up to 5 cm (2 in). ' + (card ? 'A card gives a close guess, not an exact one. ' : '') + 'Between two sizes? Take the larger.</p>';
+  }
+  document.addEventListener('input', function (e) { if (e.target.id === 'lx-fit-r') { fitDraw(e); once('Size: found'); } });
+  document.addEventListener('toggle', function (e) { if (e.target.classList && e.target.classList.contains('lx-fit')) { FIT.open = e.target.open; if (FIT.open) fitDraw(); } }, true);
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-fit-how]'); if (!b) return; FIT.how = b.getAttribute('data-fit-how');
+    $$('[data-fit-how]').forEach(function (k) { k.setAttribute('aria-pressed', k === b ? 'true' : 'false'); }); fitDraw();
+  });
   function sizeButton(name) { return $$('[data-size]').filter(function (k) { return k.getAttribute('data-size') === name && !k.hasAttribute('data-out'); })[0]; }
   function findPick(name) {
     var z = sizeButton(name); if (!z) return; z.click();
@@ -385,9 +445,15 @@
     return { a: ph[a] || ph[0], b: ph.length > 1 ? ph[b] : null };
   }
   function title(g) { return g.label || g.hero ? g.words : g.kind; }
+  var SAY = { 'Premium Hoodie': 'Hoodie', 'Heavyweight Hoodie': 'Hoodie', 'Premium Crew Jumper': 'Crew jumper', 'Heavyweight Crew Sweatshirt': 'Crew jumper', 'Knitted Jumper': 'Knitted jumper',
+    'Heavyweight T-Shirt': 'T-shirt', "Women's Relaxed T-Shirt": "Women's T-shirt", "Kids' Hoodie": "Kids' hoodie", "Kids' T-Shirt": "Kids' T-shirt" };
+  // how it feels, beside the button. Only what the maker's own description says (words.receive); no weight where it gives none
+  var FLEECY = 'Soft, cotton-rich fleece. 8.5 ounces, a heavy hoodie.', FEEL = { 'Premium Hoodie': FLEECY, 'Heavyweight Hoodie': FLEECY, 'Premium Crew Jumper': 'Soft, cotton-rich fleece, regular fit.', 'Heavyweight Crew Sweatshirt': 'Cotton-faced fleece. 8.5 ounces, regular fit.',
+    'Heavyweight T-Shirt': 'Ring-spun cotton. 6.1 ounces, a heavy T-shirt, relaxed fit.', "Women's Relaxed T-Shirt": 'Soft, light combed cotton. 4.2 ounces, relaxed fit.', 'Knitted Jumper': 'A soft knit, 55 percent cotton. The words are knitted in.', "Kids' Hoodie": 'Warm, soft fleece, with a pocket at the front.' };
+  function kindSay(g) { return SAY[g.kind] || g.kind; }
   function meta(g, who) {
     var bits = [];
-    if (g.label || g.hero) { bits.push(g.kind); if (g.quiet) bits.push('Small code'); if (g.ref) bits.push(g.ref); }
+    if (g.label || g.hero) { bits.push(kindSay(g)); if (g.quiet) bits.push('Small code'); if (g.ref) bits.push(g.ref); }
     else { if (g.words) bits.push(g.words); }
     if (who === 'women' && g.person === 'all' && g.base) bits.push('Unisex fit');
     return bits.join(' · ');
@@ -625,8 +691,8 @@
     if (F.who === 'kids' && g.person !== 'kids') return false;
     if (F.who === 'men' && !(g.wear && g.person === 'all')) return false;
     if (F.who === 'women' && !(g.wear && (g.person === 'all' || g.person === 'women'))) return false;
-    // pink for women only, navy for men only, white for both: a piece that comes only in navy is shown to men
-    if (F.who === 'women' && g.person === 'all' && !g.colours.some(function (c) { return c.key !== 'navy'; })) return false;
+    // pink for women only, navy for men only, white for both: a piece that comes only in navy is shown to men (the knitted jumper is navy too)
+    if (F.who === 'women' && g.person === 'all' && !g.colours.some(function (c) { return c.key !== 'navy' && c.key !== 'knitted'; })) return false;
     if (F.cat && g.cat !== F.cat) return false;
     if (F.line && g.lineKey !== F.line) return false;
     return true;
@@ -655,7 +721,15 @@
       var up = START.map(function (x) { return x[0]; }).concat(RISE.map(function (x) { var h = GROUPS.filter(function (y) { return y.key.indexOf(x[1] + '--') === 0 && y.key.indexOf(x[0]) > 0; })[0]; return h ? h.key : ''; }), HERO_SCENES.map(function (x) { var w = wearing(x); return w ? w.g.key : ''; }));
       list = list.filter(function (g) { return up.indexOf(g.key) < 0; }).concat(list.filter(function (g) { return up.indexOf(g.key) >= 0; }));
     }
+    // Each line stands once, on one piece. Choosing a kind, a line or an order shows every one.
+    if (!F.sort && !F.line && !F.cat) { var had = {}; list = list.filter(function (g) { if (!g.label || g.person === 'kids') return true; if (had[g.lineKey]) return false; return (had[g.lineKey] = true); }); }
     if (F.sort === 'lo') list.sort(function (a, b) { return a.price - b.price || a.order - b.order; });
+    if (F.who === 'women' && !F.sort && !F.line) {
+      var cream = function (g) { return shotColours(g, 'women').some(function (c) { return c.key === 'cream'; }); }, all = GROUPS.filter(matches), pinks = [], creams = [];
+      if (!F.cat) list = list.map(function (g) { if (!g.label || cream(g)) return g; return all.filter(function (h) { return h.lineKey === g.lineKey && h.label && cream(h); })[0] || g; });
+      list.forEach(function (g) { (g.label && cream(g) ? creams : pinks).push(g); });
+      list = []; while (pinks.length || creams.length) { if (pinks.length) list.push(pinks.shift()); if (creams.length) list.push(creams.shift()); }
+    }
     if (F.sort === 'hi') list.sort(function (a, b) { return b.price - a.price || a.order - b.order; });
     return list;
   }
@@ -1470,7 +1544,7 @@
   }
   function info(ch) {
     var g = ch.g, p = ch.p, w = p.words || {}, look = p.look || {}, sz = sizesOf(p, ch.c), fits = fitsOf(g), lines = linesOf(g), h = '';
-    h += '<p class="lx-pd-kind">' + esc(g.label || g.hero ? g.kind : (CAT_NAME[g.cat] || '')) + (g.hero && g.base ? ' <span class="lx-badge in">The original</span>' : '') + '</p>';
+    h += '<p class="lx-pd-kind">' + esc(g.label || g.hero ? kindSay(g) : (CAT_NAME[g.cat] || '')) + (g.hero && g.base ? ' <span class="lx-badge in">The original</span>' : '') + '</p>';
     h += '<h1 class="lx-pd-t">' + esc(title(g)) + '</h1>';
     if (g.label || g.hero) { if (g.ref) h += '<p class="lx-pd-ref">' + esc(g.ref) + '</p>'; }
     else if (g.words) h += '<p class="lx-pd-w">' + esc(g.words) + (g.ref ? ' <span class="lx-pd-ref in">' + esc(g.ref) + '</span>' : '') + '</p>';
@@ -1494,13 +1568,14 @@
     else if (sz.length > 1) h += '<div class="opt sizes"><p class="opt-l" id="ol-s"><b>Size</b><span id="sh-size">' + esc(ST.size) + '</span></p><div class="seg" role="group" aria-labelledby="ol-s">' + sz.map(function (s) {
       var gone = varsOf(p, ch.c).some(function (v) { return v.s === s && v.out; });
       return '<button type="button" class="pill" data-size="' + esc(s) + '" aria-pressed="' + (s === ST.size) + '"' + (gone ? ' data-out="1"' : '') + '>' + esc(s) + (gone ? '<span class="vh"> (sold out)</span>' : '') + '</button>';
-    }).join('') + '</div>' + (g.base ? '<p class="sh-small opt-note">' + (g.person === 'all' ? 'Unisex sizing. ' : '') + (chartOf(g) === FLEECE ? 'Runs small: order one size up. ' : '') + (chartOf(g) ? '<button type="button" class="lx-guide" data-guide>Size guide</button>' : '') + '</p>' : '') + '</div>';
+    }).join('') + '</div>' + (g.base ? '<p class="sh-small opt-note">' + (g.person === 'all' ? 'Unisex sizing. ' : '') + (chartOf(g) === FLEECE ? 'Runs small: order one size up. ' : '') + (chartOf(g) ? '<button type="button" class="lx-guide" data-guide>Size guide</button>' : '') + '</p>' : '') + (chartOf(g) ? '<p class="lx-fit-now" id="lx-fit-now" role="status">' + fitNow(g) + '</p>' + fitBox(g) : '') + '</div>';
+    if (g.kind === 'Knitted Jumper') h += '<p class="lx-plain"><b>The back is plain navy.</b> There is no line and no code on it. The words are knitted into the front.</p><p class="lx-plain">We do not have this maker\u2019s measurements yet, and it cannot be sent back because of its size. <a href="/shop/crew">The crew jumper</a> has a full size guide.</p>';
     if (look.note && sz.length < 2) h += '<p class="sh-small opt-note">' + esc(look.note) + '</p>';
     h += '<p class="sh-err" id="sh-err" role="alert"></p>';
     h += '<div class="pdp-buy"><button class="btn navy" id="sh-add" type="button" data-add>Add to bag<span></span></button></div>' + teamList(g, p, ch.c, sz, fits);
-    h += '<ul class="lx-facts"><li>' + ICONS.made + (p._file ? 'Files to print, sent by email when you order' : '<span>Made for you when you order' + madeIn(g) + (postOf(g) ? ', ' + arrives() : '') + '</span>') + '</li>' +
+    h += '<ul class="lx-facts">' + (g.base && FEEL[g.kind.replace('\u2019', "'")] ? '<li>' + ICONS.cloth + '<span>' + FEEL[g.kind.replace('\u2019', "'")] + '</span></li>' : '') + '<li>' + ICONS.made + (p._file ? 'Files to print, sent by email when you order' : '<span>Made for you when you order' + madeIn(g) + (postOf(g) ? ', ' + arrives() : '') + '</span>') + '</li>' +
       (p._file ? '' : '<li>' + ICONS.box + '<span>' + (postOf(g) ? postLine(postOf(g)) : 'Postage is shown at checkout, before you pay') + '</span></li>' +
-        '<li>' + ICONS.back + '<span>Faulty or damaged? Tell us within 30 days, and it is replaced or refunded.' + (sz.length > 1 ? ' Wrong size chosen? You can change it for a short time after you order.' : '') + '</span></li>') +
+        '<li>' + ICONS.back + '<span>Faulty or damaged? Tell us within 30 days, and it is replaced or refunded.' + (sz.length > 1 ? ' It is made for you, so it cannot be sent back because of its size. If you see a mistake soon after you order, you can still change it.' : '') + '</span></li>') +
       '<li>' + ICONS.lock + 'Secure checkout by Fourthwall, in US dollars</li>' +
       '<li>' + ICONS.who + '<span>From Graham Marsland in Australia, who wrote the book <i>How to Pray for the Sick and Expect a Miracle</i></span></li></ul>' +
       '<div class="lx-tell one"><button type="button" class="btn line" data-tell="piece">Tell somebody about this one</button><p class="lx-tell-said" role="status"></p></div>';
@@ -1522,11 +1597,11 @@
     if (w.receive) h += '<details><summary>' + (g.base ? 'Fabric and fit' : 'What you receive') + '</summary><div><p>' + esc(w.receive) + '</p></div></details>';
     if (careOf(g)) h += '<details><summary>Washing and care</summary><div><p>' + careOf(g) + '</p></div></details>';
     if (g.label) h += '<details><summary>The code on the back</summary><div><p>' + (g.quiet ? 'The line sits small on the back, and lower down is a small code, two inches across.' : 'Under the line on the back is a large code.') + ' Anyone who points a phone at it is taken to a short, free prayer for the sick, at howtoprayforthesickandexpectamiracle.com.</p></div></details>';
-    if (g.label || g.hero) h += '<details><summary>When someone asks about it</summary><div><p>Ask them, \u201cCan I pray for you?\u201d Then ask, \u201cWhat would you like Jesus to do for you?\u201d You do not need to be a pastor. <a href="' + BOOK + '/wear?utm_source=label&amp;utm_content=piece#wearing">What to say, step by step</a></p></div></details>';
+    if ((g.label || g.hero) && !told(g)) h += '<details><summary>When someone asks about it</summary><div><p>Ask them, \u201cCan I pray for you?\u201d Then ask, \u201cWhat would you like Jesus to do for you?\u201d You do not need to be a pastor. <a href="' + BOOK + '/wear?utm_source=label&amp;utm_content=piece#wearing">What to say, step by step</a></p></div></details>';
     if (p._file) h += '<details><summary>Paid for and sent by email</summary><div><p>This is a download. Nothing is sent in the post. Our shop partner Fourthwall takes the payment and emails the files to you. Any tax is worked out at checkout. The checkout is in US dollars, and your bank changes it to your own money.</p></div></details>';
     else h += '<details><summary>Postage and delivery</summary><div>' + postTable(g) + '<p>' + (postOf(g) ? 'Making it takes about 2 to 5 working days. After that, delivery takes about 3 to 7 working days inside the United States, and about 2 to 4 weeks to other countries.' : 'It is made for you' + madeIn(g) + ', then posted. The checkout shows the postage to your address before you pay.') + '</p>' +
       '<p>The checkout shows the exact postage and any tax before you pay. Some countries charge import duty, which the buyer pays. The checkout is in US dollars, and your bank changes it to your own money. Our shop partner, Fourthwall, takes the payment and posts your order to you.</p></div></details>' +
-      '<details><summary>If something is wrong</summary><div><p>If the print is faulty or the piece is damaged, tell us within 30 days of receiving it, with a clear photograph. Fourthwall replaces it or refunds it.</p><p>Each piece is made for you, so it cannot be sent back because of its size' + (chartOf(g) ? '. Please look at the size guide first' : '') + '. If you notice a mistake soon after you order, the link in your confirmation email lets you change it until we begin to make it. Your rights under the law where you live stay the same.</p><p><a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/pages/returns-faq">The full returns page</a> \u00b7 <a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/contact">Write to us</a></p></div></details>';
+      '<details><summary>If something is wrong</summary><div><p>If the piece is faulty or damaged, tell us within 30 days of receiving it, with a clear photograph. Fourthwall replaces it or refunds it.</p><p>Each piece is made for you, so it cannot be sent back because of its size' + (chartOf(g) ? '. Please look at the size guide first' : '') + '. If you notice a mistake soon after you order, the link in your confirmation email lets you change it until we begin to make it. Your rights under the law where you live stay the same.</p><p><a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/pages/returns-faq">The full returns page</a> \u00b7 <a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/contact">Write to us</a></p></div></details>';
     h += '<p class="sh-small lx-fine">' + (p.scripture ? 'Scripture from the Berean Standard Bible. ' : '') + 'Nothing sold here is a promise of healing.</p></div></div>';
     return h;
   }
@@ -1577,6 +1652,49 @@
     if (REDUCE) { scanDone(); return; }
     x.classList.add('hold'); setTimeout(scanDone, 1150);
   }
+  // ---------- when they speak to you (25 December 2026) ----------
+  // The doubt that stops a shy buyer is not the size: it is the stranger. Four things that people say, and an answer short enough to remember.
+  // One true sentence about each line, checked against its passage. A line that is not here is only read aloud.
+  var STORY = {
+    'It is written': 'Jesus said it to the tempter, when He was hungry in the wilderness.',
+    'I am willing': 'Jesus said it to a man with leprosy. Then He touched him.',
+    'It is finished': 'Jesus said it on the cross.',
+    'Greater things than these': 'Jesus said it about the people who would believe in Him.',
+    'By His stripes we are healed': 'Isaiah wrote it, hundreds of years before the cross.',
+    'God, who cannot lie': 'Paul wrote it to his friend Titus, about a promise.',
+    'Jesus Christ is the same yesterday and today and forever': 'It is in the letter to the Hebrews.',
+    'Heal the sick': 'Jesus said it to His twelve disciples, when He sent them out.',
+    'I am watching over My word': 'God said it to Jeremiah, who had seen the branch of an almond tree.',
+    'I asked, and Jesus did what He said He would do': 'It is a sentence from a book about praying for the sick.',
+    'Taking Jesus at His word': 'A father did that. His son was sick, and he walked home on one sentence from Jesus. It is in John 4.',
+    'A word from Jesus was enough': 'A Roman officer asked Him for only a word. It is in Matthew 8.',
+    'Moved with compassion': 'A man with leprosy came to Jesus, and this is what Jesus felt.',
+    'At the name of Jesus every knee should bow': 'Paul wrote it to the church in Philippi.',
+    'God anointed Jesus of Nazareth': 'Peter said it in the house of a Roman officer.',
+    'Let us fix our eyes on Jesus': 'It is in the letter to the Hebrews, about running a race.',
+    'Let the little children come to Me': 'Jesus said it when His disciples tried to keep the children away.'
+  };
+  function talks(g) {
+    var plain = g.kind === 'Knitted Jumper', w = g.hero ? 'Jesus is the healer' : g.words;
+    return [
+      [plain ? 'What does your jumper say?' : 'What does your back say?', '\u201cIt says, \u2018' + w + '.\u2019 ' + (STORY[g.words] && !g.hero ? STORY[g.words] + ' ' : '') + 'Is there somebody you know who is sick?\u201d', 'You have asked them one question. Now listen.'],
+      ['My mum is sick.', '\u201cI am sorry. What is her name? Can I pray for her now?\u201d', 'If they say yes: \u201cJesus, You asked a blind man, \u2018What do you want Me to do for you?\u2019 I do not have all the words, but I know what I want. I want her well. Please heal her. In the name of Jesus. Amen.\u201d She keeps seeing her doctor.'],
+      ['Do you believe that?', '\u201cYes, I do. People brought the sick to Jesus, and He healed them. So I ask Him.\u201d', 'You do not have to win an argument. You only say what you believe.'],
+      ['No, thank you.', '\u201cThat is fine. Have a good day.\u201d', 'Smile, and mean it. Nobody owes you a conversation.']
+    ];
+  }
+  function talk(ch) {
+    var g = ch.g; if (!told(g)) return '';
+    return '<section class="lx-talk" aria-labelledby="talk-h"><div class="lx-talk-in"><h2 id="talk-h">And if they speak to you?</h2><p class="lx-talk-p">Press what they say. See what you can say back.</p>' +
+      '<div class="lx-talk-q" role="group" aria-labelledby="talk-h">' + talks(g).map(function (x, i) { return '<button type="button" data-talk="' + i + '" aria-pressed="false">' + esc(x[0]) + '</button>'; }).join('') + '</div>' +
+      '<div class="lx-talk-a" role="status"></div><p class="lx-talk-shy">' + (g.kind === 'Knitted Jumper' ? 'You do not have to say anything. You can also just wear it.' : 'You do not have to say anything. The code on your back opens a free prayer without a word from you.') + '</p>' +
+      '<p><a class="lx-link" href="' + BOOK + '/wear?utm_source=label&amp;utm_content=piece#wearing">What to say, step by step</a></p></div></section>';
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-talk]'); if (!b || !ST) return; var x = talks(ST.g)[+b.getAttribute('data-talk')]; if (!x) return;
+    $$('[data-talk]').forEach(function (k) { k.setAttribute('aria-pressed', k === b ? 'true' : 'false'); });
+    $('.lx-talk-a').innerHTML = '<p class="you"><i>You</i>' + esc(x[1]) + '</p><p class="then">' + esc(x[2]) + '</p>'; once('Talk: pressed');
+  });
   // with a mouse the phone follows the hand, and opens when it is over the code
   function scanLive() {
     var st = $('[data-scan-stage]'); if (!st) return;
@@ -1642,7 +1760,7 @@
     media.innerHTML = gallery(ch); inf.innerHTML = info(ch);
     var ci = $('.lx-pd-cine'), re = $('.lx-pd-rest'), html = cine(ch), fresh = !re.innerHTML;
     if (ci.told !== html) { ci.told = html; ci.innerHTML = html; cineLive(); scene(); }
-    var sc = $('.lx-pd-scan'), sh = scan(ch); if (sc.told !== sh) { sc.told = sh; sc.innerHTML = sh; scanLive(); }
+    var sc = $('.lx-pd-scan'), sh = scan(ch) + talk(ch); if (sc.told !== sh) { sc.told = sh; sc.innerHTML = sh; scanLive(); }
     var open = $$('details[open] > summary', re).map(function (e) { return e.textContent; });
     re.innerHTML = rest(ch);
     if (!fresh) $$('details', re).forEach(function (e) { e.open = open.indexOf($('summary', e).textContent) >= 0; });
@@ -1686,7 +1804,7 @@
   // from a piece to what belongs to it, to the chapter behind its line, the audiobook and the printed book
   function leadsOn(g) {
     var n = g.base && CHAPTER[g.words], from = '?utm_source=label&amp;utm_medium=piece&amp;utm_content=' + (n ? 'line-' + g.lineKey : 'piece-foot'), w = waysOn(g);
-    return '<section class="lx-sec lx-on" aria-labelledby="on-h"><div class="sh-wide"><h2 id="on-h">' + (n ? 'Somebody will read your back. Then what?' : 'There is more behind it.') + '</h2><p>All four are free.</p>' +
+    return '<section class="lx-sec lx-on" aria-labelledby="on-h"><div class="sh-wide"><h2 id="on-h">' + (n ? (g.kind === 'Knitted Jumper' ? 'Somebody will ask. Then what?' : 'Somebody will read your back. Then what?') : 'There is more behind it.') + '</h2><p>All four are free.</p>' +
       '<ul class="lx-ways">' + ['pray', 'watch', 'listen', 'read'].map(function (k) { return '<li><a href="' + esc(bookTo(w[k][0], '?utm_source=label&utm_medium=piece&utm_content=' + k)) + '" data-way="' + k + '">' + WAY_ICON[k] + '<span><b>' + WAY_NAME[k] + '</b>' + esc(w[k][1]) + '</span></a></li>'; }).join('') + '</ul>' +
       '<p>' + (n ? (g.hero ? 'The book begins with ' : '\u201c' + esc(g.words) + '\u201d is in ') + CH[n] + '. ' : 'It all comes from a book. ') + 'How to Pray for the Sick and Expect a Miracle, by Graham Marsland.</p>' +
       '<p class="lx-on-go"><a class="btn navy" href="' + BOOK + '/free-copy' + from + '">Hear the book free</a><a class="btn line" href="' + BOOK + '/buy/paperback' + from + '">Buy the paperback on Amazon</a></p></div></section>';
@@ -1784,7 +1902,20 @@
     bar.innerHTML = '<div><b>' + esc(title(ST.g)) + '</b><span id="sh-stick-p"></span></div><button class="btn navy" type="button" data-add>Add to bag</button>';
     setPrice(); watchAdd(); teamSum();
   }
+  // Where the page speaks of a person who is sick, no price stands beside it: the bar at the foot goes away (John 2:16).
+  // At "Is somebody you love sick?" it goes for good; at "And if they speak to you?" it comes back afterwards.
+  var hushIO = null, HUSH = { talk: false, tn: false };
+  function hushBar() {
+    var bar = $('#sh-stick'); if (!bar || !('IntersectionObserver' in window)) return;
+    if (hushIO) hushIO.disconnect();
+    hushIO = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.target.classList.contains('tn')) HUSH.tn = e.isIntersecting || e.boundingClientRect.top < 0; else HUSH.talk = e.isIntersecting; });
+      $('#sh-stick').classList.toggle('hush', HUSH.tn || HUSH.talk);
+    }, { rootMargin: '-25% 0px -25% 0px' });
+    [$('.tn'), $('.lx-talk')].forEach(function (x) { if (x) hushIO.observe(x); });
+  }
   function watchAdd() {
+    hushBar();
     var add = $('#sh-add'), bar = $('#sh-stick'); if (!add || !bar || !('IntersectionObserver' in window)) return;
     if (addIO) addIO.disconnect();
     addIO = new IntersectionObserver(function (es) { bar.classList.toggle('show', !es[0].isIntersecting); }); // from the first screen: the button itself is far below the picture
@@ -1968,7 +2099,7 @@
       ST.size = b.getAttribute('data-size'); once('Size chosen');
       $$('[data-size]').forEach(function (e) { e.setAttribute('aria-pressed', e === b ? 'true' : 'false'); });
       var sz = $('#sh-size'); if (sz) sz.textContent = ST.size;
-      say(b.getAttribute('data-out') ? 'That size is sold out at the moment. Please choose another.' : ''); setPrice();
+      say(b.getAttribute('data-out') ? 'That size is sold out at the moment. Please choose another.' : ''); setPrice(); fitDraw();
     }
   });
   document.addEventListener('change', function (ev) {
