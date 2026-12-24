@@ -116,16 +116,23 @@
 
   // Words to pass on. The visitor sends them from their own phone; nothing is sent from here.
   all('[data-pass]').forEach(function (box) {
-    var text = $('.bubble', box).textContent.trim(), did = $('.did', box), send = $('[data-send]', box), kind = box.getAttribute('data-pass');
+    var bubble = $('.bubble', box), did = $('.did', box), send = $('[data-send]', box), kind = box.getAttribute('data-pass');
     function noted(how) { if (window.va) window.va('event', { name: 'Church: words for ' + kind, data: { how: how } }); }
     function done(ok) { did.textContent = ok ? 'Copied. Now paste it into a message.' : 'Press and hold the words above to copy them.'; }
-    if (navigator.share) { send.hidden = false; send.addEventListener('click', function () { navigator.share({ text: text }).then(function () { noted('sent'); }).catch(function () {}); }); }
+    if (navigator.share) { send.hidden = false; send.addEventListener('click', function () { navigator.share({ text: bubble.textContent.trim() }).then(function () { noted('sent'); }).catch(function () {}); }); }
     $('[data-copy]', box).addEventListener('click', function () {
-      noted('copied');
+      var text = bubble.textContent.trim(); noted('copied');
       function older() { var a = document.createElement('textarea'), ok = false; a.value = text; a.setAttribute('readonly', ''); a.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.appendChild(a); a.select(); try { ok = document.execCommand('copy'); } catch (e) {} a.remove(); $('[data-copy]', box).focus({ preventScroll: true }); done(ok); }
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done(true); }, older); else older();
     });
   });
+
+  // The words for a person's own pastor carry the church's name, so that the pastor finds it on the sign. After # it reaches no website.
+  var mine = $('#say-mine'), mineMail = $('[data-pass="mine"] a'), ours = mine.textContent.trim(), page = ours.match(/https:\S+$/)[0];
+  function forPastor(name) {
+    var words = name ? ours.replace('our church', name).replace(page, page + '#for=' + encodeURIComponent(name.replace(/’/g, "'")).replace(/'/g, '%27').replace(/[()]/g, function (c) { return c === '(' ? '%28' : '%29'; })) : ours;
+    mine.textContent = words; mineMail.href = 'mailto:?subject=' + encodeURIComponent('For ' + (name || 'our church')) + '&body=' + encodeURIComponent(words);
+  }
 
   // Your church's name goes up on the sign, one letter after another, and then through the page. It is sent nowhere until the form is sent.
   var called = $('#called'), board = $('[data-letters]'), sign = $('#sign video'), said = $('[data-said]'), rc = $('#rc'), typed = false, waiting;
@@ -148,6 +155,7 @@
     all('[data-church]').forEach(function (e) { e.textContent = name || e.getAttribute('data-was') || (e.setAttribute('data-was', e.textContent), e.textContent); });
     $('[data-signed]').hidden = !name;
     if (!typed) rc.value = name;
+    forPastor(name);
     if (!quiet) said.textContent = name ? 'The sign now says: ' + name + ' prays at 2 AM.' : '';
     try { sessionStorage.setItem('church', name); } catch (e) {}
     if (sign.src && name) { sign.done = false; sign.currentTime = 0; run(sign); }
