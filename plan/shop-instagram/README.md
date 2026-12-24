@@ -1,5 +1,7 @@
 # The shop's own Instagram: JESUS is the healer
 
+**Resting since 24 December 2026, 6.30 pm Melbourne.** Graham leans to one Instagram page ("just have one Instagram channel ... Maybe two"). Nothing here is booked. The dates must be made new if the page is opened later.
+
 Graham, 24 December 2026, 12.20 am Melbourne: "make a shop Instagram and make a shop YouTube. Let's put the videos of the 90-second ones on." It sells the clothes and everything else at https://jesusisthehealer.shop.
 
 ## The profile
