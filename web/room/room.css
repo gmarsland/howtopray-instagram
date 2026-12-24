@@ -1,0 +1,88 @@
+/* The prayer page: you are inside, at a window, and it is night. The house of the front page stands across the street.
+   With every part of the prayer one more window over there comes on. At Amen it is morning.
+   --F is the width of the drawn room (4 metres), --k is how far the morning has come. Only opacity and transform move. */
+:root{--k:0;--night:#061130;--h:min(46svh,94vw)}
+.k1{--k:.05}.k2{--k:.14}.k3{--k:.3}.k4{--k:.52}.k5{--k:.76}.k6{--k:1}
+body{background:#fff}
+.sitebar{--bg:#0b142b;--head:#f5f0e4;--accent:#d6b668;--rule:#d6b66840}
+.room{--bg:#13233f;--band:transparent;--fg:#f5f0e4;--head:#fffaf0;--accent:#d6b668;--muted:#d5dcea;--rule:#d6b668a6;position:relative;isolation:isolate;color:var(--fg);background:var(--night);transition:background-color 1.5s}
+.lamp{--night:#0c1324}
+.room .band.band{background:none}
+.wallday{position:absolute;inset:0;z-index:-1;background:#20325a;opacity:var(--k);transition:opacity 2.8s ease-in-out}
+.scene{--F:max(100vw,min(200vw,calc(var(--h)*1.85)));position:sticky;top:0;z-index:3;height:var(--h);transition:transform .4s cubic-bezier(.3,.7,.2,1);pointer-events:none}
+.pane{position:absolute;inset:0;overflow:hidden;background:var(--night);transition:background-color 1.5s}
+.scene .wallday{z-index:0}
+.box{position:absolute;width:var(--F);aspect-ratio:16/9;left:min(0px,calc(50vw - var(--F)*.31));bottom:calc(var(--F)*-.019)}
+.box>img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.box .lit,.box .dayroom{opacity:0;transition:opacity 1.5s}.lamp .box .lit{opacity:1}
+.box .dayroom{opacity:var(--k)!important;transition:opacity 2.8s ease-in-out}
+
+/* the street outside, in the glass */
+.view{position:absolute;left:16.4%;width:29.4%;top:17%;height:59.4%;overflow:hidden;--u:calc(var(--F)*.058);--t:calc(var(--u)*1.8);background:linear-gradient(#081226,#0d1a33 12%,#2a3763 24%)}
+.view i{position:absolute;display:block}
+.view .day{inset:0;opacity:var(--k);transition:opacity 2.8s ease-in-out}
+.view>.day{background:linear-gradient(#a8c0e4,#e9d3c4 14%,#fbe3b4 24%)}
+.view .stars{inset:0 0 auto;height:20%;background:radial-gradient(1px 1px at 22% 30%,#fff,#fff0),radial-gradient(1.3px 1.3px at 41% 62%,#dfe8ff,#fff0),radial-gradient(1px 1px at 57% 24%,#fff,#fff0),radial-gradient(1.4px 1.4px at 69% 52%,#fff,#fff0),radial-gradient(1px 1px at 33% 78%,#cfdcff,#fff0),radial-gradient(1px 1px at 79% 74%,#fff,#fff0);opacity:calc(1 - var(--k));transition:opacity 2.8s}
+.view .bricks{inset:calc(var(--u)*1.35) 0 0;background:#1b1418 url(/films/front-v3/brick-night.webp) 50% 0/var(--t)}.view .bricks .day{background:url(/films/front-v3/brick-morning.webp) 50% 0/var(--t)}
+.view .top{left:0;right:0;top:calc(var(--u)*.72);height:calc(var(--u)*1.05);background:url(/films/front-v3/cornice-night.webp) 50% 0/var(--t)}.view .top .day{background:url(/films/front-v3/cornice-morning.webp) 50% 0/var(--t)}
+.w{position:absolute;width:calc(var(--u)*1.5);height:calc(var(--u)*2.25);isolation:isolate}
+.w1{left:calc(50% - var(--u)*1.6);top:calc(var(--u)*1.72)}.w2{left:calc(50% + var(--u)*.1);top:calc(var(--u)*1.72)}.w3{left:calc(50% - var(--u)*1.6);top:calc(var(--u)*3.92)}.w4{left:calc(50% + var(--u)*.1);top:calc(var(--u)*3.92)}
+.w .glow{inset:calc(var(--u)*-.6) calc(var(--u)*-.7);z-index:-1;opacity:0;transition:opacity 1.6s;background:radial-gradient(closest-side,#ffb65c4d 40%,#ffb65c1f 72%,#ffb65c00)}
+.w.on .glow{opacity:calc(1 - var(--k))}
+.w span{position:absolute;left:calc(var(--u)*.25);top:calc(var(--u)*.35);width:var(--u);height:calc(var(--u)*1.6);overflow:hidden;background:#0a1428;border-radius:calc(var(--u)*.5) calc(var(--u)*.5) 0 0}
+.w span *{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.w span::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,#1a2c52,#0a1428 60%);opacity:.95;transition:opacity 1.5s}.w.on span::after{opacity:0}
+.w video{opacity:0}.w video.go{opacity:1}
+.w .fr{inset:0;background:url(/films/front-v3/winb-night.webp) 0 0/100% 100%}.w .fr+.fr{background-image:url(/films/front-v3/winb-lit.webp);opacity:0;transition:opacity 1.5s}.w.on .fr+.fr{opacity:1}
+.w .fr.day.day{background-image:url(/films/front-v3/winb-morning.webp);opacity:var(--k);transition:opacity 2.8s}
+.view .glass{inset:0;background:linear-gradient(112deg,#fff0 34%,#dfe9ff12 35%,#dfe9ff0a 48%,#fff0 49%,#fff0 58%,#dfe9ff0d 59%,#fff0 66%)}
+/* the name, written with a finger on the cold glass */
+.trace{position:absolute;left:20%;width:22%;top:20.5%;text-align:center;font:italic 600 calc(var(--F)*min(.031,.27/var(--n,8)))/1.25 var(--serif);color:#f3f7ff;text-shadow:0 0 3px #0a1428,0 0 12px #0a1428;opacity:0;transition:opacity .9s;white-space:nowrap}
+.trace.on{opacity:.95}.trace::before{content:"";position:absolute;inset:-35% -6%;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,#c9d8f55c,#c9d8f533 55%,#c9d8f500)}
+
+/* it comes when the prayer is said, and nobody says a word about it */
+.bird{position:absolute;left:17.5%;bottom:23.6%;width:5.1%;aspect-ratio:30/26;opacity:0}
+.bird img{position:absolute;inset:0;width:100%;height:100%}.bird .fly,.bird .look{opacity:0}
+.k6 .bird{opacity:1;animation:land 1.7s 2.4s cubic-bezier(.2,.6,.3,1) both}
+.k6 .bird .fly{animation:flap .17s 2.4s steps(1) 10}.k6 .bird .sit{animation:flap2 .17s 2.4s steps(1) 10,turn2 9s 6s steps(1) infinite}.k6 .bird .look{animation:turn 9s 6s steps(1) infinite}
+@keyframes land{0%{opacity:0;transform:translate(170%,-420%) scale(.75)}12%{opacity:1}78%{transform:translate(8%,-26%)}100%{opacity:1;transform:none}}
+@keyframes flap{0%{opacity:1}50%,100%{opacity:0}}@keyframes flap2{0%{opacity:0}50%,100%{opacity:1}}
+@keyframes turn{0%,62%{opacity:0}63%,80%{opacity:1}81%,100%{opacity:0}}@keyframes turn2{0%,62%{opacity:1}63%,80%{opacity:0}81%,100%{opacity:1}}
+
+/* the words, on the wall */
+.room .wrap{max-width:38rem}
+.pn-top .wrap{padding-block:1rem 2.4rem;gap:.85rem}.pn-top h1{font-size:clamp(2.1rem,9vw,3.6rem)}.pn-q{margin-top:0;font-weight:600}.pn-lede{margin-top:.5rem}
+.pn-choose a{background:#0d1a33b3;border-color:#d6b668;color:#fffaf0}.pn-choose a:hover{background:#d6b668;color:#13233f}.pn-choose a[aria-current=true]{background:#d6b668;color:#13233f}
+.room .pv .wrap{gap:1.6rem;padding-block:1.6rem 3.4rem}
+.room .pn-steps{gap:3.4rem}.pn-steps>li{grid-template-columns:minmax(0,1fr)!important;gap:.7rem!important}
+.room .pn-n{background:none;width:2.6rem;height:2.6rem;font-size:1.15rem;transition:background 1s,color 1s}.said>.pn-n{background:#d6b668!important;color:#13233f!important}
+.room .pn-body h3{font-size:1.5rem}
+.room .band .prayer.prayer,.room .band.alt .prayer{background:none;border:0;padding:.2rem 0;gap:.9rem}
+.room .prayer p{font-size:clamp(1.42rem,6vw,1.8rem);line-height:1.46;color:#fffaf0;text-wrap:pretty}.room .prayer p+p{margin-top:0}
+.room .pn-body>p,.room .pn-after p,.room .pn-head p{font-size:1.15rem}
+.room textarea,.room input[type=text]{background:#0d1a33cc!important;color:#fffaf0!important;border-color:#d6b668!important}.room ::placeholder{color:#c3cde0;opacity:1}
+.room :focus-visible{outline:3px solid #f7dc93!important;outline-offset:3px}.pn-head h2:focus-visible{outline:0!important}
+.room .nm:not(.say),.room .rq:not(.say),.room .say{color:#f7dc93}
+.room .prayed-t{border-color:#d6b668}
+.room::after{content:"";position:relative;z-index:4;display:block;height:22px;background:linear-gradient(#fffaf0,#efe6d2 16%,#e2d6bb 22%,#f1e9d8 26%,#e9dfc9 78%,#b9ab8e);box-shadow:0 -10px 18px #0b142b59}
+.heard{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+@media(max-width:860px),(max-aspect-ratio:1/1){
+  html{scroll-padding-top:calc(var(--h) + 14px)}.pv,.pn-top{scroll-margin-top:0!important}
+  .scene::after{content:"";position:absolute;left:0;right:0;top:100%;height:34px;background:linear-gradient(#0a1226b3,#0a122600)}
+  .sitebar nav a{padding-inline:.12rem;font-size:.97rem}.sitebar nav{gap:0 .2rem!important}
+  .writing .scene{transform:translateY(-115%)}.writing{scroll-padding-top:20px}
+}
+@media(max-height:460px){.scene{position:relative}html{scroll-padding-top:0}}
+@media(min-width:861px) and (min-aspect-ratio:1/1){
+  .sitebar .in{max-width:none;padding-inline:max(24px,3vw)}
+  .room{--h:100svh;display:grid;grid-template-columns:minmax(0,1fr)}
+  .scene{--F:max(100vw,min(calc(var(--h)*1.7778),112vw));grid-area:1/1/5/2;z-index:0;align-self:start}
+  .box{left:0;bottom:0;-webkit-mask-image:linear-gradient(#0000,#000 3.5%);mask-image:linear-gradient(#0000,#000 3.5%)}
+  .pn-top,.room .pv{grid-column:1;position:relative;z-index:1;margin-left:calc(max(100vw,min(177.78svh,112vw))*.565)}
+  .pn-top{grid-row:1;min-height:calc(100svh - 54px);display:grid;align-items:center}.room #me{grid-row:2}.room #them{grid-row:3}.room::after{grid-row:5}
+  .room .wrap{margin:0;max-width:min(38rem,100%);padding-inline:0 max(24px,3vw)}
+  .room .pv .wrap{padding-block:14svh 30svh}.room .pn-steps{gap:24svh}
+}
+@media(prefers-reduced-motion:reduce){.room *,.room *::before,.room *::after{transition:none!important;animation:none!important}}
+@media print{.scene,.wallday{display:none}.room{--fg:#262a31;--head:#13233f;--muted:#444;background:none}.room .prayer p,.room .nm,.room .rq,.room .say{color:#13233f!important}}

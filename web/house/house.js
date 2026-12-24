@@ -45,7 +45,7 @@ const again = () => { if (!calm) wins.forEach(w => { show.unobserve(w); show.obs
 
 /* ---------- the night goes on: verse by verse a window comes on, and the sky grows lighter. It never grows dark again */
 let dawn = 0; const verses = $$('.verse');
-function morning(n) { if (n <= dawn) return; dawn = n; root.classList.remove('d1', 'd2', 'd3', 'd4'); root.classList.add('d' + n); if (n === 4) { count('Front: prayed until morning'); const m = $('meta[name=theme-color]'); if (m) m.content = '#3d5687'; } }
+function morning(n) { if (n <= dawn) return; dawn = n; root.classList.remove('d1', 'd2', 'd3', 'd4'); root.classList.add('d' + n); if (n === 4) { count('Front: prayed until morning'); $('#told').textContent = 'It is morning.'; const m = $('meta[name=theme-color]'); if (m) m.content = '#3d5687'; } }
 const reach = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting || e.boundingClientRect.top < 0) { const i = verses.indexOf(e.target); e.target.querySelectorAll('.win').forEach((w, k) => setTimeout(() => w.classList.add('on'), calm ? 0 : k * 420)); if (i) morning(i); reach.unobserve(e.target); } }, { rootMargin: '0px 0px -34% 0px' });
 verses.forEach(v => reach.observe(v));
 new IntersectionObserver((es, o) => { for (const e of es) if (e.isIntersecting || e.boundingClientRect.top < 0) { morning(4); o.disconnect(); } }, { rootMargin: '0px 0px -30% 0px' }).observe($('#amen'));
@@ -54,7 +54,7 @@ new IntersectionObserver((es, o) => { for (const e of es) if (e.isIntersecting |
 const name = $('#name'), light = $('#light'), named = $$('.their');
 const put = () => { const v = name.value.trim(); name.style.setProperty('--n', Math.max(6, name.value.length || 10)); named.forEach(n => { n.textContent = v || 'their name'; n.classList.toggle('lit', !!v); }); light.textContent = v ? 'Pray for ' + v : light.dataset.say; };
 name.addEventListener('input', put); put();
-$('#nameform').addEventListener('submit', e => { e.preventDefault(); const was = $('#theirs').classList.contains('on'); $('#theirs').classList.add('on'); count('Front: window lit'); name.blur(); setTimeout(() => $('#pray').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }), calm || was ? 0 : 1700); });
+$('#nameform').addEventListener('submit', e => { e.preventDefault(); const was = $('#theirs').classList.contains('on'); $('#theirs').classList.add('on'); count('Front: window lit'); $('#told').textContent = 'The light is on.'; name.blur(); setTimeout(() => $('#pray').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' }), calm || was ? 0 : 1700); });
 
 /* ---------- inside one window: it grows until it fills the screen, and the person sings the answer */
 const say = $('#say'), film = $('#film'), v = film.querySelector('video'), below = [$('#house'), $('#below')]; let open = -1, from = null, moving = null;
@@ -78,6 +78,11 @@ $('#door').addEventListener('click', e => { const to = $('#door').getAttribute('
 addEventListener('keydown', e => { if (open < 0) return; if (e.key === 'Escape') leave(); if (e.key === 'ArrowRight') next(); if (e.key === 'ArrowLeft') next(-1); });
 let tx = null; say.addEventListener('touchstart', e => { tx = [e.touches[0].clientX, e.touches[0].clientY]; }, { passive: true }); say.addEventListener('touchend', e => { if (!tx) return; const dx = tx[0] - e.changedTouches[0].clientX, dy = tx[1] - e.changedTouches[0].clientY; tx = null; if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) next(dx > 0 ? 1 : -1); else if (dy < -70) leave(); });
 addEventListener('resize', () => { if (open >= 0) put_(place()); });
+
+/* ---------- the film of the book: on the whole screen, with its sound, because somebody pressed Play */
+{ const w = $('#watch'), r = $('#reel'); if (w) { const m = r.querySelector('video'), shut = () => { m.pause(); r.hidden = true; root.classList.remove('held'); below.forEach(b => b.inert = false); again(); w.focus({ preventScroll: true }); };
+  w.addEventListener('click', () => { count('Front: film of the book'); if (!m.src) { m.poster = w.dataset.poster; m.src = w.dataset.src; m.append(Object.assign(document.createElement('track'), { kind: 'captions', srclang: 'en', label: 'English', src: w.dataset.captions, default: true })); } r.hidden = false; root.classList.add('held'); below.forEach(b => b.inert = true); wins.forEach(x => x.querySelector('video')?.pause()); m.play().catch(() => {}); $('#unreel').focus({ preventScroll: true }); });
+  $('#unreel').addEventListener('click', shut); m.addEventListener('ended', shut); addEventListener('keydown', e => { if (e.key === 'Escape' && !r.hidden) shut(); }); } }
 
 /* ---------- the song: off until somebody asks for it */
 let ac = null, on = false, voice = null; const songs = {}, mute = $('#mute');

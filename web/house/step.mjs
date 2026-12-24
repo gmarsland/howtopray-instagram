@@ -15,7 +15,7 @@ export default function build(get, root = '') {          // get(path): one file 
   // 1. the head: as it is, with the style of the house in place of the wall and the small town
   let head = cut('<head>', '<body>');
   head = head.replace(/<link rel="preload"[^>]*>\n?/g, '').replace(/<noscript>[\s\S]*?<\/noscript>\n?/, '').replace(/<style>\.lv[\s\S]*?<\/style>\n?/, '').replace(/<script src="\/living\/[^>]*><\/script>\n?/, '');
-  head = head.replace(/<link rel="stylesheet" href="\/films\/front-v2\/front\.css[^>]*>/, `<link rel="stylesheet" href="${NEW}house.css?1">\n<link rel="preload" as="image" href="${NEW}brick-night.webp">\n<link rel="preload" as="image" href="${NEW}wina-night.webp">`);
+  head = head.replace(/<link rel="stylesheet" href="\/films\/front-v2\/front\.css[^>]*>/, `<link rel="stylesheet" href="${NEW}house.css?2">\n<link rel="preload" as="image" href="${NEW}brick-night.webp">\n<link rel="preload" as="image" href="${NEW}wina-night.webp">`);
   if (!head.includes(NEW + 'house.css') || /front-v2\/front\.|\.lv/.test(head)) fail('the head');
   head = swap(head, '<meta name="theme-color" content="#0d1a2e">', '<meta name="theme-color" content="#0d1a33">').replace(/(og:image" content="[^"]*)front-v2\/share\.jpg/, '$1front-v3/share.jpg').replace(/(og:image:alt" content=")[^"]*/, '$1Somebody you love is sick. A brick house at night, and somebody living behind every window.');
 
@@ -23,10 +23,21 @@ export default function build(get, root = '') {          // get(path): one file 
   const verses = [...cut('<div id="words">', '</div>\n</section>').matchAll(/<p>[\s\S]*?<\/p>/g)].map((m) => m[0]); if (verses.length !== 4) fail('the prayer has four parts, not ' + verses.length);
   const after = cut('<div class="row"><a class="btn" href="/pray#for-them">', '</div>') + '</div>', nav = cut('<header>', '</header>') + '</header>';
   const plain = (t) => t.replace(/<span class="lv-pic[^"]*">([\s\S]*?)<i class="lv-gleam"><\/i><\/span>/g, '$1');
-  const listen = plain(cut('<section class="getfree" id="listen-free"', '<section id="book">')), book = plain(cut('<section id="book">', '<section id="shop">')), shop = cut('<section id="shop">', '<section id="tell">');
+  const listen = plain(cut('<section class="getfree" id="listen-free"', '<section id="book">')), shop = cut('<section id="shop">', '<section id="tell">');
+  let book = plain(cut('<section id="book">', '<section id="shop">'));
   const birthday = old.includes('id="birthday"') ? cut('<section id="birthday"', '</section>').replace(/ style="padding:[^"]*"/, '') + '</section>' : '',
     tell = cut('<section id="tell">', '<section id="more">'), more = cut('<section id="more">', '</section>') + '</section>', foot = cut('<footer>', '</footer>') + '</footer>', scripts = old.slice(old.indexOf('<script>\n// where this visitor came from'));
   if (!scripts.includes('sessionStorage') || !scripts.includes('</html>')) fail('the scripts at the foot');
+
+  // from the panel of 24 December (plan/website/panel): Chapter One to read, and the author's own answer to the person who doubts, word for word from the book
+  book = swap(book, '    <p>There is also a hardcover', `    <p><a class="btn line" href="/read?utm_source=front">Read Chapter One free</a></p>\n    <p>There is also a hardcover`);
+  book = swap(book, '    <p class="small">Prices on Amazon.com.', `    <h3>What if nothing happens?</h3>
+    <blockquote><p>There will be times when you do everything you know to do and still do not see the healing you prayed for.</p><p>I will not pretend to have every answer.</p></blockquote>
+    <p>Chapter Thirteen is for that day. <a href="/pray#not-yet">Read some of it here</a>.</p>
+    <p class="small">Prices on Amazon.com.`);
+  // the film of the book: film.json holds null until there is one, then { "src": "...", "poster": "...", "captions": "...", "say": "90 seconds" }
+  const reel = JSON.parse(String(get('film.json')));
+  const watch = reel ? `<button type="button" class="btn quiet" id="watch" data-src="${reel.src}" data-poster="${reel.poster}" data-captions="${reel.captions}"><svg viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg><span>Watch the film, ${reel.say}</span></button>` : '';
 
   // 3. the pieces of the house
   const day = '<i class="day"></i>', frame = `<i class="fr"></i><i class="fr"></i><i class="fr day"></i>`;
@@ -54,7 +65,7 @@ ${head}<body>
   <div class="wall first">
     <div class="brick" aria-hidden="true">${day}</div>
     <div class="row1">${win('podcast', 'b', true)}${theirs}${win('stage', 'b', true)}</div>
-    <div class="under"><button class="btn" form="nameform" id="light" data-say="Put a light on for them">Put a light on for them</button><p>Their name stays on this page. It is not sent or saved.</p></div>
+    <div class="under"><button class="btn" form="nameform" id="light" data-say="Put a light on for them">Put a light on for them</button>${watch}<p>Their name stays on this page. It is not sent or saved.</p><p class="me"><a href="/pray?utm_source=front#me">I am the one who is sick</a></p><p id="told" class="heard" role="status"></p></div>
     <p class="tip">Behind every window is somebody. <span class="touch">Touch one.</span><span class="point">Press one.</span></p>
     <div class="pair">${win('candle', 'a', true)}${win('prayer', 'a', true)}${win('listen', 'b', true)}${win('greeting', 'b', true)}${win('arcade', 'b wide', true)}</div>
   </div>
@@ -76,8 +87,8 @@ ${head}<body>
 
 <div class="street">
 <span id="start"></span>
-${birthday && `<div class="front stone">${birthday}</div>\n`}<div class="front">${listen}</div>
-<div class="front stone">${book}</div>
+${birthday && `<div class="front stone">${birthday}</div>\n`}<div class="front">${book}</div>
+<div class="front stone">${listen}</div>
 <div class="front">${shop}</div>
 <div class="end">
 ${tell}${more}
@@ -85,18 +96,18 @@ ${tell}${more}
 </div>
 ${foot}
 </div>
-<div id="say" role="dialog" aria-modal="true" aria-label="Inside one window" hidden>
+${reel ? `<div id="reel" role="dialog" aria-modal="true" aria-label="The film of the book" hidden><video playsinline controls preload="none"></video><button id="unreel" aria-label="Close the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>\n` : ''}<div id="say" role="dialog" aria-modal="true" aria-label="Inside one window" hidden>
   <div id="film"><video muted playsinline loop preload="none"></video></div>
   <div class="then"><p class="asked"></p><p id="line"></p><div class="row"><a id="door" class="btn" href="#" rel="noopener"></a><button id="next" class="btn quiet">Next window</button></div></div>
   <button id="mute" aria-pressed="false" data-sound><i></i><span>Music off</span></button>
   <button id="close" aria-label="Close, and go back to the house"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
 </div>
 </main>
-<script src="${NEW}house.js?1"></script>
+<script src="${NEW}house.js?2"></script>
 ${scripts}`;
   if (/lv-|front-v2\/front\.|\{\{/.test(page)) fail('something of the page before is left: ' + page.match(/.{30}(lv-|front-v2\/front\.|\{\{).{30}/)?.[0]);
   for (const id of ['pray', 'start', 'listen-free', 'book', 'shop', 'tell', 'more', 'name', 'words', 'christmas', 'birthday']) if (page.split(` id="${id}"`).length !== 2 && old.includes(` id="${id}"`)) fail('no place called #' + id);
   writeFileSync(root + PAGE, page);
-  for (const f of get.all) if (!['people.json', 'step.mjs'].includes(f)) { const to = root + 'public' + NEW + f; mkdirSync(dirname(to), { recursive: true }); writeFileSync(to, get(f)); }
+  for (const f of get.all) if (!['people.json', 'film.json', 'step.mjs'].includes(f)) { const to = root + 'public' + NEW + f; mkdirSync(dirname(to), { recursive: true }); writeFileSync(to, get(f)); }
   console.log(`House: the front page, ${get.all.length} files.`);
 }

@@ -1,0 +1,14 @@
+{
+"room.css": "0534ca9a668a3a28adba98b3c1fca4919caa95c1",
+"room.js": "4d971d098e60bdb01b813a86c087b57ed6583f96",
+"step.mjs": "efb8e13eabfdddb0501645e6264a95812091674e",
+"files/bird-fly.webp": "cf1734c2fbda372f81184b354ce2f4e04c71b462",
+"files/bird-look.webp": "8342a8680516957a570996b7075a0f99335aad47",
+"files/bird-sit.webp": "4c3d30a63d2b1d77a2e40ba3be6d5f78a0a69a35",
+"files/room-lit-1600.webp": "ae1fd84d5f14ff3cc81c394630f009d40d1e2a12",
+"files/room-lit-2400.webp": "bb2b0c064fedc921f3d244bd5e362502ca45b557",
+"files/room-morning-1600.webp": "3bf8d053b3a06dbdaac32bd72d107e71e7a5344b",
+"files/room-morning-2400.webp": "c950bc2c592edf794224fdc849f5266320e57136",
+"files/room-night-1600.webp": "305ffab0036b5190e469181bf8b5781991ed0288",
+"files/room-night-2400.webp": "5ddfa868532093b794a3c7f1019dd6066843fd4e"
+}
