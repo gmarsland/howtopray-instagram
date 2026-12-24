@@ -78,5 +78,26 @@ export default (get, root = '') => {
     for (const f of html) { const t = readFileSync(P + f, 'utf8'); if (/<form\b[\s\S]*type=["']?email/.test(t)) { writeFileSync(P + f, t.replace(/<\/body>/, () => JS + '</body>')); k++; } }
     done.push(`the keys keep their place on ${k} pages with a form`); }
   edit('how-to-pray-for-a-sick-friend', 'one gold label on dark phones', (t) => t.replace('</head>', '<style>@media(prefers-color-scheme:dark){.stand p.label{color:#d6b668}}</style></head>'));
+  // somebody who does not want to live sees the numbers at once, also when the list of the search does not load, and a press on a number always rings
+  { const R = P + 'films/right-v1/', swap = (file, pairs) => { let t = readFileSync(R + file, 'utf8'); for (const [x, y] of pairs) { const u = t.replace(x, () => y); if (u === t) { console.log(`Neat: ${file} NOT FOUND: ${String(x).slice(0, 60)}`); return false; } t = u; } writeFileSync(R + file, t); return true; };
+    const one = swap('find.js', [
+      [/var DANGER = \/.*\/i;/, "var DANGER = /suicid|(kill|killing|hurt|hurting|harm|harming|cut|cutting) my ?self|(end|ending) it all|(end|ending|take|taking) my (own )?life|self.?harm|(want to|wanna|ready to) die|wish (i|that i) (was|were) dead|better off dead|(don.?t|do not) want to (live|be alive|be here|wake up)|(can.?t|cannot) go on|no reason to live|overdose|quiero morir|no quiero vivir|matarme|quitarme la vida|quero morrer|n[a\\u00e3]o quero (mais )?viver|me matar|tirar a minha vida/i, going = null;"],
+      ['function search(q) {', `function search(q) {
+    if (!LIST) { var bad = DANGER.test(q.replace(/\\u2019/g, "'")), low = bad || HARD.test(q) || ILL.test(q), at = 'https://howtoprayforthesickandexpectamiracle.com/'; return { list: low ? [['A free prayer for tonight', at + 'pray#tonight', 'pray'], ['Awake in the night', at + 'night', 'pray']] : [], hard: low, danger: bad }; }`],
+      ['if (!LIST) return; var q = input.value.trim()', 'if (!LIST && !search(input.value).danger) return; var q = input.value.trim()'],
+      ['if (LIST) return Promise.resolve(LIST);\n    return fetch(', 'if (LIST || going) return going || Promise.resolve(LIST);\n    return going = fetch('],
+      ['LIST = d.map(', 'going = null; LIST = d.map('],
+      ["}, function () { if (box)", "}).catch(function () { going = null; if (box && !search(input.value).danger)"],
+      ['<p class="fd-t"><a href="https://findahelpline.com"', '<p class="fd-t" style="margin-top:.8rem"><a href="https://findahelpline.com"'],
+      ['listen: listen };', "listen: listen, ready: function () { return !!LIST; } };"]]);
+    const two = swap('menu.js', [
+      ["'find.js?4'", "'find.js?5'"],
+      ["s.onload = () => ok(window.lpFind?.load().then(() => window.lpFind)); s.onerror = () => ok(null);", "s.onload = () => { window.lpFind?.load(); ok(window.lpFind); }; s.onerror = () => { engine = null; s.remove(); ok(null); };"],
+      ["const f = await load(); if (last !== t) return; const r = f ? f.search(t) : { list: [] }", `const f = await load(); if (last !== t) return; if (f && !f.ready() && !f.search(t).danger) { await f.load(); if (last !== t) return; }
+  const r = f ? f.search(t) : /suicid|myself|(want to|wanna) die|my (own )?life|want to live|end it/i.test(t) ? { danger: true, hard: true, list: [['A free prayer for tonight', HOME + '/pray#tonight'], ['Awake in the night', HOME + '/night']] } : { list: [] }`],
+      ['if (r.danger) f.listen(dan);', `if (r.danger && f) f.listen(dan); else if (r.danger) dan.innerHTML = '<p style="margin:.2rem 0 .8rem;padding:.8rem 1rem;border-radius:10px;background:#f5f0e4;color:#13233f">You matter to God. Please talk to a person now. They listen at any hour.<br><a style="display:inline-block;margin-top:.6rem;padding:.7rem 1rem;border-radius:8px;background:#13233f;color:#f5f0e4;font-weight:700" href="https://findahelpline.com">A number in your country</a></p>';`],
+      ["count(a.closest('.mn-found')", "if (a.protocol === 'tel:') return; count(a.closest('.mn-found')"]]);
+    let k = 0; for (const f of html) { const t = readFileSync(P + f, 'utf8'), u = t.replaceAll('right-v1/menu.js?4', 'right-v1/menu.js?5'); if (u !== t) { writeFileSync(P + f, u); k++; } }
+    if (one && two && k) done.push(`the listeners stand in the search without its list, on ${k} pages`); }
   console.log(`Neat: ${done.join('; ')}.`);
 };
