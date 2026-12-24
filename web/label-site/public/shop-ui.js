@@ -1079,7 +1079,7 @@
   // Each amount has its own short list: single pieces (one, by the start of their key), things that go well together (sets: every piece in one size, at
   // its own price, so nothing is taken off and the margin stays), and the book or the course, which are sold on their own pages. Prices are always read
   // from the shop; whatever costs more than the amount, or is sold out, is left out. Not yet shown to Graham: it shows only on a test page.
-  var BUDGET_ON = !/^(www\.)?jesusisthehealer\.shop$/.test(location.hostname);
+  var BUDGET_ON = true;
   var BUDGET = {
     15: { one: ['greeting-card', 'cork-coaster--by-his-stripes', 'hand-out-card'], more: ['paperback', 'audio'] },
     30: { one: ['mug--', 'crew-socks'], sets: [['For somebody in bed', 'A card to write in, and a coaster for the glass beside it.', ['greeting-card', 'cork-coaster--for-i-am']], ['Two for the table', 'Two coasters, each with a verse about healing.', ['cork-coaster--by-his-stripes', 'cork-coaster--he-sent']]], more: ['course'] },
