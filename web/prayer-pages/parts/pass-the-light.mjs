@@ -36,6 +36,6 @@ export default (h) => {
   one('</head>', '<link rel="stylesheet" href="/films/street-v1/street.css?2">\n<link rel="stylesheet" href="/films/light-v1/pass.css?1">\n</head>', 'head');
   const a = h.indexOf('<main id="main">'), b = h.indexOf('</main>'); if (a < 0 || b < 0) throw new Error('for-you: main');
   h = h.slice(0, a) + MAIN + h.slice(b + 7);
-  one('</body>', '<script src="/films/street-v1/street.js?2"></script>\n<script src="/films/light-v1/pass.js?1"></script>\n</body>', 'body');
+  one('</body>', '<script src="/films/street-v1/street.js?2"></script>\n<script src="/films/light-v1/pass.js?2"></script>\n</body>', 'body');
   return h;
 };

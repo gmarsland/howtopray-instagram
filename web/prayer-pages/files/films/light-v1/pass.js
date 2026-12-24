@@ -4,7 +4,7 @@
 const $ = s => document.querySelector(s), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clean = s => (s || '').replace(/[^\p{L}\p{M}'’\- ]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 24);
 let raw = ''; try { raw = sessionStorage.light || ''; } catch (e) {}
-const q = new URLSearchParams(raw || window.__light || ''), to = clean(q.get('to')), from = clean(q.get('from')), n = Math.min(81, Math.max(1, parseInt(q.get('n'), 10) || 1));
+const q = new URLSearchParams(raw || window.__light || ''), cap = (x) => x && x.replace(/^\p{Ll}/u, (c) => c.toUpperCase()), to = cap(clean(q.get('to'))), from = cap(clean(q.get('from'))), n = Math.min(81, Math.max(1, parseInt(q.get('n'), 10) || 1));
 const count = x => window.va?.('event', { name: x });
 if (to || from) $('#pl-h').textContent = `${from || 'Somebody'} is praying for you${to ? ', ' + to : ''}`;
 if (to) { document.querySelectorAll('.pl-you').forEach(b => b.textContent = to); const g = $('#pl-glass'); g.textContent = to; g.style.setProperty('--n', Math.max(6, ...to.split(/[ -]/).map(w => w.length + 1))); }

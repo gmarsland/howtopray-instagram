@@ -5,7 +5,7 @@
  "files/films/light-v1/hold.css": "44d64a6f382c1bb09b7d4a0dc0d37ebf1b9ada83",
  "files/films/light-v1/hold.js": "5da5cf925ed56e2503c8daa7399847729c2c3648",
  "files/films/light-v1/pass.css": "3867b64dce7f6d8958902dd1085589e7828dcf85",
- "files/films/light-v1/pass.js": "fb945f2f960c0b5f43316407af645c06af21e5a5",
+ "files/films/light-v1/pass.js": "37dd5264980c5297ee3280b28a1815dfd09d86d7",
  "files/films/light-v1/send.js": "371cb4526de4d066257cb8c55cecabcc63315ba8",
  "files/films/light-v1/tell.css": "219ec6318610aab45d82c450f6ac0171e7d66cd5",
  "files/films/light-v1/tell.js": "ce08dc2c46eb98d1692678353bd2c7762baff98d",
@@ -21,7 +21,7 @@
  "parts/aldus.css": "0bc555ba98f32be44eee7ae42a073e59f4452faa",
  "parts/hand.css": "49147ef196a76e03d8ae57979ccff5af5c48a59c",
  "parts/one-hand.html": "c9ea1e7ff93cd55642f1294eb8cba53cd560a9ba",
- "parts/pass-the-light.mjs": "648f6f4450e75760df5a53a8931badb4e0648e6d",
+ "parts/pass-the-light.mjs": "7870759e9a6f14a549d93633693ab351e70aad14",
  "parts/tell-page.mjs": "c7ae718059fd0a7d98b1976c2e17276869f82bbf",
  "set.mjs": "d457a9775c5d18a8e433b2e733e07d75d8f93f76",
  "step.mjs": "7b19dceddb2b52e1ee3abb7df8d89be5e57f8c3e"
