@@ -1,14 +1,16 @@
 // The course: reads its pages, pictures and functions from one fixed commit, checks each one, and puts them on the site.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/d9d68ad8725fd16b92fdda52edd8d89ff49523fc/web/course/';
+const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/0cbd1430e54e47c35d0a843239ba18d6e416316b/web/course/';
 for (const d of ['public/films/course-v1', 'public/course/sheets', 'api/course', 'lib', 'scripts/course']) mkdirSync(d, { recursive: true });
 await Promise.all([
-  ['lib/course.js', 'lib/course.js', 'c6756376bbc2cadab55a86df817929340724ad2e'],
+  ['lib/course.js', 'lib/course.js', 'a9f7e77c2f147578d3f9f471c649f6e410ee9464'],
+  ['lib/course-letters.js', 'lib/course-letters.js', '03e704de19f6aa4e7d25779ace969f2ea17b6150'],
   ['api/checkout.js', 'api/course/checkout.js', 'd177aa2232e5aaec7e1678bf45d368d27c34be88'],
   ['api/open.js', 'api/course/open.js', 'ec99e8b1c6567395312bc374a7d2d289c3199ffe'],
   ['api/send-link.js', 'api/course/send-link.js', '8bb456ae92602f2ef400343bb4ce1fdd32359904'],
   ['api/status.js', 'api/course/status.js', '81d4ddaa70ebc19ff01320ed3c81d3a868935521'],
+  ['api/letters.js', 'api/course/letters.js', '70f8e9806ba809bf087a7829532ea15d78d62b18'],
   ['step.mjs', 'scripts/course/step.mjs', '4cd4cc01c3e7b6b162083c632055c51ad6c161b3'],
   ['films.json', 'scripts/course/films.json', '5df00a15160e0ce6cb9f3eac2788fecbf1de6f27'],
   ['film.json', 'scripts/course/film.json', '3f1009bc5f1308aad60dc329a21621a7e6e2ecc3'],
