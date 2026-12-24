@@ -1,10 +1,10 @@
 // The course: reads its pages, pictures and functions from one fixed commit, checks each one, and puts them on the site.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/613bfd331459350b1d9d2da24061f38c712e7c65/web/course/';
+const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/934b6543aa47f15e7c8e40d1749d0e4c434daa80/web/course/';
 for (const d of ['public/films/course-v1', 'public/course', 'api/course', 'lib', 'scripts/course']) mkdirSync(d, { recursive: true });
 await Promise.all([
-  ['lib/course.js', 'lib/course.js', 'f6a54874b5bc0f638f590ca316f40dd1e7348766'],
+  ['lib/course.js', 'lib/course.js', 'ba2b1095aa0f7733bfe264f0ab86c841085ac08c'],
   ['api/checkout.js', 'api/course/checkout.js', 'd177aa2232e5aaec7e1678bf45d368d27c34be88'],
   ['api/open.js', 'api/course/open.js', '09daef0f935cfc04f4fff1db2dedaafb81f07a8e'],
   ['api/send-link.js', 'api/course/send-link.js', '8bb456ae92602f2ef400343bb4ce1fdd32359904'],
@@ -15,8 +15,8 @@ await Promise.all([
   ['hall.html', 'scripts/course/hall.html', 'eb6764bbecac79dba3618b375fd9410f9c3493e9'],
   ['page.html', 'scripts/course/page.html', 'b551628af8ca1f27989757f97edb0e76720c55d8'],
   ['page.js', 'scripts/course/page.js', '71adf02d794cb4ca7e05ce61728573dafd84a605'],
-  ['watch.html', 'scripts/course/watch.html', 'a80d680c14d303ee773efb87c75bff23606680fb'],
-  ['watch.js', 'scripts/course/watch.js', 'ba037fabb2f13645e43d54670190d5ecb19313ab'],
+  ['watch.html', 'scripts/course/watch.html', 'ef5e670f70f8c4f28e9bc629826568f1fecaf0d5'],
+  ['watch.js', 'scripts/course/watch.js', '9fdfd62a5c68470cd2c9746c010cbe0a0bc45be9'],
   ['common.css', 'scripts/course/common.css', 'a7663575ea370043f83e81f50e543757bd545d1e'],
   ['files/c00-v1.mp4', 'public/films/course-v1/c00-v1.mp4', '75c4a10681f2b4d21d216d355ffb5f7718c38f12'],
   ['files/c00-v1.webp', 'public/films/course-v1/c00-v1.webp', '997f801416c507250eeead5523cf6360ea9e29a2'],
