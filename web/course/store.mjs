@@ -3,13 +3,13 @@
 import { createDecipheriv, createHash } from 'node:crypto';
 import { put, list, del, issueSignedToken, presignUrl } from '@vercel/blob';
 const base = `https://raw.githubusercontent.com/gmarsland/howtopray-instagram/${process.env.COMMIT}/web/course/locked/`, stop = (why) => { console.error('Store: ' + why); process.exit(1); };
-const TYPES = { mp4: 'video/mp4', vtt: 'text/vtt; charset=utf-8', json: 'application/json; charset=utf-8' }, SITE = 'https://howtoprayforthesickandexpectamiracle.com';
+const TYPES = { mp4: 'video/mp4', vtt: 'text/vtt; charset=utf-8', json: 'application/json; charset=utf-8', webp: 'image/webp', pdf: 'application/pdf' }, SITE = 'https://howtoprayforthesickandexpectamiracle.com';
 const key = Buffer.from(process.env.KEY, 'hex');
 const all = await (await fetch(base + 'list.json')).json();
 const has = async () => (await list({ prefix: 'course', limit: 200 })).blobs;
 console.log('Store: before:', (await has()).map((b) => b.pathname).join(', ') || 'nothing under course');
 for (const { file, to, sha1, size } of all) {
-  if (!/^course(-test)?\/[a-z0-9-]+\.(mp4|vtt|json)$/.test(to)) stop('a wrong place: ' + to);
+  if (!/^course(-test)?\/[a-z0-9-]+\.(mp4|vtt|json|webp|pdf)$/.test(to)) stop('a wrong place: ' + to);
   const r = await fetch(base + file), d = Buffer.from(await r.arrayBuffer());
   if (!r.ok || createHash('sha1').update(d).digest('hex') !== sha1) stop(to + ' could not be read');
   const c = createDecipheriv('aes-256-gcm', key, d.subarray(0, 12)); c.setAuthTag(d.subarray(12, 28));

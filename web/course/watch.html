@@ -21,7 +21,11 @@ main{min-height:80svh;padding-top:64px;background:linear-gradient(#0d1a2e,#13233
 #list .open .p{background:radial-gradient(#6b4c1f,#1a2b49)}#list h2{letter-spacing:0;font:600 23px/1.2 var(--serif);margin:0}#list p{margin:4px 0 0;line-height:1.35}#list small{font:700 17px var(--sans);color:var(--gold)}
 #list .btn{grid-column:1/-1}@media(min-width:700px){#list li{grid-template-columns:96px 1fr auto}#list .btn{grid-column:auto;min-width:150px}}
 #beside{display:grid;gap:34px 48px;margin:44px 0 0}@media(min-width:700px){#beside{grid-template-columns:1fr 1fr}}#beside h2{font-size:clamp(26px,3.4vw,34px);margin:0 0 8px}#beside p{margin:0 0 12px;line-height:1.45}#beside p a{display:inline-block;padding:8px 0}#beside .btn{margin-top:4px}
-form div{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}form input{flex:1 1 240px;min-height:56px;font:19px var(--sans);padding:0 14px;border:1.5px solid #d6b668;border-radius:4px;background:#fff;color:#262a31}
+#again div{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}#again input{flex:1 1 240px;min-height:56px;font:19px var(--sans);padding:0 14px;border:1.5px solid #d6b668;border-radius:4px;background:#fff;color:#262a31}
+.sheets{display:grid;gap:30px;margin:22px 0 0}.sheets h3{font:600 25px/1.2 var(--serif);margin:0;grid-column:1/-1}.sheet{display:grid;gap:18px;margin:22px 0 0}.sheets .sheet{margin:0}.sheet>a{border-radius:4px;box-shadow:0 10px 30px #0006}.sheet>a img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}.sheet p{margin:0 0 12px;line-height:1.45}.sheet div p a{display:inline-block;padding:9px 0}@media(min-width:700px){.sheet{grid-template-columns:300px 1fr;align-items:center}}
+#tonight{margin:30px 0 0}#tonight h2,#did h3{font:600 clamp(28px,4vw,40px)/1.1 var(--serif);margin:0 0 8px}#did{display:block;margin:30px 0 0;padding:20px;background:var(--panel);border-radius:6px}#did label{display:block;font-weight:700;margin:14px 0 6px}#did input,#did textarea{width:100%;font:19px/1.4 var(--sans);color:#262a31;background:#fff;border:1.5px solid #d6b668;border-radius:4px;padding:12px 14px}#did .btn{margin-top:14px}#did p{margin:8px 0 0;line-height:1.45}
+#mine{list-style:none;margin:16px 0 0;padding:0}#mine li{border-top:1px solid #d6b66859;padding:12px 0;overflow-wrap:anywhere}#mine b{color:var(--gold)}#mine button{all:unset;cursor:pointer;text-decoration:underline;min-height:44px;display:inline-flex;align-items:center}#mine button:focus-visible{outline:3px solid var(--light)}
+#turn{display:none;margin:10px 0 0;font-size:17px;color:#dfe3ea}@media(orientation:portrait) and (max-width:600px){#turn{display:block}}
 </style>
 </head>
 <body>
@@ -34,7 +38,15 @@ form div{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}form input{flex:1 1
     <p class="keep" data-for="buyer">Your link is also in the email we sent you. Keep that email, or save this page. If it is not there in a few minutes, look in your junk folder.</p>
     <p class="keep" data-for="church" hidden>From your church. Save this page, or come back to it with the button on the page your church gave you.</p>
     <p class="keep" data-for="given" hidden>This place in the course was given to you. Save this page, so that you can come back.</p>
-    <section id="player" hidden aria-labelledby="now"><video controls playsinline preload="metadata"></video><h2 id="now"></h2><p id="step"></p><div id="words"></div></section>
+    <section id="tonight" hidden aria-labelledby="ton"><h2 id="ton">You can begin tonight</h2>
+      <p>Your first two pages are here. With one you ask a friend to learn with you. With the other you pray for somebody who is sick.</p><div class="sheets"></div></section>
+    <section id="player" hidden aria-labelledby="now"><video controls playsinline preload="metadata"></video><p id="turn">Turn your phone on its side for a larger picture.</p><h2 id="now"></h2><p id="step"></p><div class="sheet" id="sheet" hidden></div>
+      <form id="did"><h3>What happened?</h3><p>Did you pray for somebody? Write it here. It stays on this phone or computer. We do not see it.</p>
+        <label for="who">Who, and what you asked</label><input id="who" maxlength="200" autocomplete="off"><label for="saw">What you saw, even if it was nothing yet</label><textarea id="saw" rows="2" maxlength="600"></textarea>
+        <button class="btn" type="submit">Keep it</button><p role="status" id="kept"></p><ul id="mine"></ul>
+        <p data-for="buyer">Would you like to tell us? Reply to the email with your link. Please leave out the name of the person who is sick.</p></form>
+      <div id="words"></div></section>
+    <p id="rhythm" class="keep" hidden>Two lessons open each Friday. Take the first one now, and the second one on Tuesday. Each has one thing to do. If you miss a week, begin again where you are.</p>
     <ol id="list"></ol>
     <div id="beside">
       <section aria-labelledby="wait"><h2 id="wait">While you wait</h2>

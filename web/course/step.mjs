@@ -8,7 +8,7 @@ const SITE = process.env.SITE_DIR || 'public', ROOT = process.env.ROOT_DIR || '.
 
 const STEPS = [
   ['Welcome', 'The Key to Prayer', 'Pick a moment each morning, and ask a friend to join you.', 'An open Bible with a key on it.'],
-  ['Lesson 1', 'The God Who Heals', 'Replace “if it be Your will” with “I am willing.”', 'A branch falls into water and rings spread out.'],
+  ['Lesson 1', 'The God Who Heals', 'Pray out loud, by name, for one person who is sick.', 'A branch falls into water and rings spread out.'],
   ['Lesson 2', 'By His Stripes', 'Begin every prayer with thanks for the cross.', 'An empty cross at sunrise.'],
   ['Lesson 3', 'Lay Hands on the Sick', 'Ask one person, “Can I pray for you?”', 'Two open hands.'],
   ['Lesson 4', 'He Sent His Word', 'Start a notebook of promises, with one promise.', 'An open Bible with light coming from it.'],

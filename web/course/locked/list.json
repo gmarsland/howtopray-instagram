@@ -1,20 +1,236 @@
 [
  {
   "file": "0.bin",
-  "to": "course/words.json",
-  "sha1": "09d612ef59d6310d4614804e71658642e9952082",
-  "size": 21986
+  "to": "course/page-02.webp",
+  "sha1": "286af9cbaafc2da5dc6d23b737cc5cec1c693ed4",
+  "size": 93644
  },
  {
   "file": "1.bin",
-  "to": "course-test/lesson.mp4",
-  "sha1": "cd64e744b568c60656ca97a24603fecb63a067ea",
-  "size": 185693
+  "to": "course/page-02-a4.pdf",
+  "sha1": "e72d12258019ae80a9e9bc9652f15f95df9875dc",
+  "size": 218196
  },
  {
   "file": "2.bin",
-  "to": "course-test/lesson.vtt",
-  "sha1": "dedf76405cb50fec5cde183f7728c405d32e613d",
-  "size": 48
+  "to": "course/page-02-letter.pdf",
+  "sha1": "b0c8a1756c77b7f81cac48f82e0a5fa0a966fa17",
+  "size": 218154
+ },
+ {
+  "file": "3.bin",
+  "to": "course/page-03.webp",
+  "sha1": "35c79aba4be6804b4d76cecc5f2268271ea27368",
+  "size": 88200
+ },
+ {
+  "file": "4.bin",
+  "to": "course/page-03-a4.pdf",
+  "sha1": "5f0552a5f049221ea28c27ecbe154de04924a5fc",
+  "size": 329147
+ },
+ {
+  "file": "5.bin",
+  "to": "course/page-03-letter.pdf",
+  "sha1": "af007c4f8767c3714135c10039ea526685b49659",
+  "size": 329125
+ },
+ {
+  "file": "6.bin",
+  "to": "course/page-04.webp",
+  "sha1": "0af2e6c0d65b0acb4ea9dca4e9c29d260bf76387",
+  "size": 104732
+ },
+ {
+  "file": "7.bin",
+  "to": "course/page-04-a4.pdf",
+  "sha1": "dedf654f6dd676e9b3e39affb10c4f8110123127",
+  "size": 808285
+ },
+ {
+  "file": "8.bin",
+  "to": "course/page-04-letter.pdf",
+  "sha1": "c4c55e4ae3198c7d2f2d9f036262a938ce9c1996",
+  "size": 808384
+ },
+ {
+  "file": "9.bin",
+  "to": "course/page-05.webp",
+  "sha1": "3721fcc653b8f1559da4bfc686ead19d3793b227",
+  "size": 83742
+ },
+ {
+  "file": "10.bin",
+  "to": "course/page-05-a4.pdf",
+  "sha1": "db3c71c4f005edbe41ed88040f90bebb18e0096d",
+  "size": 553621
+ },
+ {
+  "file": "11.bin",
+  "to": "course/page-05-letter.pdf",
+  "sha1": "1278749219952e468eeade6cfc0bca186e92b5cd",
+  "size": 553618
+ },
+ {
+  "file": "12.bin",
+  "to": "course/page-06.webp",
+  "sha1": "d066d28be81c4758587bfc8309fd87b1a47bc856",
+  "size": 86402
+ },
+ {
+  "file": "13.bin",
+  "to": "course/page-06-a4.pdf",
+  "sha1": "bcf280a52d308acd89b4fa3556e22959e48f24e7",
+  "size": 123349
+ },
+ {
+  "file": "14.bin",
+  "to": "course/page-06-letter.pdf",
+  "sha1": "f92dbd047bce9579b0a5eb4fee693b7416281d8c",
+  "size": 123473
+ },
+ {
+  "file": "15.bin",
+  "to": "course/page-07.webp",
+  "sha1": "0039ab84189121f90c4db3f39089ca526a6d5b40",
+  "size": 97882
+ },
+ {
+  "file": "16.bin",
+  "to": "course/page-07-a4.pdf",
+  "sha1": "12d2484d667f5001a980a32abf329fcfb8d34d6c",
+  "size": 911875
+ },
+ {
+  "file": "17.bin",
+  "to": "course/page-07-letter.pdf",
+  "sha1": "9c3c4c654e348ce74e0f77ff8b1ff93eb8920da0",
+  "size": 911886
+ },
+ {
+  "file": "18.bin",
+  "to": "course/page-08.webp",
+  "sha1": "ca5543695d0856c63ab9911122c95ee5e1244c8a",
+  "size": 89032
+ },
+ {
+  "file": "19.bin",
+  "to": "course/page-08-a4.pdf",
+  "sha1": "d60b4dc3ee1edd14c25f27b2768bc546f15c57a4",
+  "size": 387141
+ },
+ {
+  "file": "20.bin",
+  "to": "course/page-08-letter.pdf",
+  "sha1": "430ae691af08c5488db36dff50e39717e22e152f",
+  "size": 387158
+ },
+ {
+  "file": "21.bin",
+  "to": "course/page-09.webp",
+  "sha1": "980445ed088634d4e150e4859062b0d63e8ee575",
+  "size": 92410
+ },
+ {
+  "file": "22.bin",
+  "to": "course/page-09-a4.pdf",
+  "sha1": "90ee5e46539a0dabdb9a05864ea56987524eb766",
+  "size": 425957
+ },
+ {
+  "file": "23.bin",
+  "to": "course/page-09-letter.pdf",
+  "sha1": "fb8964fe943b380aa3d12fef03e4bd7d50713620",
+  "size": 426031
+ },
+ {
+  "file": "24.bin",
+  "to": "course/page-10.webp",
+  "sha1": "2f33e9f385fbccf90bef78487c16d08f9487fbc7",
+  "size": 91154
+ },
+ {
+  "file": "25.bin",
+  "to": "course/page-10-a4.pdf",
+  "sha1": "e478f3a3d565b1ea3fe0f84523b868619ce90d17",
+  "size": 254596
+ },
+ {
+  "file": "26.bin",
+  "to": "course/page-10-letter.pdf",
+  "sha1": "fad26887a016ac464fe23c66a6d126c75c4889fe",
+  "size": 254625
+ },
+ {
+  "file": "27.bin",
+  "to": "course/page-11.webp",
+  "sha1": "555ba961572a836b56f8fb40456bf31267787e3f",
+  "size": 96158
+ },
+ {
+  "file": "28.bin",
+  "to": "course/page-11-a4.pdf",
+  "sha1": "1215e4c4daee9bc8f5f29678b2499e0e89ab67e3",
+  "size": 388652
+ },
+ {
+  "file": "29.bin",
+  "to": "course/page-11-letter.pdf",
+  "sha1": "d7551742edf9fe3feba4e363fb9fc3d5eb9838e8",
+  "size": 388670
+ },
+ {
+  "file": "30.bin",
+  "to": "course/page-12.webp",
+  "sha1": "52e7ef649f3cb7df31f278fa647cf93a15f0c973",
+  "size": 81442
+ },
+ {
+  "file": "31.bin",
+  "to": "course/page-12-a4.pdf",
+  "sha1": "963679161d301ec0e9a8216e0885ce8d9a0316dd",
+  "size": 430614
+ },
+ {
+  "file": "32.bin",
+  "to": "course/page-12-letter.pdf",
+  "sha1": "5bb346944c5e8cda3bea5af5722532546c8e9924",
+  "size": 430641
+ },
+ {
+  "file": "33.bin",
+  "to": "course/page-13.webp",
+  "sha1": "74dd382380214392664412517d4ccf33a190ccd7",
+  "size": 88742
+ },
+ {
+  "file": "34.bin",
+  "to": "course/page-13-a4.pdf",
+  "sha1": "b3df78e6658df95477d40e235202ccff487c0cf8",
+  "size": 407019
+ },
+ {
+  "file": "35.bin",
+  "to": "course/page-13-letter.pdf",
+  "sha1": "d8b16d1aadb68dc1924b36aee6170b2543348958",
+  "size": 407012
+ },
+ {
+  "file": "36.bin",
+  "to": "course/page-14.webp",
+  "sha1": "bcab215eedf5383059e45b8fcb858489c33255e1",
+  "size": 78084
+ },
+ {
+  "file": "37.bin",
+  "to": "course/page-14-a4.pdf",
+  "sha1": "1544cfbeccab5ce21a485461bff0dae2a6b096ac",
+  "size": 322257
+ },
+ {
+  "file": "38.bin",
+  "to": "course/page-14-letter.pdf",
+  "sha1": "020c5754654e93d134a3070d0ae17a572fbc55e6",
+  "size": 322246
  }
 ]

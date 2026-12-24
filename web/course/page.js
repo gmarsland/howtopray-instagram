@@ -12,6 +12,9 @@
   $('#send')[0].addEventListener('click', async () => { const out = $('#sent')[0], url = 'https://howtoprayforthesickandexpectamiracle.com/course?utm_source=friend', text = 'This course teaches you how to pray for the sick. Would you like to learn it with me?'; out.textContent = ''; count('Course: send to a friend');
     if (navigator.share) try { return await navigator.share({ title: document.title, text, url }); } catch (e) { if (e.name === 'AbortError') return; }
     try { await navigator.clipboard.writeText(text + ' ' + url); out.textContent = 'Copied. Paste it in a message to your friend.'; } catch { out.textContent = url; } });
+  // America prints on US Letter paper.
+  if (/-(US|CA|MX|PH)$/.test(navigator.language || '')) $('[data-letter]').forEach(a => a.href = a.dataset.letter);
+  $('.sheet').forEach(a => a.addEventListener('click', () => count('Course: the free page')));
   $('[data-buy]').forEach(a => a.addEventListener('click', () => count('Course: button ' + a.dataset.buy)));
   $('[data-checkout]').forEach(f => f.addEventListener('submit', async e => { e.preventDefault(); const b = f.querySelector('button'), m = f.querySelector('.msg'); if (b.getAttribute('aria-busy') === 'true') return;
     b.setAttribute('aria-busy', 'true'); m.textContent = ''; count('Course: to the pay page');

@@ -3,6 +3,7 @@
 //
 // Lessons are private files in the Blob store: course/00.mp4 (the welcome), course/01.mp4 and so on, with course/01.vtt for the words.
 // course/words.json holds what stands beside each lesson: its verse, its questions, more to try. A buyer gets the words of open lessons only.
+// Each lesson has one page to print (Look, Say, Do, Tell): course/page-02.webp, -a4.pdf and -letter.pdf. The pages of the Welcome and Lesson One are free for everybody, in /course/sheets/.
 // A lesson opens when its day has come AND its file is there. If the day comes without the file, the page says so and offers the money back.
 //   COURSE_SALE=off   closes the sale (Vercel, Settings, Environment Variables, then a new release)
 //   COURSE_GIVEN_OFF=given_church_abc,given_church_xyz   closes given places (the same way). Never write an id here: this code is public.
@@ -73,11 +74,17 @@ export async function lessons(now = Date.now(), { have = null, signWith = null, 
   const out = [], page = due ? await link('course/words.json') : null;
   // Without the words the lessons still play.
   const words = (page && await read(page).catch((e) => { console.error('course: the words beside the lessons', e.message); return null; })) || {};
+  // The page of a lesson comes on the lesson's day, also when its film is late. A free page is there from the first hour.
+  const sheet = async (n) => {
+    if (n < 2) return { picture: `/course/sheets/sheet-${n}.webp`, a4: `/course/sheets/sheet-${n}-a4.pdf`, letter: `/course/sheets/sheet-${n}-letter.pdf` };
+    const at = 'course/page-' + String(n).padStart(2, '0'), [picture, a4, letter] = [await link(at + '.webp'), await link(at + '-a4.pdf'), await link(at + '-letter.pdf')];
+    return picture && a4 && letter ? { picture, a4, letter } : null;
+  };
   for (const l of LESSONS) {
     const name = 'course/' + String(l.n).padStart(2, '0');
-    if (l.opens > now) { out.push({ ...l, state: 'soon' }); continue; }
-    const video = await link(name + '.mp4');
-    out.push(video ? { ...l, state: 'open', video, captions: await link(name + '.vtt'), words: words[l.n] || null } : { ...l, state: 'late' });
+    if (l.opens > now) { out.push({ ...l, state: 'soon', ...(l.n < 2 ? { page: await sheet(l.n) } : {}) }); continue; }
+    const video = await link(name + '.mp4'), page = await sheet(l.n);
+    out.push(video ? { ...l, state: 'open', video, captions: await link(name + '.vtt'), words: words[l.n] || null, page } : { ...l, state: 'late', page });
   }
   return out;
 }

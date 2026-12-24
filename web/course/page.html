@@ -56,7 +56,7 @@
 .held{overflow:hidden}#reel{position:fixed;inset:0;z-index:60;background:#060d1a;display:grid;place-items:center}#reel video{width:100%;height:100%;max-height:100svh;object-fit:contain}
 #unreel{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));width:52px;height:52px;padding:12px;border:1.5px solid var(--gold);border-radius:50%;background:#0d1a33d9;color:var(--cream);cursor:pointer}#unreel svg{display:block;width:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 /* the hall */
-#hall{background:#13233f}#hall .wrap{padding-top:0;display:grid;gap:26px;align-items:center;justify-items:center}#hall figure{margin:0;position:relative;width:min(100%,440px)}
+#hall{background:#13233f}#hall .wrap{display:grid;gap:26px;align-items:center;justify-items:center}#hall figure{margin:0;position:relative;width:min(100%,440px)}
 #fawn{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:pointer}#hall figure img,#fawn video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 58%;border-radius:8px}#fawn video{position:absolute;inset:0;height:100%}
 #fawn span{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);background:#0d1a2ee6;color:var(--cream);border:1.5px solid var(--gold);border-radius:4px;padding:11px 20px;font:700 19px/1.2 var(--sans);white-space:nowrap;transition:opacity .3s}#fawn.run span{opacity:0}
 #hall blockquote{margin:0;text-align:center}#hall blockquote p{font:italic 600 clamp(30px,7.6vw,38px)/1.15 var(--serif);margin:0 0 10px;text-wrap:balance}#hall cite{font:700 18px var(--sans);color:var(--light)}
@@ -87,11 +87,12 @@ button.pane .g{overflow:hidden}button.pane:hover .f{filter:brightness(1.25)}
 #big .tell{padding:12px 16px 16px;text-align:center}#big p{margin:0 0 6px;line-height:1.3}#bigt{font:600 24px/1.2 var(--serif);color:var(--light)}#big .go{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}#big .btn{padding:8px;font-size:18px;min-height:50px}#big .line{background:none;color:var(--cream)}#big .line:hover{background:var(--panel)}
 @media(max-height:560px){#big{width:min(94vw,640px)}#big[open]{display:grid;grid-template-columns:auto 1fr;align-items:center}#big .show{width:calc(88svh*.625)}}
 .week h4,.week li p{background:#120d10d9;margin:0 auto;max-width:15em}.week h4{font:600 20px/1.2 var(--serif);padding:7px 6px 3px}.week li p{font-size:17px;line-height:1.35;padding:2px 6px 9px;color:#e8e2d6}.week h4 small{display:block;font:700 16px/1.3 var(--sans);color:var(--gold)}
-/* one lesson */
-#lesson{background:var(--navy)}
+/* what you will be able to do, and one lesson */
+#can{background:#13233f}#can ol{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid #d6b66859;max-width:820px}#can li{padding:18px 0;border-bottom:1px solid #d6b66859}#can small{display:block;font:700 17px/1.3 var(--sans);color:var(--gold)}#can b{display:block;font:600 25px/1.22 var(--serif);margin:4px 0 0}
+#lesson{background:#13233f}#lesson .wrap{padding-top:0}#lesson h2+p{margin:16px 0 0;max-width:30em}#lesson .sheet{display:block;border-radius:5px;overflow:hidden;background:#fff;box-shadow:0 14px 44px #0007}#lesson figure{width:100%;max-width:520px;justify-self:center}
 .two{display:grid;gap:34px;align-items:center}@media(min-width:900px){.two{grid-template-columns:1fr 1fr;gap:64px}}
 .parts{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid #d6b66859}.parts li{padding:15px 0;border-bottom:1px solid #d6b66859;font-size:19px;line-height:1.4}.parts b{display:block;font:600 23px/1.2 var(--serif);color:var(--light)}
-figure{margin:0}figure img{width:100%;height:auto;display:block;border:1px solid #d6b66880;border-radius:6px;box-shadow:0 18px 50px #0007}figcaption{margin-top:10px;font-size:17px;color:#dfe3ea}
+figure{margin:0}figure img{width:100%;height:auto;display:block}figcaption{margin-top:12px;font-size:17px;line-height:1.4;color:#dfe3ea}
 /* the price, on paper */
 #price{background:linear-gradient(#13233f,#3a3a58 45%,#a8786a 80%,#e9b98a)}
 .paper{max-width:720px;margin:0 auto;background:#fffdf7;color:#262a31;border-top:5px solid #a98431;border-radius:4px;padding:clamp(26px,6vw,54px);box-shadow:0 26px 70px #0007}
@@ -114,7 +115,7 @@ form.again{max-width:760px;margin-top:40px}form.again label{display:block;font-w
   <div class="scene" aria-hidden="true"><img src="/films/course-v1/rain.webp" alt="" width="720" height="1260" fetchpriority="high"></div>
   <h1>Learn how to pray for someone who is sick</h1>
   <div class="offer">
-    <p>The course, with Graham Marsland. Fourteen short video lessons, and one small step to do each week.</p>
+    <p>The course, with Graham Marsland. Fourteen short video lessons, and one small thing to do after each one.</p>
     <p class="cost" data-before>US$25 until 31 December.<br>US$100 from 1 January.</p>
     <p class="cost" data-after hidden>US$100, tax included.</p>
     <p class="act"><a class="btn" href="#price" data-buy="top"><span data-before>Pre-order the course, US$25</span><span data-after hidden>Get the course, US$100</span></a><!--WATCH--></p>
@@ -131,21 +132,29 @@ form.again{max-width:760px;margin-top:40px}form.again label{display:block;font-w
   </ol>
 </div></section>
 <!--FILM-->
-<section id="house"><div class="cornice" aria-hidden="true"></div><div class="wrap">
-  <div class="say"><h2>Two windows open each Friday</h2>
-  <p>A welcome and fourteen lessons, from 1 January to 19 February 2027. Each one ends with one step for that week.</p></div>
-  <!--WEEKS-->
-</div></section>
+<section id="can"><div class="wrap"><h2>What you will be able to do</h2>
+  <ol>
+    <li><small>After Lesson One</small><b>Pray out loud, by name, for one person who is sick.</b></li>
+    <li><small>After Lesson Three</small><b>Ask somebody, “Can I pray for you?”, and pray with them.</b></li>
+    <li><small>After Lesson Eleven</small><b>Use nine simple steps, from asking first to “please see your doctor”.</b></li>
+    <li><small>After Lesson Thirteen</small><b>Go back, when you do not see it yet, and pray again without blaming anybody.</b></li>
+    <li><small>After Lesson Fourteen</small><b>Pray with a friend, every week.</b></li>
+  </ol></div></section>
 <section id="lesson"><div class="wrap two">
   <div><h2>About ten minutes, then you try it</h2>
+    <p>You hear Graham teach, and you see it on slides. Then you have one page to keep.</p>
     <ol class="parts">
-      <li><b>One verse</b>What God has said, read from the Bible.</li>
-      <li><b>How to do it</b>In plain words, with stories from the book.</li>
-      <li><b>Quick checks</b>Short questions, so that it stays with you.</li>
-      <li><b>One step for the week</b>Small enough to do, even if you feel afraid.</li>
-      <li><b>Questions for a group</b>To talk about with a friend, a family or a church group.</li>
+      <li><b>Look</b>One picture, and one verse from the Bible.</li>
+      <li><b>Say</b>A few words, out loud, until they are yours.</li>
+      <li><b>Do</b>One small thing, with another person.</li>
+      <li><b>Tell</b>Write down what happened, even if it was nothing yet.</li>
     </ol></div>
-  <figure><img src="/films/course-v1/slide.webp" alt="A slide from Lesson Three. This week: ask one person, Can I pray for you?" width="1280" height="334" loading="lazy"><figcaption>From Lesson Three.</figcaption></figure>
+  <figure><a class="sheet" href="/course/sheets/sheet-1-a4.pdf" data-letter="/course/sheets/sheet-1-letter.pdf" target="_blank" rel="noopener"><img src="/course/sheets/sheet-1.webp" alt="The page for Lesson One, to print. Two open hands, with a line between them for a name, and two lines to pray out loud for that person." width="780" height="1103" loading="lazy"></a><figcaption>The page for Lesson One. Press to open it. You may print it and use it tonight, free.</figcaption></figure>
+</div></section>
+<section id="house"><div class="cornice" aria-hidden="true"></div><div class="wrap">
+  <div class="say"><h2>Two windows open each Friday</h2>
+  <p>A welcome and fourteen lessons, from 1 January to 19 February 2027. After each one, you do one small thing.</p></div>
+  <!--WEEKS-->
 </div></section>
 <!--HALL-->
 <section id="price"><div class="wrap"><div class="paper">

@@ -71,3 +71,11 @@ test('sending the link again says the same to everyone', async () => {
   box.answer = () => ({ ok: true, data: { data: [session({ metadata: { product: 'audiobook' } })] } }); assert.equal(await (await post('course/send-link', { email: 'other@example.com' })).text(), a); assert.equal(mails.length, 1);
   assert.equal((await post('course/send-link', { email: 'no' })).status, 400);
 });
+test('the page of a lesson: two are free at once, the others come on their day and only from the private store', async () => {
+  const blob = (p) => [p, { pathname: p, url: 'https://a.private.blob.vercel-storage.com/' }], signWith = async (p) => 'signed:' + p, asked = [];
+  const have = new Map(['00.mp4', '02.mp4', ...['02', '03', '05'].flatMap((n) => ['.webp', '-a4.pdf', '-letter.pdf'].map((e) => 'page-' + n + e)), 'page-04.webp'].map((f) => blob('course/' + f)));
+  const pages = async (t) => (await course.lessons(t, { have, signWith: async (p) => { asked.push(p); return signWith(p); } })).map((l) => l.page?.a4 || null);
+  assert.deepEqual((await pages(O - 1)).slice(0, 6), ['/course/sheets/sheet-0-a4.pdf', '/course/sheets/sheet-1-a4.pdf', null, null, null, null]); assert.equal(asked.length, 0);
+  assert.deepEqual((await pages(O + 7 * 86400e3)).slice(0, 6), ['/course/sheets/sheet-0-a4.pdf', '/course/sheets/sheet-1-a4.pdf', 'signed:course/page-02-a4.pdf', 'signed:course/page-03-a4.pdf', null, null]); // Lesson 3 is late, and its page is there; Lesson 5 waits for its day
+  assert.equal((await pages(O + 14 * 86400e3))[4], null); // a page that is not whole is not shown
+});
