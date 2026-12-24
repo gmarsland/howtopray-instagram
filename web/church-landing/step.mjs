@@ -38,9 +38,14 @@ export default function (get) {
   for (const [x, y] of [[0, -22], [-2, -11], [4, -10], [-3, 4], [6, 6], [-5, 18], [9, 19], [-14, -13], [-24, -20], [-19, -6], [16, -12], [27, -16], [20, -4]]) stars.push([790 + x * 0.98 - y * 0.2, 50 + y * 0.98 + x * 0.2, 0.75 + any() * 0.4]);
   const dot = ([x, y, r]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" style="--d:${(any() * 9).toFixed(1)}s"/>`;
   const night = `<svg class="far" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 158Q600 34 1200 158" fill="none" stroke="#d6b668" stroke-opacity=".28"/><g>${stars.map(dot).join('')}</g>${towns.map(dot).join('')}</svg>`;
-  // The best church film goes under the first screen once files/film.json is there: { "mp4", "poster", "says", "words" }.
+  // The church film goes under the first screen once files/film.json is there: { "mp4", "poster", "says", "words": [...] }, with files/church-film.mp4 and .webp.
   const f = get('files/film.json'), film = f ? JSON.parse(f) : null;
-  const shown = film ? `<section class="film"><div class="wrap"><figure><video controls playsinline preload="none" poster="${film.poster}" src="${film.mp4}"></video><figcaption>${film.says}</figcaption></figure><details><summary>Read the words</summary><p>${film.words}</p></details></div></section>\n` : '';
+  const shown = film ? `<section class="film" id="film"><div class="wrap">
+  <figure data-film><video controls playsinline preload="none" width="720" height="1280" poster="${film.poster}" src="${film.mp4}" aria-label="${film.says}"></video><button type="button" class="play" aria-label="Play the film, with sound"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31"/><path d="M26 20v24l19-12z"/></svg></button></figure>
+  <div class="beside"><h2>${film.says}.</h2><p>Turn your sound on. Then send it to the person in your church who would want this.</p><p class="acts"><a class="btn" href="#yes">Reserve our place</a></p>
+  <details><summary>Read the words of the film</summary><p>${film.words.join('<br>')}</p></details></div>
+</div></section>
+` : '';
   let main = get('files/main.html').toString();
   for (const [mark, to] of [['<!--SIZES-->', rows.join('\n')], ['<!--TELL-->', tell[0]], ['<!--CHURCH-->', church], ['<!--FAR-->', night], ['<!--FILM-->', shown]]) main = once(main, mark, to);
 
@@ -79,7 +84,7 @@ export default function (get) {
   writeFileSync(`${ROOT}/church/gift.html`, own);
 
   mkdirSync(`${ROOT}/church/app`, { recursive: true });
-  for (const f of ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js', 'gift.js', 'gifts.json']) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
+  for (const f of ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js', 'gift.js', 'gifts.json', ...(film ? ['church-film.mp4', 'church-film.webp'] : [])]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
 
   let privacy = readFileSync(`${ROOT}/privacy.html`, 'utf8');
   const forty = privacy.match(/ *<li>If you join the forty days of prayer:[^\n]*\n/);

@@ -35,6 +35,16 @@
     all('[data-lv]').forEach(function (e) { seen.observe(e); });
   }
 
+  // The film: one large button, and the player's own controls once it plays.
+  var film = $('[data-film]');
+  if (film) {
+    var movie = $('video', film), play = $('.play', film);
+    movie.controls = false;
+    play.addEventListener('click', function () { play.hidden = true; movie.controls = true; movie.play().catch(function () {}); movie.focus(); });
+    movie.addEventListener('play', function () { play.hidden = true; movie.controls = true; if (window.va && !movie.dataset.counted) { movie.dataset.counted = 1; window.va('event', { name: 'Church: played the film' }); } });
+    movie.addEventListener('ended', function () { if (window.va) window.va('event', { name: 'Church: film to the end' }); movie.controls = false; movie.load(); play.hidden = false; });
+  }
+
   // The church of 100: press Pray, and the lights come on, one person after another.
   var lights = $('.lights'), pray = $('[data-pray]'), told = $('[data-tell]');
   function count100(n) { told.innerHTML = '<b>' + n + '</b> ' + (n === 1 ? 'person has' : 'people have') + ' prayed for Lois.'; }
