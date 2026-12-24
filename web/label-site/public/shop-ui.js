@@ -741,12 +741,16 @@
   }
   // Every film shows one steady button with the shop's address. Here it really is one: this link lies over it and goes to the clothes.
   function filmShop() { return '<a class="lx-film-shop" href="#shop-all" data-film-shop><span class="vh">See the whole shop</span></a>'; }
+  // the words of both films, to read: for a person who does not hear them, or keeps the sound off
+  var SUNG = [['Who told you?', 'Somebody told me!'], ['Where did you read it?', 'Right on his back!'], ['Who told him?', 'Somebody told him!'], ['What did it say?', 'Jesus is the healer!'], ['Say it louder!', 'Jesus is the healer!'], ['Who needs to hear it?', 'Somebody I love.'], ['Is she still sick?', 'Yes, she is.'], ['What do I bring her?', 'Bring her a prayer.'], ['What do I say?', 'It\u2019s all in the book.'], ['What if I\u2019m frightened?', 'Go anyway.'], ['Can I pray for you?', 'Yes, please do.'], ['Who came to see you?', 'Somebody came!'], ['What you gonna do?', 'Tell somebody!'], ['Who you gonna tell?', 'Everybody!'], ['Where will you wear it?', 'Everywhere I go!'], ['Who\u2019s coming with you?', 'Everybody!'], ['Say it again!', 'Tell somebody!'], ['One more time!', 'Tell somebody!']];
+  var WORN_SUNG = [['What did you say?', 'I didn\u2019t say a word!'], ['Who\u2019s behind you?', 'Somebody new!'], ['What does it say?', 'Jesus is the healer!'], ['What does it do?', 'Opens a prayer!'], ['What will you do?', 'Turn myself around!'], ['What will you say?', 'Can I pray for you?']];
+  function readWords(list) { return '<details class="lx-words"><summary>Read the words of the song</summary><ol>' + list.map(function (w) { return '<li>' + w[0] + ' <b>' + w[1] + '</b></li>'; }).join('') + '</ol></details>'; }
   function songFilm() {
     return '<section class="lx-song" aria-labelledby="song-h"><div class="sh-wide lx-song-in">' +
       '<div class="lx-song-v"><video id="lx-song" controls controlslist="nodownload" playsinline muted loop preload="none" width="720" height="1280" poster="/song/somebody-told-me-v2.webp" src="/song/somebody-told-me-v2.mp4" aria-label="A gospel song in ninety seconds. People in eighteen places ask a question, such as: Who told you? The answer comes on the back of the clothes, on a card, or in a free prayer."></video>' + filmShop() + '<button type="button" class="lx-song-big" aria-label="Play the song" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></button></div>' +
       '<div class="lx-song-t"><h2 id="song-h">Somebody told me</h2><p>A gospel song, ninety seconds long. They ask. Watch the back for the answer.</p>' +
       '<p class="lx-song-go"><button type="button" class="btn lx-sound" data-song>' + soundText(false) + '</button></p>' +
-      '<a class="lx-song-now" href="#"><span>On screen now</span><b></b><i></i>' + ARROW + '</a>' +
+      '<a class="lx-song-now" href="#"><span>On screen now</span><b></b><i></i>' + ARROW + '</a>' + readWords(SUNG) +
       '<p class="lx-song-ai">The people, places and song are made with artificial intelligence. The clothes and their words are the ones in the shop.</p></div></div>' + tellHtml('song') + '</section>';
   }
   // a film plays without sound while it can be seen, and stops when it cannot; not for a person who asked for less motion or less data
@@ -850,7 +854,7 @@
         return '<li><button type="button" data-worn="' + n + '"><b>' + w[1] + '</b><span>' + w[2] + '</span><i aria-hidden="true"></i></button></li>';
       }).join('') + '</ol>' +
       '<div class="lx-worn-go"><button type="button" class="btn lx-sound" data-worn-sound></button><button type="button" class="lx-worn-stop" data-worn-stop>Stop</button><a href="' + BOOK + '/wear?utm_source=label&amp;utm_content=worn#wearing">What to say when they ask ' + ARROW + '</a></div>' +
-      '<p class="lx-worn-ai">The people, places and song are made with artificial intelligence. The clothes and their words are the ones in the shop.</p></div></section>';
+      readWords(WORN_SUNG) + '<p class="lx-worn-ai">The people, places and song are made with artificial intelligence. The clothes and their words are the ones in the shop.</p></div></section>';
   }
   function worn() {
     var box = $('.lx-worn'); if (!box) return;
@@ -904,7 +908,7 @@
     return '<section class="lx-sec lx-lines" aria-labelledby="lines-h"><div class="sh-wide">' +
       railHead('lines-h', 'Choose your line', LINES.length + ' lines for the back. Each one comes on a hoodie, a crew jumper, a T-shirt and a women\u2019s T-shirt.') +
       '<ul class="sh-rail lx-rail lx-linerail" aria-label="The lines">' + LINES.map(function (l) {
-        return '<li><button type="button" class="lx-line" data-line="' + esc(l.key) + '" aria-label="' + esc('Show ' + l.words + (l.ref ? ', ' + l.ref : '')) + '">' +
+        return '<li><button type="button" class="lx-line" data-line="' + esc(l.key) + '">' +
           linePic(l) + '<span class="lx-line-w">' + esc(l.words) + '</span>' +
           (l.ref ? '<span class="lx-line-r">' + esc(l.ref) + '</span>' : '') + '<span class="lx-line-n">' + l.groups.length + ' pieces ' + ARROW + '</span></button></li>';
       }).join('') + '</ul></div></section>';
@@ -1272,7 +1276,7 @@
     wire(box);
   }
   function missing(box) {
-    box.innerHTML = '<div class="sh-wide"><div class="narrow center stack shop-soon"><p class="lede">This piece is not in the shop at the moment.</p><p class="shop-soon-go"><a class="btn navy" href="' + esc(shopHref()) + '">See the whole shop</a></p></div></div>';
+    box.innerHTML = '<div class="sh-wide"><div class="narrow center stack shop-soon"><h1 class="lede">This piece is not in the shop at the moment.</h1><p class="shop-soon-go"><a class="btn navy" href="' + esc(shopHref()) + '">See the whole shop</a></p></div></div>';
   }
   function drawPiece(focusSel) {
     var ch = chosen(), g = ch.g;
@@ -1369,7 +1373,7 @@
   var addIO = null;
   function stickyBar() {
     var bar = $('#sh-stick');
-    if (!bar) { bar = document.createElement('div'); bar.id = 'sh-stick'; bar.className = 'sh-stick'; document.body.appendChild(bar); document.body.classList.add('has-stick'); }
+    if (!bar) { bar = document.createElement('div'); bar.id = 'sh-stick'; bar.className = 'sh-stick'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Price and bag'); document.body.appendChild(bar); document.body.classList.add('has-stick'); }
     bar.innerHTML = '<div><b>' + esc(title(ST.g)) + '</b><span id="sh-stick-p"></span></div><button class="btn navy" type="button" data-add>Add to bag</button>';
     setPrice(); watchAdd(); teamSum();
   }

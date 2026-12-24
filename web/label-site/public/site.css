@@ -12,7 +12,7 @@
 /* How to Pray for the Sick and Expect a Miracle — site styles, in the book's own style (white, navy and gold; Gelasio and Carlito) */
 :root {
   --paper: #ffffff; --mist: #f3f5f9; --text: #262a31; --muted: #5a6371; --ink: #1f3a63;
-  --gold: #a98431; --gold-soft: #d6b668; --rule: #d9c48f;
+  --gold: #a98431; --gold-ink: #80611c; --gold-soft: #d6b668; --rule: #d9c48f;
   --night: #13233f; --night-hi: #2a4a72; --cream: #f5f0e4; --cream-dim: #c9cfdb;
   --error: #9b2c2c; --ok: #1f6b45;
   --serif: 'Gelasio', Georgia, 'Times New Roman', serif;
@@ -23,12 +23,12 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
     --paper: #0e1a30; --mist: #13223d; --text: #e6e2d6; --muted: #a9b2c4; --ink: #f3ead6;
-    --gold: #d6b668; --gold-soft: #d6b668; --rule: #6f6238; --error: #f0a3a3; --ok: #8fd3ae; color-scheme: dark;
+    --gold: #d6b668; --gold-ink: #d6b668; --gold-soft: #d6b668; --rule: #6f6238; --error: #f0a3a3; --ok: #8fd3ae; color-scheme: dark;
   }
 }
 :root[data-theme='dark'] {
   --paper: #0e1a30; --mist: #13223d; --text: #e6e2d6; --muted: #a9b2c4; --ink: #f3ead6;
-  --gold: #d6b668; --gold-soft: #d6b668; --rule: #6f6238; --error: #f0a3a3; --ok: #8fd3ae; color-scheme: dark;
+  --gold: #d6b668; --gold-ink: #d6b668; --gold-soft: #d6b668; --rule: #6f6238; --error: #f0a3a3; --ok: #8fd3ae; color-scheme: dark;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -40,7 +40,7 @@ img, svg { display: block; max-width: 100%; }
 a { color: var(--ink); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--gold-soft); outline-offset: 3px; border-radius: 2px; }
-.skip { position: absolute; left: -999px; top: 0; background: var(--paper); padding: 0.6rem 1rem; z-index: 10; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--paper); padding: 0.6rem 1rem; z-index: 99; }
 .skip:focus { left: 0.5rem; top: 0.5rem; }
 .vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
@@ -154,9 +154,9 @@ h3 { font-family: var(--serif); font-weight: 700; font-size: 1.3rem; line-height
 .prayer { border-left: 2px solid var(--gold); background: var(--mist); padding: 1.3rem 1.4rem; }
 .band.mist .prayer { background: var(--paper); }
 .prayer p { font-family: var(--serif); font-style: italic; font-size: 1.15rem; line-height: 1.7; }
-.prayer .who { font-family: var(--sans); font-style: normal; font-weight: 700; font-size: 0.9rem; color: var(--gold); margin-bottom: 0.5rem; letter-spacing: 0.04em; }
+.prayer .who { font-family: var(--sans); font-style: normal; font-weight: 700; font-size: 0.9rem; color: var(--gold-ink); margin-bottom: 0.5rem; letter-spacing: 0.04em; }
 .stand { border-block: 1.5px solid var(--gold); padding-block: 1.4rem; text-align: center; }
-.stand .who { font-weight: 700; font-size: 0.9rem; color: var(--gold); letter-spacing: 0.04em; margin-bottom: 0.6rem; }
+.stand .who { font-weight: 700; font-size: 0.9rem; color: var(--gold-ink); letter-spacing: 0.04em; margin-bottom: 0.6rem; }
 .stand p { font-family: var(--serif); font-style: italic; font-weight: 700; font-size: 1.3rem; line-height: 1.45; color: var(--ink); text-wrap: balance; }
 .verse { font-family: var(--serif); font-style: italic; padding-left: 1.2rem; border-left: 1px solid var(--rule); }
 .verse cite { display: block; font-style: normal; margin-top: 0.4rem; }
@@ -170,7 +170,7 @@ h3 { font-family: var(--serif); font-weight: 700; font-size: 1.3rem; line-height
 .road { list-style: none; padding: 0; counter-reset: ch; display: grid; gap: 0.15rem 2.4rem; grid-template-columns: 1fr; }
 @media (min-width: 52rem) { .road { grid-template-columns: 1fr 1fr; } }
 .road li { counter-increment: ch; display: grid; grid-template-columns: 2.2rem 1fr; gap: 0.6rem; padding-block: 0.65rem; border-bottom: 1px solid var(--rule); }
-.road li::before { content: counter(ch); font-family: var(--serif); font-weight: 700; color: var(--gold); font-size: 1.15rem; text-align: right; }
+.road li::before { content: counter(ch); font-family: var(--serif); font-weight: 700; color: var(--gold-ink); font-size: 1.15rem; text-align: right; }
 .road b { font-family: var(--serif); color: var(--ink); }
 .road span { color: var(--muted); }
 
@@ -209,7 +209,7 @@ h3 { font-family: var(--serif); font-weight: 700; font-size: 1.3rem; line-height
 .faq details { border-bottom: 1px solid var(--rule); }
 .faq summary { cursor: pointer; list-style: none; padding: 1.1rem 2.2rem 1.1rem 0; position: relative; font-family: var(--serif); font-weight: 700; font-size: 1.2rem; color: var(--ink); }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: '+'; position: absolute; right: 0.3rem; top: 0.95rem; font-family: var(--sans); font-weight: 400; font-size: 1.6rem; color: var(--gold); line-height: 1; }
+.faq summary::after { content: '+'; position: absolute; right: 0.3rem; top: 0.95rem; font-family: var(--sans); font-weight: 400; font-size: 1.6rem; color: var(--gold-ink); line-height: 1; }
 .faq details[open] summary::after { content: '\2212'; }
 .faq .a { padding: 0 0 1.3rem; color: var(--text); }
 .faq .a > * + * { margin-top: 0.8rem; }
@@ -400,7 +400,7 @@ a.tile.night figcaption { color: #f5f0e4; }
 .tracks li { display: flex; align-items: center; gap: 0.6rem; border-bottom: 1px solid var(--rule); counter-increment: tr; }
 .tracks li::before { content: counter(tr); width: 2rem; flex: none; text-align: right; color: var(--muted); font-size: 0.95rem; }
 .tracks .play { flex: 1; text-align: left; background: none; border: 0; padding: 0.85rem 0.3rem; font: inherit; font-family: var(--serif); font-size: 1.1rem; color: var(--ink); cursor: pointer; min-height: 2.9rem; }
-.tracks .play[aria-current=true] { font-weight: 700; color: var(--gold); }
+.tracks .play[aria-current=true] { font-weight: 700; color: var(--gold-ink); }
 .onefile { display: grid; gap: 0.4rem; margin-top: 1.4rem; justify-items: start; }
 .onefile[hidden] { display: none; }
 .onefile p { margin: 0; font-size: 0.97rem; }
@@ -688,7 +688,7 @@ footer .follow a { display: inline-flex; align-items: center; min-height: 44px; 
 .offer-price s { color: var(--muted); font-size: 1rem; }
 .offer-one .btn { width: 100%; margin-top: 0.4rem; padding-inline: 0.6rem; font-size: 1.02rem; }
 .offer-note { margin: 1.1rem auto 0; max-width: 30rem; font-size: 0.95rem; }
-.edprice { display: block; margin-top: 0.15rem; font-family: var(--sans); font-size: 1.05rem; color: var(--gold); }
+.edprice { display: block; margin-top: 0.15rem; font-family: var(--sans); font-size: 1.05rem; color: var(--gold-ink); }
 @media (prefers-color-scheme: light) { .edprice { color: #7d6020; } }
 [data-kindle-price][hidden] { display: none; }
 

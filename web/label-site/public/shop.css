@@ -294,7 +294,7 @@ dialog.sh-lb[open] { display: grid; place-items: center; }
    Gelasio for titles, Carlito for text. Everything works in light and dark, and nothing moves for reduced motion.
    ========================================================================================================== */
 body.lx main { overflow-x: clip; }
-.lx-kicker { font: 700 0.8rem/1.2 var(--sans); letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin: 0 0 0.9rem; }
+.lx-kicker { font: 700 0.8rem/1.2 var(--sans); letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-ink); margin: 0 0 0.9rem; }
 .lx-sec { padding-block: clamp(2.6rem, 6vw, 4.8rem) 0; }
 .lx-hd { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem 2rem; margin-bottom: clamp(1rem, 2.2vw, 1.6rem); }
 .lx-hd h2 { font-size: clamp(1.65rem, 3.4vw, 2.4rem); line-height: 1.12; letter-spacing: -0.01em; }
@@ -342,7 +342,7 @@ body.lx main { overflow-x: clip; }
 .lx-tiles { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sh-gap); }
 .lx-tile { position: relative; display: block; overflow: hidden; border-radius: 6px; aspect-ratio: 4 / 5; background: var(--tile); color: #f5f0e4; text-decoration: none; isolation: isolate; }
 .lx-tile-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--sh-ease), opacity 0.55s var(--sh-ease); }
-.lx-tile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10, 19, 36, 0.78) 0%, rgba(10, 19, 36, 0.15) 42%, transparent 60%); z-index: 1; }
+.lx-tile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10, 19, 36, 0.86) 0%, rgba(10, 19, 36, 0.5) 24%, rgba(10, 19, 36, 0.12) 44%, transparent 60%); z-index: 1; }
 .lx-tile-t { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: clamp(1rem, 2.4vw, 1.6rem); display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; }
 .lx-tile-t b { font-family: var(--serif); font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1; }
 .lx-tile-t span { display: inline-flex; align-items: center; gap: 0.45rem; font-weight: 700; font-size: 1rem; color: #e9e2d0; }
@@ -466,7 +466,7 @@ body.lx main { overflow-x: clip; }
 .lx-gal-n { display: none; }
 .lx-pd-kind { font: 700 0.8rem/1.3 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-top: 0.4rem; }
 .lx-pd-t { margin-top: 0.5rem; font-family: var(--serif); font-weight: 700; font-size: clamp(2rem, 3.6vw, 2.9rem); line-height: 1.08; color: var(--title); letter-spacing: -0.01em; text-wrap: balance; }
-.lx-pd-ref { margin-top: 0.55rem; font: 700 0.82rem var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); }
+.lx-pd-ref { margin-top: 0.55rem; font: 700 0.82rem var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-ink); }
 .lx-pd-ref.in { margin: 0 0 0 0.35rem; }
 .lx-pd-w { margin-top: 0.55rem; font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: var(--ink); }
 .lx-pd-price { margin-top: 0.9rem; font-size: 1.35rem; font-weight: 700; color: var(--text); }
@@ -598,7 +598,7 @@ body.lx main { overflow-x: clip; }
   .lx-song-t { display: contents; }
   .lx-song h2 { order: -1; }
   .lx-song-t > p, .lx-song-now { margin-top: 0; }
-  .lx-song-go { order: 1; } .lx-song-now { order: 2; } .lx-song-t > p:not(.lx-song-go) { order: 3; }
+  .lx-song-go { order: 1; } .lx-song-now { order: 2; } .lx-song-t > p:not(.lx-song-go) { order: 3; } .lx-song-t > .lx-words { order: 4; }
   .lx-song-v video { width: auto; max-width: 100%; height: min(72svh, 46rem); margin-inline: auto; }
   .lx-song-go .btn { width: 100%; }
 }
@@ -701,7 +701,7 @@ body.lx main { overflow-x: clip; }
 .lx-line { overflow: hidden; isolation: isolate; }
 .lx-line-pic { position: absolute; inset: 0; z-index: -1; }
 .lx-line-pic img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
-.lx-line-pic::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(12, 23, 43, 0.94) 0%, rgba(12, 23, 43, 0.8) 42%, rgba(12, 23, 43, 0.08) 78%); }
+.lx-line-pic::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(12, 23, 43, 0.94) 0%, rgba(12, 23, 43, 0.8) 46%, rgba(12, 23, 43, 0.06) 84%); }
 .lx-line:has(.lx-line-pic) { aspect-ratio: 3 / 4.4; justify-content: flex-end; padding-bottom: 2.9rem; }
 .lx-line:has(.lx-line-pic) .lx-line-w { font-size: clamp(1.4rem, 1.8vw, 1.75rem); }
 .lx-line:has(.lx-line-pic) .lx-line-n { opacity: 1; color: #f5f0e4; }
@@ -729,7 +729,7 @@ body.lx main { overflow-x: clip; }
 .lx-worn-deck video { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; background: #0b1528; cursor: pointer; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55); }
 .lx-worn-steps { list-style: none; margin: 0; padding: 0; }
 .lx-worn-steps button { position: relative; display: block; width: 100%; padding: 0.9rem 0 1.1rem; border: 0; background: none; color: #f5f0e4; text-align: left; font: inherit; cursor: pointer; }
-.lx-worn-steps b { display: block; font-family: var(--serif); font-size: clamp(2.1rem, 5.2vw, 5rem); line-height: 1; letter-spacing: -0.02em; opacity: 0.45; transition: opacity 0.4s, color 0.4s; }
+.lx-worn-steps b { display: block; font-family: var(--serif); font-size: clamp(2.1rem, 5.2vw, 5rem); line-height: 1; letter-spacing: -0.02em; opacity: 0.6; transition: opacity 0.4s, color 0.4s; }
 .lx-worn-steps button:hover b { opacity: 0.8; }
 .lx-worn-steps [aria-current] b { opacity: 1; color: #f0d896; }
 .lx-worn-steps span { display: block; margin-top: 0.5rem; font-size: 1.2rem; line-height: 1.4; opacity: 0.75; transition: opacity 0.4s; }
@@ -919,3 +919,16 @@ body.lx main { overflow-x: clip; }
 }
 .lx-film-box { background: none; }
 .lx-film-box img, .lx-film-box video { -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); } /* the film melts into the room at its sides */
+
+/* the shop for everyone (24 December 2026): keyboard alone, a screen reader, weak eyes, no sound */
+video:focus, video:focus-visible { outline: 3px solid #f0d896; outline-offset: 3px; }
+@media (max-width: 959px) { html:has(body.has-stick) { scroll-padding-bottom: 7rem; } } /* the bar with the price never hides what the keyboard is on */
+@media (max-width: 1279px) { .lx-line-pic::after { background: linear-gradient(to top, rgba(12, 23, 43, 0.95) 0%, rgba(12, 23, 43, 0.84) 58%, rgba(12, 23, 43, 0.06) 94%); } } /* on a narrow card the words stand higher on the picture */
+.lx-words { margin-top: 1.1rem; font-size: 1.05rem; line-height: 1.5; color: #f5f0e4; }
+.lx-words summary { display: inline-flex; align-items: center; min-height: 44px; cursor: pointer; text-decoration: underline; text-decoration-color: rgba(214, 182, 104, 0.6); text-underline-offset: 0.25em; }
+.lx-words summary::-webkit-details-marker { display: none; }
+.lx-words summary:focus-visible { outline: 3px solid #f0d896; outline-offset: 3px; }
+.lx-words ol { list-style: none; margin: 0.6rem 0 0; padding: 0; text-align: left; columns: 17rem 2; column-gap: 2rem; }
+.lx-words li { padding: 0.35rem 0; break-inside: avoid; }
+.lx-words b { display: block; color: #f0d896; }
+@media (min-width: 52.01rem) { .shop-pg.shop-open header.top .wrap:has(nav) { flex-wrap: wrap; row-gap: 0.3rem; } } /* large letters: a second line, never past the edge */

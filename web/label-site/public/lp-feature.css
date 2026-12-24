@@ -4,7 +4,7 @@
 .lp-pic { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
 .lp-copy { display: grid; gap: 0.85rem; }
 .lp-copy p, .lp-copy h2 { margin: 0; }
-.lp-k { text-transform: uppercase; letter-spacing: 0.16em; font-weight: 700; font-size: 0.9rem; color: var(--gold); }
+.lp-k { text-transform: uppercase; letter-spacing: 0.16em; font-weight: 700; font-size: 0.9rem; color: var(--gold-ink); }
 .lp-close { border: 2px solid var(--gold); border-radius: 6px; padding: 0.7rem 0.95rem; color: var(--ink); line-height: 1.4; }
 .lp-left { display: block; }
 .lp-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
