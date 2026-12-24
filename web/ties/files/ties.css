@@ -1,0 +1,21 @@
+/* One lit shop window on the wall at the end of a page, with the thing that belongs to its story. The light comes on as it comes into view. */
+.ty{max-width:44rem;margin:1.5rem auto 0}
+.onw .ty-w{display:grid;grid-template-columns:min(40%,13rem) minmax(0,1fr);align-items:center;gap:1.1rem;padding:.8rem;border:1.5px solid #d6b66866;border-radius:6px;background:#0d1a33ee;color:#f5f0e4;text-decoration:none;transition:border-color .4s,background .4s}
+.onw .ty-w:hover{border-color:#f7dc93;background:#14264a}.onw .ty a:focus-visible,.onw .ty-q a:focus-visible{outline:3px solid #f7dc93;outline-offset:3px}
+/* the glass, the awning and the sill */
+.ty-g{position:relative;display:grid;place-items:center;aspect-ratio:4/5;overflow:hidden;border-radius:3px;border:3px solid #6b4a2c;border-bottom:9px solid #7d5834;background:radial-gradient(circle at 50% 34%,#fff3d2 0,#fbdc9b 34%,#dc9a4e 78%,#a8622f)}
+.ty-g::before{content:"";position:absolute;z-index:2;inset:0 0 auto;height:9%;background:repeating-linear-gradient(90deg,#13233f 0 11%,#f5f0e4 11% 22%);border-radius:0 0 4px 4px;box-shadow:0 5px 12px #3a1d0a66}
+.ty-g img{display:block;width:100%;height:100%;object-fit:cover;max-width:none;margin:0;border:0;border-radius:0;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.ty-g.cut img{width:84%;height:auto;max-height:78%;object-fit:contain;margin-top:9%;filter:drop-shadow(0 12px 9px #4a240b8c)}
+.ty-w:hover img{transform:scale(1.035)}
+.ty-g::after{content:"";position:absolute;inset:0;z-index:1;background:#0b1530;opacity:0;pointer-events:none}
+.ty-t{display:block;min-width:0}.ty-t small{display:block;font:700 1rem/1.2 Carlito,Calibri,sans-serif;color:#f0d690}
+.ty-t b{display:block;margin:.3rem 0 .4rem;font:600 clamp(1.3rem,5.2vw,1.8rem)/1.18 Gelasio,Georgia,serif;color:#fffaf0;text-wrap:balance;overflow-wrap:break-word}.ty-t>span{display:block;color:#e3e8f2;line-height:1.4}
+.ty-m,.onw .ty-q{display:flex;flex-wrap:wrap;gap:.1rem 1.3rem;align-items:center;margin:.6rem 0 0;padding:.35rem .9rem;max-width:none;border-radius:6px;background:#0d1a33d9;color:#e3e8f2;font-size:1.05rem}
+.onw .ty-m a,.onw .ty-q a{display:inline-flex;align-items:center;min-height:44px;color:#f5f0e4;text-underline-offset:.2em}
+.onw .ty-q{max-width:44rem;margin:1.4rem auto 0}
+.on-big .ty-w{grid-template-columns:minmax(0,1fr)}
+@media(max-width:20.5rem){.onw .ty-w{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.ty-g::after{animation:ty-on linear both;animation-timeline:view();animation-range:entry 30% cover 42%}@keyframes ty-on{from{opacity:.78}60%{opacity:.62}70%{opacity:.18}78%{opacity:.3}to{opacity:0}}}}
+@media(prefers-reduced-motion:reduce){.ty *{transition:none!important}}
+@media print{.ty,.ty-q{display:none}}

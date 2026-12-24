@@ -1,0 +1,426 @@
+{
+ "about": "Which piece of the shop belongs to which page, by its verse or its story. pages: the shop window at the end of the page. quiet: only one line at the foot. Pages for grief, for a sick child and for bad news have neither. The other direction is in plan/find/connections.json.",
+ "things": {
+  "mat": {
+   "u": "/shop/the-mat-a-rug-for-coming-home?g=the-mat-a-rug-for-coming-home--x",
+   "n": "The Mat, a rug for coming home",
+   "l": "“Get up, pick up your mat, and go home.” Mark 2:11",
+   "w": 460,
+   "h": 307,
+   "cut": 1
+  },
+  "hem": {
+   "u": "/shop/the-hem-a-knitted-blanket-with-a-fringe-to-hold?g=the-hem-a-knitted-blanket-with-a-fringe-to-hold--x",
+   "n": "The Hem, a blanket with a fringe to hold",
+   "l": "“Just to let them touch the fringe of His cloak.” Matthew 14:36",
+   "w": 438,
+   "h": 620,
+   "cut": 1
+  },
+  "cushion": {
+   "u": "/shop/the-cushion-from-the-boat?g=the-cushion-from-the-boat-in-the-storm--x",
+   "n": "The Cushion, from the boat",
+   "l": "“But Jesus was in the stern, sleeping on the cushion.” Mark 4:38",
+   "w": 460,
+   "h": 457,
+   "cut": 1
+  },
+  "crumbs": {
+   "u": "/shop/the-crumbs-a-bowl-for-the-dog?g=the-crumbs-a-bowl-for-the-dog--x",
+   "n": "The Crumbs, a bowl for the dog",
+   "l": "“Even the dogs eat the crumbs.” Matthew 15:27",
+   "w": 460,
+   "h": 422,
+   "cut": 1
+  },
+  "map": {
+   "u": "/shop/where-jesus-healed-a-map?g=where-jesus-healed-a-map-in-pieces--x",
+   "n": "Where Jesus Healed, a map in pieces",
+   "l": "A puzzle of the places where He healed",
+   "w": 460,
+   "h": 613
+  },
+  "sheep": {
+   "u": "/shop/ninety-nine-and-one-the-lost-sheep-puzzle?g=ninety-nine-and-one-the-lost-sheep-puzzle--x",
+   "n": "Ninety-Nine and One, the lost sheep puzzle",
+   "l": "One light on the hill, looking for one sheep",
+   "w": 460,
+   "h": 613
+  },
+  "sight": {
+   "u": "/shop/not-by-sight-the-almost-impossible-puzzle?g=not-by-sight-the-almost-impossible-puzzle--x",
+   "n": "Not by Sight, the almost impossible puzzle",
+   "l": "“For we walk by faith, not by sight.” 2 Corinthians 5:7",
+   "w": 460,
+   "h": 613
+  },
+  "mark": {
+   "u": "/shop/every-word-of-mark-1-000-piece-puzzle?g=every-word-of-mark-1-000-piece-puzzle--x",
+   "n": "Every Word of Mark, a puzzle of 1,000 pieces",
+   "l": "Four friends, and one hole in a roof",
+   "w": 460,
+   "h": 613
+  },
+  "last": {
+   "u": "/shop/the-last-piece-a-puzzle-for-a-hospital-table?g=the-last-piece-a-puzzle-for-a-hospital-table--x",
+   "n": "The Last Piece, a puzzle for a hospital table",
+   "l": "“Do not fear, for I am with you.” Isaiah 41:10",
+   "w": 460,
+   "h": 613
+  },
+  "sign": {
+   "u": "/shop/is-someone-sick-knock-the-front-garden-sign?g=is-someone-sick-knock-the-front-garden-sign--x",
+   "n": "The front garden sign",
+   "l": "“Is someone sick? Knock. We will pray with you.”",
+   "w": 460,
+   "h": 560,
+   "cut": 1,
+   "m": "A sign for the front garden"
+  },
+  "candle": {
+   "u": "/shop/candle?g=soy-candle--your-word-is-a-lamp-to-my-feet",
+   "n": "A candle for this verse",
+   "l": "“Your word is a lamp to my feet.” Psalm 119:105",
+   "w": 460,
+   "h": 613,
+   "m": "A candle: “Your word is a lamp”"
+  },
+  "calendar": {
+   "u": "/shop/calendar?g=2027-wall-calendar--a-year-of-healing-scripture",
+   "n": "A Year of Healing Scripture",
+   "l": "The wall calendar for 2027",
+   "w": 460,
+   "h": 613,
+   "m": "The 2027 calendar of healing verses"
+  },
+  "mug": {
+   "u": "/shop/enamel-mug?g=enamel-camp-mug--i-lift-up-my-eyes-to-the-hills",
+   "n": "A mug for the early morning",
+   "l": "“I lift up my eyes to the hills.” Psalm 121:1",
+   "w": 460,
+   "h": 613
+  },
+  "journal": {
+   "u": "/shop/journal?g=prayer-journal--what-i-asked-what-he-did",
+   "n": "The prayer journal",
+   "l": "What I asked. What He did.",
+   "w": 460,
+   "h": 613
+  },
+  "handout": {
+   "u": "/shop/hand-out-card?g=hand-out-card--someone-prayed-for-you-today",
+   "n": "A card to leave behind",
+   "l": "“Someone prayed for you today.”",
+   "w": 414,
+   "h": 620,
+   "cut": 1,
+   "m": "A card to leave behind"
+  },
+  "greeting": {
+   "u": "/shop/greeting-card?g=greeting-card--praying-for-you",
+   "n": "A card to send",
+   "l": "“Praying for you.”",
+   "w": 460,
+   "h": 322,
+   "cut": 1,
+   "m": "A card to send: “Praying for you”"
+  },
+  "sent": {
+   "u": "/shop/coaster?g=cork-coaster--he-sent-forth-his-word-and-healed-them",
+   "n": "This verse, under your cup",
+   "l": "“He sent forth His word and healed them.” Psalm 107:20",
+   "w": 460,
+   "h": 613,
+   "m": "A coaster: “He sent forth His word and healed them”"
+  },
+  "heals": {
+   "u": "/shop/poster-exodus-15?g=poster--for-i-am-the-lord-who-heals-you",
+   "n": "This verse, on your wall",
+   "l": "“For I am the LORD who heals you.” Exodus 15:26",
+   "w": 460,
+   "h": 613,
+   "m": "A poster: “I am the LORD who heals you”"
+  },
+  "diseases": {
+   "u": "/shop/poster-psalm-103?g=poster--he-heals-all-your-diseases",
+   "n": "This verse, on your wall",
+   "l": "“He who forgives all your iniquities and heals all your diseases.” Psalm 103:3",
+   "w": 460,
+   "h": 613,
+   "m": "A poster: “He heals all your diseases”"
+  },
+  "love": {
+   "u": "/shop/poster-1-john-4-19?g=poster--we-love-because-he-first-loved-us",
+   "n": "This verse, on your wall",
+   "l": "“We love because He first loved us.” 1 John 4:19",
+   "w": 460,
+   "h": 613,
+   "m": "A poster: “We love because He first loved us”"
+  },
+  "green": {
+   "u": "/shop/puzzle?g=jigsaw-puzzle-100-large-pieces--green-pastures",
+   "n": "Green Pastures, a puzzle with large pieces",
+   "l": "“He makes me lie down in green pastures.” Psalm 23:2",
+   "w": 460,
+   "h": 613
+  },
+  "blanket": {
+   "u": "/shop/blanket?g=knitted-blessing-blanket--may-the-lord-bless-you-and-keep-you",
+   "n": "The blessing blanket",
+   "l": "“May the LORD bless you and keep you.” Numbers 6:24",
+   "w": 460,
+   "h": 613
+  },
+  "socks": {
+   "u": "/shop/socks?g=crew-socks--how-beautiful-are-the-feet",
+   "n": "Socks for the one who goes",
+   "l": "“How beautiful are the feet of those who bring good news!” Romans 10:15",
+   "w": 460,
+   "h": 613
+  },
+  "willing": {
+   "u": "/shop/premium-hoodie?g=premium-hoodie--i-am-willing",
+   "n": "“I am willing”, to wear",
+   "l": "Mark 1:41. The code on the back opens a free prayer.",
+   "w": 460,
+   "h": 466,
+   "cut": 1
+  },
+  "finished": {
+   "u": "/shop/premium-hoodie?g=premium-hoodie--it-is-finished",
+   "n": "“It is finished”, to wear",
+   "l": "John 19:30. The code on the back opens a free prayer.",
+   "w": 460,
+   "h": 466,
+   "cut": 1
+  },
+  "written": {
+   "u": "/shop/premium-hoodie?g=premium-hoodie--it-is-written",
+   "n": "“It is written”, to wear",
+   "l": "Matthew 4:4. The code on the back opens a free prayer.",
+   "w": 460,
+   "h": 466,
+   "cut": 1
+  },
+  "same": {
+   "u": "/shop/premium-hoodie?g=premium-hoodie--jesus-christ-is-the-same-yesterday-and-today-and-forever",
+   "n": "“The same yesterday and today”, to wear",
+   "l": "Hebrews 13:8. The code on the back opens a free prayer.",
+   "w": 460,
+   "h": 466,
+   "cut": 1
+  },
+  "heal": {
+   "u": "/shop/premium-hoodie?g=premium-hoodie--heal-the-sick",
+   "n": "“Heal the sick”, to wear",
+   "l": "Matthew 10:8. The code on the back opens a free prayer.",
+   "w": 460,
+   "h": 466,
+   "cut": 1
+  },
+  "moved": {
+   "u": "/shop/premium-hoodie?g=premium-hoodie--moved-with-compassion",
+   "n": "“Moved with compassion”, to wear",
+   "l": "Mark 1:41. The code on the back opens a free prayer.",
+   "w": 460,
+   "h": 466,
+   "cut": 1
+  },
+  "taking": {
+   "u": "/shop/premium-hoodie?g=premium-hoodie--taking-jesus-at-his-word",
+   "n": "“Taking Jesus at His word”, to wear",
+   "l": "John 4:50. The code on the back opens a free prayer.",
+   "w": 460,
+   "h": 466,
+   "cut": 1
+  },
+  "anointed": {
+   "u": "/shop/premium-hoodie?g=premium-hoodie--god-anointed-jesus-of-nazareth",
+   "n": "“God anointed Jesus of Nazareth”, to wear",
+   "l": "Acts 10:38. The code on the back opens a free prayer.",
+   "w": 460,
+   "h": 466,
+   "cut": 1
+  },
+  "stripes": {
+   "u": "/shop/premium-hoodie?g=premium-hoodie--by-his-stripes-we-are-healed",
+   "n": "“By His stripes we are healed”, to wear",
+   "l": "Isaiah 53:5. The code on the back opens a free prayer.",
+   "w": 460,
+   "h": 466,
+   "cut": 1
+  }
+ },
+ "pages": {
+  "healings": [
+   "mat",
+   "hem",
+   "crumbs",
+   "map"
+  ],
+  "healing-scriptures": [
+   "candle",
+   "sent",
+   "diseases"
+  ],
+  "crowd": [
+   "sight",
+   "map"
+  ],
+  "40": [
+   "calendar",
+   "journal"
+  ],
+  "40/1": [
+   "same"
+  ],
+  "40/2": [
+   "anointed"
+  ],
+  "40/3": [
+   "heals"
+  ],
+  "40/5": [
+   "moved"
+  ],
+  "40/8": [
+   "hem"
+  ],
+  "40/11": [
+   "diseases"
+  ],
+  "40/12": [
+   "sent"
+  ],
+  "40/22": [
+   "heal",
+   "socks"
+  ],
+  "40/39": [
+   "stripes",
+   "finished"
+  ],
+  "films": [
+   "map",
+   "willing"
+  ],
+  "watch/who-pays": [
+   "finished",
+   "stripes"
+  ],
+  "watch/still-awake": [
+   "cushion",
+   "candle",
+   "mug"
+  ],
+  "watch/one-two-three-pray": [
+   "mat",
+   "socks"
+  ],
+  "watch/what-do-i-bring": [
+   "love",
+   "blanket",
+   "crumbs"
+  ],
+  "watch/downhill": [
+   "taking",
+   "sight"
+  ],
+  "watch/five-questions": [
+   "willing"
+  ],
+  "watch/a-new-year": [
+   "calendar",
+   "same"
+  ],
+  "watch/rise-up": [
+   "sheep"
+  ],
+  "watch/press-play": [
+   "last",
+   "green"
+  ],
+  "watch/ask-him-now": [
+   "handout"
+  ],
+  "watch/how-do-i-pray-for-them": [
+   "sign",
+   "written"
+  ],
+  "quiz-who-met-jesus": [
+   "sight"
+  ],
+  "quiz-true-or-not-quite": [
+   "mark",
+   "written"
+  ],
+  "quiz-which-promise": [
+   "calendar"
+  ],
+  "quiz-finish-the-promise": [
+   "candle"
+  ],
+  "quiz-what-did-he-promise": [
+   "heals"
+  ],
+  "quiz-what-would-you-say": [
+   "greeting"
+  ],
+  "quiz-where-am-i-today": [
+   "sheep"
+  ],
+  "quiz-what-happened-next": [
+   "mat",
+   "cushion"
+  ],
+  "prayed": [
+   "journal",
+   "handout"
+  ],
+  "church/kit": [
+   "handout",
+   "sign"
+  ],
+  "evening": [
+   "journal",
+   "calendar"
+  ]
+ },
+ "quiet": {
+  "night": [
+   "cushion",
+   "candle"
+  ],
+  "hand": [
+   "mat"
+  ],
+  "is-it-gods-will-to-heal-me": [
+   "willing"
+  ],
+  "how-to-pray-for-a-sick-friend": [
+   "heal",
+   "greeting"
+  ],
+  "jesus": [
+   "love",
+   "sheep"
+  ],
+  "prayer/when-you-cannot-sleep": [
+   "cushion",
+   "mug"
+  ],
+  "prayer/when-you-are-worn-out": [
+   "green"
+  ],
+  "prayer/when-you-feel-alone": [
+   "sheep"
+  ],
+  "prayer/beside-a-hospital-bed": [
+   "last",
+   "blanket"
+  ],
+  "prayer/when-you-have-doubts": [
+   "sight"
+  ]
+ }
+}
