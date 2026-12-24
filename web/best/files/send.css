@@ -1,0 +1,21 @@
+/* /send: choose who it is for, write a name, and one letter is ready. Without script all four letters stand on the page, as before. */
+.l-one #sick:not(.l-here),.l-one #carer:not(.l-here),.l-one #with-me:not(.l-here),.l-one #how:not(.l-here){display:none}
+.l-one .l-here.l-here{padding-top:1.4rem;background:#fff}
+.l-box{padding:2rem 0 0;background:#fff}.l-box .wrap{max-width:calc(var(--measure) + 32px)}
+.l-box fieldset{border:0;margin:0;padding:0;min-inline-size:0}.l-box legend,.l-box label.l-n{font:700 1.45rem/1.2 var(--serif);color:#13233f;padding:0;margin:0 0 .7rem}
+.l-who{display:grid;gap:.55rem}.l-who input{position:absolute;opacity:0;width:1px;height:1px}
+.l-who label{display:flex;align-items:center;min-height:52px;padding:.55rem 1rem;border:1.5px solid #cdbf9d;border-radius:6px;cursor:pointer;font-size:1.12rem;color:#262a31;transition:background .3s}
+.l-who label::before{content:"";flex:none;width:1.15rem;height:1.15rem;margin-right:.8rem;border:2px solid #a98431;border-radius:50%;box-shadow:inset 0 0 0 .2rem #fff;transition:background .3s}
+.l-who label:hover{border-color:#a98431}.l-who input:checked+label{background:#f5f0e4;border-color:#a98431;font-weight:700}.l-who input:checked+label::before{background:#a98431}
+.l-who input:focus-visible+label{outline:3px solid #a98431;outline-offset:2px}
+.l-box label.l-n{display:block;margin-top:1.5rem}.l-box label.l-n span{font:400 1rem var(--sans);color:#4f5560}
+.l-box input[type=text]{width:100%;max-width:22rem;min-height:52px;padding:.5rem .9rem;border:1.5px solid #8a7440;border-radius:6px;font:inherit;font-size:1.15rem;background:#fff;color:#13233f}
+.l-one .l-here h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.l-one .l-here .msg{position:relative;border:0;border-radius:3px;padding:1.5rem 1.4rem 2.6rem;background:linear-gradient(#fffdf6,#f8f0dc);box-shadow:0 1px 0 #cdbf9d,0 18px 34px -18px #13233f80;font:italic 1.3rem/1.55 var(--serif);color:#13233f;overflow-wrap:anywhere}
+.l-one .l-here .msg::after{content:"";position:absolute;right:1.1rem;bottom:-1rem;width:3.1rem;height:3.1rem;border-radius:50%;background:radial-gradient(circle at 36% 30%,#e8c977,#b8934a 60%,#8c6c31);box-shadow:0 3px 8px #0005,inset 0 0 0 .28rem #9d7a3a66;-webkit-mask:none;opacity:0;transform:scale(1.9)}
+.l-one .l-here.l-sent .msg::after{opacity:1;transform:none;transition:transform .45s cubic-bezier(.5,0,.8,.4),opacity .15s}
+.l-go .l-here .msg{animation:l-in .6s cubic-bezier(.2,.7,.2,1)}@keyframes l-in{from{opacity:0;transform:translateY(-22px) rotate(-1deg)}}
+@media(min-width:40rem){.l-who{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.st-door.st{--u:min(17vw,84px)}.st-door.st>.wrap{padding:1.2rem 16px .5rem}.st-door .lede{font-size:1.1rem;margin:.6rem auto .4rem}}
+@media(prefers-reduced-motion:reduce){.l-one .l-here .msg,.l-one .l-here .msg::after{animation:none!important;transition:none!important}}
+.st-door.st h1{font-size:clamp(min(2.1rem,10.5vw),7.5vw,3.4rem)}@media(min-width:861px){.st-door.st h1{font-size:clamp(2.6rem,4.3vw,4.6rem)}}

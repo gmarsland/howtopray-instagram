@@ -73,6 +73,47 @@ export default (get, root = '') => {
   // 6. /free: the chapters began more than a minute too late since the reading of the copyright page was taken out of the recording
   page('free', (swap) => { swap('data-t="119"', 'data-t="38.6"'); swap('data-t="726"', 'data-t="628.4"'); });
 
+  // 7. the quizzes: one question at a time, and a window for each
+  const small = (n) => `<div class="q-wall" aria-hidden="true"><div class="q-wins">${'<i><b></b><b></b></i>'.repeat(n)}</div>${band.replace(' aria-hidden="true"', '')}</div>`;
+  for (const q of ['finish-the-promise', 'true-or-not-quite', 'what-did-he-promise', 'what-happened-next', 'what-would-you-say', 'where-am-i-today', 'which-promise', 'who-met-jesus']) page('quiz-' + q, (swap, now) => {
+    const n = now().split("<fieldset class='q'>").length - 1; if (n < 5) fail('the questions of ' + q);
+    swap("<section class='ph'>", "<section class='ph st q-head'>"); swap("<section class='band'><div class='wrap narrow stack quiz'>", `<section class='band q-sec'>${small(n)}<div class='wrap narrow stack quiz'>`);
+    dress(swap, [S + 'street.css?2', NEW + 'quiz.css?' + V], [NEW + 'quiz.js?' + V]);
+  });
+
+  // 8. send a prayer: choose who, write a name, one letter
+  page('send', (swap) => { swap('</head>', `<link rel="stylesheet" href="${NEW}send.css?${V}">\n</head>`); swap('</body>', `<script src="${NEW}send.js?${V}"></script>\n</body>`); });
+
+  // 9. the church kit: forty windows, and this Sunday first
+  page('church/kit', (swap, now) => {
+    const forty = `<div class="s-forty" aria-hidden="true">${Array.from({ length: 40 }, (_, i) => `<a href="/40/${i + 1}" tabindex="-1" data-on="${700 + i * 110}"><i></i><i></i></a>`).join('')}</div>`;
+    swap('Free, for every church.</p>\n</div></section>', 'Free, for every church.</p>\n  <p class="acts"><a class="btn" href="#sunday">This Sunday, in ten minutes</a> <a class="btn line" href="#healing-sunday">Healing Sunday</a></p>\n</div></section>');
+    swap('<h2>Healing Sunday</h2>', '<h2 id="healing-sunday">Healing Sunday</h2>'); head(swap, now(), '<section class="pagehead">', 'st-forty', forty); street(swap);
+  }, 'This Sunday, in ten minutes Healing Sunday');
+
+  // 10. all the films, in the order of the questions people ask
+  const groups = [['What is this?', ['https://jesusisthehealer.shop/somebody-told-me']], ['Is it for me?', ['/watch/downhill', '/watch/still-awake']], ['Is it not too late?', ['/the-app#top', 'https://jesusisthehealer.shop/impossible']],
+    ['How do I start?', ['/watch/five-questions', '/watch/what-do-i-bring', '/watch/how-do-i-pray-for-them', '/watch/one-two-three-pray', '/watch/ask-him-now', '/the-app#how']], ['Who pays for it?', ['/watch/who-pays']], ['Where do I learn more?', ['/#film', '/watch/press-play', '/course#film']], ['Can I just sing?', ['/watch/rise-up', '/watch/thats-just-like-you']], ['Christmas, and a new year', ['/watch/what-will-you-get-him', '/watch/a-new-year']]];
+  page('watch', (swap, now) => {
+    const ul = now().match(/<ul>(<li><a href="[\s\S]*?)<\/ul>/) || fail('the films on /watch'), li = new Map([...ul[1].matchAll(/<li><a href="([^"]*)"[\s\S]*?<\/li>/g)].map((m) => [m[1], m[0]])), put = [];
+    const out = groups.map(([q, list]) => { const got = list.filter((h) => li.has(h)); got.forEach((h) => put.push(h)); return got.length ? `<div class="w-q"><h2>${q}</h2><ul>${got.map((h) => li.get(h)).join('')}</ul></div>` : ''; }).join(''), left = [...li.keys()].filter((h) => !put.includes(h));
+    swap(ul[0], out + (left.length ? `<div class="w-q"><h2>And another question</h2><ul>${left.map((h) => li.get(h)).join('')}</ul></div>` : ''));
+    swap('</head>', `<link rel="stylesheet" href="${NEW}films.css?${V}">\n</head>`);
+  }, groups.map((g) => g[0]).join(' '));
+
+  // 11. where are you today, and all the quizzes: every choice is a window in the wall
+  for (const p of ['start', 'quizzes']) page(p, (swap, now) => {
+    swap("<section class='ph st '>", "<section class='ph st w-head'>"); swap("<section class='band'><div class='wrap narrow stack'>", "<section class='band w-wall'><div class='wrap narrow stack'>");
+    const ul = now().match(/<ul class='doors'>[\s\S]*?<\/ul>/)[0]; swap(ul, ul.replace(/(<li><a [^>]*>)/g, '$1<i class="w-i" aria-hidden="true"><i></i><i></i></i>'));
+    swap('</head>', `<link rel="stylesheet" href="${NEW}wall.css?${V}">\n</head>`); swap('</body>', `<script src="${NEW}wall.js?${V}"></script>\n</body>`);
+  });
+
+  // 12. the Bible verses, slowly, one at a time
+  page('healing-scriptures', (swap) => { swap('<p><a class="btn gold" href="/pray">Pray now</a></p>', '<p class="v-line"><button type="button" class="btn gold" data-slow hidden>Read them slowly</button> <a class="btn line" href="/pray">Pray now</a></p>'); swap('</head>', `<link rel="stylesheet" href="${NEW}verses.css?${V}">\n</head>`); swap('</body>', `<script src="${NEW}verses.js?${V}"></script>\n</body>`); }, 'Read them slowly');
+
+  // 13. the head of the Christmas page is night, so its bar is night too
+  page('christmas', (swap) => swap('</head>', '<style>header.top{--paper:#0b142b;--ink:#f5f0e4;--text:#f5f0e4;--title:#fffaf0;--muted:#d5dcea;--mark:#d6b668;--rule:#d6b66840;--mist:#13233f;background:#0b142b!important;color:#f5f0e4}</style>\n<meta name="theme-color" content="#0b142b">\n</head>'));
+
   for (const f of get.all) if (f.startsWith('files/')) { const to = root + 'public' + NEW + f.slice(6); mkdirSync(dirname(to), { recursive: true }); writeFileSync(to, get(f)); }
-  console.log(`Best: 6 pages, ${get.all.length} files.`);
+  console.log(`Best: 21 pages, ${get.all.length} files.`);
 };

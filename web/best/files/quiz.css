@@ -1,0 +1,32 @@
+/* Every quiz: one question at a time under a row of windows. Each answer, right or not, puts a light on; after the last one it is morning.
+   Without script every question stands on the page, as before. */
+.q-head.st>.wrap{padding-bottom:.6rem}.q-head .lede{margin:.7rem auto 0;font-size:1.12rem}
+.q-head.st h1{margin-top:.35rem}
+.q-wall{--u:min(27vw,126px);--t:calc(var(--u)*1.8);position:relative;z-index:6;background:#1b1418 url(/films/front-v3/brick-night.webp) 50% 0/var(--t);margin-top:-1px;padding:.5rem 8px 0;overflow:hidden}
+.q-one .q-wall{position:sticky;top:0;box-shadow:0 10px 20px -12px #0008}
+.q-wall::before{content:"";position:absolute;inset:0;background:url(/films/front-v3/brick-morning.webp) 50% 0/var(--t);opacity:0;transition:opacity 2.4s}
+.q-dawn .q-wall::before{opacity:1}
+.q-wall .s-band{margin:0 -8px;height:14px}
+.q-wins{position:relative;display:flex;justify-content:center;gap:0;margin:0 auto;max-width:36rem;padding-bottom:.35rem}
+.q-wins>i{position:relative;flex:0 1 58px;aspect-ratio:2/3;isolation:isolate;transition:transform .5s}
+.q-wins>i>*{position:absolute;inset:0;background:url(/films/front-v3/winb-night.webp) 0 0/100% 100%}.q-wins>i>*+*{background-image:url(/films/front-v3/winb-lit.webp);opacity:0;transition:opacity .9s}
+.q-wins>i::before,.q-wins>i::after{content:"";position:absolute;left:16.7%;right:16.7%;top:15.6%;bottom:13.4%;z-index:-1;border-radius:50% 50% 0 0/34% 34% 0 0;background:linear-gradient(200deg,#1a2c52,#0a1428 60%)}
+.q-wins>i::after{background:radial-gradient(circle at 58% 62%,#fff1c9 0 9%,#ffd07a 26%,#d98a3c 62%,#8a4a25);opacity:0;transition:opacity .9s;box-shadow:0 0 18px #ffb65c80}
+.q-wins>i:nth-child(3n+2)::after{background:radial-gradient(circle at 34% 58%,#fff3d2 0 8%,#ffca70 24%,#cf7f36 60%,#7c4022)}.q-wins>i:nth-child(4n+3)::after{background:linear-gradient(90deg,#e0a45c 24%,#ffdf9c 26% 74%,#e0a45c 76%)}.q-wins>i:nth-child(5n+4)::after{background:radial-gradient(circle at 50% 40%,#ffe9b4,#eaa04c 45%,#9c5529)}
+.q-wins>.on::after,.q-wins>.on>*+*{opacity:1}
+.q-wins>.now::before{background:linear-gradient(200deg,#35508a,#14264a 70%)}
+.q-one .quiz>fieldset.q:not(.q-here){display:none}
+.q-one .quiz>fieldset.q{border-bottom:0;padding-bottom:.4rem}
+.q-one .q .qt{font-size:1.4rem;line-height:1.3;color:#13233f}.q-one .q .qn{color:#80611c;font-size:1rem}
+.q-one .q label{min-height:54px;font-size:1.1rem;transition:background .3s,border-color .3s}
+.q-one .q label:hover{border-color:#a98431}
+.q-one section.q-sec>.wrap{padding-top:1.5rem;padding-bottom:2.2rem;min-height:70svh;align-content:start}
+section.q-sec{padding-top:0;scroll-margin-top:0}
+.q-on{margin-top:1.3rem!important}.q-on .btn{min-width:min(13rem,100%)}
+.q-all{background:none;border:0;padding:.6rem 0;font:inherit;color:#1f3a63;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;min-height:44px}
+.q-go .q-here{animation:q-in .6s cubic-bezier(.2,.7,.2,1)}@keyframes q-in{from{opacity:0;transform:translateY(14px)}}
+.q-one .fb{border-left:4px solid #d6b668;padding-left:.8rem}
+@media(min-width:861px){.q-head.st:not(.st-cinema){display:block;text-align:center}.q-head.st>.wrap{max-width:46rem;margin:0 auto;padding:2.6rem 1rem .8rem}.q-head.st:not(.st-cinema) h1,.q-head.st:not(.st-cinema) p{text-align:center;margin-inline:auto!important}.q-one section.q-sec>.wrap{padding-top:2.2rem}}
+@media(max-height:560px){.q-one .q-wall{position:relative}}
+@media(prefers-reduced-motion:reduce){.q-wall *,.q-wall::before,.q-wins>i::after,.q-one .q *{transition:none!important;animation:none!important}}
+@media print{.q-wall,.q-on,.q-all{display:none}.q-one .quiz>fieldset.q:not(.q-here){display:block}}

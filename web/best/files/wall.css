@@ -1,0 +1,17 @@
+/* /start and /quizzes: every choice is a window in the same wall. Its light comes on as you come to it. */
+.w-wall.w-wall{--u:min(27vw,126px);--t:calc(var(--u)*1.8);background:#1b1418 url(/films/front-v3/brick-night.webp) 50% 0/var(--t);color:#f5f0e4;padding-block:1.4rem 3rem;margin-top:-1px}
+.w-wall .wrap{position:relative}.w-wall .center,.w-wall .care,.w-wall .qnote{color:#f5f0e4;text-shadow:0 1px 6px #060d1a,0 0 2px #060d1a}
+.w-wall .doors{gap:.7rem}.w-wall .doors a{position:relative;grid-template-columns:62px minmax(0,1fr);column-gap:1rem;align-items:center;min-height:104px;padding:.55rem 1rem .55rem .7rem;border:1.5px solid #d6b66866;border-radius:6px;background:#0d1a33e6;color:#f5f0e4;transition:border-color .4s,background .4s}
+.w-wall .doors a b{font-size:min(1.28rem,8vw);color:#fffaf0;align-self:end;line-height:1.2;grid-column:2}.w-wall .doors a span{color:#e3e8f2;align-self:start;grid-column:2;line-height:1.4}
+.w-wall .doors a:hover,.w-wall .doors a:focus-visible{border-color:#f7dc93;background:#14264a}.w-wall .doors a:focus-visible{outline:3px solid #f7dc93;outline-offset:3px}
+.w-wall .w-i{grid-row:1/3;grid-column:1;position:relative;display:block;width:62px;aspect-ratio:2/3;isolation:isolate}
+.w-wall .w-i>i{position:absolute;inset:0;background:url(/films/front-v3/winb-night.webp) 0 0/100% 100%}.w-wall .w-i>i+i{background-image:url(/films/front-v3/winb-lit.webp);transition:opacity .9s}
+.w-wall .w-i::before,.w-wall .w-i::after{content:"";position:absolute;left:16.7%;right:16.7%;top:15.6%;bottom:13.4%;z-index:-1;border-radius:50% 50% 0 0/34% 34% 0 0;background:linear-gradient(200deg,#1a2c52,#0a1428 60%)}
+.w-wall .w-i::after{background:radial-gradient(circle at 58% 62%,#fff1c9 0 9%,#ffd07a 26%,#d98a3c 62%,#8a4a25);transition:opacity .9s;box-shadow:0 0 22px #ffb65c80}
+.w-wall li:nth-child(3n+2) .w-i::after{background:radial-gradient(circle at 34% 58%,#fff3d2 0 8%,#ffca70 24%,#cf7f36 60%,#7c4022)}.w-wall li:nth-child(4n+3) .w-i::after{background:linear-gradient(90deg,#e0a45c 24%,#ffdf9c 26% 74%,#e0a45c 76%)}.w-wall li:nth-child(5n+4) .w-i::after{background:radial-gradient(circle at 50% 40%,#ffe9b4,#eaa04c 45%,#9c5529)}
+.w-go li:not(.on) .w-i::after,.w-go li:not(.on) .w-i>i+i{opacity:0}
+.w-wall .btn.navy{background:#d6b668;border-color:#d6b668;color:#13233f}
+.w-wall>.wrap>a>img{border:1px solid #d6b66866}
+@media(max-width:860px){.w-head.st .s-row,.w-head.st .s-band{display:none}.w-head.st>.wrap{padding:1.3rem 16px .3rem}.w-head .lede{margin:.6rem auto .3rem;font-size:1.12rem}}
+@media(min-width:861px){.w-head .s-band{display:none}.w-wall .wrap.narrow{max-width:68rem}.w-wall .doors{grid-template-columns:1fr 1fr;gap:1rem}.w-wall>.wrap>a>img{margin-bottom:.6rem}}
+@media(prefers-reduced-motion:reduce){.w-wall *,.w-wall *::after{transition:none!important}}

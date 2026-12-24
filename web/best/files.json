@@ -1,8 +1,17 @@
 {
  "files/best.css": "8d8ea40d25204e2c42ac98a8bb408ef38523a9f6",
  "files/best.js": "11b70cc3e10a50f1c2dbbe7fda1b7c207a633f8e",
+ "files/films.css": "b97f148e2bb388b208630ab741be1cfa234eddc6",
+ "files/quiz.css": "de391721a8abe73135d0dfc712ea4562ed4a367a",
+ "files/quiz.js": "1ea644873cedd899925b7eaabca2f1b9a8e32ae7",
  "files/read.css": "7fed99eeb4699f01a4093765cba4d4441986d588",
  "files/read.js": "2ac26589d3529dc7d9d5c1d18d15eae2d34421be",
  "files/said.json": "49eccdc43571a250e969d0f5970e303a129a2524",
- "step.mjs": "1ff57ec4286fc2ad3a901e72f59f8aa5249e8f62"
+ "files/send.css": "b9c21939ab6e6a9bd97927565f2211906c360de9",
+ "files/send.js": "919c5d8f404051f4a16c586953f530180834a018",
+ "files/verses.css": "ae6c35a37dc5573c79327673560a9cbe8f5b2d47",
+ "files/verses.js": "c7b2ae3073a5fc7954a3e941936d3eb8192ff58a",
+ "files/wall.css": "447e8b8f23ec0fc89a411d1d2cd2c73704c3d645",
+ "files/wall.js": "13d92e63e2a140a93c95e228cf964b866afe3f63",
+ "step.mjs": "9bb1ff6611a22e3e1dacac424b25f31a84731e9a"
 }

@@ -1,0 +1,5 @@
+/* /watch: the films under the questions people ask */
+.w-q{margin-top:2.6rem;padding-top:1.5rem;border-top:1px solid #d6b66859}.fs .w-q h2{font-size:clamp(1.6rem,6vw,2.2rem);color:#d6b668}.fs .w-q ul{margin-top:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(8.6rem,100%),1fr))}
+@media(min-width:62rem){.fs .w-q{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:2rem}.fs .w-q ul{margin:0;grid-template-columns:repeat(4,1fr)!important}}
+@media(min-width:40rem) and (max-width:61.99rem){.fs .w-q ul{grid-template-columns:repeat(4,1fr)}}
+.fs .fs-in>h1{font-size:min(clamp(2.1rem,5vw,3.6rem),12.5vw)}.fs .w-q h2{font-size:min(clamp(1.6rem,6vw,2.2rem),8.6vw);overflow-wrap:break-word}
