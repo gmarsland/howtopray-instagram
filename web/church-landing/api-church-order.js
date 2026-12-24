@@ -34,7 +34,7 @@ export async function POST(request) {
     if (!isChurchYear(r.data)) return json({ ok: false, why: 'link' }, 403);
     if (!isPaid(r.data)) return json({ ok: false, why: 'waiting' }, 409);
     const s = await settle(r.data, origin), p = s.paid;
-    return json({ ok: true, church: p.church, total: money(p.land, p.total), invoice: p.invoice, pdf: p.pdf, number: p.number, code: p.code, email: p.email, emailed: s.emailed, test: p.test, ...(live() ? {} : { letters: s.letters }) });
+    return json({ ok: true, church: p.church, land: p.land, total: money(p.land, p.total), invoice: p.invoice, pdf: p.pdf, number: p.number, code: p.code, email: p.email, emailed: s.emailed, test: p.test, ...(live() ? {} : { letters: s.letters }) });
   }
   // Graham says yes to a smaller amount: his own letter holds the link, and the church is sent its order with that amount.
   if (body.yes !== undefined) {
@@ -53,9 +53,10 @@ export async function POST(request) {
   const { o, wrong, field } = readOrder(body, key);
   if (wrong) return json({ ok: false, message: wrong, field }, 400);
   if (!paysIn(o.country, now)) return json({ ok: false, closed: true, message: `We cannot take payment ${o.country === 'au' ? 'at the moment' : 'in ' + LANDS[o.country].name + ' yet'}. You can reserve your place, and you pay nothing.` }, 409);
-  const price = priceFor(o.country, o.size, { early: isEarly(key, now), agreed: o.agreed });
+  let price = priceFor(o.country, o.size, { early: isEarly(key, now), agreed: o.agreed });
   // The page may be older than the change of price. Nobody meets another price for the first time on the pay page.
   if (Number(body.cents) !== price.total) return json({ ok: false, changed: true, early: price.early, message: `The price is now ${money(o.country, price.total)}. Please look at it again before you pay.` }, 409);
+  if (!live() && o.ref === 'NO COST TEST') price = { ...price, net: 0, gst: 0, total: 0 };
   try { if (!await room(request, 'church-order', { visitor: 12, hour: 60, day: 300 })) return json({ ok: false, message: 'Too many tries at once. Please wait an hour, or write to graham@howtoprayforthesickandexpectamiracle.com.' }, 429); } catch (e) { console.error('church-order: the count could not be read: ' + (e && e.message)); }
   try { return json({ ok: true, url: (await payPage(o, price, origin, body.key || '', now)).url }); }
   catch (e) { console.error('church-order: ' + e.message); return json({ ok: false, message: 'The pay page did not open. Please try again in a minute. If it still does not open, write to graham@howtoprayforthesickandexpectamiracle.com.' }, 502); }

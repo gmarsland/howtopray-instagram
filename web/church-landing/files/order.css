@@ -14,6 +14,7 @@
 .two-up { display: grid; gap: 1.1rem; } @media (min-width: 40rem) { .two-up { grid-template-columns: 1fr 1fr; align-items: end; } }
 .o-form .its { margin: 0; } .terms { padding-top: 0.6rem; } .terms h3 { font-size: 1.15rem; margin: 1.4rem 0 0.4rem; } .terms ul { margin: 0; padding-left: 1.15rem; } .terms li + li { margin-top: 0.5rem; } .terms p { margin-top: 1rem; }
 .o-wait { background: #fff; border-left: 3px solid #a98431; padding: 0.9rem 1.1rem; }
+.two-lines { background: #13233f; color: #f5f0e4; border-radius: 8px; padding: 1.1rem 1.1rem; } .two-lines p { margin: 0; } .two-lines p + p { margin-top: 0.8rem; } .two-lines b { color: #d6b668; }
 .tick { display: flex; gap: 0.9rem; align-items: flex-start; background: #fff; border: 1.5px solid #d9c48f; border-radius: 8px; padding: 1rem; cursor: pointer; } .tick input { flex: none; width: 1.6rem; height: 1.6rem; margin: 0.1rem 0 0; accent-color: #13233f; } .tick:has(:checked) { border-color: #a98431; } .tick:has(:focus-visible) { outline: 3px solid #1f3a63; outline-offset: 2px; }
 .o-form .msg { margin: 0.8rem 0 0; font-weight: 700; color: #1f6b45; } .o-form .msg.err, .o-amount .msg.err { color: #9b2c2c; } .o-form .msg:empty { display: none; }
 .btn.big { width: 100%; font-size: 1.3rem; padding: 1.1rem 1.4rem; } .leaf .btn.big { background: #13233f; }

@@ -118,7 +118,7 @@ export default function (get) {
   let privacy = readFileSync(`${ROOT}/privacy.html`, 'utf8');
   const forty = privacy.match(/ *<li>If you join the forty days of prayer:[^\n]*\n/);
   if (!forty) fail('/privacy has no line about the forty days');
-  privacy = once(privacy, forty[0], forty[0] + '    <li>If you write to us for a church, or your church pays for its year: your name, your email address, the name, town and size of your church, and its invoices. We use these only for your church’s year. Our payment service, Stripe, receives them too, to send the invoice and take the payment.</li>\n');
+  privacy = once(privacy, forty[0], forty[0] + '    <li>If you write to us for a church, or your church pays for its year: your name, your email address, the name, town and size of your church, and its invoices. We use these only for your church’s year. Our payment service, Stripe, receives them too, to send the invoice and take the payment. If your church sends us the mobile numbers of adults who have said yes to being invited to the app, we put those numbers on the app’s list, and we delete the message within 14 days.</li>\n');
   writeFileSync(`${ROOT}/privacy.html`, privacy);
 
   // Stripe tells one address about every payment. A church's year goes to its own step there; everything else goes on as before.

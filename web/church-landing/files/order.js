@@ -116,7 +116,7 @@
         top(j.why === 'link' ? 'This page opens after a payment. If you have paid, look for our letter in your email.' : 'We have not seen the payment yet. When it is finished, a letter comes to your email. You do not have to pay again.'); return;
       }
       top(j.test ? 'This is a test. No money has moved.' : ''); root.setAttribute('data-state', 'done');
-      f.church.value = j.church; each('[data-ask]', false); each('[data-done]', true); sign(true);
+      f.church.value = j.church; $('[data-numbers]').href = 'mailto:graham@howtoprayforthesickandexpectamiracle.com?subject=' + encodeURIComponent('Numbers for the app, from ' + j.church); if (MONEY[j.land]) { form.querySelector('input[name="country"][value="' + j.land + '"]').checked = true; show(); } each('[data-ask]', false); each('[data-done]', true); sign(true);
       var inv = $('[data-invoice]'); if (j.invoice) inv.href = j.invoice; else inv.hidden = true;
       $('[data-page]').href = '/church/gift#' + j.code; $('[data-code]').textContent = j.code; $('[data-email]').textContent = j.email;
       if (!j.emailed && !j.test) $('[data-written]').textContent = 'Please keep this page open, or save the invoice. Our letter to you did not go yet, and I will write to you myself.';

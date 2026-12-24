@@ -91,7 +91,7 @@ export async function payPage(o, price, origin, back, now = Date.now()) {
     mode: 'payment', customer: buyer.data.id, submit_type: 'pay', payment_method_types: ['card'], locale: 'en',
     line_items: [{ quantity: 1, tax_rates: tax, price_data: { currency: LANDS[o.country].currency, unit_amount: price.net, tax_behavior: 'exclusive', product_data: {
       name: 'A year for your church: How to Pray for the Sick',
-      description: `${line} A place of its own in the app, not open yet. The audiobook today, the ebook from 14 January 2027, and the course from 1 January 2027.${price.early ? ` 25% less for the first year. The ordinary price is ${money(o.country, price.full)}${price.gst ? ' plus GST' : ''}.` : ''}` } } }],
+      description: `${line} The audiobook today. The course${o.country === 'au' ? ', and the app itself for up to twelve invited adults,' : ''} from 1 January 2027. The ebook from 14 January 2027. A place of its own in the app: not open yet, by 28 February 2027.${price.early ? ` 25% less for the first year. The ordinary price is ${money(o.country, price.full)}${price.gst ? ' plus GST' : ''}.` : ''}` } } }],
     invoice_creation: { enabled: 'true', invoice_data: {
       metadata: facts, description: `${line} The year starts on the day the church’s own place in the app is open.`,
       custom_fields: [{ name: o.country === 'au' ? 'Tax invoice' : 'Invoice from', value: `${SELLER}, ABN ${ABN}` }, { name: 'Buyer', value: `${o.legal}, ${o.town}`.slice(0, 140) }, ...(o.ref ? [{ name: 'Your reference', value: o.ref }] : [])],
@@ -112,7 +112,8 @@ export async function payPage(o, price, origin, back, now = Date.now()) {
 
 // ---- after the payment ----
 export const isChurchYear = (session) => session?.metadata?.product === 'church-year';
-export const isPaid = (session) => isChurchYear(session) && session.status === 'complete' && session.payment_status === 'paid';
+// In a test version, an order with the reference NO COST TEST goes through without a card, so that everything after a payment can be looked at.
+export const isPaid = (session) => isChurchYear(session) && session.status === 'complete' && (session.payment_status === 'paid' || (!live() && session.payment_status === 'no_payment_required'));
 export const readSession = (id) => stripe('GET', '/checkout/sessions/' + encodeURIComponent(id), { expand: ['invoice'] }, API);
 
 // What the webhook asks: read the payment again, and send the letters. false asks Stripe to tell us again later.
@@ -190,15 +191,20 @@ export function letter(subject, parts, foot, small = []) {
   };
 }
 const LATE = 'If your people cannot use their own place by 28 February 2027, we return all of the money within 14 days, without being asked.';
+// Graham, 25 December 2026: "any church that pays will be get it on 1 January 2027". The app itself, by invitation; the church's own place comes later.
+const INVITED = '1 January is the day we plan to open the app. It opens by invitation, for up to twelve adults (18 or older) from your church. Pay, and send us the mobile numbers of adults who have said yes, by 6 pm on Wednesday 30 December, Melbourne time. If you do it later, we invite them within 7 days after we have the numbers. What a person shares there is seen by every member.';
+const NUMBERS = 'Reply to this letter with the Australian mobile numbers of up to twelve adults, one on each line, and no names. Each of them must be 18 or older, and must have said yes. If I have the numbers by 6 pm on Wednesday 30 December, Melbourne time, they can join from 1 January 2027, the day we plan to open the app. If I have them later, we invite them within 7 days. More of your adults can come later in January. I delete your message within 14 days.';
+const JOINLATE = 'What a person shares there is seen by every member. If the app does not open on 1 January, we write to you that day and say when it will. You may then have all of your money back.';
 // Before the payment: the letter that keeps a place, with the church's own link to its order.
 const NOTPAID = 'You have paid nothing, and you owe nothing.';
 const has = (r) => [
   { head: 'What your church has for its year' },
   { rows: [
     ['The audiobook', 'Ready now. Each person hears the whole book, read by me.'],
+    ...(r.country === 'au' ? [['The app itself, from 1 January 2027', INVITED]] : []),
     ['The course', 'I show them how to pray for the sick, one lesson at a time. The welcome and Lesson One open on 1 January 2027, then two lessons each Friday until 19 February. Each person has it for a full year.'],
     ['The ebook', 'From 14 January 2027.'],
-    ['A place of its own in the app', `Not open yet. When someone is sick, they can ask, and your whole church can pray.${r.country === 'us' ? ' In the United States the app opens only after our video provider has confirmed one point about privacy in writing.' : ''}`],
+    ['A place of its own in the app', `Not open yet. By 28 February 2027. When someone is sick, they can ask, and your whole church can pray.${r.country === 'us' ? ' In the United States the app opens only after our video provider has confirmed one point about privacy in writing.' : ''}`],
   ] },
 ];
 const ENDS = (r) => [
@@ -251,11 +257,12 @@ export function paidEmail(p, origin = SITE) {
     ['The audiobook. I read the whole book to them, in a little under four hours. It is on your church’s own page, and this code opens it:'],
     { code: p.code },
     ['Show the code on the screen on Sunday, with this address: ', { a: `${origin.replace(/^https:\/\//, '')}/church/gift`, to: page }, '. Give it to your own people, and please do not put it on a public website. Nobody has to give a name or an email address.'],
+    ...(p.land === 'au' ? [{ head: 'The app itself: send me twelve numbers' }, NUMBERS, JOINLATE] : []),
     { head: 'The days ahead' },
     { rows: [
       ['1 January 2027', 'The course: the welcome and Lesson One, from 7 pm Melbourne time. Then two lessons each Friday, and the last on 19 February. They open on the same page.'],
       ['14 January 2027', 'The ebook, on the same page.'],
-      ['Not open yet', 'Your church’s own place in the app. I will write to you with its code on the day it opens. Your year starts on that day, not today.'],
+      ['By 28 February 2027', 'Not open yet: your church’s own place in the app. I will write to you with its code on the day it opens. Your year starts on that day, not today.'],
     ] },
     [{ b: LATE }],
     ['If you change your mind, for any reason, reply to this letter. You can do that from today until 60 days after your first day. We return all of the money within 14 days.'],

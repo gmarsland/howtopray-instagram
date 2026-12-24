@@ -38,7 +38,10 @@ export const TERMS = [
   [
    "You may pay before your place is open. It is built and tested, and it is not open yet. Two things come first. A solicitor must read our words for churches. And the app, which opens first to people who are invited, must be open to your people too.",
    "Your year starts on the day your church’s own place is open, and not on the day you pay. We will write to say which day that is.",
-   "Before that day you have the audiobook within three days of paying, the lessons of the course on their days, and the ebook from 14 January 2027.",
+   "From 1 January 2027, the day we plan to open the app, up to twelve adults from your church can join it by invitation. For that, pay and send us their mobile numbers by 6 pm on Wednesday 30 December, Melbourne time. If you do it later, we invite them within 7 days after we have the numbers. This is the app itself, and not yet your own place: what a person shares there is seen by every member.",
+   "You tell us that each of these people is 18 or older and has said yes to being invited. Send only their numbers, and no names. We use the numbers only to let these people in. We delete them when they join, or after about 90 days.",
+   "If the app does not open on 1 January, we write to you that day and say when it will. You may then have all of your money back.",
+   "Before your own place opens you also have the audiobook within three days of paying, the lessons of the course on their days, and the ebook from 14 January 2027.",
    "In the United States the app opens only after our video provider has confirmed in writing how long it keeps copies. We do not promise a date for that.",
    "If your people cannot use their own place by 28 February 2027, we return all of the money within 14 days, without being asked.",
    "If you change your mind, for any reason, write to us. You can do this from the day you pay until 60 days after your first day. We return all of the money within 14 days, and your church’s place closes. A lesson that comes late is reason enough.",
