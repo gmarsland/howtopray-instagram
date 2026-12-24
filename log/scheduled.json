@@ -826,8 +826,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b29aa5fde49ca2bc5fe201c",
   "kind": "reel",
-  "slot": "morning",
-  "due_at": "2026-12-25T12:00:00-05:00",
+  "slot": "18:00 Eastern",
+  "due_at": "2027-01-02T18:00:00-05:00",
   "status": "scheduled",
   "note": "daily task 22 Dec 09:35 Melbourne; Reel, isAiGenerated false, thumbnailOffset 90133; Matthew 17:20 (on screen: The disciples. “Because you have so little faith,” He told them. Matthew 17:20.) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/17-20.htm (“Because you have so little faith,” He answered. ...; the quoted words match exactly; “He told them” is Graham's own reading, outside the quotation marks); cover and a sheet of frames looked at (arch layout): never blame the sick, no promise, nothing against treatment (“Never suggest they stop their treatment to prove their faith.”); video committed on main, 1080 x 1920, H.264 and AAC, 93.63 s, uploaded to Buffer as asset 6b29aa522c2725a38c571fd0; goes with story-book-is-it-my-fault (6b2871cd544619e1604b4f03) and its Short 6b29aa66de49ca2bc5fe21c1, same day; caption equal to the queue; one of the videos Graham was asked to look at before it goes out (claude/status-instagram-2026-12-02.md; no answer found); repaired 23 Dec 23:48 Melbourne: the 19 second \"Never blame the sick\" (6b2bc3067ed41666992291fd) and new caption, isAiGenerated true, thumbnailOffset 500, read back; moved to 17:00 UTC for the Christmas film"
  },
@@ -892,14 +892,14 @@
   "note": "24 Dec 16:10 Melbourne: this booked post was given paper-soldier-short in place of film-short-i-am-willing; time unchanged; words, film and AI mark read back, equal to the queue"
  },
  {
-  "queue_id": "film-it-is-all-free-70",
+  "queue_id": "church-roster-short",
   "buffer_post_id": "6b2a6c987e85aa5318d39fd4",
   "kind": "short",
   "slot": "asked for by Graham",
   "due_at": "2027-01-01T11:05:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "24 Dec 15:03 Melbourne: this booked post was given the new film, new words and AI mark in place of film-short-daughter; asset 6b2c9937a8521f015f9ac731; read back, equal to the queue"
+  "note": "24 Dec 17:33 Melbourne: this booked post was given church-roster-short in place of film-it-is-all-free-70; read back"
  },
  {
   "queue_id": "film-daughter",
@@ -1363,8 +1363,8 @@
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2027-01-05T12:00:00-05:00",
-  "status": "scheduled",
-  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged"
+  "status": "draft",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 13:00 Melbourne: the ask now suits many people (strategy.md, \"Made to be passed on\"); words equal to the queue, film and time unchanged; 24 Dec 17:33 Melbourne: moved to draft, it shares clips with another film"
  },
  {
   "queue_id": "clothing-greeting",
@@ -1403,8 +1403,8 @@
   "kind": "short",
   "slot": "asked for by Graham",
   "due_at": "2026-12-28T16:00:00-05:00",
-  "status": "scheduled",
-  "note": "24 Dec 13:56 Melbourne: this booked post was given the new film, new words and AI mark in place of film-call-him-short; asset 6b2c895ba058d7495b461494; read back, equal to the queue"
+  "status": "draft",
+  "note": "24 Dec 13:56 Melbourne: this booked post was given the new film, new words and AI mark in place of film-call-him-short; asset 6b2c895ba058d7495b461494; read back, equal to the queue; 24 Dec 17:33 Melbourne: moved to draft, it shares clips with another film"
  },
  {
   "queue_id": "outside-film-90",
@@ -1563,8 +1563,8 @@
   "kind": "reel",
   "slot": "18:00 Eastern",
   "due_at": "2026-12-25T18:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+  "status": "draft",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; 24 Dec 17:33 Melbourne: moved to draft, it shares clips with another film"
  },
  {
   "queue_id": "five-how-do-i-pray-short",
@@ -1573,8 +1573,8 @@
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2026-12-27T21:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+  "status": "draft",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; 24 Dec 17:33 Melbourne: moved to draft, it shares clips with another film"
  },
  {
   "queue_id": "five-a-new-year",
@@ -1583,8 +1583,8 @@
   "kind": "reel",
   "slot": "20:00 Eastern",
   "due_at": "2026-12-27T20:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+  "status": "draft",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; 24 Dec 17:33 Melbourne: moved to draft, it shares clips with another film"
  },
  {
   "queue_id": "five-a-new-year-short",
@@ -1593,8 +1593,8 @@
   "kind": "short",
   "slot": "21:00 Eastern",
   "due_at": "2026-12-29T21:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+  "status": "draft",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; 24 Dec 17:33 Melbourne: moved to draft, it shares clips with another film"
  },
  {
   "queue_id": "five-look-again",
@@ -1603,8 +1603,8 @@
   "kind": "reel",
   "slot": "18:00 Eastern",
   "due_at": "2027-01-02T18:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
+  "status": "draft",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; 24 Dec 17:33 Melbourne: moved to draft, it shares clips with another film"
  },
  {
   "queue_id": "five-look-again-short",
@@ -1613,8 +1613,8 @@
   "kind": "short",
   "slot": "16:00 Eastern",
   "due_at": "2027-01-03T16:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; Look Again and Ask Him Now changed places, so that Look Again is not on both channels on one US day"
+  "status": "draft",
+  "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at; Look Again and Ask Him Now changed places, so that Look Again is not on both channels on one US day; 24 Dec 17:33 Melbourne: moved to draft, it shares clips with another film"
  },
  {
   "queue_id": "five-ask-him-now",
@@ -1641,8 +1641,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2cb920cf4001168b5b4020",
   "kind": "reel",
-  "slot": "16:00 Eastern",
-  "due_at": "2027-01-06T16:00:00-05:00",
+  "slot": "18:00 Eastern",
+  "due_at": "2026-12-25T18:00:00-05:00",
   "status": "scheduled",
   "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
  },
@@ -1663,8 +1663,8 @@
   "kind": "reel",
   "slot": "20:00 Eastern",
   "due_at": "2027-01-01T20:00:00-05:00",
-  "status": "scheduled",
-  "note": "24 Dec Melbourne: booked by \"Grow followers and book sales\" at 17:21"
+  "status": "draft",
+  "note": "24 Dec Melbourne: booked by \"Grow followers and book sales\" at 17:21; 24 Dec 17:33 Melbourne: moved to draft, it shares clips with another film"
  },
  {
   "queue_id": "film-get-up-and-walk-reel",

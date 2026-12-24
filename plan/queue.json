@@ -1538,7 +1538,7 @@
  {
   "id": "book-is-it-my-fault",
   "kind": "reel",
-  "day": "2026-12-25",
+  "day": "2027-01-02",
   "series": "book",
   "layout": "person",
   "ai": true,
@@ -1571,7 +1571,8 @@
     "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
    }
   },
-  "youtube_held_note": "24 December 2026: its Short gave its place to film-what-do-you-want. The video is ready for a later place (a new post is needed, the old one is used)."
+  "youtube_held_note": "24 December 2026: its Short gave its place to film-what-do-you-want. The video is ready for a later place (a new post is needed, the old one is used).",
+  "was_day": "2026-12-25"
  },
  {
   "id": "clothing-prayer",
@@ -5390,7 +5391,7 @@
  {
   "id": "wear-scene-1",
   "kind": "reel",
-  "day": "2027-01-05",
+  "day": null,
   "slot": "12:00 Eastern (second post of the day)",
   "channels": [
    "instagram"
@@ -5411,7 +5412,10 @@
   ],
   "words_source": "shop-reels/wear/words-and-posts.md (project files); read again before booking",
   "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\". 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
-  "caption": "What did you say?\n\nYou can be shy and still say it.\n\nAsk it in your family chat: if your back could say one thing, what would it say?\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
+  "caption": "What did you say?\n\nYou can be shy and still say it.\n\nAsk it in your family chat: if your back could say one thing, what would it say?\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "held": true,
+  "was_day": "2027-01-05",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". A scene of \"What happens when you wear it\", which goes out whole on 27 December."
  },
  {
   "id": "wear-scene-1-short",
@@ -5448,7 +5452,7 @@
  {
   "id": "wear-scene-3",
   "kind": "reel",
-  "day": "2027-01-07",
+  "day": null,
   "slot": "12:00 Eastern (second post of the day)",
   "channels": [
    "instagram"
@@ -5468,7 +5472,10 @@
   ],
   "words_source": "shop-reels/wear/words-and-posts.md (project files); read again before booking",
   "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\".",
-  "caption": "What does it say?\n\nThere is one thing to read, and one thing to scan. The prayer that opens is free.\n\nSend this to somebody you are praying for.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
+  "caption": "What does it say?\n\nThere is one thing to read, and one thing to scan. The prayer that opens is free.\n\nSend this to somebody you are praying for.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "held": true,
+  "was_day": "2027-01-07",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". A scene of \"What happens when you wear it\", which goes out whole on 27 December."
  },
  {
   "id": "wear-scene-3-short",
@@ -5505,7 +5512,7 @@
  {
   "id": "wear-scene-2",
   "kind": "reel",
-  "day": "2027-01-11",
+  "day": null,
   "slot": "12:00 Eastern (second post of the day)",
   "channels": [
    "instagram"
@@ -5525,7 +5532,10 @@
   ],
   "words_source": "shop-reels/wear/words-and-posts.md (project files); read again before booking",
   "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\". 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
-  "caption": "Who's behind you?\n\nIn the queue, on the escalator, at the school gate: somebody is always behind you.\n\nPut it in your story, and ask everybody: what do you want the person behind you to read?\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
+  "caption": "Who's behind you?\n\nIn the queue, on the escalator, at the school gate: somebody is always behind you.\n\nPut it in your story, and ask everybody: what do you want the person behind you to read?\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "held": true,
+  "was_day": "2027-01-11",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". A scene of \"What happens when you wear it\", which goes out whole on 27 December."
  },
  {
   "id": "wear-scene-2-short",
@@ -5562,7 +5572,7 @@
  {
   "id": "wear-scene-4",
   "kind": "reel",
-  "day": "2027-01-14",
+  "day": null,
   "slot": "12:00 Eastern (second post of the day)",
   "channels": [
    "instagram"
@@ -5582,7 +5592,10 @@
   ],
   "words_source": "shop-reels/wear/words-and-posts.md (project files); read again before booking",
   "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\".",
-  "caption": "What does it do?\n\nThe code opens a prayer for you, or for somebody you love who is sick. No email, no cost.\n\nSend this to somebody who is sitting beside a bed.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
+  "caption": "What does it do?\n\nThe code opens a prayer for you, or for somebody you love who is sick. No email, no cost.\n\nSend this to somebody who is sitting beside a bed.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "held": true,
+  "was_day": "2027-01-14",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". A scene of \"What happens when you wear it\", which goes out whole on 27 December."
  },
  {
   "id": "wear-scene-4-short",
@@ -5619,7 +5632,7 @@
  {
   "id": "wear-scene-5",
   "kind": "reel",
-  "day": "2027-01-17",
+  "day": null,
   "slot": "12:00 Eastern (second post of the day)",
   "channels": [
    "instagram"
@@ -5639,7 +5652,10 @@
   ],
   "words_source": "shop-reels/wear/words-and-posts.md (project files); read again before booking",
   "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\". 24 December 2026: the ask is now written for many people (plan/strategy.md, \"Made to be passed on\").",
-  "caption": "What will you do?\n\nSomebody asks about your back. That is the moment to turn around.\n\nAsk it in your church chat: has a stranger ever asked you about Jesus?\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
+  "caption": "What will you do?\n\nSomebody asks about your back. That is the moment to turn around.\n\nAsk it in your church chat: has a stranger ever asked you about Jesus?\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "held": true,
+  "was_day": "2027-01-17",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". A scene of \"What happens when you wear it\", which goes out whole on 27 December."
  },
  {
   "id": "wear-scene-5-short",
@@ -5676,7 +5692,7 @@
  {
   "id": "wear-scene-6",
   "kind": "reel",
-  "day": "2027-01-19",
+  "day": null,
   "slot": "12:00 Eastern (second post of the day)",
   "channels": [
    "instagram"
@@ -5696,7 +5712,10 @@
   ],
   "words_source": "shop-reels/wear/words-and-posts.md (project files); read again before booking",
   "note": "Graham, 24 December 2026, 12.24 am Sydney: \"Yes, put it out\".",
-  "caption": "Can I pray for you?\n\nFive words. If you do not know what comes next, the prayer is free.\n\nSomebody came to mind. Send them this, and ask.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear"
+  "caption": "Can I pray for you?\n\nFive words. If you do not know what comes next, the prayer is free.\n\nSomebody came to mind. Send them this, and ask.\n\nTo see the clothes, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people and the song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #prayforthesick #healingprayer #christianstreetwear",
+  "held": true,
+  "was_day": "2027-01-19",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". A scene of \"What happens when you wear it\", which goes out whole on 27 December."
  },
  {
   "id": "wear-scene-6-short",
@@ -6336,7 +6355,7 @@
  {
   "id": "film-my-friend-is-sick",
   "kind": "short",
-  "day": "2026-12-28",
+  "day": null,
   "series": "living-film",
   "layout": "living-film",
   "ai": true,
@@ -6360,7 +6379,10 @@
    "isAiGenerated": true,
    "madeForKids": false
   },
-  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). The shop's channel shows it on 24 December US; that channel leaves 28 December US free of it. Took the place of film-call-him-short."
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). The shop's channel shows it on 24 December US; that channel leaves 28 December US free of it. Took the place of film-call-him-short.",
+  "held": true,
+  "was_day": "2026-12-28",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". It shares clips with other films. Do not book."
  },
  {
   "id": "film-it-is-all-free-30",
@@ -6396,7 +6418,7 @@
  {
   "id": "film-it-is-all-free-70",
   "kind": "short",
-  "day": "2027-01-01",
+  "day": null,
   "series": "living-film",
   "layout": "living-film",
   "ai": true,
@@ -6422,7 +6444,10 @@
    "isAiGenerated": true,
    "madeForKids": false
   },
-  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). Last version, said by \"Make 5 second ministry ads\" at 15:01 Melbourne. YouTube only until he says otherwise. CHECK IN THE RUN OF 1 JANUARY: the film says twice that the prayer app is coming; if the app has opened by then, move this post to draft and ask that thread for a new cut."
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). Last version, said by \"Make 5 second ministry ads\" at 15:01 Melbourne. YouTube only until he says otherwise. CHECK IN THE RUN OF 1 JANUARY: the film says twice that the prayer app is coming; if the app has opened by then, move this post to draft and ask that thread for a new cut.",
+  "held": true,
+  "was_day": "2027-01-01",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". It shares clips with other films. Do not book."
  },
  {
   "id": "somebody-new-90-short",
@@ -6710,7 +6735,7 @@
  {
   "id": "church-roster-short",
   "kind": "short",
-  "day": "2027-01-12",
+  "day": "2027-01-01",
   "series": "church",
   "layout": "church-clip",
   "ai": true,
@@ -7016,7 +7041,7 @@
  {
   "id": "five-how-do-i-pray",
   "kind": "reel",
-  "day": "2026-12-25",
+  "day": null,
   "series": "living-film",
   "layout": "five-how-do-i-pray",
   "ai": true,
@@ -7034,12 +7059,15 @@
   "note": "Graham, 24 December 2026, 5.12 pm Melbourne, on a decision card about these five films: \"Yes, all five\". Booked in Buffer by \"Grow followers and book sales\", not by this task: do not book again.",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2026-12-25",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". Waits for its new cut, promised for the evening of 24 December, with the same title and only its own clips (\"A new year\": 10 seconds). Put the new file on the draft post, check its words against the new cut (length, verses, scenes), then book it on was_day or the next free place."
  },
  {
   "id": "five-how-do-i-pray-short",
   "kind": "short",
-  "day": "2026-12-27",
+  "day": null,
   "series": "living-film",
   "layout": "five-how-do-i-pray",
   "ai": true,
@@ -7063,12 +7091,15 @@
   "note": "Graham, 24 December 2026, 5.12 pm Melbourne, on a decision card about these five films: \"Yes, all five\". Booked in Buffer by \"Grow followers and book sales\", not by this task: do not book again.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "was_day": "2026-12-27",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". Waits for its new cut, promised for the evening of 24 December, with the same title and only its own clips (\"A new year\": 10 seconds). Put the new file on the draft post, check its words against the new cut (length, verses, scenes), then book it on was_day or the next free place."
  },
  {
   "id": "five-a-new-year",
   "kind": "reel",
-  "day": "2026-12-27",
+  "day": null,
   "series": "living-film",
   "layout": "five-a-new-year",
   "ai": true,
@@ -7088,12 +7119,15 @@
   "note": "Graham, 24 December 2026, 5.12 pm Melbourne, on a decision card about these five films: \"Yes, all five\". Booked in Buffer by \"Grow followers and book sales\", not by this task: do not book again.",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2026-12-27",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". Waits for its new cut, promised for the evening of 24 December, with the same title and only its own clips (\"A new year\": 10 seconds). Put the new file on the draft post, check its words against the new cut (length, verses, scenes), then book it on was_day or the next free place."
  },
  {
   "id": "five-a-new-year-short",
   "kind": "short",
-  "day": "2026-12-29",
+  "day": null,
   "series": "living-film",
   "layout": "five-a-new-year",
   "ai": true,
@@ -7119,12 +7153,15 @@
   "note": "Graham, 24 December 2026, 5.12 pm Melbourne, on a decision card about these five films: \"Yes, all five\". Booked in Buffer by \"Grow followers and book sales\", not by this task: do not book again. Hebrews 13:8 is also spoken at the end of film-what-do-you-want (25 December), so its caption keeps the verse; this one repeat is accepted, for the new year.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "was_day": "2026-12-29",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". Waits for its new cut, promised for the evening of 24 December, with the same title and only its own clips (\"A new year\": 10 seconds). Put the new file on the draft post, check its words against the new cut (length, verses, scenes), then book it on was_day or the next free place."
  },
  {
   "id": "five-look-again",
   "kind": "reel",
-  "day": "2027-01-02",
+  "day": null,
   "series": "living-film",
   "layout": "five-look-again",
   "ai": true,
@@ -7144,12 +7181,15 @@
   "note": "Graham, 24 December 2026, 5.12 pm Melbourne, on a decision card about these five films: \"Yes, all five\". Booked in Buffer by \"Grow followers and book sales\", not by this task: do not book again.",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-02",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". It shares clips with other films. Do not book."
  },
  {
   "id": "five-look-again-short",
   "kind": "short",
-  "day": "2027-01-03",
+  "day": null,
   "series": "living-film",
   "layout": "five-look-again",
   "ai": true,
@@ -7175,7 +7215,10 @@
   "note": "Graham, 24 December 2026, 5.12 pm Melbourne, on a decision card about these five films: \"Yes, all five\". Booked in Buffer by \"Grow followers and book sales\", not by this task: do not book again.",
   "channels": [
    "youtube"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-03",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". It shares clips with other films. Do not book."
  },
  {
   "id": "five-ask-him-now",
@@ -7232,7 +7275,7 @@
  {
   "id": "five-five-questions",
   "kind": "reel",
-  "day": "2027-01-06",
+  "day": "2026-12-25",
   "series": "living-film",
   "layout": "five-five-questions",
   "ai": true,
@@ -7247,7 +7290,7 @@
     "seconds": 26.5
    }
   ],
-  "slot": "16:00 Eastern",
+  "slot": "18:00 Eastern",
   "caption": "Is it my fault? Who is missing?\n\nJesus answered the first one: “Neither this man nor his parents sinned.” (From John 9:3) For the last one, look at the yellow chair.\n\nWho has not been at your table for a while? Send them this, and tell them there is a chair.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#jesusisthehealer #prayforthesick #healingprayer #jesus #prayer",
   "note": "Graham, 24 December 2026, 5.12 pm Melbourne, on a decision card about these five films: \"Yes, all five\". Booked in Buffer by \"Grow followers and book sales\", not by this task: do not book again.",
   "channels": [
@@ -7288,7 +7331,7 @@
  {
   "id": "film-my-friend-is-sick-reel",
   "kind": "reel",
-  "day": "2027-01-01",
+  "day": null,
   "series": "living-film",
   "layout": "film-my-friend-is-sick-reel",
   "ai": true,
@@ -7307,7 +7350,10 @@
   "note": "Graham, 24 December 2026, 5.12 pm Melbourne: \"start putting things online and scheduling things, we have lots of content now\". The film was already approved for YouTube.",
   "channels": [
    "instagram"
-  ]
+  ],
+  "held": true,
+  "was_day": "2027-01-01",
+  "held_note": "Graham, 24 December 2026, 5.26 pm Melbourne: \"some of the videos have repeat clips ... each video has its own unique set. So if there's some videos that repeat, let's remove those\". It shares clips with other films. Do not book."
  },
  {
   "id": "film-get-up-and-walk-reel",
