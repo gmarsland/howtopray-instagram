@@ -26,12 +26,27 @@ export const shelf = (medium, h = 'h2') => `<section class="bk" id="books" aria-
 // The chapters, as on the book's website
 const CHAPTERS = [['The God who heals', 'Healing is more than something God does. It is who He is.'], ['By His stripes', 'What Jesus paid for at the cross.'], ['Lay hands on the sick', 'Why this command is for every believer, including you.'], ['He sent His word', 'How to pray with your Bible open.'], ['Ask', 'The simple key that so many people never use.'], ['Expectation', 'The atmosphere where miracles happen.'], ['No doubt', 'Faith that will not let go.'], ['Do not let me be put to shame', 'Putting God\u2019s name on the line.'], ['In the name of Jesus Christ of Nazareth', 'Asking the Father and speaking to the sickness.'], ['Moved with compassion', 'Love is the reason we do any of this.'], ['How to pray for the sick', 'A simple model you can use today.'], ['What I have seen', 'Real stories of what Jesus did when I simply asked.'], ['When you do not see it yet', 'What to do when the answer has not come.'], ['Go', 'Freely you have received. Now go and freely give.']];
 
+// The book, open at its first pages: the author's own words, exactly as on the free sample (the book website's /read). Change them only when that changes.
+const EMB = '<svg class="ob-emb" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><circle cx="32" cy="32" r="13"/><path d="M32 24v16M27 29h10"/><path d="M32 6v7M32 51v7M6 32h7M51 32h7M13.6 13.6l5 5M45.4 45.4l5 5M13.6 50.4l5-5M45.4 18.6l5-5"/></svg>';
+const PAGES = [
+  `<p class="ob-kick">Before we begin</p><h3>A Word Before We Begin</h3><p class="ob-sub">The Key to Prayer</p><blockquote><p>For all the promises of God are \u201cYes\u201d in Christ. And so through Him, our \u201cAmen\u201d is spoken to the glory of God.</p><cite>2 Corinthians 1:20</cite></blockquote>`,
+  `<p>One Monday morning, my phone buzzed with a text from my friend Brian. He had just seen his doctor about a knee that, little more than a week before, he could barely bend.</p><p>\u201cApparently the cartilage was severed from the knee joint,\u201d he wrote, \u201cbut it appears to have reattached itself, which the doctor said can\u2019t medically happen.\u201d</p>`,
+  `<p>A week or so before that text, I had prayed for Brian in my car outside a train station. I did nothing clever. I felt nothing special. I simply asked Jesus for a miracle, because His Word says that those who believe will lay their hands on the sick, and they will be made well.</p><p>You will hear the whole story later in this book. I tell you now so that you know, from the very first page, that this is not a book of theory.</p>`,
+  `<p>I want to show you how to pray for the sick. In real life. In a lounge room, a hospital ward, a caf\u00e9. At the back of a church. On the footpath outside the supermarket. Anywhere someone is hurting and Jesus is with you, which is everywhere.</p><p>I have kept this book simple on purpose, because I believe healing prayer is simple. Not always easy: it will stretch your faith and test your courage. But simple. So simple it fits in one sentence:</p>`,
+  `<p class="ob-big">Find what God has said in His Word, ask Him to do what He said, and expect Him to do it.</p><p>That is the key to prayer, and the key to this whole book. Everything else unpacks that one sentence.</p>`,
+  `<h3>Keep reading</h3><p>The rest of this opening, and all of Chapter One, are free to read.</p><p class="ob-go"><a class="btn navy" href="${to('/read', 'books', 'open-book')}">Read on, free</a></p>`,
+];
+const openBook = `<link rel="stylesheet" href="/book-open.css"><section class="ob" aria-labelledby="ob-h"><div class="sh-wide"><h2 id="ob-h">Open it.</h2><p class="ob-lede">These are its first pages.</p>
+<div class="ob-book" data-open-book><div class="ob-pg ob-end" data-pg="0">${EMB}</div>${PAGES.map((p, i) => `<div class="ob-pg" data-pg="${i + 1}" role="group" aria-label="Page ${i + 1} of ${PAGES.length}">${p}</div>`).join('')}<div class="ob-pg ob-end" data-pg="${PAGES.length + 1}">${EMB}</div></div>
+<p class="ob-turn"><button type="button" class="btn line" data-turn="-1" disabled>Back</button><span role="status" class="ob-n">Page 1 of ${PAGES.length}</span><button type="button" class="btn navy" data-turn="1">Turn the page</button></p></div></section><script src="/book-open.js" defer></script>`;
+
 export const booksPage = () => page({
   title: 'The Book: How to Pray for the Sick and Expect a Miracle', path: PATH, type: 'book',
   description: 'How to Pray for the Sick and Expect a Miracle, by Graham Marsland. Paperback, hardcover, Heirloom Edition, Kindle and audiobook, with the price of each.',
   data: { '@context': 'https://schema.org', '@type': 'Book', name: 'How to Pray for the Sick and Expect a Miracle', url: SITE + PATH, author: { '@type': 'Person', name: 'Graham Marsland' }, inLanguage: 'en',
     workExample: [['Paperback', '9798162251019'], ['Hardcover', '9798162256229']].map(([f, isbn]) => ({ '@type': 'Book', bookFormat: 'https://schema.org/' + f, isbn, inLanguage: 'en' })) },
   main: `${shelf('books', 'h1')}
+${openBook}
 <div class="sh-wide bk-more">
 <section aria-labelledby="bk-in"><h2 id="bk-in">Fourteen short chapters</h2>
 <p>Every chapter opens the Bible, and ends with scriptures, questions, practical steps and a prayer.</p>

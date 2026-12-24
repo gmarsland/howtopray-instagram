@@ -25,6 +25,8 @@ export const toldPage = () => page({
   </div>
   <canvas class="td-pic" width="1080" height="1350" role="img" aria-label="The picture: Somebody told me about Jesus. It was you. Thank you."></canvas>
 </div></section>
+<section class="td-film" aria-labelledby="td-film-h"><div class="td-in"><div class="td-frame"><button type="button" data-told-film="/song/somebody-told-me-90-v3.mp4" aria-label="Play the film with sound, ninety seconds"><img src="/song/somebody-told-me-90-v3.webp" alt="" width="720" height="1280" loading="lazy"><span class="btn lx-btn-gold" aria-hidden="true">Play the film</span></button></div>
+  <div class="td-film-w"><h2 id="td-film-h">The question began with a song.</h2><p>\u201cSomebody Told Me\u201d is ninety seconds long. In eighteen places, somebody asks who told you. Listen for the answer.</p><p class="td-ai">The people, the places and the song are made with artificial intelligence. The clothes and their words are the ones in the shop.</p></div></div></section>
 <section class="td-next"><div class="td-in3">
 <div><h2>Ask everybody.</h2><p>Put the question in your church chat, your family chat or your story. Every answer will be a different name.</p><p><button type="button" class="btn navy" data-told-ask>Ask my group</button></p><p class="td-said3" role="status" aria-live="polite"></p></div>
   <div><h2>Now be somebody.</h2><p>Is there a person who came to mind, who is sick or worried? Send them a short, free prayer.</p><p><button type="button" class="btn navy" data-told-prayer>Send the free prayer</button></p><p class="td-said2" role="status" aria-live="polite"></p></div>

@@ -170,6 +170,18 @@
     else copy(x + ' ' + u, 'The link is copied. Paste it into a message.', el);
   });
 
+  // the film of the song: it fills the screen when it plays, and gives the page back when it ends
+  var fb = $('[data-told-film]');
+  if (fb) fb.addEventListener('click', function () {
+    var v = document.createElement('video'), src = fb.getAttribute('data-told-film');
+    v.src = src; v.poster = src.replace('.mp4', '.webp'); v.controls = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('controlslist', 'nodownload');
+    v.setAttribute('aria-label', 'The film Somebody Told Me: a gospel song in ninety seconds. People in eighteen places ask who told you.');
+    function big() { try { var ask = v.requestFullscreen || v.webkitRequestFullscreen, p; if (ask) { p = ask.call(v); if (p && p.catch) p.catch(function () { /* it plays in its place */ }); } else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); } catch (e) { /* it plays in its place */ } }
+    v.addEventListener('ended', function () { count('Told: film to the end'); if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document); else if (v.webkitDisplayingFullscreen) v.webkitExitFullscreen(); });
+    fb.parentNode.replaceChild(v, fb); count('Told: film'); var p = v.play(); if (p && p.catch) p.catch(function () { /* the film's own button is there */ });
+    if (v.requestFullscreen || v.webkitRequestFullscreen) big(); else v.addEventListener('loadedmetadata', big, { once: true });
+    v.focus({ preventScroll: true });
+  });
   if (/utm_content=(it-was-you|birthday-card)/.test(location.search)) $('.td-sent').hidden = false;
   draw(still ? 1 : 0);
   var go = function () { play(); prepare(); };
