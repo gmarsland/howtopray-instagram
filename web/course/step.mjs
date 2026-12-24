@@ -1,5 +1,5 @@
 // Builds /course and /course/watch from their parts, and puts the functions, the webhook's road and the site map in place.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, renameSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 const here = (f) => readFileSync(new URL(f, import.meta.url), 'utf8');
 const stop = (why) => { console.error('Course: ' + why); process.exit(1); };
@@ -84,4 +84,25 @@ if (process.env.PAGES_ONLY) { console.log('Course: pages only'); } else {
     if (pv.includes(from)) pv = pv.replace(from, to); else if (!pv.includes(to)) console.error('Course: the privacy page has other words now, look at: ' + to);
   writeFileSync(priv, pv);
   console.log('Course: the page, the watch page, the pay page and the emails are in place.');
+
+  // Somebody who has just asked for the free audiobook sees the course too: one line below the player, and one at the end of the first email.
+  // The line below the player shows itself only when the server says that the course is on sale, and at which price.
+  const player = SITE + '/audiobook/listen.html', before = '<p>Would you like a copy to underline, or to give to a friend?';
+  writeFileSync(player, put(put(readFileSync(player, 'utf8'), before, `<p id="learn" hidden>Would you like to be shown how? <span></span> <b><a href="/course?utm_source=listen">See the course.</a></b></p>\n      ` + before), '</body>', `<script>${here('./listen.js')}</script>\n</body>`));
+  renameSync(ROOT + '/lib/gift.js', ROOT + '/lib/gift-before-course.js');
+  writeFileSync(ROOT + '/lib/gift.js', here('./gift.js'));
+  // Each sign-up form says what the emails tell about. The course belongs in that line.
+  let forms = 0;
+  for (const f of readdirSync(SITE, { recursive: true })) if (String(f).endsWith('.html')) {
+    const p = SITE + '/' + f, t = readFileSync(p, 'utf8'), n = t.replaceAll('about the printed book and the shop.', 'about the printed book, the course and the shop.');
+    if (n !== t) { writeFileSync(p, n); forms++; }
+  }
+  if (forms < 20) stop('the line under the sign-up form was found on ' + forms + ' pages only');
+  // The email is read here before it can be sent. The text goes to the build log.
+  const key = process.env.STRIPE_SECRET_KEY; process.env.STRIPE_SECRET_KEY = key || 'for-the-check-only';
+  const { giftEmail } = await import(new URL('file://' + process.cwd() + '/' + ROOT + '/lib/gift.js?course').href), sample = giftEmail({ firstName: 'Reader', listenUrl: 'https://example.com/listen', origin: 'https://example.com', unsubscribeUrl: 'https://example.com/off' });
+  if (!key) delete process.env.STRIPE_SECRET_KEY;
+  const seen = [sample.html, sample.text].map((x) => x.split('/course?utm_source=gift-email').length - 1).join();
+  if (seen !== '1,1' && process.env.COURSE_SALE !== 'off') stop('the first email has the course ' + seen + ' times');
+  console.log('Course: the player, the first email and ' + forms + ' sign-up forms name it. The end of that email: ' + sample.text.slice(sample.text.indexOf('Jesus is the healer.')).replace(/\n+/g, ' | '));
 }
