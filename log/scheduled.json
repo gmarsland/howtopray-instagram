@@ -2233,8 +2233,8 @@
   "kind": "reel",
   "slot": "mixed",
   "due_at": "2027-01-09T10:53Z",
-  "status": "scheduled",
-  "note": "four day mix of 24 December; words in log/posts.json"
+  "status": "draft",
+  "note": "Held 24 December: the words on the shirt stand double at the end."
  },
  {
   "queue_id": "x-cold",

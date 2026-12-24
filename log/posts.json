@@ -6078,7 +6078,7 @@
   "key": "l-disco2",
   "channel": "instagram",
   "due_at": "2027-01-09T10:53Z",
-  "status": "scheduled",
+  "status": "draft",
   "buffer_post_id": "6b2ccfdea67e7d5caa7ba3aa",
   "asset": "6b2d11cda757e353b427e18c",
   "film": "5 seconds",
@@ -6093,7 +6093,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": "Held 24 December: the words on the shirt stand double at the end."
  },
  {
   "key": "p-steps",
