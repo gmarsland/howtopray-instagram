@@ -1,0 +1,190 @@
+{
+ "pic": "hand",
+ "close": 1104.51,
+ "chapters": [
+  {
+   "t": 24.63,
+   "title": "What do I say when I pray for someone I love?",
+   "pics": [
+    [
+     24.63,
+     "bed"
+    ],
+    [
+     57.67,
+     "table"
+    ]
+   ]
+  },
+  {
+   "t": 97.66,
+   "title": "No pressure, and no magic words",
+   "pics": [
+    [
+     97.66,
+     "heart"
+    ],
+    [
+     127.17,
+     "voice"
+    ]
+   ]
+  },
+  {
+   "t": 160.84,
+   "title": "What James says to the sick",
+   "pics": [
+    [
+     160.84,
+     "bible"
+    ],
+    [
+     229.08,
+     "oil"
+    ]
+   ]
+  },
+  {
+   "t": 247.39,
+   "title": "No blame, and no promises",
+   "pics": [
+    [
+     247.39,
+     "shield"
+    ],
+    [
+     324.68,
+     "letter"
+    ]
+   ]
+  },
+  {
+   "t": 407.08,
+   "title": "A car, the rain and a friend",
+   "pics": [
+    [
+     407.08,
+     "road"
+    ],
+    [
+     422.99,
+     "needle"
+    ],
+    [
+     488.31,
+     "voice"
+    ],
+    [
+     504.18,
+     "hand"
+    ]
+   ]
+  },
+  {
+   "t": 554.07,
+   "title": "Show me what you could not do before",
+   "pics": [
+    [
+     554.07,
+     "upright"
+    ]
+   ]
+  },
+  {
+   "t": 607.64,
+   "title": "Keep seeing your doctor",
+   "pics": [
+    [
+     607.64,
+     "doctor"
+    ]
+   ]
+  },
+  {
+   "t": 693.27,
+   "title": "Five simple steps for tonight",
+   "pics": [
+    [
+     693.27,
+     "voice"
+    ],
+    [
+     757.8,
+     "ear"
+    ],
+    [
+     801.8,
+     "hand"
+    ],
+    [
+     831.75,
+     "bible"
+    ],
+    [
+     856.22,
+     "crown"
+    ]
+   ]
+  },
+  {
+   "t": 900.87,
+   "title": "Not a formula",
+   "pics": [
+    [
+     900.87,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 975.02,
+   "title": "“What would you like Jesus to do for you?”",
+   "pics": [
+    [
+     975.02,
+     "door"
+    ]
+   ]
+  },
+  {
+   "t": 1023.95,
+   "title": "One thing to do this week",
+   "pics": [
+    [
+     1023.95,
+     "letter"
+    ]
+   ]
+  },
+  {
+   "t": 1059.19,
+   "title": "Pray with us",
+   "pics": [
+    [
+     1059.19,
+     "kneel"
+    ]
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "t": 186,
+   "d": 18,
+   "text": "Is any one of you sick? He should call the elders of the church to pray over him and anoint him with oil in the name of the Lord. And the prayer offered in faith will restore the one who is sick. The Lord will raise him up.",
+   "ref": "From James 5:14–15"
+  },
+  {
+   "t": 769,
+   "d": 9,
+   "text": "“What do you want Me to do for you?” Jesus asked.",
+   "ref": "From Mark 10:51"
+  },
+  {
+   "t": 861,
+   "d": 9,
+   "text": "In the name of Jesus Christ of Nazareth, get up and walk!",
+   "ref": "From Acts 3:6"
+  }
+ ]
+}
