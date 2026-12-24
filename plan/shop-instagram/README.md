@@ -30,6 +30,7 @@ Three more clothing pictures (four hoodie backs, four T-shirt backs, "Christian 
 
 ## Before booking (24 December 2026)
 
-- Only posts with `"book": true` in plan.json go into Buffer; the films are there already (buffer-assets.json).
-- "A new year" is being made again with new scenes. Ask the thread "Make reels for every shop item" for the version Graham has said yes to, and use that one.
+- Only posts with `"book": true` in plan.json go into Buffer. The films are there already (buffer-assets.json). A post with `"waiting"` waits for a new cut that Graham has said yes to; ask the thread "Make reels for every shop item".
+- No film that repeats another one's clips (Graham, 24 December): "My friend is sick" and "Look Again" are out. These days win over older ones above.
 - "One, two, three, pray!", 90 seconds: Graham's yes for all channels, 24 December, 5.46 pm Melbourne.
+- Look at the book's Instagram in Buffer first: not the same film on the same US day.
