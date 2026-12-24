@@ -46,10 +46,16 @@
   "downhill": {
    "page": "/films",
    "at": "<section class=\"fs\" id=\"songs\""
+  },
+  "who-pays": {
+   "page": "/read",
+   "at": "</main>",
+   "gap": "2.6rem"
   }
  },
  "shelf": [
   "still-awake",
+  "who-pays",
   "what-do-i-bring",
   "one-two-three-pray",
   "downhill",

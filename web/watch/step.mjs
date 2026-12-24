@@ -11,7 +11,7 @@ export default (get, root = './') => {
   const all = JSON.parse(get('films.json')).filter((f) => !f.off), P = JSON.parse(get('places.json')), by = Object.fromEntries(all.map((f) => [f.id, f]));
   const file = (f, end) => `${NEW}${f.id}-v${f.v}${end}`;
   const data = (f) => `data-film="${file(f, '.mp4')}" data-first="${file(f, '-first.mp4')}" data-still="${file(f, '.webp')}" data-words="${file(f, '.vtt')}" data-id="${f.id}" data-t="${e(f.t)}" data-say="${e(f.say)}" data-who="${e(f.who)}" data-home="${f.home}" data-go="${e(f.go)}"`;
-  const win = (f, { h = 'h2', tag = 'section', own = false } = {}) => `<${tag} class="fh" id="film" style="--still:url(${file(f, '.webp')})" aria-labelledby="film-h"><div class="fh-in">
+  const win = (f, { h = 'h2', tag = 'section', own = false, gap = '' } = {}) => `<${tag} class="fh" id="film" style="--still:url(${file(f, '.webp')})${gap ? ';margin-top:' + gap : ''}" aria-labelledby="film-h"><div class="fh-in">
   <a class="fh-look" href="${own ? file(f, '.mp4') : '/watch/' + f.id}" ${data(f)} aria-label="Play the film ${e(f.t)}, ${long(f.s)}, with sound"><img src="${file(f, '.webp')}" alt="" width="720" height="1280" ${own ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">${PLAY}</a>
   <div class="fh-say"><p class="fh-len">A film, ${long(f.s)}</p><${h} id="film-h">${e(f.q)}</${h}><p>${e(f.line)}</p>
     <div class="fh-acts"><a class="fh-b" href="${own ? file(f, '.mp4') : '/watch/' + f.id}" data-film="1">Watch it</a><button type="button" class="fh-b line" data-send data-id="${f.id}" data-t="${e(f.t)}" data-say="${e(f.say)}">Send it to a friend</button></div><p class="fh-said" role="status"></p>${own ? `<p class="wp-next"><a href="${f.home}?utm_source=film&amp;utm_content=${f.id}">${e(f.go)}</a></p>` : ''}</div>
@@ -45,8 +45,8 @@ export default (get, root = './') => {
   // 3. the page of each film
   mkdirSync(root + 'public/watch', { recursive: true });
   for (const f of all) {
-    const url = SITE + '/watch/' + f.id, title = f.q === f.t ? `${f.t} A film, ${long(f.s)}` : `${f.q} A film: ${f.t}`, words = String(get('files/' + f.id + '-v' + f.v + '.vtt')).split('\n\n').slice(1).map((b) => b.split('\n').slice(1).join(' ').trim()).filter(Boolean);
-    const say = `${f.line} A film, ${long(f.s)}, to watch and to send.`, ld = { '@context': 'https://schema.org', '@type': 'VideoObject', name: f.q === f.t ? f.t : `${f.q} ${f.t}`, description: say, thumbnailUrl: [SITE + file(f, '.webp')], uploadDate: '2026-12-24T22:00:00+11:00', duration: `PT${Math.floor(f.s / 60)}M${f.s % 60}S`, contentUrl: SITE + file(f, '.mp4'), url };
+    const url = SITE + '/watch/' + f.id, title = f.q === f.t ? `${f.t} A film, ${long(f.s)}` : `${f.q} A film: ${f.t}`, words = String(get('files/' + f.id + '-v' + f.v + '.vtt')).split('\n\n').slice(1).map((b) => b.split('\n').slice(1).join(' ').trim()).filter(Boolean); if (words.length % 2) words.push(words.splice(-2).join(' '));
+    const say = `${f.line} A film, ${long(f.s)}, to watch and to send.`, ld = { '@context': 'https://schema.org', '@type': 'VideoObject', name: f.q === f.t ? f.t : `${f.q} ${f.t}`, description: say, thumbnailUrl: [SITE + file(f, '.webp')], uploadDate: f.up || '2026-12-24T22:00:00+11:00', duration: `PT${Math.floor(f.s / 60)}M${f.s % 60}S`, contentUrl: SITE + file(f, '.mp4'), url };
     const more = order.filter((c) => c.href !== '/watch/' + f.id), at = all.indexOf(f), four = [...more.slice(at), ...more].slice(0, 4);
     write(`/watch/${f.id}.html`, `<!DOCTYPE html>
 <html lang="en">
@@ -84,7 +84,7 @@ ${top.replace(' aria-current="page"', '')}
 ${win(f, { h: 'h1', tag: 'div', own: true })}
 </main>
 </div>
-<section class="wp-words" aria-label="The words of the film">${f.verse ? `<blockquote>“${e(f.verse[0])}”<cite>${e(f.verse[1])}</cite></blockquote>` : ''}${f.from ? `<p>${e(f.from)}</p>` : ''}<p>The people, the places and the song are made with artificial intelligence.</p>
+<section class="wp-words" aria-label="The words of the film">${f.verse ? `<blockquote>“${e(f.verse[0])}”<cite>${e(f.verse[1])}</cite></blockquote>` : ''}${f.from ? `<p>${e(f.from)}</p>` : ''}${f.note ? `<p>${e(f.note)}</p>` : ''}<p>The people, the places and the song are made with artificial intelligence.</p>
 <details><summary>Read the words of the film</summary><dl>${words.map((w, i) => i % 2 ? `<dd>${e(w)}</dd>` : `<dt>${e(w)}</dt>`).join('')}</dl></details></section>
 <nav class="wp-then" aria-labelledby="then-h"><h2 id="then-h">Where to go from here</h2><p><a class="fh-b" href="${f.home}?utm_source=film&amp;utm_content=${f.id}">${e(f.go)}</a></p><p>${f.then.map(([h, w]) => `<a href="${h}?utm_source=film&amp;utm_content=${f.id}">${e(w)}</a>`).join('')}</p></nav>
 ${shelf(four, 'What else do people ask?', '', 'more')}
@@ -98,7 +98,7 @@ ${js}
 `);
   }
   // 4. one page with every film
-  const say = 'Every film in one place. Each one asks a question that people ask, and lasts 90 seconds or less.', wall = [...order, ...P.shop];
+  const say = 'Every film in one place. Each one asks a question that people ask, and is over in a minute and a half.', wall = [...order, ...P.shop];
   write('/watch.html', `<!DOCTYPE html>
 <html lang="en">
 <head>
