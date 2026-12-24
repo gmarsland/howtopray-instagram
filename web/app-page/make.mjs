@@ -67,7 +67,7 @@ const page = (open) => `<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400;1,700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="${F}app.css?5">
+<link rel="stylesheet" href="${F}app.css?6">
 <script>document.documentElement.classList.add('js')</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
@@ -199,8 +199,8 @@ ${four.map(card).join('\n')}
     <p class="lede" style="margin-top:16px">Were you invited? It is on the web, so there is nothing to download. You join with your mobile number from Australia or New Zealand, and a code comes to your phone.</p>
     <p style="margin-top:26px"><a class="btn navy" href="/app">Open the app</a></p>
     <h3 style="margin-top:64px">Everyone else comes later.</h3>
-    <p class="lede" style="margin-top:10px">Leave your email. I will write to you when you can join.</p>` : `<h2>Be told when you can join.</h2>
-    <p class="lede" style="margin-top:16px">The app opens soon. It opens first to people who are invited. Leave your email. I will write to you when you can join.</p>`}
+    <p class="lede" style="margin-top:10px">Leave your email. I will write to you when you can join.</p>` : `<h2>I will write to you when you can join.</h2>
+    <p class="lede" style="margin-top:16px">The app opens soon. It opens first to people who are invited. Leave your email here.</p>`}
     <form action="/api/subscribe" method="post" novalidate data-tell="${open ? 'the-app-elsewhere' : 'the-app'}">
       <div class="f2"><div><label for="fn">First name</label><input id="fn" name="firstName" autocomplete="given-name" required maxlength="60"></div>
       <div><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254"></div></div>
@@ -229,7 +229,7 @@ ${four.map(card).join('\n')}
 
 <section id="today" class="part light">
   <div class="wrap grid">
-    <div data-in><h2>Where it stands today</h2><p>${open ? `The app is open on the web, first to people who are invited, in Australia and New Zealand. We will open to more people, and in more countries, when we can. The short film higher up shows the real app. There is no iPhone or Android app yet. They come after.` : `Most of the app is built, and it is running on a test system. The short film higher up shows the real app. It opens soon, first to people who are invited. It is on the web, so there is nothing to download. Apps for iPhone and Android come after.`}</p><p>A Kickstarter campaign is coming too. A pledge helps build the app, so that every person can use it free. It is not open yet.</p></div>
+    <div data-in><h2>${open ? 'Where it stands today' : 'Is it ready? Nearly.'}</h2><p>${open ? `The app is open on the web, first to people who are invited, in Australia and New Zealand. We will open to more people, and in more countries, when we can. The short film higher up shows the real app. There is no iPhone or Android app yet. They come after.` : `Most of the app is built, and it is running on a test system. The short film higher up shows the real app. It opens soon, first to people who are invited. It is on the web, so there is nothing to download. Apps for iPhone and Android come after.`}</p></div>
     <div data-in><h2>What I do not promise</h2><p>I do not promise that anyone will be healed, and nobody who is still sick is to blame. This app is not medical advice. Keep seeing your doctor, and keep taking what your doctor gives you. In an emergency, call emergency services first.</p><p>Jesus is the healer.</p></div>
     <div data-in><h2>Prayer is not for sale</h2><p>Prayer is free for everyone who asks, whether they give or not. You never need to pay to be prayed for.</p><p>Graham Marsland</p></div>
     <div data-in><h2>How this page was made</h2><p>The moving pictures and the songs were made with AI. The people and the places in them are made up. The screens of the app are real.</p></div>
