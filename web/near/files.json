@@ -1,0 +1,22 @@
+{
+ "files/apple-touch-icon.png": "c06d45f0d1fc3f229a1cccd7d487198e4a5ce310",
+ "files/films/near-v1/carlito-italic-400-ext.woff2": "91528b184514576d94340cd4c3245e76689dc485",
+ "files/films/near-v1/carlito-italic-400.woff2": "a80e6b1dbfbe33703e8c3a3773def64d6c3836aa",
+ "files/films/near-v1/carlito-normal-400-ext.woff2": "1a4688eda54585f9beb81ad22d7e69fd895f4137",
+ "files/films/near-v1/carlito-normal-400.woff2": "bb778f4b2a6a86cb6aaa75e9eebeb76b539ac209",
+ "files/films/near-v1/carlito-normal-700-ext.woff2": "15ff717be38c522927840b3a1a3a3ea6daa44fc0",
+ "files/films/near-v1/carlito-normal-700.woff2": "05b6dea8269204c12361b8a4e18b39d51d41ec7d",
+ "files/films/near-v1/fonts.css": "df7006f9fcb819b459c720422e56cb6479959ab5",
+ "files/films/near-v1/gelasio-italic-400-ext.woff2": "c2de183c974c3e96097c627d14898cd4180b9405",
+ "files/films/near-v1/gelasio-italic-400.woff2": "1e5ada3046865d7fe3f1524017d677fa561004bf",
+ "files/films/near-v1/gelasio-normal-400-ext.woff2": "b5cfb97dc4db31bd666a14f21ec7119732e75fa7",
+ "files/films/near-v1/gelasio-normal-400.woff2": "da8885bad5fb547c415d0de0edf8b76a5595dd71",
+ "files/films/near-v1/near.js": "a523a353c7d62c2ced2e92e722162c00fdfeb3c7",
+ "files/films/near-v1/together.css": "d50962d27a80bfd707eac9606c86a4dd1aa2bb7b",
+ "files/films/near-v1/together.js": "d0ffd445015a8cc2f6b23d9ce5b9b19ea2e3b8db",
+ "files/icon-192.png": "3a46813c672c6aa04631ddcfa16169e50c13b82d",
+ "files/icon-512.png": "446da8cabe53658a8402b7891ecb53ce3aad9f2c",
+ "files/link/together.jpg": "e9b87733970c4614e8e25a014c6d9415d34db4e3",
+ "files/manifest.webmanifest": "ff5b6a88f800ee78c57215ce98eade8c8858f176",
+ "step.mjs": "9af5c512543bef83738bc6446752e5e552b5fbc5"
+}

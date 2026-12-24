@@ -1,0 +1,48 @@
+{
+  "name": "How to Pray for the Sick",
+  "short_name": "Pray",
+  "description": "A free prayer for someone who is sick.",
+  "id": "/pray",
+  "start_url": "/pray?utm_source=home-screen",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b142b",
+  "theme_color": "#0b142b",
+  "lang": "en",
+  "categories": [
+    "lifestyle",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Pray for someone",
+      "url": "/pray#them"
+    },
+    {
+      "name": "It is 2 am",
+      "url": "/night"
+    },
+    {
+      "name": "Send a prayer",
+      "url": "/send"
+    }
+  ]
+}
