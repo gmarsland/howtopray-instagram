@@ -686,8 +686,8 @@
   "cover": "p-late.jpg",
   "comment": "Who is the oldest person who ever prayed for you? (The shop is the first link on our channel. Tap our name.)",
   "size": 10194941,
-  "et_day": "2027-01-01",
-  "melbourne": "Jan 2, 2027 4:00 AM"
+  "et_day": "",
+  "melbourne": "waits: after 7 January"
  },
  "p-stone": {
   "title": "What if it weighs too much? | Watch the stone",
@@ -803,7 +803,7 @@
   "cover": "b-ask.jpg",
   "comment": "Which of the six questions is yours? (A free prayer is the third link on our channel. Tap our name.)",
   "et_day": "2027-01-05",
-  "melbourne": "2027-01-05T23:52"
+  "melbourne": "Jan 5, 2027 11:52 PM"
  },
  "gift90": {
   "title": "A birthday gift for Jesus: what will you get Him?",
@@ -822,7 +822,7 @@
   "list": "Gifts for someone who is sick",
   "cover": "g-calendar.jpg",
   "et_day": "2027-01-02",
-  "melbourne": "2027-01-02T23:43",
+  "melbourne": "Jan 2, 2027 11:43 PM",
   "comment": "Who will you pray for in 2027?"
  },
  "g-piece": {
@@ -831,7 +831,7 @@
   "list": "Gifts for someone who is sick",
   "cover": "g-piece.jpg",
   "et_day": "2027-01-03",
-  "melbourne": "2027-01-03T23:46",
+  "melbourne": "Jan 3, 2027 11:46 PM",
   "comment": "Who would you save the last piece for?"
  },
  "g-sheep": {
@@ -840,7 +840,7 @@
   "list": "Gifts for someone who is sick",
   "cover": "g-sheep.jpg",
   "et_day": "2027-01-04",
-  "melbourne": "2027-01-04T23:49",
+  "melbourne": "Jan 4, 2027 11:49 PM",
   "comment": "Who is the one you are praying for?"
  },
  "g-cushion": {
@@ -849,7 +849,25 @@
   "list": "Gifts for someone who is sick",
   "cover": "g-cushion.jpg",
   "et_day": "2027-01-06",
-  "melbourne": "2027-01-06T23:55",
+  "melbourne": "Jan 6, 2027 11:55 PM",
   "comment": "What helps you to sleep in a storm?"
+ },
+ "ny30": {
+  "title": "How to start a new year with Jesus | Start with His name",
+  "desc": "Start the new year with Jesus. Nobody knows what is in this year. We know who is in it.\n\n\"Jesus Christ is the same yesterday and today and forever.\" Hebrews 13:8\n\nThe 2027 calendar, a year of healing Scripture: https://jesusisthehealer.shop/shop/calendar?g=2027-wall-calendar--a-year-of-healing-scripture&utm_source=youtube-shop&utm_medium=short&utm_content=a-new-year\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nTo open the shop, tap our name and then the first link.\n\nWho would you like to walk into this year with? Send it to them.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #newyear #newyear2027 #prayer #christianclothing",
+  "list": "Start here: Somebody Told Me",
+  "cover": "ny30.jpg",
+  "comment": "Who would you like to walk into this year with?",
+  "et_day": "2026-12-26",
+  "melbourne": "Dec 27, 2026 4:00 AM"
+ },
+ "hp35": {
+  "title": "How to pray for someone who is sick | Seven questions, one song",
+  "desc": "How to pray for someone who is sick. Ask: \"Can I pray for you?\" Ask what they need. Ask before you put a hand on a shoulder. Use the name of Jesus. Then ask what has changed, and pray again.\n\nThe book: https://howtoprayforthesickandexpectamiracle.com\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=how-to-pray\n\nTo open the shop, tap our name and then the first link.\n\nSave this, and send it to somebody who loves somebody who is sick.\n\nIf you are still sick, you are not to blame. Jesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #howtopray #prayforthesick #healingprayer #christianclothing",
+  "list": "Learn to pray for someone who is sick",
+  "cover": "hp35.jpg",
+  "comment": "Which of the seven questions is yours?",
+  "et_day": "2027-01-01",
+  "melbourne": "Jan 2, 2027 4:00 AM"
  }
 }
