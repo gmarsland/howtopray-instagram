@@ -3884,7 +3884,7 @@
  {
   "key": "sf-queue",
   "channel": "instagram",
-  "due_at": "2027-01-02T09:35Z",
+  "due_at": "2027-01-02T12:50Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d2664cf4001168b8020e6",
   "asset": "6b2d25b7a8521f015f9b7ff8",
@@ -5517,7 +5517,7 @@
  {
   "key": "u-stone",
   "channel": "instagram",
-  "due_at": "2027-01-02T12:50Z",
+  "due_at": "2027-01-26T09:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cecb9f4651c6202ec3663",
   "asset": "6b2d3ee9af692e3df913f376",
@@ -8178,7 +8178,7 @@
  {
   "key": "s-liftdoors",
   "channel": "instagram",
-  "due_at": "2027-01-15T09:00Z",
+  "due_at": "2027-01-16T10:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2b719ced2050aa4fc49",
   "asset": "6b2d4a42df13c6a677efcaf1",
@@ -8321,7 +8321,7 @@
  {
   "key": "m-33",
   "channel": "instagram",
-  "due_at": "2027-01-16T09:00Z",
+  "due_at": "2027-01-15T09:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd091b187c1e57ca84bd3",
   "asset": "6b2d58d4046e2402d347e193",
@@ -9144,6 +9144,158 @@
    "#hebrews13",
    "#freeaudiobook",
    "#sameyesterdaytodayforever"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  }
+ },
+ {
+  "key": "visit-say",
+  "channel": "instagram",
+  "due_at": "2027-01-04T18:10Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d6bfb799bc4be8f31e6e7",
+  "asset": "6b2d6bd1df13c6a677effbb7",
+  "film": "5 seconds",
+  "caption": "You are standing beside somebody who is sick, and you do not know how to begin.\n\nAsk first. Then say one name: Jesus.\n\nSend this to everybody who visits the sick with you.\n\nOne page to read before you go in, free:\nHowToPrayForTheSickAndExpectAMiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The pictures are made with AI.\n\n#hospitalvisit #whattosay #prayforthesick",
+  "hashtags": [
+   "#hospitalvisit",
+   "#whattosay",
+   "#prayforthesick"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  }
+ },
+ {
+  "key": "parent-bus",
+  "channel": "instagram",
+  "due_at": "2027-01-02T09:35Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d6bfcbc1a406ff0b91774",
+  "asset": "6b2d6bd310687ba0faffdfa2",
+  "film": "5 seconds",
+  "caption": "The last bus home, and she has no words left.\n\nIf you have none tonight either, borrow these. It is not your fault.\n\nIf you know a mum or a dad like her, tell them tonight: I am praying for your child.\n\nA prayer for a sick child, free:\nHowToPrayForTheSickAndExpectAMiracle.com/prayer-for-my-sick-child\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The pictures are made with AI.\n\n#prayerforachild #sickchild #romans8",
+  "hashtags": [
+   "#prayerforachild",
+   "#sickchild",
+   "#romans8"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  }
+ },
+ {
+  "key": "visit-bring",
+  "channel": "instagram",
+  "due_at": "2027-01-14T23:00Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d6bfdbc1a406ff0b91775",
+  "asset": "6b2d6bd405ee39ca3ea6ba55",
+  "film": "5 seconds",
+  "caption": "He came with a ladder, a lamp, a trumpet and the flowers. She wanted a hand to hold.\n\nWho could you visit this week? Write one first name.\n\nSend this to everybody who visits the sick with you.\n\nWhat to say, what never to say, and how to pray in a hospital room, free:\nHowToPrayForTheSickAndExpectAMiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The pictures are made with AI.\n\n#visitingthesick #hospitalvolunteer #matthew25",
+  "hashtags": [
+   "#visitingthesick",
+   "#hospitalvolunteer",
+   "#matthew25"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  }
+ },
+ {
+  "key": "visit-ask",
+  "channel": "instagram",
+  "due_at": "2027-01-09T00:20Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d6bfd780f48bf2a7a0b18",
+  "asset": "6b2d6bd610687ba0faffdfa5",
+  "film": "5 seconds",
+  "caption": "Five words in the rain. And if they say no, sit down anyway.\n\n“Carry one another’s burdens.” (From Galatians 6:2)\n\nWho will you ask this week? Share this with your church’s visiting team.\n\nHow to pray for a sick friend, free:\nHowToPrayForTheSickAndExpectAMiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The pictures are made with AI.\n\n#canIprayforyou #galatians6 #churchfamily",
+  "hashtags": [
+   "#canIprayforyou",
+   "#galatians6",
+   "#churchfamily"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  }
+ },
+ {
+  "key": "parent-bus",
+  "channel": "youtube",
+  "due_at": "2027-01-14T08:00Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d6bfe17c09749fe14844b",
+  "asset": "6b2d6bd310687ba0faffdfa2",
+  "film": "5 seconds",
+  "caption": "The last bus home, and she has no words left. If you have none tonight either, borrow these. It is not your fault.\n\nA prayer for a sick child, free:\nHowToPrayForTheSickAndExpectAMiracle.com/prayer-for-my-sick-child\n(A link does not open in a Short, so please type it in.)\n\nIf you know a mum or a dad like her, tell them tonight: I am praying for your child.\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The pictures are made with AI.\n\n#prayerforachild #sickchild #romans8",
+  "hashtags": [
+   "#prayerforachild",
+   "#sickchild",
+   "#romans8"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  }
+ },
+ {
+  "key": "visit-say",
+  "channel": "youtube",
+  "due_at": "2027-01-16T00:00Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d6bff780f48bf2a7a0bba",
+  "asset": "6b2d6bd1df13c6a677effbb7",
+  "film": "5 seconds",
+  "caption": "You are standing beside somebody who is sick, and you do not know how to begin. Ask first. Then say one name: Jesus.\n\nOne page to read before you go in, free:\nHowToPrayForTheSickAndExpectAMiracle.com/how-to-pray-for-a-sick-friend\n(A link does not open in a Short, so please type it in.)\n\nSend this to everybody who visits the sick with you.\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The pictures are made with AI.\n\n#hospitalvisit #whattosay #prayforthesick",
+  "hashtags": [
+   "#hospitalvisit",
+   "#whattosay",
+   "#prayforthesick"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  }
+ },
+ {
+  "key": "visit-bring",
+  "channel": "youtube",
+  "due_at": "2027-01-19T00:00Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d6c0061e424a9f8b0ec17",
+  "asset": "6b2d6bd405ee39ca3ea6ba55",
+  "film": "5 seconds",
+  "caption": "He came with a ladder, a lamp, a trumpet and the flowers. She wanted a hand to hold.\n\nWhat to say, what never to say, and how to pray in a hospital room, free:\nHowToPrayForTheSickAndExpectAMiracle.com/how-to-pray-for-a-sick-friend\n(A link does not open in a Short, so please type it in.)\n\nWho could you visit this week? Write one first name.\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The pictures are made with AI.\n\n#visitingthesick #hospitalvolunteer #matthew25",
+  "hashtags": [
+   "#visitingthesick",
+   "#hospitalvolunteer",
+   "#matthew25"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  }
+ },
+ {
+  "key": "visit-ask",
+  "channel": "youtube",
+  "due_at": "2027-01-23T00:00Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d6c0017c09749fe14844d",
+  "asset": "6b2d6bd610687ba0faffdfa5",
+  "film": "5 seconds",
+  "caption": "Five words in the rain. And if they say no, sit down anyway. “Carry one another’s burdens.” (From Galatians 6:2)\n\nHow to pray for a sick friend, free:\nHowToPrayForTheSickAndExpectAMiracle.com/how-to-pray-for-a-sick-friend\n(A link does not open in a Short, so please type it in.)\n\nWho will you ask this week?\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The pictures are made with AI.\n\n#canIprayforyou #galatians6 #churchfamily",
+  "hashtags": [
+   "#canIprayforyou",
+   "#galatians6",
+   "#churchfamily"
   ],
   "numbers": {
    "48h": null,
