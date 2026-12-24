@@ -41,7 +41,7 @@
 
   // Pictures through Vercel's image service, at the size the screen needs; the original address if that fails.
   var HOSTS = /^https:\/\/(imgproxy\.fourthwall\.(dev|com)|cdn\.fourthwall\.com)\//;
-  var OWN = /^\/(shop-people\/[0-9a-f]{8}|rise\/[a-z]+|covers\/[a-z]+|sets\/puzzle-[a-z]+)\.webp$/;
+  var OWN = /^\/(shop-people\/[0-9a-f]{8}|rise\/[a-z]+|covers\/[a-z]+|sets\/puzzle-[a-z]+|back\/[a-z0-9-]+)\.webp$/;
   function opt(src, w) { return OWN.test(src) ? (w > 640 ? src : src.replace('.webp', '-s.webp')) : HOSTS.test(src) ? BOOK + '/_vercel/image?url=' + encodeURIComponent(src) + '&w=' + w + '&q=75' : src; }
   function srcset(src) { return OWN.test(src) ? src.replace('.webp', '-s.webp') + ' 600w, ' + src + ' 1200w' : HOSTS.test(src) ? [384, 640, 828, 1200].map(function (w) { return opt(src, w) + ' ' + w + 'w'; }).join(', ') : ''; }
   // A plain picture is cut out, with nothing behind it: its own stage set stands there (lib/stage.mjs). The picture itself is not changed.

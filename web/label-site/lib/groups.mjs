@@ -6,6 +6,7 @@ import { read } from './named.mjs';
 import { SITE, BOOK } from './shell.mjs';
 import { withShades } from './shades.mjs';
 import { withWords } from './words.mjs';
+import { crewBack } from './crew.mjs';
 
 export const listOf = async () => withWords(withShades(await (await fetch(BOOK + '/api/shop?view=list', { signal: AbortSignal.timeout(8000) })).json()));
 
@@ -55,7 +56,9 @@ export const linkOf = (g, v) => SITE + '/shop/' + g.piece.slug + '?g=' + encodeU
 export const sources = (c) => ((c.photos || []).map((f) => f.src).filter(Boolean).length ? c.photos.map((f) => f.src).filter(Boolean) : [c.image]);
 export const markOf = (src) => createHash('sha256').update(src).digest('hex').slice(0, 8);
 // A picture's own address on this site (api/pic.mjs): a JPEG that says in its own data how it was made.
-export const picsOf = (c) => sources(c).map((src, i) => `${SITE}/pic/${c.p.id}/${encodeURIComponent(c.key)}/${i}-${markOf(src)}.jpg`);
+// a jumper's back goes out with its code laid flat (lib/crew.mjs), so it has a mark of its own
+export const markAt = (p, c, i) => markOf(sources(c)[i] + (crewBack(p, c) === i ? '#flat' : ''));
+export const picsOf = (c) => sources(c).map((src, i) => `${SITE}/pic/${c.p.id}/${encodeURIComponent(c.key)}/${i}-${markAt(c.p, c, i)}.jpg`);
 
 export function describe(g, most) {
   const w = g.items[0].words || {}, all = [w.receive, w.gospel].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim() || nameOf(g);

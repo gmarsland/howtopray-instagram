@@ -19,6 +19,7 @@
     { "source": "/postage-and-returns", "destination": "/postage-and-returns.html" },
     { "source": "/shop/:slug", "destination": "/api/piece?slug=:slug" },
     { "source": "/pic/:piece/:colour/:file", "destination": "/api/pic?piece=:piece&colour=:colour&file=:file" },
+    { "source": "/back/:file", "destination": "/api/back?file=:file" },
     { "source": "/products.xml", "destination": "/api/products" },
     { "source": "/checkout", "destination": "/api/checkout" },
     { "source": "/sitemap.xml", "destination": "/api/sitemap" }

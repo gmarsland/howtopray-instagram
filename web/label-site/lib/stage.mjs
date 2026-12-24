@@ -5,6 +5,7 @@
 // A set belongs to one picture: the piece's address, the colour, and "back", "front" or the picture's place. Its shadow has the shape of that piece.
 import { createHash } from 'node:crypto';
 import { SETS } from './sets.mjs';
+import { crewBack, flatOf } from './crew.mjs';
 const nameOf = (slug, colour, which) => createHash('md5').update(`${slug}|${colour}|${which}`).digest('hex').slice(0, 8);
 export const setOf = (slug, colour, which) => { const n = nameOf(slug, colour, which); return SETS.has(n) ? '/sets/' + n + '.webp' : ''; };
 // where the back is in Fourthwall's order (the same rule as backAt in shop-ui.js)
@@ -25,6 +26,7 @@ export function withSets(s) {
     if (PUZZLES[p.slug] && c.photos[0]) c.photos[0].dressed = '/sets/puzzle-' + PUZZLES[p.slug] + '.webp';
     if (/^crew-socks-/.test(p.slug) && c.photos.length === 2) c.photos.reverse(); // the socks on somebody's feet first, the sheet with the print after
     const hb = heroBack(p, c); if (hb >= 0) c.photos[hb].kind = 'back';
+    const cb = crewBack(p, c); if (cb >= 0) c.photos[cb].dressed = flatOf(p, c); // the same picture with the code flat, so that a phone can open it
     const back = hb < 0 && /-jesus-is-the-healer$/.test(p.slug) && !/^heavyweight-crew/.test(p.slug) ? -1 : backAt(p, c);
     c.photos.forEach((f, i) => { const set = setOf(p.slug, c.key, i) || setOf(p.slug, c.key, i === back ? 'back' : f.kind === 'front' ? 'front' : ''); if (set) f.set = set; });
   }
