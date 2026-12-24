@@ -1,22 +1,22 @@
 // The course: reads its pages, pictures and functions from one fixed commit, checks each one, and puts them on the site.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/018a9042974a74593cb5b25a0e51081dd337c9a9/web/course/';
-for (const d of ['public/films/course-v1', 'public/course', 'api/course', 'lib', 'scripts/course']) mkdirSync(d, { recursive: true });
+const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/d9d68ad8725fd16b92fdda52edd8d89ff49523fc/web/course/';
+for (const d of ['public/films/course-v1', 'public/course/sheets', 'api/course', 'lib', 'scripts/course']) mkdirSync(d, { recursive: true });
 await Promise.all([
-  ['lib/course.js', 'lib/course.js', 'a2ef7c5a18940f17e04b73d03aa6880fa72db88f'],
+  ['lib/course.js', 'lib/course.js', 'c6756376bbc2cadab55a86df817929340724ad2e'],
   ['api/checkout.js', 'api/course/checkout.js', 'd177aa2232e5aaec7e1678bf45d368d27c34be88'],
   ['api/open.js', 'api/course/open.js', 'ec99e8b1c6567395312bc374a7d2d289c3199ffe'],
   ['api/send-link.js', 'api/course/send-link.js', '8bb456ae92602f2ef400343bb4ce1fdd32359904'],
   ['api/status.js', 'api/course/status.js', '81d4ddaa70ebc19ff01320ed3c81d3a868935521'],
-  ['step.mjs', 'scripts/course/step.mjs', 'dab551b2d4566fbe0bd2712e5959d0df223f6cf2'],
+  ['step.mjs', 'scripts/course/step.mjs', '4cd4cc01c3e7b6b162083c632055c51ad6c161b3'],
   ['films.json', 'scripts/course/films.json', '5df00a15160e0ce6cb9f3eac2788fecbf1de6f27'],
   ['film.json', 'scripts/course/film.json', '3f1009bc5f1308aad60dc329a21621a7e6e2ecc3'],
   ['hall.html', 'scripts/course/hall.html', 'eb6764bbecac79dba3618b375fd9410f9c3493e9'],
-  ['page.html', 'scripts/course/page.html', '9af0f20a9dd3fc19b48b7ad7cf842e9777da0a8d'],
-  ['page.js', 'scripts/course/page.js', '8dc03c706ace2232e019dd922e31fe1d1ad60cf6'],
-  ['watch.html', 'scripts/course/watch.html', '92d723d461631825e0b14119e1c21edceb8b09d0'],
-  ['watch.js', 'scripts/course/watch.js', '7a23e773fe6dbab9243e8c228f2b568ff21ffc30'],
+  ['page.html', 'scripts/course/page.html', 'f6b40de711fc8ea361d892b5073cde170ccab829'],
+  ['page.js', 'scripts/course/page.js', '7ce8c559617ca1978831b45dc48b57f48a587f09'],
+  ['watch.html', 'scripts/course/watch.html', 'cbedfbf88b34381e078d5acc6f786e68dbff35d9'],
+  ['watch.js', 'scripts/course/watch.js', '01cf0d01a4fe5628f4e35e91351bf5f5aea64d5f'],
   ['common.css', 'scripts/course/common.css', 'a7663575ea370043f83e81f50e543757bd545d1e'],
   ['gift.js', 'scripts/course/gift.js', '636d2bba6195d660f05aba58b3413edd868137f8'],
   ['listen.js', 'scripts/course/listen.js', 'cb06f3a531d43c566316af3dc7850a37a271ab62'],
@@ -92,6 +92,12 @@ await Promise.all([
   ['files/rain.webp', 'public/films/course-v1/rain.webp', 'fadb37e1cbee989aa9ce0a947572c1062939f1fc'],
   ['files/share.jpg', 'public/films/course-v1/share.jpg', '0c844df81cf8ba8fb9e8eae72da2a62680ede17d'],
   ['files/slide.webp', 'public/films/course-v1/slide.webp', '1f45b52f5685e232e72ec12ac72ebe4b9da561f5'],
+  ['sheets/sheet-0-a4.pdf', 'public/course/sheets/sheet-0-a4.pdf', '573c8d72c51c12c3ae8f59559d58ed24d432f394'],
+  ['sheets/sheet-0-letter.pdf', 'public/course/sheets/sheet-0-letter.pdf', '9504b2e43c8b972da631675ab4006ed461d2d80c'],
+  ['sheets/sheet-0.webp', 'public/course/sheets/sheet-0.webp', '3124ccc883a73e9d2ef536d096f88f8f44195fd7'],
+  ['sheets/sheet-1-a4.pdf', 'public/course/sheets/sheet-1-a4.pdf', '07c84bf551c84ec4b8c00640c8bfac93518b8fb9'],
+  ['sheets/sheet-1-letter.pdf', 'public/course/sheets/sheet-1-letter.pdf', 'b8cb297e17a602d146e9498f65801bc40e737d25'],
+  ['sheets/sheet-1.webp', 'public/course/sheets/sheet-1.webp', '8d4e69a876cc50e2491db453d7cbf337a1fe73f2'],
 ].map(async ([from, to, sha]) => {
   const r = await fetch(base + from), data = r.ok ? Buffer.from(await r.arrayBuffer()) : Buffer.alloc(0);
   if (createHash('sha1').update(data).digest('hex') !== sha) { console.error('Course: ' + from + ' could not be read'); process.exit(1); }
