@@ -1319,3 +1319,33 @@ main:has(> [data-shop-open]) + .tn { margin-top: 0; }
 @media print { .lx-onpic { display: none; } }
 @media (max-width: 359px) { .strip a + script + a { display: none; } }
 @media (max-width: 359px) { .lx-hd { flex-wrap: wrap; } .lx-hd > * { min-width: 0; max-width: 100%; } }
+
+/* the ways from a piece to the book's website */
+.lx-ways { list-style: none; margin: 1.5rem auto 0; padding: 0; max-width: 62rem; display: grid; gap: 0.7rem; text-align: left; }
+@media (min-width: 700px) { .lx-ways { grid-template-columns: 1fr 1fr; } }
+.lx-ways a { display: flex; align-items: center; gap: 1rem; height: 100%; min-height: 76px; box-sizing: border-box; padding: 0.8rem 1.1rem; border-radius: 12px; background: var(--paper); border: 1px solid var(--rule); color: var(--text); text-decoration: none; font: 500 1.15rem/1.3 var(--serif); }
+.lx-ways a:hover { border-color: var(--ink); }
+.lx-ways b { display: block; font: 700 1rem/1.3 var(--sans, Carlito, Calibri, sans-serif); color: var(--gold-ink); }
+.lx-ways svg { flex: none; width: 30px; height: 30px; fill: none; stroke: var(--gold-ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.bk-ch li a { display: inline-block; margin-top: 0.2rem; padding: 0.35rem 0; color: var(--ink); text-underline-offset: 4px; }
+.bag-pray { text-align: center; }
+.bag-pray a, .bag-empty .lx-link { color: var(--ink); }
+/* the search, and the menu on a phone by what a person came for */
+.findbtn { display: inline-grid; place-items: center; flex: none; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--ink); cursor: pointer; }
+.findbtn:hover { background: var(--mist); }
+.findbtn:focus-visible, .nav-find:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+.nav-g { display: none; }
+footer.ft .ft-find { margin-block: 0.4rem 1rem; }
+footer.ft .ft-find .btn { background: transparent; color: #f5f0e4; }
+@media (max-width: 52rem) {
+  .findbtn { display: none; }
+  html.has-menu header.top nav[aria-label="Site"].open > a { display: none; }
+  html.has-menu header.top nav[aria-label="Site"].open { max-height: calc(100dvh - 8rem); overflow-y: auto; overscroll-behavior: contain; }
+  .nav-g { display: block; padding: 0.9rem 0.2rem 1.2rem; }
+  .nav-find { display: flex; align-items: center; gap: 0.7rem; width: 100%; min-height: 54px; padding: 0 1rem; border: 1.5px solid var(--ink); border-radius: 10px; background: var(--paper); color: var(--ink); font: 400 1.15rem/1.2 var(--sans, Carlito, Calibri, sans-serif); text-align: left; cursor: pointer; }
+  html.has-menu header.top nav[aria-label="Site"].open a.nav-pray { justify-content: center; margin-top: 0.7rem; min-height: 54px; border: 0; border-radius: 10px; background: #d6b668; color: #13233f; font-weight: 700; }
+  .nav-ways { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 1.2rem; margin-top: 1.2rem; }
+  .nav-ways b { display: block; font: 700 1.2rem/1.2 var(--serif); color: var(--ink); padding-bottom: 0.35rem; border-bottom: 1px solid var(--rule); }
+  html.has-menu header.top nav[aria-label="Site"].open .nav-ways a { min-height: 44px; padding: 0.3rem 0; border: 0; font-size: 1.05rem; line-height: 1.2; }
+  html.has-menu header.top nav[aria-label="Site"].open a.nav-help { margin-top: 0.8rem; border-top: 1px solid var(--rule); }
+}

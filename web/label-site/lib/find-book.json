@@ -1,0 +1,804 @@
+{
+ "about": "The one purpose of every page of howtoprayforthesickandexpectamiracle.com, and the words people type when they want it. By \"Make the website more interesting\", 25 December 2026. The forty days are one entry (/40). Pages that keep an old address: /faq /contact /support /refunds lead to /help; /press /media to /hosts; /app to /the-app; /book /buy /order /amazon to /#book; /listen to /audiobook; /shop to the shop.",
+ "site": "https://howtoprayforthesickandexpectamiracle.com",
+ "pages": [
+  {
+   "path": "/pray#tonight",
+   "name": "Free prayer for someone sick",
+   "purpose": "The words of one prayer, open at once, to say tonight",
+   "words": "pray prayer sick ill healing tonight now heal cancer hospital help my mum dad friend husband wife words to say",
+   "house": "pray"
+  },
+  {
+   "path": "/pray",
+   "name": "Pray now, for them or for yourself",
+   "purpose": "A prayer to pray right now, step by step",
+   "words": "pray for me i am sick how to pray heal me pain steps",
+   "house": "pray"
+  },
+  {
+   "path": "/send",
+   "name": "Send a prayer to somebody",
+   "purpose": "Write one short letter with a prayer in it, and send it in a minute",
+   "words": "send text message whatsapp card letter share prayer friend get well",
+   "house": "pray"
+  },
+  {
+   "path": "/40",
+   "name": "Forty days of prayer",
+   "purpose": "One short page a day, a verse and a prayer, for somebody who is sick",
+   "words": "forty 40 days daily devotional lent easter every day plan reading",
+   "house": "pray"
+  },
+  {
+   "path": "/cards",
+   "name": "52 prayer cards, free",
+   "purpose": "All 52 prayers to read, save or send, each with its verse",
+   "words": "cards pictures verses save phone wallpaper print free prayers bible",
+   "house": "pray"
+  },
+  {
+   "path": "/hand",
+   "name": "Pray for them by name",
+   "purpose": "Write a name, put your hand on the page, and pray",
+   "words": "lay hands name touch",
+   "house": "pray"
+  },
+  {
+   "path": "/evening",
+   "name": "One prayer every evening",
+   "purpose": "A verse and a short prayer arrive in your own calendar",
+   "words": "reminder calendar daily evening every night alarm",
+   "house": "pray"
+  },
+  {
+   "path": "/night",
+   "name": "Awake in the night",
+   "purpose": "A quiet page for two in the morning, with one prayer read to you",
+   "words": "cannot sleep insomnia night awake anxious worry grief lonely 3am",
+   "house": "pray"
+  },
+  {
+   "path": "/someone-i-love-is-sick",
+   "name": "Someone you love is sick",
+   "purpose": "What to do in the first hour, and one small step for each of seven days",
+   "words": "diagnosis just heard news cancer family what do i do",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer-for-my-sick-child",
+   "name": "A prayer for my sick child",
+   "purpose": "A prayer a mother or father can say beside the bed",
+   "words": "child baby son daughter kid fever hospital children",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer-for-healing",
+   "name": "Prayers for healing",
+   "purpose": "Six short prayers, for mother, father, friend and others",
+   "words": "healing prayer mother father husband wife short family",
+   "house": "pray"
+  },
+  {
+   "path": "/how-to-pray-for-a-sick-friend",
+   "name": "How to pray for a sick friend",
+   "purpose": "Nine simple steps to pray for somebody in the same room",
+   "words": "how to pray friend steps what to say lay hands visit",
+   "house": "pray"
+  },
+  {
+   "path": "/is-it-gods-will-to-heal-me",
+   "name": "Is it God’s will to heal me?",
+   "purpose": "What Jesus said when a man asked Him that",
+   "words": "gods will willing does god want heal me why",
+   "house": "pray"
+  },
+  {
+   "path": "/healing-scriptures",
+   "name": "Healing scriptures",
+   "purpose": "Sixteen verses to read slowly, one at a time",
+   "words": "scripture verses bible healing promises quotes",
+   "house": "pray"
+  },
+  {
+   "path": "/hardest",
+   "name": "The hardest part of praying",
+   "purpose": "Choose what is hardest for you, and get one answer",
+   "words": "hard doubt difficult ashamed afraid to pray",
+   "house": "pray"
+  },
+  {
+   "path": "/prayed",
+   "name": "Count a prayer",
+   "purpose": "One press, and the number of people who prayed goes up",
+   "words": "count how many prayed i prayed",
+   "house": "pray"
+  },
+  {
+   "path": "/christmas",
+   "name": "Christmas: a gift for somebody who is sick",
+   "purpose": "A prayer and a present for a sick person at Christmas",
+   "words": "christmas gift jesus birthday present",
+   "house": "pray"
+  },
+  {
+   "path": "/es",
+   "name": "Orar por los enfermos (Español)",
+   "purpose": "The free prayer in Spanish",
+   "words": "español spanish oracion orar enfermo sanidad",
+   "house": "pray"
+  },
+  {
+   "path": "/pt",
+   "name": "Orar pelos enfermos (Português)",
+   "purpose": "The free prayer in Portuguese",
+   "words": "português portuguese oração orar doente cura",
+   "house": "pray"
+  },
+  {
+   "path": "/next",
+   "name": "I have prayed. What now?",
+   "purpose": "Four doors, one small next step",
+   "words": "next after what now step",
+   "house": "pray"
+  },
+  {
+   "path": "/start",
+   "name": "Not sure? Begin here",
+   "purpose": "Say how today is, and get the one right page",
+   "words": "start begin lost help me choose where",
+   "house": "pray"
+  },
+  {
+   "path": "/the-app",
+   "name": "The free prayer app",
+   "purpose": "Meet the app that is coming: ask for prayer by video, and pray for others",
+   "words": "app iphone android phone download video testimony",
+   "house": "pray"
+  },
+  {
+   "path": "/#book",
+   "name": "The book",
+   "purpose": "See the book and get it: paperback, Kindle, large print and more",
+   "words": "book buy paperback kindle hardcover large print amazon ebook price graham marsland",
+   "house": "read"
+  },
+  {
+   "path": "/read",
+   "name": "The first chapter, free",
+   "purpose": "Read chapter one as an open book, or hear Graham read it",
+   "words": "read chapter sample free preview first",
+   "house": "read"
+  },
+  {
+   "path": "/audiobook",
+   "name": "The audiobook",
+   "purpose": "Hear the whole book, read by the author",
+   "words": "audiobook listen audio spotify hear narrated",
+   "house": "read"
+  },
+  {
+   "path": "/free",
+   "name": "The whole audiobook, free",
+   "purpose": "Leave a first name and an email, and start to listen",
+   "words": "free audiobook sign up email listen",
+   "house": "read"
+  },
+  {
+   "path": "/free-copy",
+   "name": "The free ebook, on 14 January",
+   "purpose": "Get a free copy of the ebook when it comes out",
+   "words": "free ebook copy pdf launch review",
+   "house": "read"
+  },
+  {
+   "path": "/podcast",
+   "name": "The podcast",
+   "purpose": "Twenty-four questions people ask about healing, each answered in one episode",
+   "words": "podcast episodes listen spotify apple youtube questions",
+   "house": "read"
+  },
+  {
+   "path": "/course",
+   "name": "The course",
+   "purpose": "Fourteen short video lessons on how to pray for somebody who is sick",
+   "words": "course class learn lessons training teach study pre-order",
+   "house": "read"
+  },
+  {
+   "path": "/watch",
+   "name": "All the films",
+   "purpose": "Watch any film, by the question it answers",
+   "words": "films video watch youtube song music clip",
+   "house": "read"
+  },
+  {
+   "path": "/films",
+   "name": "Four healings from the Bible",
+   "purpose": "Four short films, told in the words of the Gospels",
+   "words": "bible stories films leper leprosy jairus daughter bartimaeus beautiful gate",
+   "house": "read"
+  },
+  {
+   "path": "/healings",
+   "name": "Twelve who asked for someone else",
+   "purpose": "Twelve houses, twelve healing stories to read one by one",
+   "words": "bible stories healing miracles jesus read list",
+   "house": "read"
+  },
+  {
+   "path": "/crowd",
+   "name": "Where are you in the crowd?",
+   "purpose": "Walk through one evening with Jesus and find yourself in it",
+   "words": "quiz story test personality which person",
+   "house": "read"
+  },
+  {
+   "path": "/quizzes",
+   "name": "Quizzes to do with a friend",
+   "purpose": "Eight quizzes, eight questions each, nobody keeps score",
+   "words": "quiz quizzes game bible trivia questions test",
+   "house": "read"
+  },
+  {
+   "path": "/finished",
+   "name": "For those who finished the puzzle",
+   "purpose": "A blessing behind the code on the last piece of the puzzle",
+   "words": "puzzle finished code qr",
+   "house": "read"
+  },
+  {
+   "path": "/jesus",
+   "name": "Who is Jesus?",
+   "purpose": "Meet Jesus, and talk to Him for the first time",
+   "words": "jesus who is he god believe christian saved salvation faith become gospel new",
+   "house": "who"
+  },
+  {
+   "path": "/about",
+   "name": "About this work",
+   "purpose": "Who makes this, what is free, and who pays",
+   "words": "about graham marsland author who made testimony story contact money",
+   "house": "who"
+  },
+  {
+   "path": "/church",
+   "name": "For your church",
+   "purpose": "What a church receives, what it costs, and how to begin",
+   "words": "church pastor minister group sunday price reserve healing service",
+   "house": "who"
+  },
+  {
+   "path": "/church/kit",
+   "name": "The free kit for Sunday",
+   "purpose": "Words, slides and prayers for one healing Sunday, ready in ten minutes",
+   "words": "kit slides sermon preach service small group announcement free pastor",
+   "house": "who"
+  },
+  {
+   "path": "/church/gift",
+   "name": "Give the audiobook to your church",
+   "purpose": "One link a church can send to everybody, free",
+   "words": "church gift link audiobook members",
+   "house": "who"
+  },
+  {
+   "path": "/hosts",
+   "name": "For podcast hosts",
+   "purpose": "Everything a host needs to invite Graham",
+   "words": "host interview guest invite radio media press podcast booking",
+   "house": "who"
+  },
+  {
+   "path": "/help",
+   "name": "Help",
+   "purpose": "Answers, and how to write to us",
+   "words": "help contact email support refund question problem order link lost login course",
+   "house": "who"
+  },
+  {
+   "path": "/privacy",
+   "name": "Privacy",
+   "purpose": "What we keep, and what we do not",
+   "words": "privacy data cookies terms",
+   "house": "who"
+  },
+  {
+   "path": "/home",
+   "name": "Everything on this website",
+   "purpose": "The whole list, on one page",
+   "words": "everything all sitemap index list",
+   "house": "who"
+  },
+  {
+   "path": "/wear",
+   "name": "Quiet words to wear",
+   "purpose": "Why the words are on the clothes, with a way to the shop",
+   "words": "wear clothes shirt hoodie shop",
+   "house": "wear"
+  },
+  {
+   "path": "/give",
+   "name": "Give the book to somebody",
+   "purpose": "Send the book to a person you are praying for",
+   "words": "give gift book send someone present",
+   "house": "read"
+  },
+  {
+   "path": "/quiz-what-happened-next",
+   "name": "What happened next?",
+   "purpose": "A quiz of eight questions, to do alone or with a friend",
+   "words": "quiz bible questions game",
+   "house": "read"
+  },
+  {
+   "path": "/quiz-what-would-you-say",
+   "name": "What would you say?",
+   "purpose": "A quiz of eight questions, to do alone or with a friend",
+   "words": "quiz bible questions game",
+   "house": "read"
+  },
+  {
+   "path": "/quiz-finish-the-promise",
+   "name": "Finish the promise",
+   "purpose": "A quiz of eight questions, to do alone or with a friend",
+   "words": "quiz bible questions game",
+   "house": "read"
+  },
+  {
+   "path": "/quiz-true-or-not-quite",
+   "name": "True, or not quite?",
+   "purpose": "A quiz of eight questions, to do alone or with a friend",
+   "words": "quiz bible questions game",
+   "house": "read"
+  },
+  {
+   "path": "/quiz-who-met-jesus",
+   "name": "Who met Jesus?",
+   "purpose": "A quiz of eight questions, to do alone or with a friend",
+   "words": "quiz bible questions game",
+   "house": "read"
+  },
+  {
+   "path": "/quiz-which-promise",
+   "name": "Which promise?",
+   "purpose": "A quiz of eight questions, to do alone or with a friend",
+   "words": "quiz bible questions game",
+   "house": "read"
+  },
+  {
+   "path": "/quiz-where-am-i-today",
+   "name": "Where am I today?",
+   "purpose": "A quiz of eight questions, to do alone or with a friend",
+   "words": "quiz bible questions game",
+   "house": "read"
+  },
+  {
+   "path": "/quiz-what-did-he-promise",
+   "name": "What did He promise?",
+   "purpose": "A quiz of eight questions, to do alone or with a friend",
+   "words": "quiz bible questions game",
+   "house": "read"
+  },
+  {
+   "path": "/prayer/before-an-operation",
+   "name": "Before an operation",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer surgery operation theatre anaesthetic",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/while-you-wait-for-results",
+   "name": "While you wait for results",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer results scan test biopsy waiting blood",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-the-news-is-bad",
+   "name": "When the news is bad",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer bad news diagnosis terminal cancer",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-you-are-afraid",
+   "name": "When you are afraid",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer afraid fear scared panic",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-you-cannot-sleep",
+   "name": "When you cannot sleep",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer sleep insomnia night awake",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-you-are-in-pain",
+   "name": "When you are in pain",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer pain hurt ache back migraine chronic",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-you-are-worn-out",
+   "name": "When you are worn out",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer tired exhausted burnt out weary",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/beside-a-hospital-bed",
+   "name": "Beside a hospital bed",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer hospital icu intensive care coma ward visit",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-the-treatment-is-long",
+   "name": "When the treatment is long",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer chemo chemotherapy radiation treatment dialysis long",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-worry-will-not-leave",
+   "name": "When worry will not leave",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer worry anxiety anxious stress",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/for-a-broken-heart",
+   "name": "For a broken heart",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer broken heart sad divorce depression loss",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-you-feel-alone",
+   "name": "When you feel alone",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer alone lonely nobody",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/in-the-darkest-valley",
+   "name": "In the darkest valley",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer dying death end of life hospice palliative valley",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/for-an-older-person",
+   "name": "For an older person",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer old grandma grandpa mother father dementia alzheimers aged care",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/for-someone-far-away",
+   "name": "For someone far away",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer far away overseas distance another country",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/for-a-carer",
+   "name": "For somebody who cares for others",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer carer caregiver nurse looking after",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/for-someone-who-is-grieving",
+   "name": "For someone who is grieving",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer grief grieving funeral died death lost miscarriage",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-you-have-doubts",
+   "name": "When you have doubts",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer doubt faith weak unbelief",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-they-say-it-is-impossible",
+   "name": "When they say it is impossible",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer impossible incurable no hope doctors",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-it-has-been-years",
+   "name": "When it has been years",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer years chronic long time still sick",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-you-want-to-stop-praying",
+   "name": "When you want to stop praying",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer give up stop unanswered tired of praying",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/when-you-lay-hands-on-the-sick",
+   "name": "When you lay hands on the sick",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer lay hands touch elders",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/ask-the-church-to-pray",
+   "name": "Ask the church to pray",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer elders oil james 5 church pray request",
+   "house": "pray"
+  },
+  {
+   "path": "/prayer/thank-you-for-healing",
+   "name": "Thank You, for healing",
+   "purpose": "One prayer and one verse for this one moment",
+   "words": "prayer thank you healed thanks testimony better",
+   "house": "pray"
+  },
+  {
+   "path": "/watch/still-awake",
+   "name": "Who is still awake?",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music still awake",
+   "house": "read"
+  },
+  {
+   "path": "/watch/one-two-three-pray",
+   "name": "How do you lift somebody?",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music one two three pray",
+   "house": "read"
+  },
+  {
+   "path": "/watch/what-do-i-bring",
+   "name": "What do I bring?",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music what do i bring",
+   "house": "read"
+  },
+  {
+   "path": "/watch/how-do-i-pray-for-them",
+   "name": "How do I pray for them?",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music how do i pray for them",
+   "house": "read"
+  },
+  {
+   "path": "/watch/press-play",
+   "name": "What do I say to her?",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music press play",
+   "house": "read"
+  },
+  {
+   "path": "/watch/rise-up",
+   "name": "Can dry bones dance?",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music rise up",
+   "house": "read"
+  },
+  {
+   "path": "/watch/what-will-you-get-him",
+   "name": "What will you get Him?",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music what will you get him",
+   "house": "read"
+  },
+  {
+   "path": "/watch/ask-him-now",
+   "name": "Ask Him now",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music ask him now",
+   "house": "read"
+  },
+  {
+   "path": "/watch/five-questions",
+   "name": "Is it my fault?",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music five questions",
+   "house": "read"
+  },
+  {
+   "path": "/watch/a-new-year",
+   "name": "What will this new year bring?",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music a new year",
+   "house": "read"
+  },
+  {
+   "path": "/watch/downhill",
+   "name": "What time did He walk on the water?",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music downhill",
+   "house": "read"
+  },
+  {
+   "path": "/watch/who-pays",
+   "name": "Who pays for your healing?",
+   "purpose": "One film, its words and verses, and one next step",
+   "words": "film video song music who pays",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/does-god-want-me-well",
+   "name": "Does God want me well?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/how-do-i-pray-for-my-child-when-i-am-frightened",
+   "name": "How do I pray for my child when I am frightened?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/what-do-i-say-when-i-pray-for-someone-i-love",
+   "name": "What do I say when I pray for someone I love?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/is-it-really-my-place-to-pray-for-the-sick",
+   "name": "Is it really my place to pray for the sick?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/is-it-my-fault-i-am-still-sick",
+   "name": "Is it my fault I am still sick?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/does-god-still-heal-today",
+   "name": "Does God still heal today?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/how-do-i-lead-my-church-to-pray-for-the-sick",
+   "name": "How do I lead my church to pray for the sick?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/what-is-jesus-like",
+   "name": "What is Jesus like?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/what-do-i-hold-on-to-when-the-symptoms-shout",
+   "name": "What do I hold on to when the symptoms shout?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/does-god-love-my-child-more-than-i-do",
+   "name": "Does God love my child more than I do?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/how-do-i-love-them-well-while-they-are-sick",
+   "name": "How do I love them well while they are sick?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/what-if-i-pray-and-look-foolish",
+   "name": "What if I pray and look foolish?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/how-long-do-i-keep-asking",
+   "name": "How long do I keep asking?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/what-did-jesus-carry-for-us",
+   "name": "What did Jesus carry for us?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/why-did-jesus-heal",
+   "name": "Why did Jesus heal?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/why-do-christians-pray-in-jesus-name",
+   "name": "Why do Christians pray in Jesus’ name?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/can-i-reach-out-to-jesus-myself",
+   "name": "Can I reach out to Jesus myself?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/can-i-keep-asking-for-my-child",
+   "name": "Can I keep asking for my child?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/what-do-we-do-after-we-pray",
+   "name": "What do we do after we pray?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/what-do-i-actually-say-when-i-pray",
+   "name": "What do I actually say when I pray?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/what-do-i-do-with-my-doubts",
+   "name": "What do I do with my doubts?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/is-jesus-still-the-same-today",
+   "name": "Is Jesus still the same today?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/who-gets-the-glory",
+   "name": "Who gets the glory?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  },
+  {
+   "path": "/podcast/where-do-i-begin",
+   "name": "Where do I begin?",
+   "purpose": "One question, answered in one episode",
+   "words": "podcast episode listen",
+   "house": "read"
+  }
+ ]
+}

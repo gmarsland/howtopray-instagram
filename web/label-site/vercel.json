@@ -12,6 +12,7 @@
     { "source": "/(help|faq|returns|refunds)", "destination": "/postage-and-returns", "permanent": false },
     { "source": "/(delivery|shipping|postage)", "destination": "/postage-and-returns#hp-post", "permanent": false },
     { "source": "/(size-guide|sizes|sizing)", "destination": "/postage-and-returns#hp-size", "permanent": false },
+    { "source": "/(order|orders|my-order|track|tracking|where-is-my-order)", "destination": "/postage-and-returns#hp-order", "permanent": false },
     { "source": "/contact", "destination": "/postage-and-returns#hp-write", "permanent": false },
     { "source": "/gifts", "destination": "/gifts-for-someone-who-is-sick", "permanent": false },
     { "source": "/(about|course|give|jesus|next|read|the-app|watch)", "destination": "https://howtoprayforthesickandexpectamiracle.com/$1?utm_source=label", "permanent": false },
@@ -40,6 +41,7 @@
       { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
       { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
     ] },
+    { "source": "/find.(json|js)", "headers": [{ "key": "Access-Control-Allow-Origin", "value": "https://howtoprayforthesickandexpectamiracle.com" }] },
     { "source": "/(shop-people|films|song|rise|sets|covers|fonts)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
   ]
 }

@@ -34,6 +34,7 @@ if (createHash('sha1').update(film).digest('hex') !== '1a69dedda192c549c02df4567
 await writeFile('public/films/back-v2.mp4', film);
 // the front page carries its styles inside, so a phone need not go back for them before it draws anything
 const styles = (await Promise.all(['site.css', 'shop.css', 'lp-feature.css'].map((f) => readFile('public/' + f, 'utf8')))).join('\n').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n');
+await import('./lib/find.build.mjs');
 await writeFile('public/index.html', frontPage(styles));
 await writeFile('public/somebody-told-me.html', toldPage());
 await writeFile('public/christmas.html', christmasPage());

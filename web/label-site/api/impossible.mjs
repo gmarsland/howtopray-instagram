@@ -40,7 +40,7 @@ export default async function handler(req, res) {
 ${list}
 </ul>
 <p class="im-small">The pictures are made with artificial intelligence. The designs on the pieces are the real ones. Prices are in US dollars.</p></section>
-<section class="im-pray"><div><h2>What looks impossible to you?</h2><p>You can bring it to Jesus now. The words are ready for you, and they are free.</p><p class="im-go"><a class="btn lx-btn-gold" href="${BOOK}/pray?utm_source=label&amp;utm_medium=impossible&amp;utm_content=prayer">Pray the free prayer</a> <a class="btn lx-btn-ghost" href="/">See the whole shop</a></p>
+<section class="im-pray"><div><h2>What looks impossible to you?</h2><p>You can bring it to Jesus now. The words are ready for you, and they are free.</p><p class="im-go"><a class="btn lx-btn-gold" href="${BOOK}/pray?utm_source=label&amp;utm_medium=impossible&amp;utm_content=prayer#tonight">Pray the free prayer</a> <a class="btn lx-btn-ghost" href="/">See the whole shop</a></p>
 <p class="im-care">Nothing sold here is a promise of healing. Keep seeing your doctor.</p></div></section>
 </div>
 <script src="/impossible.js" defer></script>`,

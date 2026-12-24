@@ -61,7 +61,7 @@ export default async function handler(req, res) {
 <div class="lx-cine-w"><h1 id="gf-h">Christian gifts for someone who is sick</h1>
 <p class="lx-cine-v">Pray first. It costs nothing.</p>
 <p class="lx-cine-g">You can pray for them now, even if you have never done it. The words are ready for you.</p>
-<p class="gf-go"><a class="btn lx-btn-gold" href="${go('/pray', 'first')}">Pray the free prayer</a>${cards ? '<a class="btn gf-down" href="#gf-gifts">See the gifts</a>' : ''}</p></div>
+<p class="gf-go"><a class="btn lx-btn-gold" href="${go('/pray', 'first')}#tonight">Pray the free prayer</a>${cards ? '<a class="btn gf-down" href="#gf-gifts">See the gifts</a>' : ''}</p></div>
 <figure class="lx-gf lx-scene"><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="/song/roses-v3.webp" src="/song/roses-v3.mp4" aria-label="A film of five seconds: a friend comes to see her in the garden, and the roses open"></video><div class="lx-scene-b"><button type="button" data-scene-play></button><button type="button" class="lx-sound" data-scene-sound></button></div></figure>
 </div></section>
 <div class="sh-wide gf">

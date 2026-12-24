@@ -34,7 +34,7 @@ export function helpPage(js) {
 <div class="hp-to"><label for="hp-land">Where shall we post it?</label><select id="hp-land">${lands.map((l, i) => `<option value="${i}">${land(l)}</option>`).join('')}<option value="-1">Another country</option></select>
 <dl class="hp-ans" aria-live="polite"><div><dt>A T-shirt</dt><dd data-a="1">US$${tee[0]}</dd></div><div><dt>A hoodie or jumper</dt><dd data-a="2">US$${warm[0]}</dd></div><div class="wide"><dt>To make it</dt><dd>about 2 to 5 working days</dd></div><div class="wide"><dt>Then in the post</dt><dd data-a="3">about 3 to 7 working days</dd></div></dl><svg class="hp-way" viewBox="0 0 330 84" aria-hidden="true" focusable="false"><path class="hp-arc" d="M44 58Q165 -18 278 50"/><path class="hp-tee" d="M16 48l9-6q6 5 12 0l9 6-5 8-4-2v18H25V54l-4 2z"/><path class="hp-home" d="M272 72V50l17-14 17 14v22z"/><rect class="hp-win" x="283" y="51" width="12" height="13" rx="1"/><path class="hp-land-l" d="M4 72h322"/><g class="hp-box"><rect x="-10" y="-9" width="20" height="17" rx="2"/><path d="M-10 -2h20M0 -9v7"/></g></svg></div></div></section>
 <div class="sh-wide gf help-pg">
-<nav class="hp-nav" aria-label="On this page"><a href="#hp-post">What postage costs</a><a href="#hp-time">How long it takes</a><a href="#hp-size">Size guide</a><a href="#hp-back">If something is wrong</a><a href="#hp-pay">How you pay</a><a href="#hp-write">Write to us</a><a href="#hp-who">Who is behind the shop</a></nav>
+<nav class="hp-nav" aria-label="On this page"><a href="#hp-order">Where is my order?</a><a href="#hp-post">What postage costs</a><a href="#hp-time">How long it takes</a><a href="#hp-size">Size guide</a><a href="#hp-back">If something is wrong</a><a href="#hp-pay">How you pay</a><a href="#hp-write">Write to us</a><a href="#hp-who">Who is behind the shop</a></nav>
 <div class="hp-main">
 <section aria-labelledby="hp-post"><h2 id="hp-post">What postage costs</h2>
 ${table}
@@ -44,6 +44,10 @@ ${table}
 <p>Each piece is made when you order it. Printed clothes take about 2 to 5 working days to make. After that, delivery takes about 3 to 7 working days inside the United States, and about 2 to 4 weeks to other countries.</p>
 <p>Gifts and knitted pieces have their own times. We cannot promise a day.</p>
 <p>Have you ordered already? While you wait, <a href="https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=label&amp;utm_medium=after-order">pray for someone</a>, or <a href="https://howtoprayforthesickandexpectamiracle.com/send?utm_source=label&amp;utm_medium=after-order">send them a prayer</a>. Both are free.</p></section>
+<section aria-labelledby="hp-order"><h2 id="hp-order">Where is my order?</h2>
+<p>Look in your email. A message comes when you order, and another when your parcel is posted. The second one has a link that follows the parcel. If you cannot find them, look in the folder for junk mail.</p>
+<p>Did you buy something to print at home? Those files come by email too.</p>
+<p>Still not here? <a href="#hp-write">Write to us</a> with your order number. Books are sold and posted by Amazon, so look for them in your orders at Amazon.</p></section>
 <section aria-labelledby="hp-size"><h2 id="hp-size">Size guide</h2>
 <p>Lay something that fits you well on a table. Measure it from the collar to the hem, and across the chest under the arms. Then type the width here, or find it in the tables.</p>
 ${finder}

@@ -2,6 +2,7 @@
 // shelf() is the row of five on the front page (as a template that shop-ui.js puts in its place) and on /books.
 // Amazon sells the printed books and the Kindle edition, so they are never in the shop's bag; the book's website sells the audiobook.
 // The ebook may be sold nowhere but on Amazon before 14 January 2027. Prices: the ones set for Amazon.com, as on the book's website.
+import { readFileSync } from 'node:fs';
 import { page, esc, SITE, BOOK } from './shell.mjs';
 export const PATH = '/books';
 export const KINDLE_UNTIL = '2027-01-02T00:00:00Z'; // the same moment as on the book's website
@@ -24,6 +25,8 @@ export const shelf = (medium, h = 'h2') => `<section class="bk" id="books" aria-
 </div></section>`;
 
 // The chapters, as on the book's website
+// the episode of the podcast that belongs to each chapter, as the episode's own page names it (lib/connections.json)
+const EPISODES = JSON.parse(readFileSync(new URL('./connections.json', import.meta.url), 'utf8')).chapters.map((x) => x.split('|'));
 const CHAPTERS = [['The God who heals', 'Healing is more than something God does. It is who He is.'], ['By His stripes', 'What Jesus paid for at the cross.'], ['Lay hands on the sick', 'Why this command is for every believer, including you.'], ['He sent His word', 'How to pray with your Bible open.'], ['Ask', 'The simple key that so many people never use.'], ['Expectation', 'The atmosphere where miracles happen.'], ['No doubt', 'Faith that will not let go.'], ['Do not let me be put to shame', 'Putting God\u2019s name on the line.'], ['In the name of Jesus Christ of Nazareth', 'Asking the Father and speaking to the sickness.'], ['Moved with compassion', 'Love is the reason we do any of this.'], ['How to pray for the sick', 'A simple model you can use today.'], ['What I have seen', 'Real stories of what Jesus did when I simply asked.'], ['When you do not see it yet', 'What to do when the answer has not come.'], ['Go', 'Freely you have received. Now go and freely give.']];
 
 // The book, open at its first pages: the author's own words, exactly as on the free sample (the book website's /read). Change them only when that changes.
@@ -49,8 +52,8 @@ export const booksPage = () => page({
 ${openBook}
 <div class="sh-wide bk-more">
 <section aria-labelledby="bk-in"><h2 id="bk-in">Fourteen short chapters</h2>
-<p>Every chapter opens the Bible, and ends with scriptures, questions, practical steps and a prayer.</p>
-<ol class="bk-ch">${CHAPTERS.map(([t, w]) => `<li><b>${esc(t)}</b><span>${esc(w)}</span></li>`).join('')}</ol></section>
+<p>Every chapter opens the Bible, and ends with scriptures, questions, practical steps and a prayer. Beside each one is a talk that you can hear now, free.</p>
+<ol class="bk-ch">${CHAPTERS.map(([t, w], i) => `<li><b>${esc(t)}</b><span>${esc(w)}</span><a href="${to('/podcast/' + EPISODES[i][0], 'books', 'chapter-' + (i + 1))}">Listen: ${esc(EPISODES[i][1])}</a></li>`).join('')}</ol></section>
 <section class="bk-give" aria-labelledby="bk-give"><h2 id="bk-give">One for you, and one for them</h2><p>You cannot always be in the room. A book can stay beside the bed.</p><p class="bk-go"><a class="btn navy" href="${to('/give', 'books', 'give')}">Send the book to somebody</a><a class="btn line" href="/gifts-for-someone-who-is-sick">Gifts for someone who is sick</a></p></section>
 <p class="gf-care">Nothing sold here is a promise of healing. Jesus is the healer. Keep seeing your doctor.</p>
 <p class="bk-go"><a class="btn line" href="/">See the clothes</a></p>
