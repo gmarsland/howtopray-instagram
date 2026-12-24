@@ -30,21 +30,21 @@
   }
 
   // The film. A press opens it over the whole screen, with sound. At its end the page comes back.
-  var play = $('[data-film]'), box = $('#film'), movie = $('video', box), rest = all('body > header, body > main, body > footer, body > aside, .skip');
-  play.hidden = false;
+  var plays = all('[data-film]'), play = plays[0], box = $('#film'), track = $('track', box), movie = $('video', box), rest = all('body > header, body > main, body > footer, body > aside, .skip');
   function whole() { return document.fullscreenElement || document.webkitFullscreenElement; }
   function shut() {
     if (box.hidden) return;
     movie.pause(); box.hidden = true; rest.forEach(function (e) { e.inert = false; });
     if (whole()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
     if (movie.webkitDisplayingFullscreen) movie.webkitExitFullscreen();
-    $('[data-play]').textContent = movie.ended ? 'Play it again' : 'Go on with the film';
+    $('[data-play]', play).textContent = movie.ended ? 'Play it again' : 'Go on with the film';
     scenes.forEach(run);
     setTimeout(function () { play.focus({ preventScroll: true }); }, 80);
   }
-  play.addEventListener('click', function () {
+  plays.forEach(function (one) { one.hidden = false; one.addEventListener('click', function () {
+    play = one; var which = plays.indexOf(one) ? 'the real app' : 'the film';
     var src = window.matchMedia('(orientation: portrait)').matches ? play.getAttribute('data-tall') : play.getAttribute('data-film');
-    if (!movie.getAttribute('src')) movie.src = src;
+    if (movie.what !== one) { movie.what = one; track.src = one.getAttribute('data-words'); movie.src = src; }
     if (movie.ended) movie.currentTime = 0;
     box.hidden = false; rest.forEach(function (e) { e.inert = true; }); scenes.forEach(function (v) { v.pause(); });
     var go = movie.play(); if (go) go.catch(function () {});
@@ -52,10 +52,10 @@
     if (ask) { var p = ask.call(box); if (p && p.catch) p.catch(function () {}); }
     else if (movie.webkitEnterFullscreen) { if (movie.readyState > 0) movie.webkitEnterFullscreen(); else movie.addEventListener('loadedmetadata', function () { try { movie.webkitEnterFullscreen(); } catch (e) {} }, { once: true }); }
     $('#shut').focus({ preventScroll: true });
-    if (!movie.counted) { movie.counted = 1; count('App page: played the film'); }
-  });
+    if (!one.counted) { one.counted = 1; count('App page: played ' + which); }
+  }); });
   $('#shut').addEventListener('click', shut);
-  movie.addEventListener('ended', function () { count('App page: film to the end'); shut(); });
+  movie.addEventListener('ended', function () { count('App page: ' + (plays.indexOf(play) ? 'the real app' : 'film') + ' to the end'); shut(); });
   movie.addEventListener('webkitendfullscreen', shut);
   ['fullscreenchange', 'webkitfullscreenchange'].forEach(function (n) { document.addEventListener(n, function () { if (!whole()) shut(); }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') shut(); });
