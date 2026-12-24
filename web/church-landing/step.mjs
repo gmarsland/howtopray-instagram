@@ -1,7 +1,7 @@
 // 24 December 2026: /church sells the app on one page. A church in Australia, New Zealand or the United States finds its price and reserves its place.
 // It changes the middle of /church only; the header and the footer stay as they are. No money is taken on the page.
 // Runs last, on the finished files. The build stops if something it needs is not there.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { priceOf } from '../api/church-year.js';
 const ROOT = process.env.SITE_DIR || 'public';
 const fail = (m) => { console.error('Church landing: ' + m); process.exit(1); };
@@ -85,6 +85,16 @@ export default function (get) {
 
   mkdirSync(`${ROOT}/church/app`, { recursive: true });
   for (const f of ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js', 'gift.js', 'gifts.json', ...(film ? ['church-film.mp4', 'church-film.webp'] : [])]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
+
+  // The slides: a title for people who hear the page, and a list that fits a phone with large letters.
+  if (existsSync(`${ROOT}/church/slides.html`)) {
+    let slides = readFileSync(`${ROOT}/church/slides.html`, 'utf8');
+    if (!/<h1[ >]/.test(slides)) {
+      slides = once(slides, '<nav class="bar" aria-label="Slides">', '<nav class="bar" aria-label="Slides"><h1 style="position:absolute;clip:rect(0 0 0 0);margin:0">Church slides</h1>');
+      slides = once(slides, '</style>', '.bar label{min-width:0;max-width:100%}</style>');
+      writeFileSync(`${ROOT}/church/slides.html`, slides);
+    }
+  }
 
   let privacy = readFileSync(`${ROOT}/privacy.html`, 'utf8');
   const forty = privacy.match(/ *<li>If you join the forty days of prayer:[^\n]*\n/);
