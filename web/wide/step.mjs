@@ -3,7 +3,7 @@
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 const CSS = '@media (max-width:30rem){body{overflow-wrap:anywhere}i,svg{overflow-wrap:normal}.on-h h2,.on-h button,.on-h button span{min-width:0;max-width:100%}.tools button,.btn{max-width:100%;white-space:normal}.bg figcaption span,p.sum b{white-space:normal!important}.f-add{overflow-x:clip}}'
   // a phone held sideways: the title and the first words stand in the first view (33 pages had the title below the edge); the menu button holds the row of links
-  + '@media (orientation:landscape) and (max-height:480px){.top>.wrap>nav{display:none}main h1{font-size:clamp(1.7rem,9vh,2.3rem)!important;line-height:1.14!important}.pn-top .scene{height:96px}.b-asked .s-row{display:none}.fin>.wrap{padding-top:1.4rem}.begin .stage{min-height:calc(100svh - 3rem)}.begin .title{margin-top:0;padding-top:3rem}.nd-say{padding-top:3.6rem}}';
+  + '@media (orientation:landscape) and (max-height:480px){html:has(script[src*="menu.js"]) .top>.wrap>nav{display:none}main h1{font-size:clamp(1.7rem,9vh,2.3rem)!important;line-height:1.14!important}.pn-top .scene{height:96px}.b-asked .s-row{display:none}.fin>.wrap{padding-top:1.4rem}.begin .stage{min-height:calc(100svh - 3rem)!important}.begin .title{padding-top:3rem}.begin .title .btn{min-height:3.2rem}.nd-say{padding-top:3.6rem}}';
 export default (get, root = '') => {
   const P = root + 'public/'; let n = 0, odd = 0;
   for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html') && !/^films[\\/]/.test(x))) {
