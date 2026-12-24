@@ -27,3 +27,9 @@ Graham, 24 December 2026, 12.20 am Melbourne: "make a shop Instagram and make a 
 ## Spare pictures
 
 Three more clothing pictures (four hoodie backs, four T-shirt backs, "Christian gifts for women") are described under "Clothes" in the project file `plan/posts/pin-pictures/words.md`. They are 1000 x 1500: draw them again at 4:5 before using them here. They go to Pinterest on 27 and 31 December and 3 January.
+
+## Before booking (24 December 2026)
+
+- Only posts with `"book": true` in plan.json go into Buffer; the films are there already (buffer-assets.json).
+- "A new year" is being made again with new scenes. Ask the thread "Make reels for every shop item" for the version Graham has said yes to, and use that one.
+- "One, two, three, pray!", 90 seconds: Graham's yes for all channels, 24 December, 5.46 pm Melbourne.

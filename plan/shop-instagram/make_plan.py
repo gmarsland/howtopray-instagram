@@ -22,10 +22,11 @@ NEW90 = "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/1ade296
 # Our own days, US Eastern, newest films first (Graham, 24 December). Buffer's trial ends on 6 January, so nothing is booked after 5 January;
 # the films without a day here follow from 6 January, one a day, and are booked only if the account stays in Buffer.
 DAYS = {"new90": "2026-12-25", "friend": "2026-12-26", "l-arcade2": "2026-12-27", "wear": "2026-12-28", "l-lion": "2026-12-29", "newyear": "2026-12-30",
-        "l-balls2": "2026-12-31", "l-up": "2027-01-01", "wear1": "2027-01-02", "howtopray": "2027-01-03", "l-disco2": "2027-01-04", "lookagain": "2027-01-05"}
+        "l-balls2": "2026-12-31", "l-up": "2027-01-01", "pray90": "2027-01-02", "howtopray": "2027-01-03", "l-disco2": "2027-01-04", "lookagain": "2027-01-05"}
 LAST = "2027-01-05"
 HOURS = {"new90": 9}                             # Christmas morning
-WORDS = {"l-arcade2": ["Where did you read it?", "Right on his back. Wait for the claw.", SHOP, "Who would the claw pick up in your family? Send it to them."],
+WORDS = {"pray90": ["How do you lift somebody?", "Four friends carried one friend to Jesus. The door was shut, so they went through the roof (Mark 2). Eighteen people show you how it feels today.", SHOP, "Somebody you know cannot get up this week. Send it to the friends who will help you carry them."],
+         "l-arcade2": ["Where did you read it?", "Right on his back. Wait for the claw.", SHOP, "Who would the claw pick up in your family? Send it to them."],
          "l-lion": ["What if I’m frightened?", "Are you frightened to visit somebody who is sick? Go anyway. Look at the shadow on the wall.", "The free prayers are at HowToPrayForTheSickAndExpectAMiracle.com/pray", "Send this to someone who has a hard visit to make."],
          "l-balls2": ["Who told him?", "Count the people behind him. One told the next, and the next told him.", SHOP, "Who is next after you? Send it on to them."],
          "l-up": ["Which way are we going this year?", "All the way up!", SHOP, "Who is on the back of your scooter this year? Send it to them."],
@@ -46,7 +47,7 @@ for k, m in meta.items():
                   "caption": "\n\n".join(filter(None, [q, paras[0], FREE.get(k, SHOP), send, END, TAGS]))})
 for k, w in WORDS.items():
     items.append({"id": "film-" + k, "kind": "reel", "day": DAYS[k], "order": DAYS[k], "ai": True, "cover_offset_ms": 1500,
-                  "source": f"media/shop-instagram/films/{k}.mp4", "caption": "\n\n".join(w + [END, TAGS])})
+                  "source": "https://buffer-media-uploads.s3.amazonaws.com/6b071ecb19a2723798376b26/6b2cc05a2b17905d139db596" if k == "pray90" else f"media/shop-instagram/films/{k}.mp4", "caption": "\n\n".join(w + [END, TAGS])})
 C = [("hoodie-jesus-is-the-healer", "2026-12-24", 20, "Who would you wear it for?", "The person in front of you may love somebody who is sick. The front says who Jesus is. The code on the back opens a free prayer.\n\nHeavyweight hoodie, navy, from US$79. Made when you order it. It runs small, so order one size up.", "Send this to the one who told you."),
      ("t-shirt-jesus-is-the-healer-pink", "2026-12-28", 12, "Who will ask you about it?", "Four words on the front. If somebody asks, you can say, “May I pray for you?” The code on the back opens a free prayer you can read together.\n\nWomen’s T-shirt, pink, from US$45. Made when you order it.", "Send this to the friend you would have coffee with."),
      ("t-shirt-it-is-finished", "2026-12-31", 12, "What did He say?", "“It is finished.” (From John 19:30) Three words from the cross, on the back of a cream T-shirt.\n\nHeavyweight T-shirt, cream, from US$49. Made when you order it.", "Send this to the one who told you."),
