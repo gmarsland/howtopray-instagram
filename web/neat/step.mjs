@@ -57,6 +57,11 @@ export default (get, root = '') => {
   for (const f of html) { if (!/^(prayer|40|es|pt)[\\/]|^(christmas|grief|prayer-for-healing|es|pt|healing-scriptures|prayer-for-my-sick-child)\.html$/.test(f)) continue; const t = readFileSync(P + f, 'utf8');
     if (/enviar|carta/.test(f) || t.includes('id="paper"')) continue; writeFileSync(P + f, t.replace('</head>', () => `${PAPER}${/class="prayer"/.test(t) ? ONE : DAY}}</style></head>`)); sheets++; }
   done.push(`one clear sheet when ${sheets} pages are printed`);
+  // seen in the engine of Safari: the last telephone button stood against the one above it; the slide chooser showed pale words on white
+  { const C = P + 'films/right-v1/menu.css', css = readFileSync(C, 'utf8'); writeFileSync(C, css + '\na[href*=findahelpline]{margin-top:10px}\n'); let k = 0;
+    for (const f of html) { const t = readFileSync(P + f, 'utf8'), u = t.replaceAll('/films/right-v1/menu.css?1', '/films/right-v1/menu.css?2'); if (u !== t) { writeFileSync(P + f, u); k++; } }
+    const S = P + 'church/slides.html', t = existsSync(S) ? readFileSync(S, 'utf8') : '', u = t.replace('</head>', () => `<style>select#set{-webkit-appearance:none;appearance:none;background:#1a2b49 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23d6b668' stroke-width='2'/%3E%3C/svg%3E") no-repeat right .8rem center/12px;padding-right:2.2rem}select#set option{color:#13233f;background:#fff}</style></head>`);
+    if (!t.includes('id="set"')) console.log('Neat: the slide chooser NOT FOUND'); else writeFileSync(S, u); done.push(`Safari: the last telephone button on ${k} pages, and the slide chooser`); }
   // every address of ours in the emails must lead to a page: the build log names the ones that do not (nothing is changed)
   const mine = new Set(), code = [];
   const walk = (d) => { if (existsSync(d)) for (const e of readdirSync(d, { withFileTypes: true })) { const f = d + '/' + e.name; if (e.isDirectory()) walk(f); else if (/\.js$/.test(f) && !/shop/.test(f)) code.push(readFileSync(f, 'utf8')); } };
