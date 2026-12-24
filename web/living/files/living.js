@@ -8,7 +8,7 @@
   function start() {
     root.classList.add('lv-on'); if (light) root.classList.add('lv-light');
     var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    d.querySelectorAll('.lv-moves img[data-src]').forEach(function (i) { i.src = dark ? i.dataset.src.replace('/dawn-', '/night-') : i.dataset.src; i.removeAttribute('data-src'); });
+    d.querySelectorAll('.lv-moves img[data-src]').forEach(function (i) { if (getComputedStyle(i).display !== 'none') i.src = dark ? i.dataset.src.replace('/dawn-', '/night-') : i.dataset.src; i.removeAttribute('data-src'); });
     var see = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('lv-go', e.isIntersecting); if (e.isIntersecting) near(); }); }, { rootMargin: '40px' });
     all.concat(pics).forEach(function (el) { see.observe(el); });
     all.forEach(angel); loops();
@@ -46,14 +46,15 @@
 
   // somebody passes, for whoever looks closely
   var way = [[41, 100], [36.5, 95.4], [35, 91.6], [36.2, 88.4], [40, 85.2], [45.6, 83.4], [51.6, 81.6], [55.8, 78.6], [59.2, 74.4], [60, 71], [58.6, 67.4], [56.6, 63.6], [56.4, 59.4]];
+  var pass = [[16, 53], [27, 49.5], [38, 47.6], [49, 47], [60, 47.8], [71, 50], [83, 53.6]];   // outside the window, over the roofs
   function angel(el) {
-    var g = el.querySelector('.lv-angel'), s = el.querySelector('.lv-stay'), door = el.querySelector('.lv-door');
+    var g = el.querySelector('.lv-angel'), road = g && g.dataset.way === 'sill' ? pass : way, s = el.querySelector('.lv-stay'), door = el.querySelector('.lv-door');
     function go() {
       if (el.classList.contains('lv-go') && !d.hidden && root.classList.contains('lv-on')) {
         if (s) s.animate([{ opacity: 0 }, { opacity: .4, offset: .4 }, { opacity: .4, offset: .6 }, { opacity: 0 }], { duration: 13000, easing: 'ease-in-out' });
         if (g && !root.classList.contains('lv-light')) {
           var w = g.parentNode.clientWidth, h = g.parentNode.clientHeight;
-          g.animate(way.map(function (p, i) { return { transform: 'translate3d(' + p[0] * w / 100 + 'px,' + p[1] * h / 100 + 'px,0) scale(' + (1.3 - i * .06) + ')', opacity: i === 0 || i === way.length - 1 ? 0 : 1 }; }), { duration: 1900, easing: 'cubic-bezier(.35,.1,.4,1)' });
+          g.animate(road.map(function (p, i) { return { transform: 'translate3d(' + p[0] * w / 100 + 'px,' + p[1] * h / 100 + 'px,0) scale(' + (1.3 - i * .06) + ')', opacity: i === 0 || i === road.length - 1 ? 0 : 1 }; }), { duration: 1900, easing: 'cubic-bezier(.35,.1,.4,1)' });
           if (door) door.animate([{ opacity: 0 }, { opacity: 1, offset: .16 }, { opacity: 0 }], { duration: 5200, delay: 1650, easing: 'ease-out' });
         }
       }

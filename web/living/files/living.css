@@ -50,10 +50,50 @@ main .lv.lv-dawn, .lv.lv-dawn { background: linear-gradient(#f5f0e4, #f8ecd2); }
 .lv-light .lv-dust, .lv-light .lv-angel, .lv-light .lv-bird { display: none; }
 .lv:not(.lv-go) *, .lv-pic:not(.lv-go) * { animation-play-state: paused !important; }
 
+/* a window sill: the town outside, soft with distance; the lamp and one small thing near */
+.lv.lv-sill .lv-ground { height: clamp(8.4rem, 20vw, 27rem); margin-top: 0; }
+.lv-sill .lv-scene { margin-bottom: calc(max(100vw, 47rem) * -.13); }
+.lv-sill .lv-far { height: 66.67%; top: -1%; }
+.lv-sill .lv-ledge { left: 0; top: 44%; width: 100%; height: 56%; }
+.lv-sill .lv-ground { overflow: visible; }
+.lv-sill.lv-morning .lv-ledge { top: 30%; height: 70%; }
+.lv.lv-sill.lv-morning .lv-ground { height: clamp(9.6rem, 21.5vw, 29rem); }
+main .lv.lv-sill.lv-night, main .lv.lv-sill.lv-first { color: #f5f0e4; }
+main .lv.lv-sill.lv-first { background: linear-gradient(#1b2c52, #37406c 46%, #6d6283 70%, #d49a78 88%, #efb984); }
+main .lv.lv-sill.lv-morning { background: linear-gradient(#f5f0e4, #fbe9c4 72%, #ffdf9f); }
+.lv-sill.lv-night h1, .lv-sill.lv-first h1 { color: #f5f0e4; }
+.lv-sill.lv-night .lede, .lv-sill.lv-first .lede { color: #dfe3ec; }
+.lv-sill.lv-morning .lede { color: #39414f; }
+.lv-morning .lv-flame, .lv-morning .lv-pool { display: none; }
+.lv-pool { left: 20%; top: 48%; width: 42%; height: 34%; opacity: 0; animation: lv-pool 5.3s ease-in-out infinite alternate; }
+@keyframes lv-pool { 18% { opacity: .7; } 34% { opacity: .35; } 62% { opacity: .85; } 80% { opacity: .5; } to { opacity: 1; } }
+.lv-flame { left: 33.84%; top: 42.9%; width: 14%; height: 24.9%; background: radial-gradient(50% 50%, rgba(255, 214, 130, .7), rgba(255, 190, 100, .26) 30%, rgba(255, 180, 90, .08) 62%, transparent); animation: lv-flame 3.7s ease-in-out infinite alternate; }
+@keyframes lv-flame { from { opacity: .55; transform: scale(.92); } 40% { opacity: .8; transform: scale(1) translateX(1%); } 55% { opacity: .68; transform: scale(.96) translateX(-1%); } to { opacity: 1; transform: scale(1.06); } }
+.lv-sill .lv-stay { left: 55.4%; top: 49.5%; width: 1.1%; height: 5%; filter: blur(1px); }
+.lv-sill .lv-angel { width: 1.5%; margin: -.8% 0 0 -.8%; }
+@media (prefers-color-scheme: dark) {
+  main .lv.lv-sill.lv-morning { background: linear-gradient(#1b2c52, #37406c 46%, #6d6283 70%, #d49a78 88%, #efb984); }
+  .lv-morning .lv-flame { display: block; } .lv-morning .lv-pool { display: block; }
+  .lv-sill.lv-morning h1 { color: #f5f0e4; } .lv-sill.lv-morning .lede { color: #dfe3ec; }
+}
+/* the sun of the forty days, and the end of the front page */
+main .lv.lv-day { padding-bottom: 1.9rem; border-bottom: 1px solid var(--rule); }
+.lv-rise { position: absolute; z-index: 1; width: max(38%, 17rem); aspect-ratio: 1; margin: calc(max(38%, 17rem) / -2); border-radius: 50%; background: radial-gradient(50% 50%, rgba(255, 246, 214, .95), rgba(255, 221, 146, .5) 24%, rgba(255, 226, 160, .2) 52%, transparent); }
+.lv-on .lv-rise { animation: lv-sun 9s ease-in-out infinite alternate; }
+@media (prefers-color-scheme: dark) { .lv-rise { opacity: .16 !important; animation: none !important; } }
+.lv-end .lv-ground { margin-top: 0; }
+
+.lv-face { position: absolute !important; inset: 0; border-radius: 2px 5px 5px 2px; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+
 /* a light that crosses a cover, and a film that breathes in its frame */
 .lv-pic { position: relative; overflow: hidden; }
 .lv-gleam { display: none; }
 .lv-on .lv-gleam { display: block; position: absolute; inset: -20% 0; pointer-events: none; background: linear-gradient(105deg, transparent 36%, rgba(255, 240, 200, .2) 50%, transparent 64%); transform: translateX(-100%); animation: lv-gleam 15s 1.2s ease-in-out infinite; }
+.lv-frame { display: block; width: fit-content; max-width: 100%; justify-self: center; overflow: visible; }
+.lv-frame > img { display: block; }
+.lv-on .lv-frame .lv-gleam { inset: 0; overflow: hidden; border-radius: 5px; background: none; transform: none; animation: none; }
+.lv-frame .lv-gleam::before { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 36%, rgba(255, 240, 200, .2) 50%, transparent 64%); transform: translateX(-100%); animation: lv-gleam 15s 1.2s ease-in-out infinite; }
+.lv-frame:not(.lv-go) .lv-gleam::before { animation-play-state: paused; }
 @keyframes lv-gleam { 24%, to { transform: translateX(100%); } }
 .lv-loop { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.4s; pointer-events: none; }
 .lv-loop.on { opacity: 1; }
