@@ -21,15 +21,21 @@ def due(day, hour): return datetime.fromisoformat(f"{day}T{hour:02d}:00").replac
 NEW90 = "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/1ade296a14220bb7fe6fbad5d0ce389fbf43e96c/media/clothing-youtube/somebody-told-me/new90.mp4"
 # Our own days, US Eastern, newest films first (Graham, 24 December). Buffer's trial ends on 6 January, so nothing is booked after 5 January;
 # the films without a day here follow from 6 January, one a day, and are booked only if the account stays in Buffer.
-DAYS = {"new90": "2026-12-25", "friend": "2026-12-26", "11": "2026-12-27", "wear": "2026-12-28", "12": "2026-12-29", "newyear": "2026-12-30",
-        "14": "2026-12-31", "07": "2027-01-01", "wear1": "2027-01-02", "howtopray": "2027-01-03", "06": "2027-01-04", "lookagain": "2027-01-05"}
+DAYS = {"new90": "2026-12-25", "friend": "2026-12-26", "l-arcade2": "2026-12-27", "wear": "2026-12-28", "l-lion": "2026-12-29", "newyear": "2026-12-30",
+        "l-balls2": "2026-12-31", "l-up": "2027-01-01", "wear1": "2027-01-02", "howtopray": "2027-01-03", "l-disco2": "2027-01-04", "lookagain": "2027-01-05"}
 LAST = "2027-01-05"
 HOURS = {"new90": 9}                             # Christmas morning
-WORDS = {"newyear": ["What will this new year bring?", "Nobody knows what is in it. We know who is in it. “Jesus Christ is the same yesterday and today and forever.” (Hebrews 13:8)", SHOP, "Who would you like to walk into this year with? Send it to them."],
+WORDS = {"l-arcade2": ["Where did you read it?", "Right on his back. Wait for the claw.", SHOP, "Who would the claw pick up in your family? Send it to them."],
+         "l-lion": ["What if I’m frightened?", "Are you frightened to visit somebody who is sick? Go anyway. Look at the shadow on the wall.", "The free prayers are at HowToPrayForTheSickAndExpectAMiracle.com/pray", "Send this to someone who has a hard visit to make."],
+         "l-balls2": ["Who told him?", "Count the people behind him. One told the next, and the next told him.", SHOP, "Who is next after you? Send it on to them."],
+         "l-up": ["Which way are we going this year?", "All the way up!", SHOP, "Who is on the back of your scooter this year? Send it to them."],
+         "l-disco2": ["What did it say?", "It said it all over the roller rink.", SHOP, "Send this to the friend who dances first."],
+         "newyear": ["What will this new year bring?", "Nobody knows what is in it. We know who is in it. “Jesus Christ is the same yesterday and today and forever.” (Hebrews 13:8)", SHOP, "Who would you like to walk into this year with? Send it to them."],
          "howtopray": ["How do I pray for them?", "Ask: “Can I pray for you?” Ask what they need. Ask before you put a hand on a shoulder. Tell God what He has said, and ask Him. Use the name of Jesus. Then ask what has changed, pray again, and say thank You.", "The free prayers are at HowToPrayForTheSickAndExpectAMiracle.com/pray", "Save this, and send it to somebody who loves somebody who is sick."],
          "lookagain": ["You prayed, and nothing has changed yet?", "It is not your fault. Jesus Himself touched a man’s eyes twice (Mark 8:25).", "The free prayers are at HowToPrayForTheSickAndExpectAMiracle.com/pray", "Send this to somebody who is still waiting, and pray with them again today."]}
 items = []
 for k, m in meta.items():
+    if k.startswith("l-"): continue                  # the new single clips have their own words above
     if k in ("wide", "wearwide", "new90wide", "xmas", "new30"): continue   # new30 is the short form of new90; the wide films are for YouTube; the Christmas film is on the book's Instagram that day
     paras = m["desc"].split("\n\n"); send = next((p for p in paras if p.startswith("Send this")), "Send this to the one who told you.")
     q = m["title"].split(" | ")[0]
