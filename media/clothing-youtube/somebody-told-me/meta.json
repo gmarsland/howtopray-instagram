@@ -556,8 +556,8 @@
   "cover": "l-knit.jpg",
   "comment": "Who would you knit a scarf that long for? (The shop is the first link on our channel. Tap our name.)",
   "size": 8543028,
-  "et_day": "2026-12-30",
-  "melbourne": "Dec 31, 2026 2:30 PM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "l-hall": {
   "title": "Who's coming with you? | Watch the paintings",
@@ -942,5 +942,14 @@
   "comment": "Who needs to get up today? Write their first name, and pray for them.",
   "et_day": "2026-12-31",
   "melbourne": "Jan 1, 2027 4:00 AM"
+ },
+ "downhill70": {
+  "title": "What time did Jesus walk on the water? | Downhill",
+  "desc": "What time did Jesus walk on the water? Fourteen questions that people ask at night, at work, at a grave and at the back of a church. Every answer comes down the hill to you.\n\n\"If anyone is thirsty, let him come to Me and drink.\" John 7:37\n\nFree prayers and the free audiobook: https://howtoprayforthesickandexpectamiracle.com/?utm_source=youtube-shop&utm_medium=short&utm_content=downhill\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=downhill\n\nTo open the shop, tap our name and then the first link.\n\nWhich question is yours? Send it to the friend who asks another one.\n\nIf you are still sick, you are not to blame. Jesus is the healer. This is not a promise of healing, and nothing sold here is. Keep seeing your doctor.\nThe people, places and song are made with AI.\n\n#jesusisthehealer #biblequestions #jesuswalksonwater #gospelmusic #prayer",
+  "list": "Learn to pray for someone who is sick",
+  "cover": "downhill70.jpg",
+  "comment": "Which of the fourteen questions is yours?",
+  "et_day": "2026-12-30",
+  "melbourne": "Dec 31, 2026 2:30 PM"
  }
 }
