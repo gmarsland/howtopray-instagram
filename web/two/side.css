@@ -17,7 +17,7 @@ html:not(.is-church) [data-side=church],html.is-church [data-side=me],html:not(.
 .side-chat{margin-top:1.8rem}.side-chat h3{font:700 1.3rem/1.2 Gelasio,Georgia,serif;color:#13233f;margin:0 0 .7rem}.side-chat .say-it{margin:0;background:#fff;border:1px solid #d9c48f;border-radius:18px 18px 4px 18px;padding:1rem 1.2rem;overflow-wrap:anywhere}.side-with .acts{margin-top:1rem}.side-with .btn.btn{box-sizing:border-box;display:inline-flex;align-items:center;min-height:48px;padding:.7rem 1.2rem;border:1.5px solid;border-radius:5px;font:700 1.1rem/1.2 Carlito,Calibri,sans-serif;text-decoration:none;cursor:pointer;background:#13233f;color:#fffaf0;border-color:#13233f}.side-with .btn.btn:hover{background:#24436f}
 
 /* the heads of the pages with two sides */
-.side~header.top{top:var(--side)}.side~main .begin .stage{min-height:max(calc(100svh - var(--side)),32rem)}
+.side~header.top,.side~#bar{top:var(--side)}.side~#bar~main #top{min-height:max(calc(100svh - var(--side)),560px)}.side~main .begin .stage{min-height:max(calc(100svh - var(--side)),32rem)}
 .xm [data-side=church] h1{position:static;width:auto;height:auto;clip:auto;overflow:visible;font:700 clamp(1.8rem,7vw,2.8rem)/1.12 Gelasio,Georgia,serif;color:#fffaf0;margin:1rem auto .6rem;max-width:16em;text-wrap:balance}
 [data-side=church] .acts.acts{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.1rem}.st [data-side=church] .lede+.lede,.room [data-side=church] .lede+.lede,.free-hero [data-side=church] .lede+.lede{margin-top:.45rem}
 [data-side=church] h1{line-height:1.12;text-wrap:balance}.st-cinema.st [data-side=church] .acts{justify-content:center!important}

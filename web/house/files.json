@@ -1,5 +1,5 @@
 {
-"course.json": "d910b02871075d3156ec8675dfc95b7d5d640aa6",
+"course.json": "4656488559a333b6f66d729a82627b7a9a271caa",
 "files/awning-morning.webp": "51d28c90066846c53cf8f07bf097d0f1424d707d",
 "files/band-morning.webp": "676c292d7002819b00a21a01dc9be1b9069e4b71",
 "files/band-night.webp": "fd8e39bcabacac868ff9d7633e0aeda78edfd97e",
@@ -54,5 +54,5 @@
 "house.css": "a2aebc5c0774202a21ce7a1348fe1bc1df55b21a",
 "house.js": "6861361c7ee5563a35ebd89f1e191e60a115bcdb",
 "people.json": "551540f06d3b2c14e9e9269a166da023f3e20c06",
-"step.mjs": "e7da23f735332ca19b3e7d0ceb842eef1f39fe46"
+"step.mjs": "8d4c9e1cf951aff072446b8ef70c813fd6994f81"
 }

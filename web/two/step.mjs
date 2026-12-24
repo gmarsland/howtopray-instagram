@@ -8,7 +8,7 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 const WINDOW = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M6 21V10a6 6 0 0 1 12 0v11zM4 21h16M12 4v17M6 12h12"/></svg>';
 const CHURCH = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M12 2v5M10 4h4M5 21V13l7-6 7 6v8zM10 21v-4a2 2 0 0 1 4 0v4"/></svg>';
 /* pages that never get the switch: another language, a full screen reader, the app's own page, paper */
-const NOT = /^\/(es|pt|app|read|404|audiobook\/listen|church\/slides|shop|wear|podcast.*|home)$/;
+const NOT = /^\/(es|pt|app|read|404|audiobook\/listen|course\/watch|church\/slides|shop|wear|podcast.*|home)$/;
 const EARLY = "(function(d){var q=new URLSearchParams(location.search).get('for'),s;try{if(q==='church'||q==='me')localStorage.side=q;s=q||localStorage.side;if(sessionStorage.flip){sessionStorage.removeItem('flip');var e=d.createElement('style');e.textContent='@view-transition{navigation:auto}';d.head.append(e)}}catch(e){s=q}TWOd.documentElement.classList.toggle('is-church',s==='church')})(document)";
 export default (get, root = './') => {
   const W = JSON.parse(get('words.json')), P = W.pastor, pages = [];
@@ -25,7 +25,7 @@ export default (get, root = './') => {
     const file = root + 'public' + p + '.html'; let t = readFileSync(file, 'utf8');
     if (!/<body[^>]*>/.test(t) || !t.includes('</head>')) fail('the page ' + path);
     const words = W.pages[path] || (/^\/40\/\d+$/.test(path) && W.pages['/40']) || (path.startsWith('/prayer/') && W.pages['/prayer/*']), of = path === '/church' ? 'church' : path.startsWith('/church/') ? 'church' : words ? 'two' : 'me';
-    const here = path === '/' ? '/' : path, toMe = of === 'church' ? (path === '/church/kit' ? '/40' : '/') : here, toChurch = of === 'two' ? here + '?for=church' : of === 'church' ? here : '/church';
+    const here = path === '/' ? '/' : path, toMe = of === 'church' ? (path === '/church/kit' ? '/40' : '/') : here, toChurch = of === 'two' ? here + '?for=church' : of === 'church' ? here : path === '/course' ? '/church#gets' : '/church';
     if (words) {
       const day = path !== '/40' && path.startsWith('/40/');
       const m = path === '/pray' ? t.match(/(<header class='band pn-top' id='pray'><div class='wrap'>)(<h1>Pray now<\/h1>)()/) || fail('the head of /pray') : t.match(/(<section class=['"][^'"]*\b(?:st|pn-top|free-hero|xm)\b[^'"]*['"][^>]*>(?:<img[^>]*>)?<div class=['"]wrap[^'"]*['"]>|<main id="main">\s*<section class="band"><div class="wrap narrow stack">(?=\s*<h1))([\s\S]*?)(<\/div>(?:<div class="s-|\s*<\/section>))/) || fail('the head of ' + path);

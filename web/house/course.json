@@ -1,1 +1,13 @@
-null
+{
+ "title": "Learn how to pray for someone who is sick",
+ "text": ["The course, with Graham Marsland. Fourteen short video lessons, and one small step to do each week.", "Two lessons open each Friday, from 1 January to 19 February."],
+ "until": "2027-01-01T08:00:00Z",
+ "price": "US$25 until 31 December. US$100 from 1 January.",
+ "after": "US$100",
+ "button": "Pre-order the course, US$25",
+ "buttonAfter": "Start the course, US$100",
+ "href": "/course?utm_source=website&utm_medium=front",
+ "small": "This is a pre-order. The first lesson opens on 1 January 2027.",
+ "smallAfter": "The next two lessons open each Friday.",
+ "picture": "/films/course-v1/rain.webp"
+}

@@ -39,10 +39,10 @@ export default function build(get, root = '') {          // get(path): one file 
   const reel = JSON.parse(String(get('film.json')));
   const play = (f, count, what) => `<button type="button" class="btn quiet" data-reel="${count}" data-what="${what}" data-src="${f.src}" data-poster="${f.poster}" data-captions="${f.captions}"><svg viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg><span>Watch the film, ${f.say}</span></button>`;
   const watch = reel ? play(reel, 'Front: film of the book', 'The film of the book') : '';
-  // the course: course.json holds null until its checkout is open, then { "title", "text": [..], "price", "until": "2027-01-01T..", "after", "button", "href", "small", "film": null or as above }
-  // "price" is shown until that moment, "after" from then on, by the visitor's own clock; the checkout page has the last word on the price
+  // the course: course.json holds null until its checkout is open, then { "title", "text": [..], "price", "until": "2027-01-01T..", "after", "button", "buttonAfter", "href", "small", "smallAfter", "picture", "film": null or as above }
+  // "price", "button" and "small" are shown until that moment, "after", "buttonAfter" and "smallAfter" from then on, by the visitor's own clock; the checkout page has the last word on the price
   const c = JSON.parse(String(get('course.json')));
-  const course = c ? `<section id="course"><div><h2>${c.title}</h2>${c.text.map((t) => `<p>${t}</p>`).join('')}<p class="price" data-until="${c.until}" data-after="${c.after}">${c.price}</p><div class="row"><a class="btn" href="${c.href}" rel="noopener">${c.button}</a>${c.film ? play(c.film, 'Front: film of the course', 'The film of the course') : ''}</div><p class="small">${c.small}</p></div>${c.picture ? `<img src="${c.picture}" alt="" loading="lazy" decoding="async">` : ''}</section>` : '';
+  const course = c ? `<section id="course"><div><h2>${c.title}</h2>${c.text.map((t) => `<p>${t}</p>`).join('')}<p class="price" data-until="${c.until}" data-after="${c.after}">${c.price}</p><div class="row"><a class="btn" href="${c.href}" data-until="${c.until}" data-after="${c.buttonAfter}">${c.button}</a>${c.film ? play(c.film, 'Front: film of the course', 'The film of the course') : ''}</div><p class="small" data-until="${c.until}" data-after="${c.smallAfter}">${c.small}</p></div>${c.picture ? `<img src="${c.picture}" alt="" loading="lazy" decoding="async">` : ''}</section>` : '';
 
   // 3. the pieces of the house
   const day = '<i class="day"></i>', frame = `<i class="fr"></i><i class="fr"></i><i class="fr day"></i>`;
