@@ -8,7 +8,14 @@ const book = (path, place) => { const [p, h] = path.split('#'); return BOOK + p 
 const NAV = [['/pray', 'Free prayer', 'Prayer'], ['/cards', 'Prayer cards', 'Cards'], ['/films', 'The films', 'Films'], ['/books', 'The book', 'Book'], ['/audiobook', 'The audiobook', 'Audiobook'], ['/podcast', 'The podcast', 'Podcast']];
 const OURS = ['/books']; // these stand in the shop itself
 const at = (p, place) => (OURS.includes(p) ? p : book(p, place));
-const FOOT = [['/pray', 'Free prayer'], ['/course', 'The course'], ['/cards', 'Prayer cards'], ['/films', 'The films'], ['/books', 'The book'], ['/audiobook', 'The audiobook'], ['/podcast', 'The podcast'], ['/40', 'Forty days of prayer'], ['/church', 'For churches'], ['/the-app', 'The prayer app'], ['/jesus', 'Who is Jesus?'], ['/about', 'Who is Graham?'], ['/privacy', 'Privacy']];
+// the foot of every page, by what a person came for; what is in the shop itself, and what is on the book's website (at)
+const HERE = /^\/($|books|gifts-|somebody-|impossible|christmas|postage-)/;
+const WAYS = [
+  ['Wear it', [['/', 'The whole shop'], ['/gifts-for-someone-who-is-sick', 'Gifts for someone who is sick'], ['/somebody-told-me', 'Thank the one who told you'], ['/impossible', 'The film: That\u2019s impossible!'], ['/christmas', 'Happy birthday, Jesus'], ['/postage-and-returns', 'Postage, returns and contact']]],
+  ['Pray', [['/pray', 'Free prayer'], ['/cards', 'Prayer cards'], ['/40', 'Forty days of prayer'], ['/the-app', 'The prayer app'], ['/church', 'For churches']]],
+  ['Read, hear, watch', [['/books', 'The book'], ['/audiobook', 'The audiobook'], ['/podcast', 'The podcast'], ['/films', 'The films'], ['/course', 'The course']]],
+  ['Who we are', [['/jesus', 'Who is Jesus?'], ['/about', 'Who is Graham?'], ['/privacy', 'Privacy']]],
+];
 
 // Runs before anything is drawn: the list of pieces is asked for at once, beside the script and not after it (shop-ui.js takes window.lxList),
 // (a piece's page carries its own piece, api/piece.mjs, so there the list is asked for after the piece is drawn)
@@ -65,13 +72,13 @@ ${main || `<section class="band" data-shop-closed${closedHidden ? ' hidden' : ''
 <div data-shop-open${box ? '' : ' hidden'}><div data-shop-page${boxAttr}>${box || ''}</div></div>
 <noscript><div class="wrap"><p class="center">Please turn on JavaScript to see the shop.</p></div></noscript>`}
 </main>
-<footer><div class="wrap">
+<footer class="ft"><svg class="ft-hill" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C200 10 380 20 560 55S940 100 1200 30V120H0z" fill="#1a2b49"/><path d="M0 100C260 50 470 70 700 88S1020 90 1200 66V120H0z" fill="#13233f"/></svg><div class="wrap">
   <p class="glory">Jesus is the healer.</p>
+  <p class="sendpage"><button class="btn sendbtn" type="button" data-send-page>Send this page to someone</button><span class="sendmsg" role="status" aria-live="polite"></span></p>
+  <nav aria-label="Footer" class="ft-ways">${WAYS.map(([h, l], i) => `<div><h2 id="ft-${i}">${h}</h2><ul aria-labelledby="ft-${i}">${l.map(([p, w]) => `<li><a href="${HERE.test(p) ? p : at(p, 'foot')}">${w}</a></li>`).join('')}</ul></div>`).join('')}</nav>
+  <p class="follow">Follow: <a href="https://www.youtube.com/@JesusIsTheHealerShop" rel="noopener">Our films on YouTube</a> <a href="https://www.instagram.com/howtoprayforthesick/" rel="noopener">Instagram</a> <a href="https://www.youtube.com/@HowtoPrayfortheSick" rel="noopener">The book on YouTube</a> <a href="https://www.facebook.com/profile.php?id=61597386930428" rel="noopener">Facebook</a> <a href="https://www.pinterest.com/howtoprayforthesick/" rel="noopener">Pinterest</a> <a href="https://podcasts.apple.com/us/podcast/how-to-pray-for-the-sick-and-expect-a-miracle/id6841931465" rel="noopener">Apple Podcasts</a> <a href="https://open.spotify.com/show/0FoLgqJFaYOGPjuS9TTMEM" rel="noopener">Spotify</a></p>
   <p class="care">The clothes come from the book <a href="/books">How to Pray for the Sick and Expect a Miracle</a>, by Graham Marsland.</p>
   <p class="care">This site and the book are not medical advice. Please keep seeing your doctor and following any treatment you have been prescribed. In an emergency, call emergency services first. And find a Bible-believing local church where the sick are prayed for: you were never meant to do this alone.</p>
-  <p class="sendpage"><button class="btn sendbtn" type="button" data-send-page>Send this page to someone</button><span class="sendmsg" role="status" aria-live="polite"></span></p>
-  <nav aria-label="Footer"><a href="/">Shop</a><a href="/gifts-for-someone-who-is-sick">Gifts for someone who is sick</a><a href="/somebody-told-me">Thank the one who told you</a><a href="/impossible">The film: That’s impossible!</a><a href="/christmas">Happy birthday, Jesus</a><a href="/postage-and-returns">Postage, returns and contact</a>${FOOT.map(([p, w]) => `<a href="${at(p, 'foot')}">${w}</a>`).join('')}</nav>
-  <p class="follow">Follow: <a href="https://www.youtube.com/@JesusIsTheHealerShop" rel="noopener">Our films on YouTube</a> <a href="https://www.instagram.com/howtoprayforthesick/" rel="noopener">Instagram</a> <a href="https://www.youtube.com/@HowtoPrayfortheSick" rel="noopener">The book on YouTube</a> <a href="https://www.facebook.com/profile.php?id=61597386930428" rel="noopener">Facebook</a> <a href="https://www.pinterest.com/howtoprayforthesick/" rel="noopener">Pinterest</a> <a href="https://podcasts.apple.com/us/podcast/how-to-pray-for-the-sick-and-expect-a-miracle/id6841931465" rel="noopener">Apple Podcasts</a> <a href="https://open.spotify.com/show/0FoLgqJFaYOGPjuS9TTMEM" rel="noopener">Spotify</a></p>
   <p class="fine">© 2026 Graham Marsland. Run by Infinite Intelligence Pty Ltd, Australia. Scripture quotations from the Berean Standard Bible.</p>
 </div></footer>
 <script src="/site.js" defer></script>

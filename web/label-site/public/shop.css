@@ -1254,3 +1254,21 @@ main > .bk:first-child { margin-top: 0; }
 .lx-asked h2 { margin-top: 0.5rem; text-wrap: balance; }
 .lx-asked .lx-cine-g { margin: 1rem auto 1.5rem; max-width: 34rem; }
 #gw-h, #in-the-film, #gf-gifts { scroll-margin-top: 90px; }
+
+/* the foot: evening over the hills, and four ways on (WAYS in lib/shell.mjs) */
+footer.ft { position: relative; background: #13233f; color: #e9e2d0; border-top: 0; margin-top: clamp(4rem, 9vw, 7rem); }
+.ft-hill { position: absolute; left: 0; bottom: calc(100% - 1px); width: 100%; height: clamp(3.2rem, 7vw, 6rem); display: block; pointer-events: none; }
+footer.ft .glory { color: #f0d896; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; }
+footer.ft a { color: #f5f0e4; }
+footer.ft .fine, footer.ft .care, footer.ft .follow { color: #e9e2d0; }
+footer.ft nav.ft-ways { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 1.2rem; justify-content: stretch; margin-block: 0.6rem 1rem; text-align: left; }
+.ft-ways h2 { font: 700 1.35rem/1.2 var(--serif); color: #f0d896; padding-bottom: 0.5rem; border-bottom: 1px solid #d6b668; margin-bottom: 0.3rem; }
+.ft-ways ul { list-style: none; margin: 0; padding: 0; }
+footer.ft nav.ft-ways a { display: flex; align-items: center; min-height: 44px; padding: 0.2rem 0; line-height: 1.25; text-decoration: none; font-size: 1.05rem; }
+footer.ft nav.ft-ways a:hover { text-decoration: underline; text-underline-offset: 4px; }
+footer.ft .sendbtn { background: #d6b668; color: #13233f; border-color: #d6b668; }
+footer.ft :focus-visible { outline: 3px solid #f5f0e4; outline-offset: 3px; }
+@media (min-width: 860px) { footer.ft nav.ft-ways { grid-template-columns: repeat(4, 1fr); gap: 2.4rem; } }
+main:has(> .ls, .im-pray) + footer.ft { margin-top: 0; }
+main:has(> .ls, .im-pray) + footer.ft .ft-hill { display: none; }
+footer.ft .care { font-size: 1rem; }
