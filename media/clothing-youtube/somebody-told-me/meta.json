@@ -569,8 +569,8 @@
   "cover": "l-hall.jpg",
   "comment": "Who would be in your nine frames? (The shop is the first link on our channel. Tap our name.)",
   "size": 7995352,
-  "et_day": "2026-12-30",
-  "melbourne": "Dec 31, 2026 4:00 AM"
+  "et_day": "",
+  "melbourne": "waits: after 7 January"
  },
  "l-fall": {
   "title": "Where will you wear it? | It is only a painted waterfall",
@@ -879,5 +879,14 @@
   "comment": "Everybody in this film wears an L. Which one are you?",
   "et_day": "2026-12-28",
   "melbourne": "Dec 29, 2026 2:30 PM"
+ },
+ "book90": {
+  "title": "What can I do for someone who is sick? | Open the book",
+  "desc": "As in Buffer post 6b2cbb37cf4001168b5bca37",
+  "list": "Learn to pray for someone who is sick",
+  "cover": "book90.jpg",
+  "comment": "Eighteen questions. Which one is yours?",
+  "et_day": "2026-12-30",
+  "melbourne": "Dec 31, 2026 4:00 AM"
  }
 }
