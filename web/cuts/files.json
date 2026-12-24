@@ -5,6 +5,8 @@
  "files/ask-him-now-v2-first.mp4": "a95090d44f29ec823373618b1225f36dbaba61d2",
  "files/ask-him-now-v2.mp4": "17c7f557849661b571e4f68f51afcf9286f28bc1",
  "files/ask-him-now-v2.webp": "3f81e33adff8534ed7b964e89b04a357594ecf7f",
+ "files/downhill-v3-first.mp4": "f55e989ba86c59d004e9a3aa67d98eb77a3fc6fe",
+ "files/downhill-v3.mp4": "cf83c8866951e7b0554fd584cd2c3125e2425428",
  "files/how-do-i-pray-for-them-v2-first.mp4": "01147669021e2254958b66c26c19264f9a15a42f",
  "files/how-do-i-pray-for-them-v2.mp4": "0319165289e289e26d9b1a122e6e3f865ee6c282",
  "files/how-do-i-pray-for-them-v2.vtt": "6e1fab0b6cb9e2f0aac5b81f2e9704c387480767",
@@ -28,5 +30,5 @@
  "files/who-pays-v3.vtt": "9e1cc4f6646b096c359054e5e2da83dfcb6f7992",
  "files/who-pays-v3.webp": "c2b2e94e33cfa84a01e4fbb73b6cbafb2c28c59d",
  "make.py": "d33907a917cdec4d85d079fde8e7c483ca28784d",
- "step.mjs": "204f88baea471e3f97c8954ed3753943ae2c7b1e"
+ "step.mjs": "056612cb1099096142a9c5444248b534a963a50a"
 }
