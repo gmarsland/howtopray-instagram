@@ -45,3 +45,4 @@ seal.onclick = async () => {
   await big.finished; film.getAnimations().forEach(x => x.cancel()); film.style.cssText = ''; play.style.opacity = ''; lt.classList.add('done'); h1.focus({ preventScroll: true });
   await ready; run();
 };
+document.documentElement.classList.add('js', 'alive');

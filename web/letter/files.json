@@ -1,5 +1,4 @@
 {
-"README.md": "005b14ddd92bd27b4b177227b2d980029d4d7ab3",
 "parts.json": "6118b49240e1735d53d7d29003c4135121d9da48",
 "public/films/letter-v1/armchair-first-v1.webp": "f466cb6c61dff449af200ff6bc553c772a3a04e2",
 "public/films/letter-v1/armchair-share-v1.jpg": "0835908602919c9174c2ceb8395f127f57eeebe2",
@@ -90,13 +89,5 @@
 "public/films/letter-v1/whale-share-v1.jpg": "1e0dd541a5718f426f2284de73b43f11305a9858",
 "public/films/letter-v1/whale-small-v1.webp": "78a9216d4ecd5fabbc42c93f28849b81b1a877ad",
 "public/films/letter-v1/whale-v1.mp4": "0c981683cc3495d229bec2cd91c375197e5f3738",
-"src/build.mjs": "135193cbbed62d75907df728f015530d0067f5ec",
-"src/clips.json": "7df6cf6867af26d7875b83a39f158beaa3b87f6f",
-"src/letter.css": "98e11e6093d9272a6542496ced648250e5d2fa99",
-"src/letter.js": "2b99dccdcf2d0dd998a8e352bc158df3103a6b2a",
-"src/main.html": "b906106eff0be1357b18137b5144389d27bac383",
-"src/send-film.css": "0e68acfd6e01d2f811f6d3f1eca283b44c5767c5",
-"src/send-film.js": "44dda1701f2b584c7d1d0609739a273129f15d2b",
-"src/who.json": "df53fa60e9deb543c32a302ca38c8bf93a2a9ff5",
 "step.mjs": "1afc0b119769f762bbbb8343748d4541ac0b8283"
 }
