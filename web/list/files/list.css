@@ -1,0 +1,25 @@
+/* "Everything on this website": one street, and every window is a kind of page. A window lights when you come to it. */
+.ls{background:#0f1b33;color:#f5f0e4;padding-bottom:clamp(40px,8vw,90px)}
+.ls-top{position:relative;overflow:hidden;text-align:center;padding:clamp(44px,9vw,92px) 20px clamp(34px,6vw,64px);background:linear-gradient(#0a1224,#17284a 70%,#0f1b33)}
+.ls-top>*{position:relative}.ls-top .ls-sky{position:absolute;inset:0;margin:0;opacity:.75;background-image:radial-gradient(1.2px 1.2px at 12% 22%,#fff,transparent),radial-gradient(1px 1px at 27% 58%,#fff,transparent),radial-gradient(1.4px 1.4px at 41% 16%,#ffe9b0,transparent),radial-gradient(1px 1px at 63% 34%,#fff,transparent),radial-gradient(1.3px 1.3px at 78% 14%,#fff,transparent),radial-gradient(1px 1px at 88% 52%,#ffe9b0,transparent),radial-gradient(1px 1px at 6% 72%,#fff,transparent)}
+.ls h1{font:700 clamp(2.1rem,7.5vw,3.8rem)/1.08 Gelasio,Georgia,serif;margin:0 auto;max-width:16ch;text-wrap:balance;color:#f5f0e4}
+.ls-top p{font-size:1.15rem;line-height:1.5;max-width:34rem;margin:16px auto 0;color:#dfe4ee}
+.ls-find{display:flex;align-items:center;gap:14px;box-sizing:border-box;width:100%;min-height:62px;padding:12px 20px;border-radius:12px;background:#f5f0e4;color:#13233f!important;font-weight:700;font-size:1.2rem;text-decoration:none;text-align:left;box-shadow:0 0 0 2px #d6b668,0 18px 40px rgba(3,8,20,.45)}
+.ls-find svg{width:26px;height:26px;flex:none;fill:none;stroke:#a98431;stroke-width:2.4;stroke-linecap:round}.ls-find:hover{background:#fff}
+.ls-g{box-sizing:border-box;max-width:76rem;margin:0 auto;padding:clamp(26px,4vw,44px) 20px;border-top:1px solid rgba(214,182,104,.22);scroll-margin-top:70px}.ls-top+.ls-g{border-top:0}
+.ls-g h2{display:flex;align-items:center;gap:14px;margin:0 0 14px;font:700 clamp(1.5rem,5vw,1.9rem)/1.15 Gelasio,Georgia,serif;color:#f0d896;text-wrap:balance}
+.ls-w{position:relative;flex:none;width:34px;height:46px;border-radius:17px 17px 3px 3px;border:3px solid #55617d;background:#101a30;overflow:hidden}
+.ls-w::before,.ls-w::after{content:"";position:absolute;z-index:1;background:#55617d}.ls-w::before{left:50%;top:0;bottom:0;width:2px;margin-left:-1px}.ls-w::after{top:52%;left:0;right:0;height:2px}
+.ls-w i{position:absolute;inset:0;background:radial-gradient(circle at 50% 70%,#fff0bd,#f2b84c 55%,#a4631f);opacity:1}
+.ls ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:0 28px}
+.ls-g li{border-bottom:1px solid rgba(255,255,255,.12)}.ls-g li a{display:flex;flex-direction:column;justify-content:center;min-height:62px;padding:9px 2px;color:#f5f0e4;text-decoration:none}
+.ls-g li b{font:500 1.22rem/1.25 Gelasio,Georgia,serif}.ls-g li span{color:#c6cede;font-size:1.02rem;line-height:1.35;margin-top:2px}.ls-g li a:hover b{text-decoration:underline;text-decoration-color:#d6b668;text-underline-offset:5px}
+.ls-short li a{min-height:50px}.ls-short li b{font-size:1.1rem}
+.ls-all{margin-top:14px}.ls-all summary{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:6px 16px;border:1.5px solid #d6b668;border-radius:8px;font-weight:700;font-size:1.08rem;cursor:pointer;list-style:none;color:#f5f0e4}.ls-all summary::-webkit-details-marker{display:none}
+.ls-all summary::after{content:"";width:9px;height:9px;border:solid #d6b668;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-2px,-2px);flex:none}.ls-all[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}.ls-all summary i{font-style:normal;color:#f0d896}.ls-all[open] summary{margin-bottom:8px}
+.ls .faq details{border-bottom:1px solid rgba(255,255,255,.14)}.ls .faq summary{color:#f5f0e4;font:500 1.2rem/1.3 Gelasio,Georgia,serif;min-height:56px;padding:14px 2px;cursor:pointer}.ls .faq .a,.ls .faq .a p{color:#dfe4ee}.ls .faq a{color:#f0d896}.ls .faq .stand{background:#1a2b49;color:#f5f0e4;border-color:#d6b668}.ls .faq .stand p{color:#f5f0e4}
+.ls :focus-visible{outline:3px solid #f0d896;outline-offset:3px;border-radius:4px}
+@media(min-width:60rem){.ls-g{display:grid;grid-template-columns:17rem minmax(0,1fr);gap:0 44px}.ls-g h2{align-items:flex-start;position:sticky;top:20px;align-self:start}.ls-g h2 .ls-w{margin-top:-6px}}
+@media(prefers-reduced-motion:no-preference){.ls.js .ls-w i{opacity:0;transition:opacity 1.6s ease .15s}.ls.js .on .ls-w i{opacity:1}}
+header.top{background:#0a1224;border-bottom-color:rgba(214,182,104,.3)}header.top .brand,header.top nav a{color:#f5f0e4}
+.ls .faq summary{padding-right:34px}
