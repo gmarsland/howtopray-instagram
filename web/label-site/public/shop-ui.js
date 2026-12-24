@@ -1078,7 +1078,7 @@
   // The deer in the shop. Graham said yes to it on 24 December 2026 ("Yes, all twelve": one deer runs from page to page of our websites).
   // It waits on its first picture until somebody presses, plays once without sound, and rests on its last. With less movement only the last one shows.
   function deer() {
-    var at = '/films/deer-coat-v1-', alt = 'A shopkeeper hangs hats and jumpers on a coat stand that turns out to be a living deer. It walks off with the clothes, and she runs after it, laughing.';
+    var at = '/covers/deer-coat-v1-', alt = 'A shopkeeper hangs hats and jumpers on a coat stand that turns out to be a living deer. It walks off with the clothes, and she runs after it, laughing.';
     var pic = '<img src="' + at + (REDUCE ? 'last' : 'first') + '.webp" width="720" height="1280" loading="lazy" decoding="async" alt="' + alt + '">';
     return '<section class="dr" aria-labelledby="deer-h"><div class="sh-wide dr-in"><div class="dr-pic"' + (REDUCE ? '' : ' data-deer') + '>' + pic + '</div>' +
       '<div class="dr-t"><h2 id="deer-h">Gladness and joy will overtake them.</h2><p class="dr-c">Isaiah 35:10</p>' +
@@ -1088,7 +1088,7 @@
   function deerRuns() {
     var box = $('.dr-pic'), im = box && $('img', box), b = $('button[data-deer]'); if (!im || $('video', box)) return;
     var v = document.createElement('video'); v.muted = true; v.defaultMuted = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('muted', ''); v.setAttribute('aria-hidden', 'true');
-    v.disablePictureInPicture = true; v.tabIndex = -1; v.src = '/films/deer-coat-v1' + (window.innerWidth < 760 ? 's' : '') + '.mp4';
+    v.disablePictureInPicture = true; v.tabIndex = -1; v.src = '/covers/deer-coat-v1' + (window.innerWidth < 760 ? 's' : '') + '.mp4';
     v.addEventListener('playing', function () { v.classList.add('on'); im.src = im.src.replace('first', 'last'); });
     v.addEventListener('ended', function () { if (b) b.textContent = 'See it again'; setTimeout(function () { v.remove(); }, 300); });
     v.addEventListener('error', function () { v.remove(); });
