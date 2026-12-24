@@ -128,6 +128,15 @@ export default function (get) {
   for (const f of [...FILES, ...SCENES.map((f) => 'scenes/' + f)]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
   if (film) for (const [f, to] of [['church-film.mp4', film.mp4], ['church-film.webp', film.poster]]) writeFileSync(ROOT + to, get('files/' + f)); // a new cut gets a new name, so that nobody is shown the old one
 
+  // The kit: one page for the people in the seats, the page of Lesson Three, free (25 December 2026).
+  if (existsSync(`${ROOT}/church/kit.html`)) {
+    let kit = readFileSync(`${ROOT}/church/kit.html`, 'utf8');
+    kit = once(kit, '  <p>Then send this to your group’s chat:</p>', `  <p>There is one page for everybody. Print it, or put it in your group’s chat. It is for adults who are willing.</p>
+  <p><a class="btn line" href="/church/app/pray-for-someone-a4.pdf" download="lay-hands-on-the-sick.pdf">The page, A4</a> <a class="btn line" href="/church/app/pray-for-someone-letter.pdf" download="lay-hands-on-the-sick-letter.pdf">The page, US Letter</a></p>
+  <p>Then send this to your group’s chat:</p>`);
+    writeFileSync(`${ROOT}/church/kit.html`, kit);
+  }
+
   // The slides: a title for people who hear the page, and a list that fits a phone with large letters.
   if (existsSync(`${ROOT}/church/slides.html`)) {
     let slides = readFileSync(`${ROOT}/church/slides.html`, 'utf8');
