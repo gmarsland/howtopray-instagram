@@ -7,15 +7,13 @@ import { resendReady, sendEmail } from '../lib/resend.js';
 import { room } from '../lib/brake.js';
 
 const live = () => process.env.VERCEL_ENV === 'production';
-const US = (n) => 'US$' + n.toLocaleString('en-US'), AU = (n) => 'A$' + n.toLocaleString('en-US');
-export const SIZES = { 25: 1250, 50: 2500, 100: 5000, 250: 9000, 500: 12000, 1000: 15000, more: 15 };
-export function priceOf(country, size) {
-  const n = SIZES[size], each = size === 'more' ? ' a person' : '';
-  if (country === 'us') return `${US(n)}${each} for a year`;
-  const gst = n * 1.1;
-  return `${AU(n)}${each} for a year, plus GST (${size === 'more' ? 'A$' + gst.toFixed(2) : AU(Math.round(gst))}${each} with GST)`;
+const money = (n) => n.toLocaleString('en-US', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+// 50 a person for the year, at least 25 people, and half price for each person above 250. files/church.js does the same sum.
+export function priceOf(country, people) {
+  const n = 50 * Math.min(Math.max(people, 25), 250) + 25 * Math.max(0, people - 250);
+  return country === 'us' ? `US$${money(n)} for a year` : `A$${money(n)} for a year, plus GST (A$${money(Math.round(n * 110) / 100)} with GST)`;
 }
-const people = (size) => (size === 'more' ? 'more than 1,000 people' : `up to ${Number(size).toLocaleString('en-US')} people`);
+const people = (n) => (n === 1 ? '1 person' : `${money(n)} people`);
 const clean = (v, most) => String(v ?? '').replace(/[\u0000-\u001f\u007f<>]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, most);
 
 const P = (html) => `<p style="margin:0 0 16px;">${html}</p>`;
@@ -28,12 +26,13 @@ export function churchEmail(r) {
     `Thank you. A place is kept for ${r.church}, ${r.town}.`,
     r.pays
       ? `You told us that your church can pay ${r.pays} this year. I will write to you, and we will agree one amount.`
-      : `You chose the price for ${people(r.size)}: ${priceOf(r.country, r.size)}.`,
+      : `For ${people(r.size)} the price is ${priceOf(r.country, r.size)}.`,
     'You have paid nothing, and you owe nothing. A solicitor will read our papers first. Then I will send you a one-page order. Read it, ask me anything, and pay only if you agree.',
+    'For its year, your church has a place of its own in the app, and each person has the ebook, the audiobook and the course. The ebook can be given from 14 January 2027. The course is written and not yet recorded, so I will tell you the day it opens.',
     r.country === 'us'
-      ? 'We plan to open in January 2027, in the browser on a phone. In the United States it opens as soon as our video provider has confirmed one point about privacy in writing.'
-      : 'We plan to open in January 2027, in the browser on a phone. The iPhone and Android apps follow, when Apple and Google approve them.',
-    'Your year starts on the day your church can use the app. If your church cannot use it by 28 February 2027, any money you have paid comes back to you, all of it.',
+      ? 'We plan to open the app, free for every person, in January 2027. In the United States it opens as soon as our video provider has confirmed one point about privacy in writing. Your church’s own place is being built now and opens after that. Both open in the browser on a phone.'
+      : 'We plan to open the app, free for every person, in January 2027. Your church’s own place is being built now and opens after that. Both open in the browser on a phone.',
+    'Your year starts on the day your church’s own place in the app is open. If your people cannot use it by 28 February 2027, any money you have paid comes back to you, all of it.',
     'You do not have to wait to begin. The sermon outline, the slides and the Sunday guides are free: https://howtoprayforthesickandexpectamiracle.com/church/kit',
     'If anything here is wrong, or you change your mind, reply to this email.',
     'I cannot promise that anyone will be healed. Jesus is the healer. Please ask everyone to keep seeing their doctor.',
@@ -57,9 +56,9 @@ export function grahamEmail(r) {
 export function read(body) {
   const r = {
     church: clean(body.church, 80), town: clean(body.town, 80), name: clean(body.name, 60), pays: clean(body.pays, 40),
-    email: String(body.email ?? '').trim().toLowerCase().slice(0, 254), country: String(body.country ?? ''), size: String(body.size ?? ''),
+    email: String(body.email ?? '').trim().toLowerCase().slice(0, 254), country: String(body.country ?? ''), size: /^\d{1,5}$/.test(String(body.size ?? '')) ? Number(body.size) : 0,
   };
-  if (!['au', 'us'].includes(r.country) || !Object.hasOwn(SIZES, r.size)) return { wrong: 'Please choose your country and the size of your church.' };
+  if (!['au', 'us'].includes(r.country) || r.size < 1 || r.size > 20000) return { wrong: 'Please choose your country, and enter how many people come on a usual Sunday.' };
   if (!r.church) return { wrong: 'Please enter the name of your church.' };
   if (!r.town) return { wrong: 'Please enter your town.' };
   if (!r.name) return { wrong: 'Please enter your name.' };

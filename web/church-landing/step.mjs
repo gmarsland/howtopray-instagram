@@ -2,7 +2,7 @@
 // It changes the middle of /church only; the header and the footer stay as they are. No money is taken on the page.
 // Runs last, on the finished files. The build stops if something it needs is not there.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
-import { priceOf, SIZES } from '../api/church-year.js';
+import { priceOf } from '../api/church-year.js';
 const ROOT = process.env.SITE_DIR || 'public';
 const fail = (m) => { console.error('Church landing: ' + m); process.exit(1); };
 const once = (text, from, to) => { if (text.split(from).length !== 2) fail('expected once: ' + String(from).slice(0, 70)); return text.replace(from, () => to); };
@@ -12,11 +12,9 @@ export default function (get) {
   const tell = page.match(/  <form class="signup light" id="tell"[\s\S]*?<\/form>/);
   if (!tell) fail('the form that tells people when it opens is not on /church');
 
-  const short = (c, s) => priceOf(c, s).replace(', plus GST (', ', ').replace(' with GST)', ' with GST');
-  const rows = ['25', '50', '100', '250', '500', '1000', 'more'].map((s) => {
-    if (!SIZES[s]) fail('no price for ' + s);
-    const cost = (c) => { const [, price, gst] = priceOf(c, s).match(/^(\S+(?: a person)?) for a year(?:, plus GST \((.*)\))?$/); return `<span class="cost" data-for="${c}"${c === 'us' ? ' hidden' : ''}><b>${price}</b>${gst ? ` <small>${gst.replace(' a person', '')}</small>` : ''}</span>`; };
-    return `    <label data-au="${short('au', s)}" data-us="${short('us', s)}"><input type="radio" name="size" value="${s}" form="reserve"${s === '100' ? ' checked' : ''}><span class="who">${s === 'more' ? 'More than 1,000' : `Up to ${Number(s).toLocaleString('en-US')} people`}</span><span>${cost('au')}${cost('us')}</span></label>`;
+  const rows = [25, 50, 100, 250, 500, 1000].map((n) => {
+    const [, au, gst] = priceOf('au', n).match(/^(\S+) for a year, plus GST \((.*)\)$/) || fail('no Australian price for ' + n), [, us] = priceOf('us', n).match(/^(\S+) for a year$/) || fail('no American price for ' + n);
+    return `    <tr><th scope="row">${n.toLocaleString('en-US')} people</th><td><span data-for="au"><b>${au}</b> ${gst}</span><span data-for="us" hidden><b>${us}</b></span></td></tr>`;
   });
   const main = once(once(get('files/main.html').toString(), '<!--SIZES-->', rows.join('\n')), '<!--TELL-->', tell[0]);
 
@@ -26,7 +24,7 @@ export default function (get) {
   page = once(page, '</style>', get('files/church.css') + '</style>');
 
   const title = 'Your church, praying for its own sick, every day';
-  const words = 'An app for churches. Someone asks for prayer on their phone, and your people see it and pray. One price for the year, by the size of your church. Reserve your place.';
+  const words = 'An app where your people find each other and pray for each other. A place of your own, with the book and the course for every person. Reserve your place.';
   const set = (re, to) => { if ((page.match(re) || []).length !== 1) fail('expected once: ' + re); page = page.replace(re, () => to); };
   set(/<title>[^<]*<\/title>/g, `<title>${title}</title>`);
   set(/<meta name="description" content="[^"]*">/g, `<meta name="description" content="${words}">`);
