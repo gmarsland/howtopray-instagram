@@ -33,11 +33,11 @@ function start() {
 // the bottom (its own drawn address lies under the button for the sound). shop-ui.js (filmLive) starts it, silent, once the page has come.
 const SPEAKER = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.7a7.5 7.5 0 0 1 0 10.6"/></svg>';
 const film = () => `<section class="lx-hero lx-film" aria-labelledby="lx-h1"><div class="lx-film-in">
-<div class="lx-film-box" data-film><img src="/covers/laundromat-s.webp" srcset="/covers/laundromat-s.webp 540w, /covers/laundromat.webp 810w" sizes="(min-width: 760px) 30rem, 75vw" alt="A man laughing in a laundromat, in the cream T-shirt: JESUS is the healer. Who told you?" width="810" height="1200" fetchpriority="high"><button type="button" class="lx-film-sound" data-film-sound>${SPEAKER}Play with sound</button></div>
+<div class="lx-film-box" data-film><img src="/covers/told90-s-v1.webp" srcset="/covers/told90-s-v1.webp 540w, /covers/told90-v1.webp 810w" sizes="(min-width: 760px) 30rem, 75vw" alt="A man laughing in a laundromat, in the cream T-shirt: JESUS is the healer. Beside him the back of the T-shirt: It is finished. Somebody told me!" width="810" height="1275" fetchpriority="high"><button type="button" class="lx-film-sound" data-film-sound>${SPEAKER}Play with sound</button></div>
 <button type="button" class="lx-film-stop" data-hero-stop aria-label="Pause the film" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
 <div class="lx-film-copy"><h1 id="lx-h1" class="lx-lock"><span class="j">JESUS</span> <span class="h">is the healer.</span></h1>
 <p class="lx-lede">Wear it. When somebody asks, pray for them.</p>
-<p class="lx-film-wear"><a href="/shop/t-shirt?g=heavyweight-t-shirt--it-is-finished&amp;c=cream" data-film-wear>The T-shirt in the film<span></span></a></p>
+<p class="lx-film-wear"><a href="/shop/t-shirt?g=heavyweight-t-shirt--it-is-finished&amp;c=cream" data-film-wear><b>It is finished</b><span></span></a></p>
 <p class="lx-cta"><a class="btn lx-btn-light" href="/?for=men#shop-all" data-for="men"><span>Shop </span>men</a><a class="btn lx-btn-light" href="/?for=women#shop-all" data-for="women"><span>Shop </span>women</a><a class="btn lx-btn-light" href="/?for=kids#shop-all" data-for="kids"><span>Shop </span>kids</a></p></div></div></section>
 ${start()}
 <div class="lx-wait" aria-hidden="true"></div>`;

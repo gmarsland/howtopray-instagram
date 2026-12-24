@@ -667,29 +667,79 @@
   }
   // The laundromat film opens the shop (lib/front.mjs). It starts by itself without sound, when the page has come, and goes round. The button, or a
   // tap on the film, starts it again from the front with sound; after four rounds, or out of sight, it is silent again.
+  // Graham, 24 December 2026, 4.09 pm: "put the first 90-second video on the website ... and replace the 5-second video? And when it plays, make it
+  // full screen by default, and then make it go back from full screen when it finishes." It moves in its place, silent; a press fills the screen, from the
+  // beginning and with sound, which a browser allows only after a press. At the end, or when somebody leaves it, the page is as it was.
   function filmLive() {
     var box = $('[data-film]'), b = $('[data-film-sound]'), stop = $('.lx-film-stop'); if (!box || !b) return;
-    var w = wearing('laundry'), a = $('[data-film-wear]'), v = null, seen = false, held = false, rounds = 0, last = 0;
-    if (w) { a.setAttribute('href', groupHref(w.g, w.c)); $('span', a).textContent = ' \u00b7 ' + priceText(w.g); } else a.parentNode.remove();
+    var a = $('[data-film-wear]'), v = null, big = null, seen = false, held = false, full = false, at = -1, room = null, roomT = 0;
+    var FILM = '/song/somebody-told-me-90-v3.mp4', WIDE = '/song/somebody-told-me-90-wide-v3.mp4';
+    var ABOUT = 'The film Somebody told me: a gospel song in ninety seconds. In eighteen places somebody asks, such as: Who told you? The answer comes on the back of the clothes, on a card, or in a free prayer.';
+    function wear() {
+      var n = v ? Math.min(SONG.length - 1, Math.floor(v.currentTime / 5)) : 0; if (n === at) return; at = n;
+      var x = SONG[n], g = x[2] ? songGroup(x) : null, w = songNow(n);
+      a.setAttribute('href', w.href); $('b', a).textContent = w.name; $('span', a).textContent = g ? ' \u00b7 ' + priceText(g) : '';
+    }
     function make() {
       if (v) return; v = document.createElement('video');
       v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.disablePictureInPicture = true; v.tabIndex = -1; v.preload = 'auto';
-      v.setAttribute('aria-label', 'A man laughs in a laundromat. The words: Who told you? Somebody told me!');
-      v.src = '/song/laundromat' + (window.innerWidth < 760 ? '-v1s.mp4' : '-v1.mp4');
-      ['play', 'pause', 'volumechange', 'hushed'].forEach(function (t) { v.addEventListener(t, show); });
-      v.addEventListener('playing', function () { v.classList.add('on'); stop.hidden = false; });
-      v.addEventListener('timeupdate', function () { if (v.currentTime < last - 1 && !v.muted && ++rounds >= 4) v.muted = true; last = v.currentTime; });
+      v.setAttribute('aria-label', ABOUT); v.src = FILM;
+      ['play', 'pause'].forEach(function (t) { v.addEventListener(t, show); });
+      v.addEventListener('playing', function () { v.classList.add('on'); stop.hidden = false; light(); });
+      v.addEventListener('timeupdate', wear);
+      v.addEventListener('webkitendfullscreen', back);
       box.insertBefore(v, b);
     }
+    // the room behind the film takes the colours of the scene: a very small copy of the picture, drawn large and soft
+    function light() {
+      if (room || !v) return; room = document.createElement('canvas'); room.width = 12; room.height = 16; room.className = 'lx-film-room'; room.setAttribute('aria-hidden', 'true');
+      box.parentNode.insertBefore(room, box); var c = room.getContext('2d');
+      roomT = setInterval(function () { if (!v.paused && !full && !document.hidden) { try { c.globalAlpha = 0.3; c.drawImage(v, 0, 0, 12, 16); room.classList.add('on'); } catch (e) { clearInterval(roomT); } } }, 160);
+    }
     function show() {
-      b.innerHTML = soundText(!v.muted && !v.paused); stop.setAttribute('aria-label', (v.paused ? 'Play' : 'Pause') + ' the film');
+      stop.setAttribute('aria-label', (v.paused ? 'Play' : 'Pause') + ' the film without sound');
       $('path', stop).setAttribute('d', v.paused ? 'M8 5v14l11-7z' : 'M7 5h3.6v14H7zM13.4 5H17v14h-3.6z');
     }
-    function set() { if (seen && !held && !document.hidden) { if (!v && STILL) return; make(); if (v.paused) start(v); } else if (v) { if (!v.paused) v.pause(); if (!seen) v.muted = true; } }
-    box.addEventListener('click', function () {
-      make(); if (!v.muted && !v.paused) { v.muted = true; return; }
-      held = false; rounds = 0; last = 0; v.muted = false; v.currentTime = 0; start(v); once('Opening film: with sound');
-    });
+    function set() { if (full) return; if (seen && !held && !document.hidden) { if (!v && STILL) return; make(); if (v.paused) start(v); } else if (v && !v.paused) v.pause(); }
+    function shown() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
+    // the page as it was: silent, in its place
+    function back() {
+      if (!full) return; full = false;
+      if (big) { big.pause(); big.removeAttribute('src'); big.load(); big.remove(); big = null; }
+      if (v) { v.muted = true; v.loop = true; v.controls = false; v.currentTime = 0; }
+      set(); b.focus({ preventScroll: true });
+    }
+    function leave() {
+      once('Opening film: to the end');
+      if (shown()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      else if (v && v.webkitDisplayingFullscreen) v.webkitExitFullscreen();
+      else back();
+    }
+    function fill() {
+      if (full) return; once('Opening film: full screen');
+      var probe = document.createElement('video'), ask = probe.requestFullscreen || probe.webkitRequestFullscreen;
+      if (ask) { // computers, Android, iPad: a player of its own, wide on a wide screen
+        full = true; if (v) v.pause();
+        big = probe; big.className = 'lx-film-big'; big.controls = true; big.playsInline = true; big.setAttribute('playsinline', ''); big.setAttribute('controlslist', 'nodownload'); big.setAttribute('aria-label', ABOUT);
+        big.src = window.innerWidth > window.innerHeight && window.innerWidth >= 760 ? WIDE : FILM;
+        big.addEventListener('ended', leave); document.body.appendChild(big);
+        var no = function () { if (full) { back(); songShow(); } }, p;
+        try { p = ask.call(big); } catch (e) { no(); return; }
+        if (p && p.catch) p.catch(no);
+        start(big); return;
+      }
+      make();
+      if (v.webkitEnterFullscreen) { // iPhone: the film itself opens in the phone's own player, which has its own way out
+        full = true; v.loop = false; v.muted = false; v.addEventListener('ended', leave, { once: true });
+        var open = function () { try { v.currentTime = 0; v.webkitEnterFullscreen(); } catch (e) { back(); songShow(); } };
+        start(v); if (v.readyState >= 1) open(); else v.addEventListener('loadedmetadata', open, { once: true });
+        return;
+      }
+      songShow();
+    }
+    ['fullscreenchange', 'webkitfullscreenchange'].forEach(function (t) { document.addEventListener(t, function () { if (full && big && !shown()) back(); }); });
+    b.innerHTML = soundText(false); wear();
+    box.addEventListener('click', fill);
     stop.addEventListener('click', function () { held = !v.paused; if (held) v.pause(); else start(v); });
     document.addEventListener('visibilitychange', set);
     if (!('IntersectionObserver' in window)) return;
@@ -747,7 +797,7 @@
   function readWords(list) { return '<details class="lx-words"><summary>Read the words of the song</summary><ol>' + list.map(function (w) { return '<li>' + w[0] + ' <b>' + w[1] + '</b></li>'; }).join('') + '</ol></details>'; }
   function songFilm() {
     return '<section class="lx-song" aria-labelledby="song-h"><div class="sh-wide lx-song-in">' +
-      '<div class="lx-song-v"><video id="lx-song" controls controlslist="nodownload" playsinline muted loop preload="none" width="720" height="1280" poster="/song/somebody-told-me-v2.webp" src="/song/somebody-told-me-v2.mp4" aria-label="A gospel song in ninety seconds. People in eighteen places ask a question, such as: Who told you? The answer comes on the back of the clothes, on a card, or in a free prayer."></video>' + filmShop() + '<button type="button" class="lx-song-big" aria-label="Play the song" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></button></div>' +
+      '<div class="lx-song-v"><video id="lx-song" controls controlslist="nodownload" playsinline muted loop preload="none" width="720" height="1280" poster="/song/somebody-told-me-90-v3.webp" src="/song/somebody-told-me-90-v3.mp4" aria-label="A gospel song in ninety seconds. People in eighteen places ask a question, such as: Who told you? The answer comes on the back of the clothes, on a card, or in a free prayer."></video>' + filmShop() + '<button type="button" class="lx-song-big" aria-label="Play the song" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></button></div>' +
       '<div class="lx-song-t"><h2 id="song-h">Somebody told me</h2><p>A gospel song, ninety seconds long. They ask. Watch the back for the answer.</p>' +
       '<p class="lx-song-go"><button type="button" class="btn lx-sound" data-song>' + soundText(false) + '</button></p>' +
       '<a class="lx-song-now" href="#"><span>On screen now</span><b></b><i></i>' + ARROW + '</a>' + readWords(SUNG) +
@@ -794,7 +844,7 @@
   function songShow() {
     var d = document.createElement('dialog'); d.className = 'lx-show'; d.setAttribute('aria-label', 'The song Somebody told me');
     d.innerHTML = '<div class="lx-show-in"><button type="button" class="lx-show-x" aria-label="Close the song">' + CROSS + '</button>' +
-      '<video playsinline controls controlslist="nodownload" width="720" height="1280" poster="/song/somebody-told-me-v2.webp" src="/song/somebody-told-me-v2.mp4" aria-label="A gospel song in ninety seconds. People in eighteen places ask who told you. The answer comes on the back of the clothes, on a card, or in a free prayer."></video>' +
+      '<video playsinline controls controlslist="nodownload" width="720" height="1280" poster="/song/somebody-told-me-90-v3.webp" src="/song/somebody-told-me-90-v3.mp4" aria-label="A gospel song in ninety seconds. People in eighteen places ask who told you. The answer comes on the back of the clothes, on a card, or in a free prayer."></video>' +
       '<a class="lx-song-now" href="#"><span>On screen now</span><b></b><i></i>' + ARROW + '</a></div>';
     document.body.appendChild(d);
     var v = $('video', d), a = $('.lx-song-now', d), at = -1;
