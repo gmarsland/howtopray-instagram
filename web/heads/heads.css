@@ -9,4 +9,16 @@
 }
 @keyframes book-left { from { transform: translateX(4rem); } to { transform: rotate(-4deg); } }
 @keyframes book-right { from { transform: translateX(-4rem); } 70% { transform: translateX(0.5rem) rotate(5deg) scale(1.05); } to { transform: rotate(4deg); } }
+/* /free on a phone: the button "Start listening free" stands on the first screen */
+@media (max-width: 640px) and (min-width: 17.1em) {
+  html .free-hero.st-side > .wrap.wrap { padding-block: 0.7rem 0.5rem; }
+  html .free-hero.st-side .wrap > div, html .free-hero.st-side .wrap [data-new] { margin-block: 0; padding-block: 0; }
+  html .free-hero .hello { margin: 0; line-height: 1.3; }
+  html .free-hero.st-side h1 { font-size: clamp(1.35rem, 6.3vw, 1.7rem) !important; line-height: 1.12; margin: 0.1rem 0 0.35rem; }
+  html .free-hero.st-side p { margin-block: 0; line-height: 1.4; }
+  html .free-hero .s-row { padding-block: 0.6rem 1.1rem; }
+  html .free-hero .s-band { height: 12px; min-height: 0; }
+  html .free-form.band { padding-top: 0.9rem; }
+  html .free-form .signup, html .free-form .fields { margin-top: 0; gap: 0.55rem; }
+}
 @media print { .xm .sky video { display: none; } }
