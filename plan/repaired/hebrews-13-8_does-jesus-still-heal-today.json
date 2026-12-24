@@ -1,0 +1,33 @@
+{
+ "voice": "media/reels/reel-hebrews-13-8_split_1080x1920.mp4",
+ "picture": "/mnt/project-files/shop-reels/somebody-told-me/moving/clean/long/stage.mp4",
+ "question": "Does Jesus still<br>heal today?",
+ "gap": 0,
+ "phrases": [
+  [
+   0.64,
+   2.42,
+   "“Jesus Christ<br>is the same"
+  ],
+  [
+   2.42,
+   3.26,
+   "yesterday"
+  ],
+  [
+   3.26,
+   4.15,
+   "and today"
+  ],
+  [
+   4.15,
+   5.05,
+   "and forever.”"
+  ]
+ ],
+ "end": [
+  "Send this to someone who is sitting beside a bed.",
+  "Hebrews 13:8, read by Graham Marsland. Jesus is the healer. Keep seeing your doctor. The person is made with AI."
+ ],
+ "top": 1130
+}

@@ -766,18 +766,20 @@
   "kind": "reel",
   "slot": "morning",
   "due_at": "2026-12-23T09:15:00-05:00",
-  "status": "scheduled",
-  "note": "daily task 20 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 3910; From Matthew 8:17 (caption and on screen: “He took up our infirmities and carried our diseases.”) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/8-17.htm and on biblestudytools.com/matthew/8-17-compare.html (both “took up”, exact match; the biblehub page title and its interlinear context read “took on”, not the Standard line); cover and a sheet of frames looked at (dawn layout); video committed on main, 1080 x 1920, H.264 and AAC, 7.41 s, uploaded to Buffer as asset 6b27217f4068b6b35bd35128; goes with story-matthew-8-17-1223 (6b25cea347b676a5063c3936) and its Short 6b27218c8853afb10bf7bada, same day; caption equal to the queue; repaired 23 Dec 23:48 Melbourne: new video 6b2bc30517d8044be0c901c2, new caption, isAiGenerated true, due 14:15 UTC, read back"
+  "status": "sent",
+  "note": "daily task 20 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 3910; From Matthew 8:17 (caption and on screen: “He took up our infirmities and carried our diseases.”) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/8-17.htm and on biblestudytools.com/matthew/8-17-compare.html (both “took up”, exact match; the biblehub page title and its interlinear context read “took on”, not the Standard line); cover and a sheet of frames looked at (dawn layout); video committed on main, 1080 x 1920, H.264 and AAC, 7.41 s, uploaded to Buffer as asset 6b27217f4068b6b35bd35128; goes with story-matthew-8-17-1223 (6b25cea347b676a5063c3936) and its Short 6b27218c8853afb10bf7bada, same day; caption equal to the queue; repaired 23 Dec 23:48 Melbourne: new video 6b2bc30517d8044be0c901c2, new caption, isAiGenerated true, due 14:15 UTC, read back",
+  "sent_at": "2026-12-23T14:17:52Z",
+  "url": "https://www.instagram.com/reel/DhS0qa_h3NX/"
  },
  {
   "queue_id": "matthew-8-17-short",
   "channel": "youtube",
   "buffer_post_id": "6b27218c8853afb10bf7bada",
-  "kind": "reel",
-  "slot": "morning",
-  "due_at": "2026-12-23T08:50:00-05:00",
-  "status": "draft",
-  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-23T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); draft, planned for 28 Jan"
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-24T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-23T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); draft, planned for 28 Jan Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 Dec 12:41 Melbourne: moved by \"Grow followers and book sales\" from 02:00 UTC to 21:00 UTC, for the new laundromat clip"
  },
  {
   "queue_id": "story-stand-12",
@@ -794,10 +796,10 @@
   "channel": "instagram",
   "buffer_post_id": "6b2871cc69ca630ae25fc0c6",
   "kind": "reel",
-  "slot": "morning",
-  "due_at": "2026-12-24T08:00:00-05:00",
-  "status": "draft",
-  "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02); to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue"
+  "slot": "08:00 Eastern",
+  "due_at": "2026-12-27T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "daily task 21 Dec 11:21 Melbourne; Reel, isAiGenerated false, thumbnailOffset 17133; Acts 4:20 checked word for word against the Berean Standard Bible on biblehub.com/acts/4-20.htm and biblestudytools.com/bsb/acts/4-20.html (exact match); cover and a sheet of frames looked at (paper layout); video committed on main, 1080 x 1920, H.264 and AAC, 20.63 s, uploaded to Buffer as asset 6b2871bfcbd811272168ae4d; goes with story-stand-12 (6b27218d544619e160d07df9) and its Short, same day; caption equal to the queue; Graham asked to look at it before it goes out (status-instagram-2026-12-02); to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue Repaired video, new words, AI mark; draft given its date."
  },
  {
   "queue_id": "stand-12-short",
@@ -857,7 +859,7 @@
   "due_at": "2026-12-27T09:50:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1 (Film and Animation), notifySubscribers true; 24 h 15 min after the 26 Dec Short (09:35 Eastern by the rule); asset 6b2a71816b687b80131e99a9 (25.1 s, MD5 05e3843c58b279de6514b6775521da74); Mark 1:40 checked word for word against the Berean Standard Bible line on biblehub.com/mark/1-40.htm; replaces the stand-10 Short; related video to set: Film 1 https://youtu.be/F94MlEUQmN4"
+  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1 (Film and Animation), notifySubscribers true; 24 h 15 min after the 26 Dec Short (09:35 Eastern by the rule); asset 6b2a71816b687b80131e99a9 (25.1 s, MD5 05e3843c58b279de6514b6775521da74); Mark 1:40 checked word for word against the Berean Standard Bible line on biblehub.com/mark/1-40.htm; replaces the stand-10 Short; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
  },
  {
   "queue_id": "film-clip-i-am-willing-b",
@@ -867,7 +869,7 @@
   "due_at": "2027-01-03T11:35:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1, notifySubscribers true; first booked for 10:35 Eastern on 30 Dec; moved at 13:10 UTC on 22 Dec to 11:35 Eastern on 3 Jan (a still day with no Short; 24 h 15 min after the 2 Jan Short at 11:20 by the rule), because another chat had booked the whole film as a Short on 29 Dec; asset 6b2a718313dd7b0da5c36d57 (35.26 s, MD5 51e06a80a362adaef39e77153334ebde); Mark 1:40–42 checked word for word against the Berean Standard Bible lines on biblehub.com/mark/1-40.htm, 1-41.htm and 1-42.htm; the numbers-23-19 Short on 30 Dec is back in the plan; related video to set: Film 1 https://youtu.be/F94MlEUQmN4"
+  "note": "booked in the chat 22 Dec 23:48 Melbourne at Graham's word (cut the YouTube films into Shorts and post them; clips sooner, in place of planned Shorts); Short, isAiGenerated true, madeForKids false, category 1, notifySubscribers true; first booked for 10:35 Eastern on 30 Dec; moved at 13:10 UTC on 22 Dec to 11:35 Eastern on 3 Jan (a still day with no Short; 24 h 15 min after the 2 Jan Short at 11:20 by the rule), because another chat had booked the whole film as a Short on 29 Dec; asset 6b2a718313dd7b0da5c36d57 (35.26 s, MD5 51e06a80a362adaef39e77153334ebde); Mark 1:40–42 checked word for word against the Berean Standard Bible lines on biblehub.com/mark/1-40.htm, 1-41.htm and 1-42.htm; the numbers-23-19 Short on 30 Dec is back in the plan; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
  },
  {
   "queue_id": "film-i-am-willing",
@@ -887,7 +889,7 @@
   "due_at": "2026-12-29T10:20:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1 as a Short, AI Yes, category 1; related video to set: Film 1 https://youtu.be/F94MlEUQmN4"
+  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1 as a Short, AI Yes, category 1; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
  },
  {
   "queue_id": "film-short-daughter",
@@ -897,7 +899,7 @@
   "due_at": "2027-01-01T11:05:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 2 as a Short, AI Yes, category 1; related video to set: Film 2 https://youtu.be/5osmNP008wc"
+  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 2 as a Short, AI Yes, category 1; related video to set: Film 2 https://youtu.be/5osmNP008wc; 24 Dec 00:30 Melbourne: new title, equal to the queue"
  },
  {
   "queue_id": "film-daughter",
@@ -960,8 +962,9 @@
   "kind": "reel",
   "slot": "16:00 Eastern",
   "due_at": "2026-12-23T16:00:00-05:00",
-  "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
+  "status": "sent",
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:41 Melbourne: the video with the shop's button, asset 6b2bcf48ab1f9c7965065d74; sent 2026-12-23T21:03:22Z, https://www.instagram.com/reel/DhTjBSgOKu5/",
+  "sent_at": "2026-12-23T21:03:22Z"
  },
  {
   "queue_id": "clothing-laundry",
@@ -971,7 +974,7 @@
   "slot": "16:00 Eastern",
   "due_at": "2026-12-24T16:00:00-05:00",
   "status": "draft",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09e46c136d10037d78d; words equal to the queue; to draft 23 Dec 23:35 Melbourne for the Christmas posts; new day in the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9380cf5e7a149a115a7; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd218e1a24f9fd67a9cc6"
  },
  {
   "queue_id": "clothing-prayer",
@@ -981,7 +984,7 @@
   "slot": "12:00 Eastern",
   "due_at": "2026-12-29T12:00:00-05:00",
   "status": "draft",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a29526338327b30dae; words equal to the queue; draft since 23 Dec 23:58 Melbourne (Christmas film), planned for 29 December 12:00 Eastern; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9367ed4166699229c7e; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba0a29526338327b30dae; words equal to the queue; draft since 23 Dec 23:58 Melbourne (Christmas film), planned for 29 December 12:00 Eastern; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9367ed4166699229c7e; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd217c53ed2a2f4e8d0f3"
  },
  {
   "queue_id": "clothing-bench-short",
@@ -991,7 +994,7 @@
   "slot": "09:05 Eastern",
   "due_at": "2027-01-11T08:15:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue; moved 23 Dec 23:58 Melbourne from 24 December 09:05 Eastern for the Christmas film; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93563eb98980ef48d5d; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
+  "note": "booked 23 Dec 21:55 Melbourne at Graham's word; isAiGenerated true; asset 6b2ba09d2734e265e9000c7c; words equal to the queue; moved 23 Dec 23:58 Melbourne from 24 December 09:05 Eastern for the Christmas film; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93563eb98980ef48d5d; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21573a2d20aa6ce1e2a"
  },
  {
   "queue_id": "ad-shop",
@@ -1021,7 +1024,7 @@
   "slot": "08:00 Eastern",
   "due_at": "2026-12-26T08:00:00-05:00",
   "status": "scheduled",
-  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a446c136d10037d793; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9345c537528cc4f0246; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
+  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a446c136d10037d793; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc9345c537528cc4f0246; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21265fde7a3937a3f5f"
  },
  {
   "queue_id": "clothing-disco-short",
@@ -1031,7 +1034,7 @@
   "slot": "09:35 Eastern",
   "due_at": "2026-12-26T09:35:00-05:00",
   "status": "draft",
-  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; to draft, 26 December given to wear-film-short"
+  "note": "booked 23 Dec 22:51 Melbourne in place of the shop film; isAiGenerated true; asset 6b2ba0a07564093f1fb3f315; words equal to the queue; 24 Dec 00:14 Melbourne: video changed to the one that makes sense alone, asset 6b2bc93317d8044be0c90c4f; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; to draft, 26 December given to wear-film-short; 24 Dec 00:41 Melbourne: the video with the shop's button, asset 6b2bcf48ab1f9c7965065d74"
  },
  {
   "queue_id": "christmas-52-prayers",
@@ -1061,7 +1064,7 @@
   "slot": "morning",
   "due_at": "2026-12-24T09:05:00-05:00",
   "status": "scheduled",
-  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
+  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:41 Melbourne: the video with the shop's button, asset 6b2bcf49e1a24f9fd67a980b"
  },
  {
   "queue_id": "christmas-film",
@@ -1071,7 +1074,7 @@
   "slot": "morning",
   "due_at": "2026-12-25T07:00:00-05:00",
   "status": "scheduled",
-  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); thumbnailOffset 4200; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue"
+  "note": "23 Dec 23:58 Melbourne; Graham said yes on a card at 23:54 Sydney; asset 6b2bc55f63eb98980ef486d8 (our copy, 33 MB, of the 52 MB original); isAiGenerated true, read back; film looked at from start to end; Luke 2:10 is the Berean Standard Bible (words from the film thread); thumbnailOffset 4200; 24 Dec 00:28 Melbourne: the words now say how to reach the shop (or the prayer), equal to the queue; 24 Dec 00:41 Melbourne: the video with the shop's button, asset 6b2bcf49e1a24f9fd67a980b"
  },
  {
   "queue_id": "wear-film-short",
@@ -1081,7 +1084,7 @@
   "slot": "09:35 Eastern",
   "due_at": "2026-12-26T09:35:00-05:00",
   "status": "scheduled",
-  "note": "booked 24 Dec 00:28 Melbourne after Graham's yes; isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; words equal to the queue; swap the video when the version with the shop's button comes"
+  "note": "booked 24 Dec 00:28 Melbourne after Graham's yes; isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; words equal to the queue; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21373a2d20aa6ce1e26"
  },
  {
   "queue_id": "wear-film",
@@ -1090,7 +1093,357 @@
   "kind": "reel",
   "slot": "12:00 Eastern",
   "due_at": "2026-12-27T12:00:00-05:00",
-  "status": "draft",
-  "note": "draft 24 Dec 00:28 Melbourne, because Instagram has ten waiting; schedule it for its time as soon as a place opens (daily run of 24 December); isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; swap the video when the version with the shop's button comes"
+  "status": "scheduled",
+  "note": "draft 24 Dec 00:28 Melbourne, because Instagram has ten waiting; schedule it for its time as soon as a place opens (daily run of 24 December); isAiGenerated true; asset 6b2bcc0f73a2d20aa6ce13c1; 24 Dec 00:53 Melbourne: the video with the shop's button, asset 6b2bd21373a2d20aa6ce1e26 Draft given its date."
+ },
+ {
+  "queue_id": "christmas-prayer",
+  "channel": "instagram",
+  "buffer_post_id": "6b2bd941ff3a78fdea549463",
+  "kind": "carousel",
+  "slot": "19:00 Eastern",
+  "due_at": "2026-12-24T19:00:00-05:00",
+  "status": "scheduled",
+  "note": "booked by the journal thread 24 Dec 01:22 Melbourne; read back 01:26: three pictures looked at, prayer equal to number 79 on the page Graham approved, Matthew 1:23 is in no other post"
+ },
+ {
+  "queue_id": "hebrews-13-8-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be670371954722007befa",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-24T21:20:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 Dec 12:45 Melbourne: 20 minutes later, so that no more than three Shorts fall in 24 hours"
+ },
+ {
+  "queue_id": "paper-soldier-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6acff3a78fdea5adab9",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-25T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "reel-1-john-5-14-15-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6aeff3a78fdea5adbbc",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-26T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "jeremiah-17-14-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6ae39adc6cc9b6e0666",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-27T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "3-john-1-2-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6afcec113a4e079c1ce",
+  "kind": "short",
+  "slot": "21:20 Eastern",
+  "due_at": "2026-12-28T21:20:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne. Moved 20 minutes later on 24 Dec 08:50 Melbourne: \"Call him\" goes out at 16:00, and Buffer lets three out in any 24 hours."
+ },
+ {
+  "queue_id": "ephesians-3-20-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6af99c01d442d620a9d",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-29T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "psalm-103-3-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b0371954722007ce18",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-30T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "numbers-23-19-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b105e4ac1175106cc9",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2026-12-31T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "matthew-14-14-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b1371954722007ce1d",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2027-01-02T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "paper-four-friends",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b239adc6cc9b6e0691",
+  "kind": "short",
+  "slot": "10:50 Eastern",
+  "due_at": "2026-12-31T10:50:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "paper-mother",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b305e4ac1175106dee",
+  "kind": "short",
+  "slot": "11:20 Eastern",
+  "due_at": "2027-01-02T11:20:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "paper-simons-house",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be6b3cec113a4e079c2f1",
+  "kind": "short",
+  "slot": "12:05 Eastern",
+  "due_at": "2027-01-05T12:05:00-05:00",
+  "status": "scheduled",
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+ },
+ {
+  "queue_id": "on-spotify",
+  "channel": "instagram",
+  "buffer_post_id": "6b2be73acec113a4e07a235f",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-31T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 02:25 Melbourne and read back."
+ },
+ {
+  "queue_id": "on-spotify-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2be73a39adc6cc9b6e5794",
+  "kind": "short",
+  "slot": "21:00 Eastern",
+  "due_at": "2027-01-01T21:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 02:25 Melbourne and read back."
+ },
+ {
+  "queue_id": "3-john-1-2",
+  "channel": "instagram",
+  "buffer_post_id": "6b2be741d9afd5c7c45acafd",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2026-12-28T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 02:25 Melbourne and read back."
+ },
+ {
+  "queue_id": "clothing-falls",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c02ddfc91ca55f422c26c",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-28T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "clothing-prayer",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ba835f246ed45ed12a6d7",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-29T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "numbers-23-19",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c02c9f32c7232f93bd940",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2026-12-30T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "clothing-laundry",
+  "channel": "instagram",
+  "buffer_post_id": "6b2ba835bb9e79a598ea10f4",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2026-12-30T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "paper-four-friends",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c02cafc91ca55f422ba1e",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2026-12-31T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "paper-mother",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c02cafc91ca55f422ba1f",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2027-01-02T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "clothing-arcade",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c02cbfed5c1156864a079",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2027-01-02T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "reel-1-john-5-14-15",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c02cbf32c7232f93bd9b0",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2027-01-03T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "clothing-film-30",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c02ccc2a283d4c6686e9d",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2027-01-04T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "paper-simons-house",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c02ccf32c7232f93bd9b8",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2027-01-05T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "wear-scene-1",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c02ccdd84ee16c20c6e79",
+  "kind": "reel",
+  "slot": "12:00 Eastern",
+  "due_at": "2027-01-05T12:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "clothing-greeting",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c02cdc2a283d4c6686ee8",
+  "kind": "reel",
+  "slot": "08:00 Eastern",
+  "due_at": "2027-01-06T08:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "clothing-bumper-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2c02cec2a283d4c6686eeb",
+  "kind": "short",
+  "slot": "11:50 Eastern",
+  "due_at": "2027-01-04T11:50:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "clothing-laundry-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2c02cefc91ca55f422ba29",
+  "kind": "short",
+  "slot": "12:20 Eastern",
+  "due_at": "2027-01-06T12:20:00-05:00",
+  "status": "scheduled",
+  "note": "Booked 24 Dec 04:20 Melbourne and read back."
+ },
+ {
+  "queue_id": "film-call-him-short",
+  "channel": "youtube",
+  "buffer_post_id": "6b2c41ad19ced2050a731890",
+  "kind": "short",
+  "slot": "16:00 Eastern",
+  "due_at": "2026-12-28T16:00:00-05:00",
+  "status": "scheduled",
+  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 08:48 Melbourne; read back here: public, AI mark on, not for children. After it is out, set its related video to the night prayer."
+ },
+ {
+  "queue_id": "outside-film-90",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c13215dd941e72e9495ca",
+  "kind": "reel",
+  "slot": "outside the queue",
+  "due_at": "2026-12-23T09:16:59-05:00",
+  "status": "sent",
+  "note": "The whole 90 second film \"Somebody Told Me\", posted on Instagram itself, not by this task; https://www.instagram.com/reel/DhS0bMLBi1s/. Read in the post's Edit window on 24 Dec: \"Add AI label\" is off, and the caption is five hashtags only. Graham said yes on a card (24 Dec 11:30 Melbourne) and the label was switched on in his Chrome; the post now shows \"AI content\"; nothing else changed."
+ },
+ {
+  "queue_id": "outside-story-1223",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c1e7a3d67252634ddde25",
+  "kind": "story",
+  "slot": "outside the queue",
+  "due_at": "2026-12-23T09:07:44-05:00",
+  "status": "sent",
+  "note": "Story of 60 s, posted on Instagram itself, not by this task."
+ },
+ {
+  "queue_id": "living-laundry",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c78113bd26f9f130fc2ca",
+  "kind": "reel",
+  "slot": "asked for by Graham",
+  "due_at": "2026-12-23T20:52:00-05:00",
+  "status": "scheduled",
+  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:41 Melbourne at Graham's word (the new laundromat clip everywhere today). That thread owns it. Asset 6b2c77f2a757e353b42723e0."
+ },
+ {
+  "queue_id": "living-laundry",
+  "channel": "youtube",
+  "buffer_post_id": "6b2c7824cf4001168b4831c1",
+  "kind": "short",
+  "slot": "asked for by Graham",
+  "due_at": "2026-12-23T20:56:00-05:00",
+  "status": "scheduled",
+  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:41 Melbourne at Graham's word (the new laundromat clip everywhere today). That thread owns it. Asset 6b2c77f2a757e353b42723e0."
  }
 ]
