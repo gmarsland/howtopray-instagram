@@ -73,5 +73,10 @@ export default (get, root = '') => {
   // our long email address breaks after the @, not in the middle of a word
   let n = 0; for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html'))) { const t = readFileSync(P + f, 'utf8'), u = t.replace(/>(\s*[a-z]+)@howtopray/g, '>$1@<wbr>howtopray'); if (u !== t) { writeFileSync(P + f, u); n++; } }
   done.push(`the email address on ${n} pages`);
+  // when an answer could not be sent, whoever uses only the keys stands on the same button again, not at the top of the page
+  { const JS = "<script>addEventListener('submit',e=>{const b=e.submitter;if(!b)return;new MutationObserver((m,o)=>{if(b.disabled)return;o.disconnect();if(document.activeElement===document.body&&b.offsetParent)b.focus({preventScroll:true})}).observe(b,{attributes:true,attributeFilter:['disabled']})},true)</script>"; let k = 0;
+    for (const f of html) { const t = readFileSync(P + f, 'utf8'); if (/<form\b[\s\S]*type=["']?email/.test(t)) { writeFileSync(P + f, t.replace(/<\/body>/, () => JS + '</body>')); k++; } }
+    done.push(`the keys keep their place on ${k} pages with a form`); }
+  edit('how-to-pray-for-a-sick-friend', 'one gold label on dark phones', (t) => t.replace('</head>', '<style>@media(prefers-color-scheme:dark){.stand p.label{color:#d6b668}}</style></head>'));
   console.log(`Neat: ${done.join('; ')}.`);
 };
