@@ -1,0 +1,20 @@
+[
+ {
+  "file": "0.bin",
+  "to": "course/words.json",
+  "sha1": "09d612ef59d6310d4614804e71658642e9952082",
+  "size": 21986
+ },
+ {
+  "file": "1.bin",
+  "to": "course-test/lesson.mp4",
+  "sha1": "cd64e744b568c60656ca97a24603fecb63a067ea",
+  "size": 185693
+ },
+ {
+  "file": "2.bin",
+  "to": "course-test/lesson.vtt",
+  "sha1": "dedf76405cb50fec5cde183f7728c405d32e613d",
+  "size": 48
+ }
+]
