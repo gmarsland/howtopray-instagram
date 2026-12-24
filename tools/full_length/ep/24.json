@@ -1,0 +1,170 @@
+{
+ "pic": "seed",
+ "close": 571.48,
+ "chapters": [
+  {
+   "t": 24.71,
+   "title": "Where do I begin?",
+   "pics": [
+    [
+     24.71,
+     "table"
+    ],
+    [
+     52.55,
+     "door"
+    ]
+   ]
+  },
+  {
+   "t": 88.84,
+   "title": "One sentence to start with",
+   "pics": [
+    [
+     88.84,
+     "letter"
+    ],
+    [
+     126.08,
+     "bible"
+    ],
+    [
+     151.9,
+     "house"
+    ]
+   ]
+  },
+  {
+   "t": 177.07,
+   "title": "Brian, outside the train station",
+   "pics": [
+    [
+     177.07,
+     "road"
+    ],
+    [
+     199.77,
+     "upright"
+    ]
+   ]
+  },
+  {
+   "t": 210.21,
+   "title": "Never your fault",
+   "pics": [
+    [
+     210.21,
+     "shield"
+    ],
+    [
+     242.39,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 247.19,
+   "title": "Do your homework on God",
+   "pics": [
+    [
+     247.19,
+     "bible"
+    ]
+   ]
+  },
+  {
+   "t": 300.01,
+   "title": "“Yes” in Christ",
+   "pics": [
+    [
+     300.01,
+     "cross"
+    ]
+   ]
+  },
+  {
+   "t": 337.68,
+   "title": "Keep your doctor and your medicine",
+   "pics": [
+    [
+     337.68,
+     "doctor"
+    ]
+   ]
+  },
+  {
+   "t": 384.4,
+   "title": "Three things that stop us",
+   "pics": [
+    [
+     384.4,
+     "curb"
+    ]
+   ]
+  },
+  {
+   "t": 405.31,
+   "title": "A promise to stand on",
+   "pics": [
+    [
+     405.31,
+     "rock"
+    ],
+    [
+     470.36,
+     "bread"
+    ]
+   ]
+  },
+  {
+   "t": 484.44,
+   "title": "An honest conversation",
+   "pics": [
+    [
+     484.44,
+     "ear"
+    ]
+   ]
+  },
+  {
+   "t": 504.74,
+   "title": "One thing to do this week",
+   "pics": [
+    [
+     504.74,
+     "voice"
+    ]
+   ]
+  },
+  {
+   "t": 520.94,
+   "title": "Pray with us",
+   "pics": [
+    [
+     520.94,
+     "kneel"
+    ]
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "t": 286,
+   "d": 15.23076923076923,
+   "text": "God is not a man, that He should lie, or a son of man, that He should change His mind. Does He speak and not act? Does He promise and not fulfill?",
+   "ref": "Numbers 23:19"
+  },
+  {
+   "t": 312,
+   "d": 12.461538461538462,
+   "text": "For all the promises of God are “Yes” in Christ. And so through Him, our “Amen” is spoken to the glory of God.",
+   "ref": "2 Corinthians 1:20"
+  },
+  {
+   "t": 431,
+   "d": 18,
+   "text": "And this is the confidence that we have before Him: If we ask anything according to His will, He hears us. And if we know that He hears us in whatever we ask, we know that we already possess what we have asked of Him.",
+   "ref": "1 John 5:14–15"
+  }
+ ]
+}
