@@ -1,5 +1,8 @@
 // The one page of the label's website: the head, the header, the shop and the footer. Used by build.mjs and api/piece.mjs.
 import { tonight } from './tonight.mjs';
+// Telephones and tablets that stopped before the autumn of 2022 (iOS 15 and older) do not know svh, :has(), cqw, overflow:clip and the window over a page:
+// public/old-v1.js says the same in words they know. Every other device skips it. The same line as on the book website.
+const OLD = "<script>if(!(window.CSS&&CSS.supports&&CSS.supports('height','1svh')&&CSS.supports('selector(:has(a))')&&CSS.supports('overflow','clip'))){document.write('<script src=/old-v1.js><\\/script>')}</script>";
 export const SITE = 'https://jesusisthehealer.shop';
 export const BOOK = 'https://howtoprayforthesickandexpectamiracle.com';
 export const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -58,7 +61,7 @@ ${styles ? `<style>${styles}</style>` : `<link rel="stylesheet" href="/site.css"
 <link rel="stylesheet" href="/lp-feature.css">`}
 <script defer src="/ours.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
-${data ? '<script type="application/ld+json">' + JSON.stringify(data).replace(/</g, '\\u003c') + '</script>\n' : ''}</head>
+${data ? '<script type="application/ld+json">' + JSON.stringify(data).replace(/</g, '\\u003c') + '</script>\n' : ''}${OLD}</head>
 <body class="shop-pg shop-open${main ? '' : ' lx'}">
 <a class="skip" href="#main">Skip to the page</a>
 ${STRIP}
