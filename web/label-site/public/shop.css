@@ -1139,3 +1139,6 @@ main > .bk:first-child { margin-top: 0; }
 /* one thing moves at a time: the small lights rest while a card plays its film */
 .card-pic:has(.card-live.on) .lv { opacity: 0; transition: opacity 0.3s; }
 .lx-pic[data-live^="m-"]::after { display: none; }
+/* a first picture that has its own film keeps its size, so that the film begins exactly where the picture stands */
+.lx-card .lx-lk .card-pic.lx-pic[data-live^="m-"]:not(.x) > img:first-child, .lx-card .lx-lk .card-pic.lx-pic[data-live^="m-"]:not(.x) > .lv { transform: none; }
+.lx-card.shown .lx-lk .card-pic.lx-pic[data-ask][data-live^="m-"]:has(.card-two.ready) > img:first-child { transform: rotateY(180deg); }
