@@ -18,6 +18,7 @@ const longer = (nav) => {
   }
   return nav;
 };
+const SHORT = { '/contact': '/help', '/support': '/help', '/faq': '/help', '/refunds': '/help', '/press': '/hosts', '/media': '/hosts' };
 const way = (href, words) => `<section class="band gp-way"><div class="wrap narrow"><p><a href="${href}">${words}</a></p></div></section>\n`;
 const WAYS = {
   '/films': ['/jesus', 'Who is Jesus?'], '/christmas': ['/jesus', 'Who is Jesus, and how do I begin with Him?'],
@@ -68,6 +69,11 @@ export default async (get, root = './', words = './pages.mjs') => {
   if (n < Number(process.env.GAPS_MIN || 100)) fail('the foot: only ' + n + ' pages have it');
   /* 6. the list for search engines */
   const map = root + 'public/sitemap.xml'; writeFileSync(map, swap(readFileSync(map, 'utf8'), '</urlset>', pages.map((p) => `  <url><loc>${SITE}${p.path}</loc></url>\n`).join('') + '</urlset>', 'the sitemap'));
+  /* 7. short addresses that people type, as small pages, so that vercel.json stays as it is for the app's opening day */
+  for (const [from, to] of Object.entries(SHORT)) {
+    try { readFileSync(at(from)); fail(from + ' is already a page'); } catch (e) { if (e.code !== 'ENOENT') throw e; }
+    writeFileSync(at(from), `<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>One moment</title><meta name="robots" content="noindex"><link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0; url=${to}"></head><body><p><a href="${to}">Go to the page</a></p></body></html>\n`);
+  }
   mkdirSync(root + 'public' + NEW, { recursive: true });
   for (const f of ['gaps.css', 'gaps.js']) writeFileSync(root + 'public' + NEW + f, get(f));
   console.log(`Gaps: ${pages.length} new pages, ${Object.keys(WAYS).length + 2} lines onward, the longer foot on ${n} pages. Without this foot: ${without.join(' ')}`);
