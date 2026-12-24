@@ -200,7 +200,7 @@ ${four.map(card).join('\n')}
     <p style="margin-top:26px"><a class="btn navy" href="/app">Open the app</a></p>
     <h3 style="margin-top:64px">Everyone else comes later.</h3>
     <p class="lede" style="margin-top:10px">Leave your email. I will write to you when you can join.</p>` : `<h2>Be told when you can join.</h2>
-    <p class="lede" style="margin-top:16px">The app opens soon. It opens first to people who are invited. Leave your email. I will write to you on the day it opens, and again when you can join.</p>`}
+    <p class="lede" style="margin-top:16px">The app opens soon. It opens first to people who are invited. Leave your email. I will write to you when you can join.</p>`}
     <form action="/api/subscribe" method="post" novalidate data-tell="${open ? 'the-app-elsewhere' : 'the-app'}">
       <div class="f2"><div><label for="fn">First name</label><input id="fn" name="firstName" autocomplete="given-name" required maxlength="60"></div>
       <div><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254"></div></div>
@@ -210,7 +210,7 @@ ${four.map(card).join('\n')}
       <p class="msg" role="status" aria-live="polite"></p>
       <p class="fine">Free, with nothing to buy. The whole audiobook, read by me, comes to your email now. Then come seven short emails, one step a day, and one more two weeks later. You can stop them with one press.</p>
     </form>
-    <div class="thanks" tabindex="-1" hidden><h3>Thank you, <span data-name></span>.</h3><p class="lede">${open ? 'I will tell you when you can join.' : 'I will tell you when the app opens, and when you can join.'}</p><p data-mailed>The whole audiobook is on its way to your email now.</p><p>Do you know somebody who should not pray alone? <a href="#send">Send them this page</a>.</p></div>
+    <div class="thanks" tabindex="-1" hidden><h3>Thank you, <span data-name></span>.</h3><p class="lede">I will tell you when you can join.</p><p data-mailed>The whole audiobook is on its way to your email now.</p><p>Do you know somebody who should not pray alone? <a href="#send">Send them this page</a>.</p></div>
   </div>
 </section>
 
@@ -271,7 +271,7 @@ ${four.map(card).join('\n')}
 <button type="button" id="hold" aria-pressed="false" aria-label="Hold the moving pictures still" hidden><svg class="p1" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg><svg class="p2" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button></aside>
 <div id="film" role="dialog" aria-modal="true" aria-label="The film" hidden><video playsinline controls preload="none"><track kind="captions" src="${F}nothing-at-all-2.vtt" srclang="en" label="Words of the song"></video><button type="button" id="shut" aria-label="Close the film">${cross}</button></div>
 <script src="/site.js" defer></script>
-<script src="${F}app.js?4" defer></script>
+<script src="${F}app.js?5" defer></script>
 </body>
 </html>
 `;
