@@ -84,7 +84,7 @@ const page = (open) => `<!DOCTYPE html>
   <div class="say">
     <h1>You do not have to pray alone.</h1>
     <p class="lede">A free app for the sick, and for everyone who loves them. ${open ? 'Open now, in Australia and New Zealand first.' : 'It opens soon.'}</p>
-    <div class="row">${open ? `<a class="btn gold" href="/app">Open the app</a><button type="button" class="btn line" data-film="${F}its-open-wide.mp4" data-tall="${F}its-open-tall.mp4" data-words="${F}its-open.vtt" hidden>${tri}<span data-play>Play the film</span></button>` : `<button type="button" class="btn gold" data-film="${F}nothing-at-all-2-wide.mp4" data-tall="${F}nothing-at-all-2-tall.mp4" data-words="${F}nothing-at-all-2.vtt" hidden>${tri}<span data-play>Play the film</span></button><a class="btn line" href="#start">Tell me when it opens</a>`}</div>
+    <div class="row">${open ? `<a class="btn gold" href="/app">Open the app</a><button type="button" class="btn line" data-film="${F}its-open-2-wide.mp4" data-tall="${F}its-open-2-tall.mp4" data-words="${F}its-open-2.vtt" hidden>${tri}<span data-play>Play the film</span></button>` : `<button type="button" class="btn gold" data-film="${F}nothing-at-all-2-wide.mp4" data-tall="${F}nothing-at-all-2-tall.mp4" data-words="${F}nothing-at-all-2.vtt" hidden>${tri}<span data-play>Play the film</span></button><a class="btn line" href="#start">Tell me when it opens</a>`}</div>
     <p class="fine true">${open ? 'Free, on the web. The film: ' : ''}90 seconds, with a song. Jesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.</p>
   </div>
 </section>
@@ -262,7 +262,7 @@ ${four.map(card).join('\n')}
 
 <aside aria-label="Always near">${open ? `<a id="pill" class="off" href="/app"><i>${hands}</i>Open the app</a>` : `<a id="pill" class="off" href="#start"><i>${bell}</i>Tell me when it opens</a>`}
 <button type="button" id="hold" aria-pressed="false" aria-label="Hold the moving pictures still" hidden><svg class="p1" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg><svg class="p2" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></button></aside>
-<div id="film" role="dialog" aria-modal="true" aria-label="The film" hidden><video playsinline controls preload="none"><track kind="captions" src="${F}${open ? 'its-open' : 'nothing-at-all-2'}.vtt" srclang="en" label="Words of the song"></video><button type="button" id="shut" aria-label="Close the film">${cross}</button></div>
+<div id="film" role="dialog" aria-modal="true" aria-label="The film" hidden><video playsinline controls preload="none"><track kind="captions" src="${F}${open ? 'its-open-2' : 'nothing-at-all-2'}.vtt" srclang="en" label="Words of the song"></video><button type="button" id="shut" aria-label="Close the film">${cross}</button></div>
 <script src="/site.js" defer></script>
 <script src="${F}app.js?3" defer></script>
 </body>
