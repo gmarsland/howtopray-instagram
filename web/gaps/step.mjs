@@ -29,7 +29,11 @@ const WAYS = {
   '/is-it-gods-will-to-heal-me': ['/jesus', 'I am only beginning with Jesus. Where do I start?'],
   '/how-to-pray-for-a-sick-friend': ['/next', 'I have prayed for my friend. What now?'],
 };
-export default async (get, root = './', words = './pages.mjs') => {
+/* What pages outside /the-app say about the app: [until it opens, from opening day]. The loader for opening day passes open = true. */
+const DAY = ['Australia and New Zealand first, in January.', 'Open now in Australia and New Zealand. We will open in more countries when we can.'];
+const HELP = ['and opens first in Australia and New Zealand, in January.', 'and is open now in Australia and New Zealand. We will open in more countries when we can.'];
+const OLD = '<b>Help build the free prayer app</b><span>A free app where people ask for prayer by video and others pray for them. Coming soon to Kickstarter.</span>';
+export default async (get, root = './', words = './pages.mjs', open = false) => {
   const { pages } = await import(words);
   const at = (p) => root + 'public' + (p === '/' ? '/index' : p) + '.html';
   const read = (p) => { try { return readFileSync(at(p), 'utf8'); } catch { return fail('the page ' + p); } };
@@ -53,6 +57,18 @@ export default async (get, root = './', words = './pages.mjs') => {
     let i = 0; const ids = [...row[0].matchAll(/data-id="([a-z]+)"/g)].map((x) => x[1]); if (ids.length !== 3) fail('the three windows of /start');
     const win = !p.windows ? row[0].slice(row[0].indexOf('<div class="s-band"')) : ids.reduce((r, id) => { const to = p.windows[i++]; return r.replace(`data-id="${id}"`, `data-id="@${to}"`).replace(`/w/${id}.webp`, `/w/@${to}.webp`); }, row[0]).replace(/@/g, '');
     writeFileSync(at(p.path), `${h}<main id="main" class="gp">\n<section class='ph st '><div class='wrap'>\n<p class='kicker'>${p.kicker}</p>\n<h1>${p.h1}</h1>\n<p class='lede'>${p.lede}</p>\n</div>${win}</section>\n${p.main.join('\n')}\n${tail}`);
+  }
+  /* the app, in the words of the day */
+  const app = `<b>The free prayer app</b><span>Ask for prayer by video, and pray for others. ${DAY[+open]}</span>`;
+  let y = swap(read('/pray'), OLD, app, 'the app on /pray');
+  y = swap(y, "'/app?utm_source=pray&amp;utm_content=app-link'", "'/the-app?utm_source=pray&amp;utm_content=app-link'", 'the link to the app on /pray');
+  writeFileSync(at('/pray'), swap(y, "<p>Coming soon to Kickstarter: <a href='/app'>help build the free prayer app</a>.</p>\n", '', 'the line at the foot of /pray'));
+  writeFileSync(at('/home'), swap(swap(read('/home'), OLD, app, 'the app on /home'), '"/app?utm_source=home&amp;utm_content=app-link"', '"/the-app?utm_source=home&amp;utm_content=app-link"', 'the link to the app on /home'));
+  writeFileSync(at('/wear'), swap(read('/wear'), '<a class="get door" href="/app"><h3>The prayer app</h3><p>We are building an app where the sick can ask for prayer, face to face. You can help.</p>', `<a class="get door" href="/the-app"><h3>The free prayer app</h3><p>Ask for prayer, face to face, and pray for others. ${DAY[+open]}</p>`, 'the app on /wear'));
+  if (open) {
+    writeFileSync(at('/next'), swap(read('/next'), DAY[0], DAY[1], 'the app on /next'));
+    writeFileSync(at('/help'), swap(read('/help'), HELP[0], HELP[1], 'the app on /help'));
+    writeFileSync(at('/free-copy'), swap(read('/free-copy'), 'Tell me when the prayer app opens</label>', 'Tell me when the prayer app opens in more countries</label>', 'the app on /free-copy'));
   }
   /* 3. one line onward, before the foot */
   for (const [p, [href, label]] of Object.entries(WAYS)) writeFileSync(at(p), swap(read(p), '</main>', way(href, label) + '</main>', 'the end of ' + p));
@@ -85,5 +101,5 @@ export default async (get, root = './', words = './pages.mjs') => {
   }
   mkdirSync(root + 'public' + NEW, { recursive: true });
   for (const f of ['gaps.css', 'gaps.js']) writeFileSync(root + 'public' + NEW + f, get(f));
-  console.log(`Gaps: ${pages.length} new pages, ${Object.keys(WAYS).length + 2} lines onward, the longer foot on ${n} pages. Without this foot: ${without.join(' ')}`);
+  console.log(`Gaps${open ? ' (the app is open)' : ''}: ${pages.length} new pages, ${Object.keys(WAYS).length + 2} lines onward, the longer foot on ${n} pages. Without this foot: ${without.join(' ')}`);
 };
