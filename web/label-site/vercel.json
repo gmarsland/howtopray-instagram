@@ -17,6 +17,7 @@
     { "source": "/shop/:slug", "destination": "/api/piece?slug=:slug" },
     { "source": "/pic/:piece/:colour/:file", "destination": "/api/pic?piece=:piece&colour=:colour&file=:file" },
     { "source": "/products.xml", "destination": "/api/products" },
+    { "source": "/checkout", "destination": "/api/checkout" },
     { "source": "/sitemap.xml", "destination": "/api/sitemap" }
   ],
   "headers": [
