@@ -33,8 +33,8 @@ export function churchEmail(r) {
     'For its year, your church has a place of its own in the app, and each person has the ebook, the audiobook and the course. The ebook can be given from 14 January 2027. The course is written, and I record each lesson before its day: the first two open on 1 January 2027, then two each Friday until 19 February.',
     'Your church’s year also helps pay for the app, so that every person can use it free.',
     r.country === 'us'
-      ? 'We plan to open the app, free for every person, in January 2027. In the United States it opens as soon as our video provider has confirmed one point about privacy in writing. Your church’s own place is being built now and opens after that. Both open in the browser on a phone.'
-      : 'We plan to open the app, free for every person, in January 2027. Your church’s own place is being built now and opens after that. Both open in the browser on a phone.',
+      ? 'We plan to open the app in January 2027. It opens first to people who are invited. In the United States it opens only after our video provider has confirmed one point about privacy in writing. Your church’s own place is being built now and opens after that. Both open in the browser on a phone.'
+      : 'We plan to open the app in January 2027. It opens first to people who are invited. Your church’s own place is being built now and opens after that. Both open in the browser on a phone.',
     'Your year starts on the day your church’s own place in the app is open. If your people cannot use it by 28 February 2027, any money you have paid comes back to you, all of it.',
     'You do not have to wait to begin. The sermon outline, the slides and the Sunday guides are free: https://howtoprayforthesickandexpectamiracle.com/church/kit',
     'If anything here is wrong, or you change your mind, reply to this email.',
