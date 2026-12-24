@@ -1072,10 +1072,11 @@
     return '<section class="lx-sec" id="in-the-film" aria-labelledby="film-in-h"><div class="sh-wide"><div class="lx-hd"><div><h2 id="film-in-h">The clothes in the film</h2><p class="lx-sub">Each one, in its own scene.</p></div></div>' +
       '<ul class="lx-start-grid">' + list.map(function (x) { return card(songGroup(x), { colour: x[1], sizes: '(min-width: 760px) 23vw, 46vw' }); }).join('') + '</ul></div></section>';
   }
+  // v4, 25 December 2026: eleven scenes without the code laid over them; the shop's address stays, as in every film.
   // v3, 24 December 2026: each scene now ends on its own answer; until then its last half second was a blurred change to the next scene
   function sceneTile(name, i) {
     var it = name.indexOf('item/') === 0 && Object.keys(ITEM).map(function (k) { return ITEM[k]; }).filter(function (x) { return 'item/' + x[0] === name; })[0];
-    var file = '/song/' + name + (it ? '-v1' : '-v3'), light = window.innerWidth < 760 ? 's' : ''; // a phone gets a lighter film
+    var file = '/song/' + name + (it ? '-v1' : /^(laundry|candle)$/.test(name) ? '-v3' : '-v4'), light = window.innerWidth < 760 ? 's' : ''; // a phone gets a lighter film
     return '<figure class="lx-gf lx-scene' + (it ? ' item' : '') + '" data-i="' + i + '"' + (it ? ' style="--p:url(' + file + '.webp)"' : '') + '><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="' + file + '.webp" src="' + (it && !it[4] ? '/song/' + name + '-v2' : file) + light + '.mp4" aria-label="' + (it ? esc('A film of five seconds' + (it[4] ? '' : ', with this piece in it') + '. Somebody asks: ' + it[1] + ' The answer: ' + it[2]) : 'A five second film of this piece, with a line from the song Somebody told me') + '"></video>' +
       '<div class="lx-scene-b"><button type="button" data-scene-play aria-label="Stop the film">Stop</button><button type="button" class="lx-sound" data-scene-sound>' + soundText(false) + '</button></div></figure>';
   }
@@ -1613,7 +1614,7 @@
     // a thing that has its scene: what is asked and what is answered, and the way to the whole film
     if (it) return '<section class="lx-cine lx-asked" aria-labelledby="cine-h"><div class="lx-say-room" aria-hidden="true" style="background-image:url(/song/item/' + it[0] + '-v1.webp)"></div><div class="sh-wide lx-cine-in"><div class="lx-cine-w">' +
       '<p class="lx-asked-q">' + esc(it[1]) + '</p><h2 id="cine-h">' + esc(it[2]) + '</h2><p class="lx-cine-g">' + (it[3] || 'Eighteen people ask. Eighteen times, Jesus is the answer. It takes ninety seconds.') + '</p><p><a class="btn lx-btn-gold" href="' + (it[4] ? BOOK + it[4] : '/impossible') + '?utm_source=label&amp;utm_medium=piece&amp;utm_content=' + it[0] + '">' + (it[5] || 'See the whole film') + '</a></p></div></div></section>';
-    if (g.piece.slug === 'greeting-card') return '<section class="lx-cine lx-asked" aria-labelledby="cine-h"><div class="lx-say-room" aria-hidden="true" style="background-image:url(/song/greeting-v3.webp)"></div><div class="sh-wide lx-cine-in"><div class="lx-cine-w">' +
+    if (g.piece.slug === 'greeting-card') return '<section class="lx-cine lx-asked" aria-labelledby="cine-h"><div class="lx-say-room" aria-hidden="true" style="background-image:url(/song/greeting-v4.webp)"></div><div class="sh-wide lx-cine-in"><div class="lx-cine-w">' +
       '<h2 id="cine-h">What do I write?</h2><p class="lx-cine-g">Say where they are today, and start with words that are ready for you. Change any of them. They are free.</p><p><a class="btn lx-btn-gold" href="/gifts-for-someone-who-is-sick#gw-h">Find the words</a></p></div></div></section>';
     if (!told(g)) return '';
     var film = sceneOf(g, ch.c), one = photosOf(g, ch.c)[0], v = verseOf(g, w);
