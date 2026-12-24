@@ -1,3 +1,6 @@
+// The thirteen films for a church's own screen: the number, the short name, and the two sizes. Their words are in files/screen.json.
+export const SCREEN = ['who-is-missing', 'who-knows-she-is-sick', 'who-is-here-today', 'whose-turn-is-it', 'who-is-not-here-today', 'what-can-i-do', 'when-do-we-pray', 'give-her-some-lunch', 'must-i-carry-it-all', 'what-do-we-charge', 'can-dry-bones-dance', 'the-grave-let-you-go', 'is-the-church-over-now'];
+export const screenFile = (slug) => `${String(SCREEN.indexOf(slug) + 1).padStart(2, '0')}-${slug}.mp4`;
 // The files that go onto the website as they are, into /church/app/.
 export const SCENES = ['first-tall', 'first-wide', 'alone', 'together', 'board', 'qr', 'kitchen', 'hospital', 'get', 'money', 'turn', 'duel', 'lock'].flatMap((n) => [n + '.mp4', n + '.webp']).concat('still.mp4', 'still-s.mp4', 'still.webp', 'still-last.webp');
-export const FILES = ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js', 'order.js', 'gift.js', 'gifts.json', 'leaders.js', 'try.htm'];
+export const FILES = ['code.webp', 'prayed.webp', 'counted.webp', 'church.webp', 'link.jpg', 'link-2.jpg', 'church.js', 'order.js', 'gift.js', 'gifts.json', 'leaders.js', 'try.htm'].concat(SCREEN.flatMap((n) => [`screen/${screenFile(n)}`, `screen/${n}-small.mp4`, `screen/${n}.webp`]), 'screen/all-thirteen-in-a-row.mp4');

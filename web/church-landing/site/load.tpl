@@ -4,9 +4,12 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 import { KEY } from './church-film-key.mjs';
 const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/COMMIT/web/church-landing/';
 const read = async (f, sha) => {
-  const r = await fetch(base + f), data = r.ok ? Buffer.from(await r.arrayBuffer()) : Buffer.alloc(0);
-  if (createHash('sha1').update(data).digest('hex') !== sha) { console.error('Church landing: ' + f + ' could not be read'); process.exit(1); }
-  return data;
+  for (let go = 1; go < 5; go++) {
+    const data = await fetch(base + f).then(async (r) => (r.ok ? Buffer.from(await r.arrayBuffer()) : Buffer.alloc(0)), () => Buffer.alloc(0));
+    if (createHash('sha1').update(data).digest('hex') === sha) return data;
+    await new Promise((t) => setTimeout(t, go * 1500));
+  }
+  console.error('Church landing: ' + f + ' could not be read'); process.exit(1);
 };
 const list = JSON.parse(await read('list.json', 'LISTSHA'));
 const files = new Map(await Promise.all(Object.entries(list).map(async ([f, sha]) => [f, await read(f, sha)])));

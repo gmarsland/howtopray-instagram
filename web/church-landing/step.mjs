@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { priceFor, money } from '../lib/church-order.js';
 import { TERMS } from '../lib/church-terms.js';
-import { SCENES, FILES } from './church-landing-names.mjs';
+import { SCENES, FILES, SCREEN, screenFile } from './church-landing-names.mjs';
 const ROOT = process.env.SITE_DIR || 'public';
 const fail = (m) => { console.error('Church landing: ' + m); process.exit(1); };
 const once = (text, from, to) => { if (text.split(from).length !== 2) fail('expected once: ' + String(from).slice(0, 70)); return text.replace(from, () => to); };
@@ -50,8 +50,19 @@ export default function (get) {
   ${film ? `<div class="movie" hidden><canvas width="48" height="27" aria-hidden="true"></canvas><video controls playsinline preload="none" width="720" height="1280" poster="${film.poster}" src="${film.mp4}" aria-label="${film.says}"></video><button type="button" class="shut" aria-label="Close the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>` : ''}
   <button type="button" class="hold" data-hold aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ii" d="M8 5v14M16 5v14"/><path class="go" d="M8 5l11 7-11 7z"/></svg><span class="vh">Pause the moving pictures</span></button>
 </div>${film ? `<details class="words"><summary>Read the words of the film</summary><p>${film.words.join('<br>')}</p></details>` : ''}</section>`;
+  // Thirteen films for a church's own screen, free (Graham, 25 December 2026: "Yes, put them on the page"). Nothing loads until somebody presses.
+  const say = (t) => t.replace(/&/g, '&amp;').replace(/'/g, '’'), lines = JSON.parse(get('files/screen.json')), reels = '/church/app/screen/';
+  if (lines.length !== SCREEN.length || lines.some((l) => !SCREEN.includes(l[4]))) fail('the films for the screen and their words do not agree');
+  const card = ([, asks, answers, when, slug]) => `<li><h3>${say(asks)}</h3>
+      <div class="reel"><img src="${reels}${slug}.webp" width="720" height="405" alt="The last picture says: ${say(answers)}" loading="lazy"><button type="button" class="run" data-run="${reels}${slug}-small.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span class="vh">Play “${say(asks)}”, seven seconds, with sound</span></button></div>
+      <p>${say(when)}</p><p><a class="btn line" href="${reels}${screenFile(slug)}" download>Download<span class="vh"> “${say(asks)}”, ${(get('files/screen/' + screenFile(slug)).length / 1e6).toFixed(0)} MB</span></a></p></li>`;
+  const films = `<section class="night screens" id="screen" aria-labelledby="screen-h"><div class="wrap"><h2 id="screen-h">Seven seconds, and the room wakes up.</h2>
+    <p class="what">Thirteen short films for the screen in your church. They are free. Download them, and show them this Sunday.</p></div>
+    <ul class="rail" tabindex="0" aria-label="Thirteen films">${lines.map(card).join('\n    ')}</ul>
+    <div class="wrap"><p class="acts mid"><button type="button" class="btn line back" data-move="-1" aria-label="The films before" hidden>←</button><button type="button" class="btn line on" data-move="1" aria-label="The next films" hidden>→</button><a class="btn" href="${reels}all-thirteen-in-a-row.mp4" download>Download all thirteen in one film</a></p>
+    <p class="small quiet">${(get('files/screen/all-thirteen-in-a-row.mp4').length / 1e6).toFixed(0)} MB, 92 seconds. You do not need to give an email address. The people are made up, and the pictures were made with artificial intelligence.</p></div></section>`;
   let main = get('files/main.html').toString();
-  for (const [mark, to] of [['<!--SIZES-->', rows.join('\n')], ['<!--TELL-->', tell[0]], ['<!--FILM-->', shown], ['<!--FILMS-->', '']]) main = once(main, mark, to);
+  for (const [mark, to] of [['<!--SIZES-->', rows.join('\n')], ['<!--TELL-->', tell[0]], ['<!--FILM-->', shown], ['<!--FILMS-->', films]]) main = once(main, mark, to);
 
   const begin = page.indexOf('<main id="main">'), end = page.indexOf('</main>');
   if (begin < 0 || end < begin) fail('the middle of /church was not found');
@@ -113,7 +124,7 @@ export default function (get) {
   turnTo(/<\/style>/g, get('files/leaders.css') + '</style>');
   writeFileSync(`${ROOT}/church/leaders.html`, print);
 
-  mkdirSync(`${ROOT}/church/app/scenes`, { recursive: true });
+  mkdirSync(`${ROOT}/church/app/scenes`, { recursive: true }); mkdirSync(`${ROOT}/church/app/screen`, { recursive: true });
   for (const f of [...FILES, ...SCENES.map((f) => 'scenes/' + f)]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
   if (film) for (const [f, to] of [['church-film.mp4', film.mp4], ['church-film.webp', film.poster]]) writeFileSync(ROOT + to, get('files/' + f)); // a new cut gets a new name, so that nobody is shown the old one
 

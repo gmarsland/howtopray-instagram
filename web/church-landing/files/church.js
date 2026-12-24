@@ -258,6 +258,23 @@
   // The order page takes the country and the size in its address. The church's name goes with the visitor in their own browser, never in the address.
   form.addEventListener('submit', function (ev) { ev.preventDefault(); location.href = '/church/order?c=' + chosen('country').value + (count() ? '&n=' + count() : ''); });
 
+  // The films for a church's own screen: one plays at a time, and nothing loads before a press.
+  var rail = $('.rail'), running;
+  all('[data-run]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (running) { running.pause(); running.remove(); }
+      var v = running = document.createElement('video'), shut = function () { if (v.parentNode) { var had = v === document.activeElement; v.remove(); if (had) b.focus(); } };
+      v.controls = true; v.playsInline = true; v.src = b.getAttribute('data-run'); v.setAttribute('aria-label', b.textContent.trim().replace(/^Play /, '')); v.addEventListener('ended', shut);
+      b.parentNode.appendChild(v); v.focus(); v.play().catch(function () {});
+    });
+  });
+  var moves = all('[data-move]');
+  function reach() { var max = rail.scrollWidth - rail.clientWidth - 4; moves[0].disabled = rail.scrollLeft < 4; moves[1].disabled = rail.scrollLeft > max; }
+  if (rail) {
+    moves.forEach(function (b) { b.hidden = false; b.addEventListener('click', function () { rail.scrollBy({ left: Number(b.getAttribute('data-move')) * Math.max(280, rail.clientWidth * 0.8), behavior: calm ? 'auto' : 'smooth' }); }); });
+    rail.addEventListener('scroll', reach, { passive: true }); window.addEventListener('resize', reach); reach();
+  }
+
   var tellSay = sayer(tell), tellGo = $('.go', tell);
   tell.addEventListener('submit', function (ev) {
     ev.preventDefault();
