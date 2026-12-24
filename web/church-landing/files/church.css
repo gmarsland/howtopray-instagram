@@ -33,3 +33,4 @@
 .year td { text-align: right; }
 .year td [data-for="au"] { color: var(--muted, #5a6371); } .year td b { color: var(--ink); margin-right: 0.4rem; }
 @media (max-width: 26rem) { .year td b { display: block; margin: 0; } }
+.why { max-width: 38rem; margin: 1rem auto 0; }

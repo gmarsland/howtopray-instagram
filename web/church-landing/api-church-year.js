@@ -29,6 +29,7 @@ export function churchEmail(r) {
       : `For ${people(r.size)} the price is ${priceOf(r.country, r.size)}.`,
     'You have paid nothing, and you owe nothing. A solicitor will read our papers first. Then I will send you a one-page order. Read it, ask me anything, and pay only if you agree.',
     'For its year, your church has a place of its own in the app, and each person has the ebook, the audiobook and the course. The ebook can be given from 14 January 2027. The course is written and not yet recorded, so I will tell you the day it opens.',
+    'Your church’s year also helps pay for the app, so that every person can use it free.',
     r.country === 'us'
       ? 'We plan to open the app, free for every person, in January 2027. In the United States it opens as soon as our video provider has confirmed one point about privacy in writing. Your church’s own place is being built now and opens after that. Both open in the browser on a phone.'
       : 'We plan to open the app, free for every person, in January 2027. Your church’s own place is being built now and opens after that. Both open in the browser on a phone.',
