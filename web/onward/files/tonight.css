@@ -99,4 +99,6 @@ html{scroll-padding-bottom:76px}
 @media(prefers-color-scheme:light){:root:not([data-theme=dark]){--mist:#f8f3e8}}
 :root[data-theme=light]{--mist:#f8f3e8}
 .stand .label{color:#80611c}
-.printset .btn,.offer .btn{white-space:normal;max-width:100%}.printset>*,.offer-two>*{min-width:0}
+/* very large letters: nothing may push the page sideways */
+body .printset{grid-template-columns:min(7rem,32%) minmax(0,1fr)}body .printset .btn{white-space:normal;overflow-wrap:anywhere}.printset>*,.offer-two>*{min-width:0}body .offer-price{flex-wrap:wrap;white-space:normal}
+.offer-price span b{font-size:min(1.9rem,10.6vw)}
