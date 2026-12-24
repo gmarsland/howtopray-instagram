@@ -1,0 +1,78 @@
+/* The small life in the pictures: see living.js. Only transform and opacity move. Nothing here can be pressed, and nothing covers a word or a price. */
+.lv { position: absolute; inset: 0; z-index: 0; display: block; overflow: hidden; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity 1.2s ease; contain: strict; }
+.lv-in > .lv { opacity: 1; }
+.lv.lv-out { opacity: 0; }
+.lv i, .lv b { position: absolute; display: block; margin: 0; }
+.lv i { animation: 8s linear infinite; }
+.lv-stop .lv *, .lv-stop .lv *::before, .lv-band:not(.lv-in) > .lv * { animation-play-state: paused; }
+
+/* near and far: the living picture comes a hair closer, as slowly as a breath */
+.card-pic:not([data-ask]) > img:first-child, .g-z > img:first-child { transition: opacity 0.4s ease, transform 7s cubic-bezier(0.3, 0, 0.3, 1); }
+.card-pic:not([data-ask]).lv-in > img:first-child, .card-pic:not([data-ask]).lv-in > .lv, .g-z.lv-in > img:first-child, .g-z.lv-in > .lv { transform: scale(1.022); }
+.card-pic:not([data-ask]) > .lv, .g-z > .lv { transition: opacity 1.2s ease, transform 7s cubic-bezier(0.3, 0, 0.3, 1); }
+
+/* a lamp */
+.lv .lv-g { aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: radial-gradient(closest-side, rgba(var(--h), 0.62), rgba(var(--h), 0.24) 42%, rgba(var(--h), 0)); opacity: 0.25; animation-name: lv-breath; animation-timing-function: ease-in-out; }
+@keyframes lv-breath { 0%, 100% { opacity: 0.22; transform: scale(0.94); } 38% { opacity: 0.85; transform: scale(1.06); } 60% { opacity: 0.5; } 72% { opacity: 0.74; } }
+/* a glint, and glints on water */
+.lv .lv-k, .lv .lv-w { width: 11%; aspect-ratio: 1; translate: -50% -50%; opacity: 0; background: radial-gradient(closest-side, #fff, rgba(255, 244, 214, 0.5) 16%, transparent 34%), linear-gradient(90deg, transparent, #fff 50%, transparent) center / 100% 5% no-repeat, linear-gradient(transparent, #fff 50%, transparent) center / 5% 100% no-repeat; animation-name: lv-glint; }
+.lv .lv-w { width: 5.5%; }
+@keyframes lv-glint { 0%, 78% { opacity: 0; transform: scale(0.2) rotate(0); } 86% { opacity: 0.95; transform: scale(1) rotate(18deg); } 96%, 100% { opacity: 0; transform: scale(0.3) rotate(32deg); } }
+/* a ray of the sun */
+.lv .lv-r { width: 24%; height: 150%; margin-left: -12%; transform-origin: 50% 0; transform: var(--t); opacity: 0.3; background: linear-gradient(90deg, transparent, rgba(255, 236, 190, 0.34) 30%, rgba(255, 244, 214, 0.16) 52%, rgba(255, 236, 190, 0.28) 70%, transparent); -webkit-mask: linear-gradient(#000, transparent 82%); mask: linear-gradient(#000, transparent 82%); animation-name: lv-ray; animation-timing-function: ease-in-out; }
+@keyframes lv-ray { 0%, 100% { opacity: 0.25; } 45% { opacity: 0.95; } }
+/* what falls: petals, leaves, snow, gold paper, rain */
+.lv .lv-f { top: -6%; width: 5%; height: 100%; animation-name: lv-fall; }
+.lv .lv-f::before { content: ''; display: block; width: 62%; aspect-ratio: 1 / 1.3; border-radius: 80% 0 80% 0; background: var(--c, #fff); animation: lv-sway 3.6s ease-in-out infinite alternate; animation-delay: inherit; }
+@keyframes lv-fall { 0% { opacity: 0; transform: none; } 8%, 82% { opacity: 0.9; } 100% { opacity: 0; transform: translateY(104%); } }
+@keyframes lv-sway { from { transform: translateX(-120%) rotate(-40deg) rotateY(10deg); } to { transform: translateX(130%) rotate(75deg) rotateY(60deg); } }
+.lv .lv-p { --c: #f58fb4; } .lv .lv-v { --c: #b79ae6; } .lv .lv-l { --c: #7fa650; } .lv .lv-o { --c: #d98a35; } .lv .lv-y { --c: #f5bd3d; }
+.lv .lv-c::before { --c: linear-gradient(120deg, #f8e3a0, #c99a35); width: 34%; border-radius: 0; }
+.lv .lv-f.lv-s::before { --c: #fff; width: 26%; aspect-ratio: 1; border-radius: 50%; }
+.lv .lv-f.lv-r { width: 2%; height: 100%; margin: 0; transform: none; background: none; -webkit-mask: none; mask: none; animation-name: lv-rain; }
+.lv .lv-f.lv-r::before { width: 1px; height: 7%; aspect-ratio: auto; border-radius: 0; background: linear-gradient(transparent, rgba(235, 243, 255, 0.75)); animation: none; }
+@keyframes lv-rain { from { opacity: 0.6; transform: translateY(-4%); } to { opacity: 0.35; transform: translateY(108%); } }
+/* what rises: steam, sparks, soap bubbles, dust in the light */
+.lv .lv-u { width: 4%; height: 26%; opacity: 0; animation-name: lv-rise; }
+.lv .lv-u::before { content: ''; display: block; border-radius: 50%; }
+.lv .lv-d::before { width: 26%; aspect-ratio: 1; background: #ffe9b0; box-shadow: 0 0 5px 1px rgba(255, 222, 150, 0.8); }
+.lv .lv-e::before { width: 22%; aspect-ratio: 1; background: #ffb347; box-shadow: 0 0 6px 2px rgba(255, 130, 40, 0.8); }
+.lv .lv-b.lv-u::before { width: 130%; aspect-ratio: 1; border: 1px solid rgba(255, 255, 255, 0.55); background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.85) 0 7%, transparent 14%), radial-gradient(circle at 60% 65%, rgba(190, 160, 255, 0.28), rgba(150, 230, 255, 0.12) 60%, rgba(255, 190, 220, 0.3)); }
+.lv .lv-u.lv-s { width: 40%; margin-left: -20%; }
+.lv .lv-u.lv-s::before { width: 100%; aspect-ratio: 1; background: radial-gradient(closest-side, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.07) 55%, rgba(255, 255, 255, 0)); }
+@keyframes lv-rise { 0% { opacity: 0; transform: translate(0, 10%); } 22% { opacity: 0.85; } 60% { transform: translate(40%, -60%); opacity: 0.6; } 100% { opacity: 0; transform: translate(-10%, -115%); } }
+/* two birds, far away */
+.lv .lv-b:not(.lv-u) { width: 9%; aspect-ratio: 2; opacity: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 20' fill='none' stroke='%23303a48' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M3 9q5-5 8 0q4-5 8 0M24 15q3-3 5 0q3-3 5 0'/%3E%3C/svg%3E") center / contain no-repeat; animation-name: lv-birds; }
+@keyframes lv-birds { 0%, 30% { opacity: 0; transform: translate(-120%, 60%) scale(0.8); } 45% { opacity: 0.75; } 80% { opacity: 0.6; } 100% { opacity: 0; transform: translate(190%, -90%) scale(1); } }
+/* a light that travels: a car, a train, an aeroplane */
+.lv .lv-t { width: 100%; height: 100%; opacity: 0; animation-name: lv-travel; }
+.lv .lv-t b { left: 0; top: 0; width: 5%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, rgba(var(--h), 1), rgba(var(--h), 0.35) 40%, rgba(var(--h), 0)); }
+@keyframes lv-travel { 0%, 40% { opacity: 0; transform: none; } 50% { opacity: 0.9; } 88% { opacity: 0.8; } 100% { opacity: 0; transform: translate(calc(var(--x) * 1%), calc(var(--y) * 1%)); } }
+/* the spots of a mirror ball */
+.lv .lv-d:not(.lv-u) { width: 7%; aspect-ratio: 1.5; border-radius: 50%; opacity: 0; background: radial-gradient(closest-side, rgba(255, 255, 255, 0.75), rgba(255, 210, 240, 0)); animation-name: lv-ball; }
+.lv .lv-d:not(.lv-u)::before { content: none; }
+@keyframes lv-ball { 0% { opacity: 0; transform: translate(-160%, 30%); } 25%, 70% { opacity: 0.6; } 100% { opacity: 0; transform: translate(260%, -30%); } }
+/* a light goes by, as when a cloud leaves the sun */
+.lv .lv-a { left: -90%; top: -10%; width: 80%; height: 120%; opacity: 0; background: linear-gradient(90deg, transparent, rgba(255, 240, 206, 0.1) 28%, rgba(255, 246, 222, 0.2) 50%, rgba(255, 240, 206, 0.1) 72%, transparent); animation-name: lv-pass; animation-timing-function: ease-in-out; }
+@keyframes lv-pass { 0%, 12% { opacity: 0; transform: skewX(-14deg); } 30%, 60% { opacity: 1; } 78%, 100% { opacity: 0; transform: translateX(260%) skewX(-14deg); } }
+
+/* two quiet places on the front page */
+.lv-band { position: relative; }
+.lv-band > :not(.lv) { position: relative; z-index: 1; }
+.lx-rise blockquote > .lv { inset: -30% -40vw; contain: layout style; }
+.lx-rise blockquote .lv-u { width: 14px; height: 120px; }
+.lv .lv-figure { left: 74%; bottom: 8%; width: 150px; height: 290px; opacity: 0; background: radial-gradient(closest-side, rgba(255, 238, 200, 0.75), rgba(255, 234, 190, 0.22) 55%, transparent) 50% 22px / 30px 40px no-repeat, radial-gradient(closest-side, rgba(255, 232, 182, 0.5), rgba(255, 228, 168, 0.2) 48%, transparent) 50% 34px / 58px 236px no-repeat, radial-gradient(closest-side, rgba(255, 226, 160, 0.2), transparent) center / 100% 100% no-repeat; animation: lv-stand 26s ease-in-out infinite; }
+@keyframes lv-stand { 0%, 10% { opacity: 0; transform: scale(0.98); } 14% { opacity: 0.3; } 17% { opacity: 0.24; } 22%, 100% { opacity: 0; transform: scale(1); } }
+.lv .lv-lamp { left: 50%; top: 0; width: min(1100px, 130%); height: 100%; translate: -50% 0; background: radial-gradient(60% 90% at 50% 26%, rgba(255, 214, 130, 0.55), rgba(255, 224, 160, 0) 70%); animation: lv-breath 9s ease-in-out infinite; }
+
+/* for whoever looks closely */
+.lv .lv-angel { width: 100%; height: 100%; left: 0; top: 0; opacity: 0; animation: lv-angel 1.5s cubic-bezier(0.4, 0, 0.5, 1) 3.4s 1 both; }
+.lv .lv-angel b { left: 2%; top: 84%; width: 5%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, #fffdf4, rgba(255, 226, 150, 0.65) 35%, rgba(255, 214, 120, 0)); }
+.lv .lv-angel b::after { content: ''; position: absolute; left: 32%; top: 50%; width: 36%; height: 420%; border-radius: 50%; background: linear-gradient(rgba(255, 232, 170, 0.75), transparent); transform-origin: 50% 0; transform: rotate(9deg); }
+@keyframes lv-angel { 0% { opacity: 0; transform: none; } 20%, 76% { opacity: 0.9; } 50% { transform: translate(6%, -44%); } 100% { opacity: 0; transform: translate(3%, -90%); } }
+
+/* a slow or resting phone keeps the light only */
+.lv-low .lv i:not(.lv-g):not(.lv-r):not(.lv-lamp):not(.lv-angel) { display: none; }
+@media (prefers-reduced-motion: reduce), print { .lv { display: none; } }
+@media (max-width: 700px) { .lv .lv-figure { left: 63%; scale: 0.8; } }
+@media (hover: hover) and (pointer: fine) { .lx-lk:hover .card-pic:not([data-ask]) > img:first-child { transition-duration: 0.5s; } }

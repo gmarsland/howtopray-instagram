@@ -75,6 +75,7 @@ ${main || `<section class="band" data-shop-closed${closedHidden ? ' hidden' : ''
 <script src="/site.js" defer></script>
 <script src="/lp-feature.js" defer></script>
 <script src="/shop-ui.js" defer></script>
+<script src="/living.js" defer></script>
 </body>
 </html>
 `;
