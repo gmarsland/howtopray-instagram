@@ -21,15 +21,21 @@
 <link rel="preload" as="image" href="/films/line81-v1/first-v1.webp">
 <link rel="preload" as="font" type="font/woff2" href="/films/line81-v1/gelasio-700.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/films/line81-v1/hand-a.woff2" crossorigin>
-<link rel="stylesheet" href="/films/line81-v1/line81.css?0d76966b">
+<link rel="stylesheet" href="/films/line81-v1/line81.css?0b03668f" onerror="this.onerror=null;this.href+='-2'">
 <script>
 /* The names stand after the # in the link. A browser never sends that part, and here it is cut off before a visit is counted. */
 document.documentElement.classList.add('js');
 window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 va('beforeSend', function (e) { e.url = String(e.url).split('#')[0]; return e; });
+/* One lost file must never leave a page without an answer: the script is asked for once more, and after that, or after ten seconds, the page shows itself without it. */
+(function (r) {
+  var plain = function () { if (!r.classList.contains('alive')) r.classList.remove('js'); };
+  window.lost = function (s) { if (window.again) return plain(); window.again = 1; var n = document.createElement('script'); n.type = 'module'; n.src = s.src + '-2'; n.onerror = plain; document.head.append(n); };
+  setTimeout(plain, 10000);
+})(document.documentElement);
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
-<script type="module" src="/films/line81-v1/line81.js?baab2390"></script>
+<script type="module" src="/films/line81-v1/line81.js?820cb424" onerror="lost(this)"></script>
 </head>
 <body>
 <div class="phone">
@@ -41,7 +47,7 @@ va('beforeSend', function (e) { e.url = String(e.url).split('#')[0]; return e; }
       <h1 id="title" tabindex="-1">Line 81 is yours.</h1>
       <p id="lead">John saw Jesus heal the sick. About eighty people, one after the other, passed it on to you. Now write your first name.</p>
     </header>
-    <form novalidate autocomplete="on">
+    <form novalidate autocomplete="on" onsubmit="if(!document.documentElement.classList.contains('alive')){location.reload();return false}">
       <ol class="row" aria-label="Names in the book">
         <li value="1"><b>1</b><span class="w r1">John</span></li>
         <li value="2" class="x1"><b>2</b><span class="w r2">Eutychus. I slept</span></li>
@@ -56,7 +62,7 @@ va('beforeSend', function (e) { e.url = String(e.url).split('#')[0]; return e; }
       <button class="go" type="submit">Sign the book</button>
     </form>
     <p class="quiet" id="private">The names stay on your phone and in the link you send. We never see them.</p>
-    <nav aria-label="The book"><button type="button" class="watch" hidden>Watch the film</button><a href="/free?utm_source=line81">Hear the book, free</a><a href="/book">See the book</a></nav>
+    <nav aria-label="The book"><button type="button" class="watch" hidden>Watch the film</button><a class="plain" href="/films/line81-v1/eighty-people-v4.mp4">Watch the film</a><a href="/free?utm_source=line81">Hear the book, free</a><a href="/book">See the book</a></nav>
     <p class="fine">How to Pray for the Sick and Expect a Miracle, by Graham Marsland. Some people in the film are in the Bible or in history books. The other scenes we made. Pictures made with AI. <a href="/privacy">Privacy</a></p>
     <noscript><p class="quiet">To write your name, this page needs JavaScript. You can always <a href="/pray">pray here</a>.</p></noscript>
   </main>
