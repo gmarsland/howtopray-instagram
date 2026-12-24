@@ -1,4 +1,4 @@
-// 24 December 2026: /church sells the app on one page. A church in Australia or the United States finds its price and reserves its place.
+// 24 December 2026: /church sells the app on one page. A church in Australia, New Zealand or the United States finds its price and reserves its place.
 // It changes the middle of /church only; the header and the footer stay as they are. No money is taken on the page.
 // Runs last, on the finished files. The build stops if something it needs is not there.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -13,8 +13,8 @@ export default function (get) {
   if (!tell) fail('the form that tells people when it opens is not on /church');
 
   const rows = [25, 50, 100, 250, 500, 1000].map((n) => {
-    const [, au, gst] = priceOf('au', n).match(/^(\S+) for a year, plus GST \((.*)\)$/) || fail('no Australian price for ' + n), [, us] = priceOf('us', n).match(/^(\S+) for a year$/) || fail('no American price for ' + n);
-    return `    <tr><th scope="row">${n.toLocaleString('en-US')} people</th><td><span data-for="au"><b>${au}</b> ${gst}</span><span data-for="us" hidden><b>${us}</b></span></td></tr>`;
+    const [, au, gst] = priceOf('au', n).match(/^(\S+) for a year, plus GST \((.*)\)$/) || fail('no Australian price for ' + n), [nz, us] = ['nz', 'us'].map((c) => (priceOf(c, n).match(/^(\S+) for a year$/) || fail(`no price for ${n} in ${c}`))[1]);
+    return `    <tr><th scope="row">${n.toLocaleString('en-US')} people</th><td><span data-for="au"><b>${au}</b> ${gst}</span><span data-for="nz" hidden><b>${nz}</b></span><span data-for="us" hidden><b>${us}</b></span></td></tr>`;
   });
   // A church of 100 seen from above: ten curved rows. Lois sits in the sixth. The lights come on outwards from her.
   const seats = [];
@@ -60,5 +60,5 @@ export default function (get) {
   if (!forty) fail('/privacy has no line about the forty days');
   privacy = once(privacy, forty[0], forty[0] + '    <li>If you reserve a year in the app for your church: the name, town, country and size of your church, your name and email address, and what you tell us your church can pay. We use these only to write to you about it.</li>\n');
   writeFileSync(`${ROOT}/privacy.html`, privacy);
-  console.log('Church landing: /church sells the app, in Australian and American dollars, and a church can reserve its place.');
+  console.log('Church landing: /church sells the app, in Australian, New Zealand and American dollars, and a church can reserve its place.');
 }

@@ -1,6 +1,11 @@
 <section class="night" id="see"><div class="wrap">
   <div class="say">
-    <p class="eyebrow">For churches</p>
+    <p class="eyebrow" id="where-top">For churches in</p>
+    <div class="lands" role="radiogroup" aria-labelledby="where-top">
+      <label><input type="radio" name="country-top" value="au" checked><span>Australia</span></label>
+      <label><input type="radio" name="country-top" value="nz"><span>New Zealand</span></label>
+      <label><input type="radio" name="country-top" value="us"><span>United States</span></label>
+    </div>
     <h1>Someone in your church is sick tonight.</h1>
     <p class="lede">Give them a place where they can ask, and the whole church can pray. In an app, on the phone they already hold.</p>
   </div>
@@ -10,7 +15,7 @@
     <p class="press"><button type="button" class="btn" data-pray>Pray for Lois</button></p>
   </div>
   <div class="ask">
-    <p class="price"><span data-for="au"><b>A$5,000 a year</b> plus GST, for a church of 100.</span><span data-for="us" hidden><b>US$5,000 a year</b> for a church of 100.</span> <span>About a dollar a week for each person. Each of them also has the book and the course.</span></p>
+    <p class="price"><span><b><span data-cur>A$</span>5,000 a year</b> <span data-for="au">plus GST, </span>for a church of 100.</span> <span>About a dollar a week for each person. Each of them also has the book and the course.</span></p>
     <p class="free">Your church’s year helps pay for the app, so that every person can use it free.</p>
     <p class="acts"><a class="btn" href="#yes">Reserve our place</a><a class="btn line" href="#price">Find our price</a></p>
     <p class="small quiet">It is not open yet, and reserving costs nothing. Lois is made up. Looking for the <a href="/church/kit">free kit for Sunday</a>?</p>
@@ -65,16 +70,18 @@
   <p>Where is your church?</p>
   <div class="where" role="radiogroup" aria-label="Where is your church?">
     <label><input type="radio" name="country" value="au" form="reserve" checked><span>Australia</span></label>
+    <label><input type="radio" name="country" value="nz" form="reserve"><span>New Zealand</span></label>
     <label><input type="radio" name="country" value="us" form="reserve"><span>United States</span></label>
   </div>
   <div class="howmany"><label for="people">How many people come on a usual Sunday?</label>
     <input id="people" name="size" form="reserve" type="number" inputmode="numeric" min="1" max="20000" step="1" value="100"></div>
   <p class="total" aria-live="polite"><b data-total>A$5,000</b> <span data-rest>for the year, plus GST. A$5,500 with GST.</span></p>
   <p class="acts"><a class="btn" href="#yes">Reserve our place</a></p>
-  <p>For each person: your church’s place, the audiobook, the ebook and the course. It is <span data-for="au">A$50</span><span data-for="us" hidden>US$50</span> a person for the year. Above 250 people, each further person is half price. The smallest price is for 25 people.</p>
-  <table class="year"><caption>Some sizes, for a year<span data-for="au">, in Australian dollars, plus GST</span><span data-for="us" hidden>, in US dollars</span></caption><tbody>
+  <p>For each person: your church’s place, the audiobook, the ebook and the course. It is <span data-cur>A$</span>50 a person for the year. Above 250 people, each further person is half price. The smallest price is for 25 people.</p>
+  <table class="year"><caption>Some sizes, for a year<span data-for="au">, in Australian dollars, plus GST</span><span data-for="nz" hidden>, in New Zealand dollars</span><span data-for="us" hidden>, in US dollars</span></caption><tbody>
 <!--SIZES-->
   </tbody></table>
+  <p data-for="nz" hidden>If New Zealand GST must be added, your order shows it before you agree to anything.</p>
   <p>Paid once, at the start of your year. If more people join, nobody is turned away. Nothing renews by itself.</p>
   <h3>If your church cannot pay that</h3>
   <p>Tell us what your church can pay this year. We will agree one amount, and you will have all of it. We do not ask for proof.</p>
@@ -105,7 +112,7 @@
     <p class="picked" aria-live="polite"><b data-size>100 people</b><span data-cost>A$5,000 for a year, A$5,500 with GST</span><a href="#price">Change</a></p>
     <div class="fields">
       <div class="all"><label for="rc">Your church’s name</label><input id="rc" name="church" autocomplete="organization" required maxlength="80"></div>
-      <div class="all"><label for="rt" data-for="au">Town or suburb, and state</label><label for="rt" data-for="us" hidden>Town and state</label><input id="rt" name="town" required maxlength="80"></div>
+      <div class="all"><label for="rt" data-for="au">Town or suburb, and state</label><label for="rt" data-for="nz" hidden>Town or suburb</label><label for="rt" data-for="us" hidden>Town and state</label><input id="rt" name="town" required maxlength="80"></div>
       <div class="all"><label for="rn">Your name</label><input id="rn" name="name" autocomplete="name" required maxlength="60"></div>
       <div class="all"><label for="re">Your email</label><input id="re" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254"></div>
       <div class="all"><label for="rp">If that is too much: what could your church pay this year? <span class="muted">You may leave this empty.</span></label><input id="rp" name="pays" maxlength="40"></div>
@@ -134,7 +141,7 @@
     <details><summary>Will the leader see who is sick?</summary><div class="a"><p>The leader has no list and no report. Like everyone in your church, they see the prayer requests that people choose to share.</p></div></details>
     <details><summary>Will this replace our prayer team?</summary><div class="a"><p>No, and it does not replace your visits. It tells more of your people who needs them.</p></div></details>
     <details><summary>How does each person get the book and the course?</summary><div class="a"><p>We send you a second code, for a page on this website. There each person can read the book, hear it, and take the course when it opens. You send us no names.</p></div></details>
-    <details><summary>We are more than 250 people. What do we pay?</summary><div class="a"><p>The first 250 people are <span data-for="au">A$50</span><span data-for="us" hidden>US$50</span> each, and each person after that is half. So a church of 500 pays <span data-for="au">A$18,750, plus GST</span><span data-for="us" hidden>US$18,750</span>.</p></div></details>
+    <details><summary>We are more than 250 people. What do we pay?</summary><div class="a"><p>The first 250 people are <span data-cur>A$</span>50 each, and each person after that is half. So a church of 500 pays <span data-cur>A$</span>18,750<span data-for="au">, plus GST</span>.</p></div></details>
     <details><summary>Can we begin before January?</summary><div class="a"><p>Yes. <a href="/church/kit">The kit is free</a>: a sermon outline, slides, six Sunday guides and forty daily messages. The <a href="/40?utm_source=church">forty days of prayer</a> begin on 10 February 2027, and they are free too.</p></div></details>
   </div>
   <p class="acts"><a class="btn" href="#yes">Reserve our place</a></p>

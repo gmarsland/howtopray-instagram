@@ -9,21 +9,24 @@
   function price(n) { return 50 * Math.min(Math.max(n, 25), 250) + 25 * Math.max(0, n - 250); }
   function money(n) { return n.toLocaleString('en-US', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); }
   function count() { var n = Math.floor(Number(people.value)); return n >= 1 && n <= 20000 ? n : 0; }
+  var MONEY = { au: 'A$', nz: 'NZ$', us: 'US$' };
   function show() {
-    var c = chosen('country').value, n = count(), p = price(n), au = c === 'au';
+    var c = chosen('country').value, n = count(), p = price(n), au = c === 'au', sign = MONEY[c];
+    $('input[name="country-top"][value="' + c + '"]').checked = true;
+    all('[data-cur]').forEach(function (e) { e.textContent = sign; });
     all('[data-for]').forEach(function (e) { e.hidden = e.getAttribute('data-for') !== c; });
-    $('[data-total]').textContent = n ? (au ? 'A$' : 'US$') + money(p) : 'How many people?';
+    $('[data-total]').textContent = n ? sign + money(p) : 'How many people?';
     $('[data-rest]').textContent = !n ? 'Please enter a number, up to 20,000.' : au ? 'for the year, plus GST. A$' + money(p * 1.1) + ' with GST.' : 'for the year.';
     $('[data-size]').textContent = n ? money(n) + (n === 1 ? ' person' : ' people') : 'Your number of people';
-    $('[data-cost]').textContent = !n ? 'Please enter it above' : au ? 'A$' + money(p) + ' for a year, A$' + money(p * 1.1) + ' with GST' : 'US$' + money(p) + ' for a year';
+    $('[data-cost]').textContent = !n ? 'Please enter it above' : sign + money(p) + ' for a year' + (au ? ', A$' + money(p * 1.1) + ' with GST' : '');
   }
-  all('input[name="country"]').forEach(function (i) { i.addEventListener('change', show); });
+  function choose(c) { $('input[name="country"][value="' + c + '"]').checked = true; show(); }
+  all('input[name="country"], input[name="country-top"]').forEach(function (i) { i.addEventListener('change', function () { choose(i.value); }); });
   people.addEventListener('input', show);
-  // An American church sees American prices first. A link can say so (?c=us); if not, the clock's own place does. They can always choose.
-  var asked = (location.search.match(/[?&]c=(us|au)\b/) || [])[1], zone = '';
+  // Each church sees its own country's dollars first. A link can say so (?c=us, ?c=nz, ?c=au); if not, the clock's own place does. They can always choose.
+  var asked = (location.search.match(/[?&]c=(us|au|nz)\b/) || [])[1], zone = '';
   try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-  if (asked === 'us' || (!asked && /^(America|US)\/|^Pacific\/Honolulu$/.test(zone))) $('input[name="country"][value="us"]').checked = true;
-  show();
+  choose(asked || (/^(America|US)\/|^Pacific\/Honolulu$/.test(zone) ? 'us' : /^Pacific\/(Auckland|Chatham)$|^NZ/.test(zone) ? 'nz' : 'au'));
 
   // The church of 100: press Pray, and the lights come on, one person after another.
   var lights = $('.lights'), pray = $('[data-pray]'), told = $('[data-tell]');

@@ -9,9 +9,11 @@ import { room } from '../lib/brake.js';
 const live = () => process.env.VERCEL_ENV === 'production';
 const money = (n) => n.toLocaleString('en-US', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
 // 50 a person for the year, at least 25 people, and half price for each person above 250. files/church.js does the same sum.
+const COUNTRY = { au: 'Australia', nz: 'New Zealand', us: 'United States' };
 export function priceOf(country, people) {
   const n = 50 * Math.min(Math.max(people, 25), 250) + 25 * Math.max(0, people - 250);
-  return country === 'us' ? `US$${money(n)} for a year` : `A$${money(n)} for a year, plus GST (A$${money(Math.round(n * 110) / 100)} with GST)`;
+  if (country !== 'au') return `${country === 'nz' ? 'NZ$' : 'US$'}${money(n)} for a year`;
+  return `A$${money(n)} for a year, plus GST (A$${money(Math.round(n * 110) / 100)} with GST)`;
 }
 const people = (n) => (n === 1 ? '1 person' : `${money(n)} people`);
 const clean = (v, most) => String(v ?? '').replace(/[\u0000-\u001f\u007f<>]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, most);
@@ -26,7 +28,7 @@ export function churchEmail(r) {
     `Thank you. A place is kept for ${r.church}, ${r.town}.`,
     r.pays
       ? `You told us that your church can pay ${r.pays} this year. I will write to you, and we will agree one amount.`
-      : `For ${people(r.size)} the price is ${priceOf(r.country, r.size)}.`,
+      : `For ${people(r.size)} the price is ${priceOf(r.country, r.size)}.${r.country === 'nz' ? ' If New Zealand GST must be added, your order shows it before you agree to anything.' : ''}`,
     'You have paid nothing, and you owe nothing. A solicitor will read our papers first. Then I will send you a one-page order. Read it, ask me anything, and pay only if you agree.',
     'For its year, your church has a place of its own in the app, and each person has the ebook, the audiobook and the course. The ebook can be given from 14 January 2027. The course is written and not yet recorded, so I will tell you the day it opens.',
     'Your church’s year also helps pay for the app, so that every person can use it free.',
@@ -44,7 +46,7 @@ export function churchEmail(r) {
 }
 export function grahamEmail(r) {
   const lines = [
-    `Church: ${r.church}`, `Town: ${r.town}`, `Country: ${r.country === 'us' ? 'United States' : 'Australia'}`,
+    `Church: ${r.church}`, `Town: ${r.town}`, `Country: ${COUNTRY[r.country]}`,
     `Size: ${people(r.size)}`, `Price: ${priceOf(r.country, r.size)}`,
     ...(r.pays ? [`It cannot pay that. It can pay this year: ${r.pays}`] : []),
     `Name: ${r.name}`, `Email: ${r.email}`,
@@ -59,7 +61,7 @@ export function read(body) {
     church: clean(body.church, 80), town: clean(body.town, 80), name: clean(body.name, 60), pays: clean(body.pays, 40),
     email: String(body.email ?? '').trim().toLowerCase().slice(0, 254), country: String(body.country ?? ''), size: /^\d{1,5}$/.test(String(body.size ?? '')) ? Number(body.size) : 0,
   };
-  if (!['au', 'us'].includes(r.country) || r.size < 1 || r.size > 20000) return { wrong: 'Please choose your country, and enter how many people come on a usual Sunday.' };
+  if (!Object.hasOwn(COUNTRY, r.country) || r.size < 1 || r.size > 20000) return { wrong: 'Please choose your country, and enter how many people come on a usual Sunday.' };
   if (!r.church) return { wrong: 'Please enter the name of your church.' };
   if (!r.town) return { wrong: 'Please enter your town.' };
   if (!r.name) return { wrong: 'Please enter your name.' };
