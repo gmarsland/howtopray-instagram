@@ -1,5 +1,5 @@
-// Makes files/try.html, the walk through the app on /church, from the demo that "Find the best sales strategy" keeps.
-// node make-try.mjs /mnt/project-files/overview/demo/index.html > files/try.html . Change the walk there. The prices and promises of the demo stay out: they stand on /church only.
+// Makes files/try.htm, (.htm, because the later steps of the website change every .html page) the walk through the app on /church, from the demo that "Find the best sales strategy" keeps.
+// node make-try.mjs /mnt/project-files/overview/demo/index.html > files/try.htm . Change the walk there. The prices and promises of the demo stay out: they stand on /church only.
 import { readFileSync } from 'node:fs';
 let s = readFileSync(process.argv[2], 'utf8');
 const once = (from, to) => { const n = s.split(from).length; if (n !== 2) { console.error('expected once: ' + String(from).slice(0, 60) + ' ' + (n - 1)); process.exit(1); } s = s.replace(from, () => to); };

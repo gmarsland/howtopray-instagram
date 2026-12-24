@@ -169,11 +169,11 @@
   // A walk through the app, over the page. It is loaded when it is asked for, and it carries the name on the sign.
   var walk = $('[data-walk]');
   if (walk.showModal) all('[data-try-app]').forEach(function (b) { b.addEventListener('click', function () {
-    var frame = $('iframe', walk); if (!frame.getAttribute('src')) frame.src = '/church/app/try.html#inside';
+    var frame = $('iframe', walk); if (!frame.getAttribute('src')) frame.src = '/church/app/try.htm#inside';
     walk.showModal(); document.documentElement.classList.add('hushed');
     if (window.va) window.va('event', { name: 'Church: opened the walk through the app' });
   }); });
-  else all('[data-try-app]').forEach(function (b) { b.addEventListener('click', function () { location.href = '/church/app/try.html'; }); });
+  else all('[data-try-app]').forEach(function (b) { b.addEventListener('click', function () { location.href = '/church/app/try.htm'; }); });
   $('[data-walk-shut]').addEventListener('click', function () { walk.close(); });
   walk.addEventListener('close', function () { document.documentElement.classList.remove('hushed'); });
 
