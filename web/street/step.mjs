@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 const fail = (m) => { console.error('Street: ' + m); process.exit(1); };
-const NEW = '/films/street-v1/', H = '/films/front-v3/', V = '1';
+const NEW = '/films/street-v1/', H = '/films/front-v3/', V = '2';
 const words = (x) => x.replace(/<(style|script)[\s\S]*?<\/\1>/g, '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 
 // the pieces
@@ -71,7 +71,7 @@ export default function build(get, root = '') {          // get(path): one file 
   // the short prayers: inside, at the window, as on the prayer page. In the hardest hours the end is first light, not full morning
   const R = '/films/pray-v1/', day = '<i class="day"></i>', first = ['in-the-darkest-valley', 'for-someone-who-is-grieving', 'for-a-broken-heart', 'when-the-news-is-bad', 'when-they-say-it-is-impossible', 'beside-a-hospital-bed'];
   const w = (id, i) => `<div class="w w${i}" data-id="${id}"><i class="glow"></i><span><img src="${H}${id ? 'w/' + id : 'room-lit'}.webp" alt="" loading="lazy" decoding="async">${id && '<video muted playsinline loop preload="none" tabindex="-1"></video>'}</span><i class="fr"></i><i class="fr"></i><i class="fr day"></i></div>`;
-  const pic = (l, c, p) => `<img class="${c}" src="${R}room-${l}-1600.webp" srcset="${R}room-${l}-1600.webp 1600w, ${R}room-${l}-2400.webp 2400w" sizes="(max-width: 860px) 160vw, 112vw" width="2400" height="1350" alt="" decoding="async" fetchpriority="${p}">`;
+  const pic = (l, c, p) => `<img class="${c}" src="${R}room-${l}-1600.webp" srcset="${R}room-${l}-1600.webp 1600w, ${R}room-${l}-2400.webp 2400w" sizes="(max-width: 860px) 160vw, 112vw" width="2400" height="1350" alt="" decoding="${p === 'high' ? 'sync' : 'async'}" fetchpriority="${p}">`;
   const scene = (quiet) => `<div class="scene" aria-hidden="true"><div class="pane"><i class="wallday"></i><div class="box">
   <div class="view">${day}<i class="stars"></i><i class="bricks">${day}</i><i class="top">${day}</i>${w('candle', 1)}${w('', 2)}${w(quiet ? '' : 'greeting', 3)}${w(quiet ? '' : 'listen', 4)}<i class="glass"></i></div>
   ${pic('night', 'dark', 'high')}${pic('lit', 'lit', 'low')}${pic('morning', 'dayroom', 'low')}

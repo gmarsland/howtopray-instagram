@@ -12,6 +12,7 @@
 @media(max-width:860px),(max-aspect-ratio:1/1){.room{--h:min(38svh,80vw)}}
 @media(min-width:861px) and (min-aspect-ratio:1/1){
   .room .pn-top{grid-row:1;min-height:calc(76svh - 54px);align-items:end}.room .pv{grid-row:2}.room::after{grid-row:3}.room .scene{grid-area:1/1/3/2}
+  .room .pn-top h1{font-size:clamp(1.9rem,3.7vw,3.4rem)}
   .room .pv .wrap{padding-block:7svh 26svh;gap:9svh}.room .who{margin-bottom:0}
 }
 /* room.css makes the page behind the room white; at night the rest of these pages stays dark */
