@@ -12,6 +12,7 @@
   ],
   "rewrites": [
     { "source": "/gifts-for-someone-who-is-sick", "destination": "/api/gifts" },
+    { "source": "/impossible", "destination": "/api/impossible" },
     { "source": "/somebody-told-me", "destination": "/somebody-told-me.html" },
     { "source": "/books", "destination": "/books.html" },
     { "source": "/FOUNDERS", "destination": "/founders-sample.html" },
