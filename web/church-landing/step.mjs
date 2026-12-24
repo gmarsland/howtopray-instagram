@@ -134,7 +134,16 @@ export default function (get) {
     kit = once(kit, '  <p>Then send this to your group’s chat:</p>', `  <p>There is one page for everybody. Print it, or put it in your group’s chat. It is for adults who are willing.</p>
   <p><a class="btn line" href="/church/app/pray-for-someone-a4.pdf" download="lay-hands-on-the-sick.pdf">The page, A4</a> <a class="btn line" href="/church/app/pray-for-someone-letter.pdf" download="lay-hands-on-the-sick-letter.pdf">The page, US Letter</a></p>
   <p>Then send this to your group’s chat:</p>`);
+    kit = once(kit, 'You can also print them, or save them as a file.</p>', 'You can also print them, or save them as a file.</p>\n  <p>For the minute before you begin, there are <a href="/church#screen">thirteen short films for the screen</a>. They are free too.</p>');
     writeFileSync(`${ROOT}/church/kit.html`, kit);
+  }
+
+  // The forty days page opens from a link in an email. Somebody who comes without the link still has a next step.
+  if (existsSync(`${ROOT}/church/yours.html`)) {
+    let yours = readFileSync(`${ROOT}/church/yours.html`, 'utf8');
+    yours = once(yours, 'aria-live="polite">Opening your pack…</p>', 'aria-live="polite">Opening your pack…</p>\n  <p class="lost">No link? <a href="/church/kit">The free kit</a> is open to every church.</p>');
+    yours = once(yours, '</head>', '<style>.pagehead:has(+ #open:not([hidden])) .lost { display: none; }</style></head>');
+    writeFileSync(`${ROOT}/church/yours.html`, yours);
   }
 
   // The slides: a title for people who hear the page, and a list that fits a phone with large letters.
@@ -143,6 +152,10 @@ export default function (get) {
     if (!/<h1[ >]/.test(slides)) {
       slides = once(slides, '<nav class="bar" aria-label="Slides">', '<nav class="bar" aria-label="Slides"><h1 style="position:absolute;clip:rect(0 0 0 0);margin:0">Church slides</h1>');
       slides = once(slides, '</style>', '.bar label{min-width:0;max-width:100%}</style>');
+      // Which slide this is, in words, and a swipe on a phone.
+      slides = once(slides, '<button id="next" type="button">', '<span id="at" role="status" style="align-self:center;color:#f5f0e4"></span><button id="next" type="button">');
+      slides = once(slides, "try{history.replaceState(null,'','#'+(i+1));}catch(e){}}", "try{history.replaceState(null,'','#'+(i+1));}catch(e){}document.getElementById('at').textContent=(i+1)+' of '+s.length;}");
+      slides = once(slides, "addEventListener('keydown',", "var x0=null;addEventListener('touchstart',function(e){x0=e.touches.length===1&&e.target.closest('.room')?e.touches[0].clientX:null;},{passive:true});addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>40)show(i+(d<0?1:-1));},{passive:true});\naddEventListener('keydown',");
       writeFileSync(`${ROOT}/church/slides.html`, slides);
     }
   }
