@@ -777,9 +777,9 @@
   "buffer_post_id": "6b27218c8853afb10bf7bada",
   "kind": "short",
   "slot": "21:00 Eastern",
-  "due_at": "2026-12-23T21:00:00-05:00",
+  "due_at": "2026-12-24T16:00:00-05:00",
   "status": "scheduled",
-  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-23T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); draft, planned for 28 Jan Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-23T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); draft, planned for 28 Jan Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 Dec 12:41 Melbourne: moved by \"Grow followers and book sales\" from 02:00 UTC to 21:00 UTC, for the new laundromat clip"
  },
  {
   "queue_id": "story-stand-12",
@@ -1112,9 +1112,9 @@
   "buffer_post_id": "6b2be670371954722007befa",
   "kind": "short",
   "slot": "21:00 Eastern",
-  "due_at": "2026-12-24T21:00:00-05:00",
+  "due_at": "2026-12-24T21:20:00-05:00",
   "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 Dec 12:45 Melbourne: 20 minutes later, so that no more than three Shorts fall in 24 hours"
  },
  {
   "queue_id": "paper-soldier-short",
@@ -1425,5 +1425,25 @@
   "due_at": "2026-12-23T09:07:44-05:00",
   "status": "sent",
   "note": "Story of 60 s, posted on Instagram itself, not by this task."
+ },
+ {
+  "queue_id": "living-laundry",
+  "channel": "instagram",
+  "buffer_post_id": "6b2c78113bd26f9f130fc2ca",
+  "kind": "reel",
+  "slot": "asked for by Graham",
+  "due_at": "2026-12-23T20:52:00-05:00",
+  "status": "scheduled",
+  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:41 Melbourne at Graham's word (the new laundromat clip everywhere today). That thread owns it. Asset 6b2c77f2a757e353b42723e0."
+ },
+ {
+  "queue_id": "living-laundry",
+  "channel": "youtube",
+  "buffer_post_id": "6b2c7824cf4001168b4831c1",
+  "kind": "short",
+  "slot": "asked for by Graham",
+  "due_at": "2026-12-23T20:56:00-05:00",
+  "status": "scheduled",
+  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:41 Melbourne at Graham's word (the new laundromat clip everywhere today). That thread owns it. Asset 6b2c77f2a757e353b42723e0."
  }
 ]
