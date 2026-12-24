@@ -1,0 +1,78 @@
+{
+ "sick": {
+  "page": "letter",
+  "clips": [
+   "cactus",
+   "whale",
+   "storm",
+   "rain",
+   "coat",
+   "letters",
+   "seasons",
+   "chair"
+  ],
+  "title": "A letter for you",
+  "desc": "Someone is praying for you today. Press the seal to open it.",
+  "h1": "Someone is praying for you.",
+  "lead": "They sent you this because they care about you. You do not have to do anything. If you would like to pray too, the words are here.",
+  "to": "/pray?utm_source=letter#me",
+  "go": "Pray now",
+  "og": "Somebody sent you this",
+  "say": "A little film and a prayer, for you. Press the seal to open it."
+ },
+ "carer": {
+  "page": "carer-letter",
+  "clips": [
+   "sheep",
+   "armchair",
+   "seasons",
+   "rain",
+   "rugby"
+  ],
+  "title": "A letter for you",
+  "desc": "Someone is praying for you, and for the one you are caring for. Press the seal to open it.",
+  "h1": "Someone is praying for you both.",
+  "lead": "For you, and for the one you are caring for. They know that you are carrying a lot. These words are here for when you run out of your own.",
+  "to": "/prayer-for-healing?utm_source=letter",
+  "go": "More prayers for them",
+  "og": "Somebody sent you this",
+  "say": "A little film and a prayer, for you and the one you are caring for. Press the seal to open it."
+ },
+ "with-me": {
+  "page": "pray-with-me",
+  "clips": [
+   "ceiling",
+   "sheet",
+   "steps",
+   "taxi",
+   "tower",
+   "land"
+  ],
+  "title": "Will you pray with me today?",
+  "desc": "Someone I love is not well. Press the seal to open this letter.",
+  "h1": "Will you pray with me today?",
+  "lead": "Someone I love is not well. This is the prayer I am praying.",
+  "to": "/pray?utm_source=letter#them",
+  "go": "Pray it now",
+  "og": "Will you pray with me today?",
+  "say": "A little film and a prayer. Press the seal to open it."
+ },
+ "how": {
+  "page": "how-letter",
+  "clips": [
+   "lasagne",
+   "rain",
+   "plane",
+   "boy",
+   "land"
+  ],
+  "title": "A letter for you",
+  "desc": "For a friend who would like to pray and does not know what to say. Press the seal to open it.",
+  "h1": "Would you like to pray for them?",
+  "lead": "If you do not know what to say, you can begin with these words.",
+  "to": "/how-to-pray-for-a-sick-friend?utm_source=letter",
+  "go": "See the simple guide",
+  "og": "Somebody sent you this",
+  "say": "A little film, and a few words to begin with. Press the seal to open it."
+ }
+}
