@@ -94,10 +94,10 @@ export default (get, root = '') => {
       ["'find.js?4'", "'find.js?5'"],
       ["s.onload = () => ok(window.lpFind?.load().then(() => window.lpFind)); s.onerror = () => ok(null);", "s.onload = () => { window.lpFind?.load(); ok(window.lpFind); }; s.onerror = () => { engine = null; s.remove(); ok(null); };"],
       ["const f = await load(); if (last !== t) return; const r = f ? f.search(t) : { list: [] }", `const f = await load(); if (last !== t) return; if (f && !f.ready() && !f.search(t).danger) { await f.load(); if (last !== t) return; }
-  const r = f ? f.search(t) : /suicid|myself|(want to|wanna) die|my (own )?life|want to live|end it/i.test(t) ? { danger: true, hard: true, list: [['A free prayer for tonight', HOME + '/pray#tonight'], ['Awake in the night', HOME + '/night']] } : { list: [] }`],
+  const r = f ? f.search(t) : /suicid|myself|(want to|wanna) die|my (own )?life|want to live|end it|quiero morir|quiero vivir|matarme|quero morrer|viver|me matar/i.test(t) ? { danger: true, hard: true, list: [['A free prayer for tonight', HOME + '/pray#tonight'], ['Awake in the night', HOME + '/night']] } : { list: [] }`],
       ['if (r.danger) f.listen(dan);', `if (r.danger && f) f.listen(dan); else if (r.danger) dan.innerHTML = '<p style="margin:.2rem 0 .8rem;padding:.8rem 1rem;border-radius:10px;background:#f5f0e4;color:#13233f">You matter to God. Please talk to a person now. They listen at any hour.<br><a style="display:inline-block;margin-top:.6rem;padding:.7rem 1rem;border-radius:8px;background:#13233f;color:#f5f0e4;font-weight:700" href="https://findahelpline.com">A number in your country</a></p>';`],
       ["count(a.closest('.mn-found')", "if (a.protocol === 'tel:') return; count(a.closest('.mn-found')"]]);
-    let k = 0; for (const f of html) { const t = readFileSync(P + f, 'utf8'), u = t.replaceAll('right-v1/menu.js?4', 'right-v1/menu.js?5'); if (u !== t) { writeFileSync(P + f, u); k++; } }
+    let k = 0; for (const f of html) { const t = readFileSync(P + f, 'utf8'), u = t.replaceAll('right-v1/menu.js?4', 'right-v1/menu.js?6'); if (u !== t) { writeFileSync(P + f, u); k++; } }
     if (one && two && k) done.push(`the listeners stand in the search without its list, on ${k} pages`); }
   console.log(`Neat: ${done.join('; ')}.`);
 };
