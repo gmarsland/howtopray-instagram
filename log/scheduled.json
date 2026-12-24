@@ -892,14 +892,14 @@
   "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 1 as a Short, AI Yes, category 1; related video to set: Film 1 https://youtu.be/F94MlEUQmN4; 24 Dec 00:30 Melbourne: new title, equal to the queue"
  },
  {
-  "queue_id": "film-short-daughter",
+  "queue_id": "film-it-is-all-free-70",
   "buffer_post_id": "6b2a6c987e85aa5318d39fd4",
   "kind": "short",
-  "slot": "11:05 Eastern",
+  "slot": "asked for by Graham",
   "due_at": "2027-01-01T11:05:00-05:00",
   "status": "scheduled",
   "channel": "youtube",
-  "note": "booked by another chat, 12:27 UTC 22 Dec 2026 (found in Buffer and recorded by the chat that cut the film clips); whole film 2 as a Short, AI Yes, category 1; related video to set: Film 2 https://youtu.be/5osmNP008wc; 24 Dec 00:30 Melbourne: new title, equal to the queue"
+  "note": "24 Dec 15:03 Melbourne: this booked post was given the new film, new words and AI mark in place of film-short-daughter; asset 6b2c9937a8521f015f9ac731; read back, equal to the queue"
  },
  {
   "queue_id": "film-daughter",

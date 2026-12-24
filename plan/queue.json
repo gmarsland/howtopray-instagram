@@ -2105,7 +2105,6 @@
   "channels": [
    "youtube"
   ],
-  "day": "2027-01-01",
   "series": "film",
   "ai": true,
   "verses": [
@@ -2131,7 +2130,10 @@
     ],
     "until_then": "https://youtu.be/3oUM_6GyFCk"
    }
-  }
+  },
+  "was_day": "2027-01-01",
+  "held": true,
+  "held_note": "24 December 2026: gave its place to film-it-is-all-free-70; film-touch-his-cloak shows the same story and pictures on 26 December. The whole film is already on this channel. February at the earliest."
  },
  {
   "id": "paper-mother",
@@ -6377,5 +6379,36 @@
    "madeForKids": false
   },
   "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). Last version, said by \"Make 5 second ministry ads\" at 14:27 Melbourne. YouTube only until he says otherwise. The 70 seconds takes the place of film-short-daughter on 1 January once its last version is ready. When the app opens, this film needs a new cut (it says that the app is coming)."
+ },
+ {
+  "id": "film-it-is-all-free-70",
+  "kind": "short",
+  "day": "2027-01-01",
+  "series": "living-film",
+  "layout": "living-film",
+  "ai": true,
+  "topic": "Who is praying with me?",
+  "verses": [
+   "From John 4:50"
+  ],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/it-is-all-free-70s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c9937a8521f015f9ac731",
+    "seconds": 71.5
+   }
+  ],
+  "youtube": {
+   "title": "Who is praying with me? Fourteen questions, one answer",
+   "description": "Pray with us tonight, free: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=it-is-all-free-70\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nWho is praying with me? What if I have questions? What did the father hear? Fourteen people ask, and every one of them gets an answer.\n\n“Go,” said Jesus, “your son will live.” (From John 4:50)\n\nWho paid for all of this? “It is finished.” (From John 19:30)\n\nAsk it in your church chat: which one of the fourteen is you?\n\nThe people, places and song are made with AI.\n\nIf you are still sick, you are not to blame. This is not a promise of healing.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#Jesus #GospelMusic #PrayForTheSick",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). Last version, said by \"Make 5 second ministry ads\" at 15:01 Melbourne. YouTube only until he says otherwise. CHECK IN THE RUN OF 1 JANUARY: the film says twice that the prayer app is coming; if the app has opened by then, move this post to draft and ask that thread for a new cut."
  }
 ]
