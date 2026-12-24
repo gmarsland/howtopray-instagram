@@ -223,7 +223,7 @@
   "key": "FREE",
   "channel": "instagram",
   "due_at": "2026-12-24T10:50Z",
-  "status": "scheduled",
+  "status": "sent",
   "buffer_post_id": "6b2cba82f4651c6202dbc986",
   "asset": "6b2cc61f2549fc126c0d2a09",
   "film": "30 seconds",
@@ -244,7 +244,7 @@
   "key": "g09",
   "channel": "instagram",
   "due_at": "2026-12-24T11:06Z",
-  "status": "scheduled",
+  "status": "sent",
   "buffer_post_id": "6b2cc1ccf3f624c49fc38b3d",
   "asset": "6b2cc18e2b17905d139db717",
   "film": "5 seconds",
@@ -264,7 +264,7 @@
  {
   "key": "cturn",
   "channel": "instagram",
-  "due_at": "2026-12-24T11:49Z",
+  "due_at": "2027-01-13T14:56Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ca67f19ced2050a920a84",
   "asset": "6b2cc5bee38776fb6ffd6bea",
@@ -285,7 +285,7 @@
  {
   "key": "m-03",
   "channel": "instagram",
-  "due_at": "2026-12-24T12:38Z",
+  "due_at": "2027-01-10T10:54Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf86b187c1e57ca7e9d7",
   "asset": "6b2cce8b2b17905d139dc698",
@@ -306,12 +306,12 @@
  {
   "key": "x-believe",
   "channel": "instagram",
-  "due_at": "2026-12-24T13:32Z",
+  "due_at": "2026-12-24T12:51Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf86b187c1e57ca7e9d8",
   "asset": "6b2cce8de38776fb6ffd7689",
   "film": "5 seconds",
-  "caption": "What if I don’t believe in Christmas? He still came for you.\n\nEverybody else at the airport has somebody to meet. Wait for the doors.\n\nSend this to a friend who does not believe, with love and no lecture.\n\nFor a first prayer, if you would like one, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#doubt #christmasday #whychristmas #notreligious #jesus",
+  "caption": "What if I don’t believe in Christmas? He still came for you.\n\nEverybody else at the airport has somebody to meet. Wait for the doors.\n\nSend this to a friend who does not believe, with love and no lecture.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#doubt #christmasday #whychristmas #notreligious #jesus",
   "hashtags": [
    "#doubt",
    "#christmasday",
@@ -327,7 +327,7 @@
  {
   "key": "p-steps",
   "channel": "instagram",
-  "due_at": "2026-12-24T14:23Z",
+  "due_at": "2027-01-09T14:53Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca35a67e7d5caa7a327c",
   "asset": "6b2cc2d6a8521f015f9af3b9",
@@ -348,7 +348,7 @@
  {
   "key": "m-01",
   "channel": "instagram",
-  "due_at": "2026-12-24T15:37Z",
+  "due_at": "2027-01-06T11:12Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf86b187c1e57ca7e9d9",
   "asset": "6b2cce8ea058d7495b465fcc",
@@ -369,7 +369,7 @@
  {
   "key": "g11",
   "channel": "instagram",
-  "due_at": "2026-12-24T16:15Z",
+  "due_at": "2027-01-12T19:13Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc1cab187c1e57ca3b26b",
   "asset": "6b2cc1912b17905d139db718",
@@ -390,7 +390,7 @@
  {
   "key": "p-crowd",
   "channel": "instagram",
-  "due_at": "2026-12-24T17:05Z",
+  "due_at": "2027-01-13T03:16Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf8719ced2050a9e6b94",
   "asset": "6b2cce8fa058d7495b465fcf",
@@ -432,7 +432,7 @@
  {
   "key": "g03",
   "channel": "instagram",
-  "due_at": "2026-12-24T18:57Z",
+  "due_at": "2027-01-12T10:53Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc1ca2880381f193d0979",
   "asset": "6b2cc186a2e584b19b551330",
@@ -453,7 +453,7 @@
  {
   "key": "cmoney",
   "channel": "instagram",
-  "due_at": "2026-12-24T19:35Z",
+  "due_at": "2027-01-06T20:21Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc251b187c1e57ca3d70e",
   "asset": "6b2cc60c2549fc126c0d29f2",
@@ -474,7 +474,7 @@
  {
   "key": "l-knit",
   "channel": "instagram",
-  "due_at": "2026-12-24T20:14Z",
+  "due_at": "2027-01-13T12:48Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf88f3f624c49fc83594",
   "asset": "6b2cbceca058d7495b464ab5",
@@ -495,7 +495,7 @@
  {
   "key": "m-20",
   "channel": "instagram",
-  "due_at": "2026-12-24T20:57Z",
+  "due_at": "2027-01-06T23:33Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf882880381f1941377c",
   "asset": "6b2cce922549fc126c0d342d",
@@ -516,7 +516,7 @@
  {
   "key": "x-gold",
   "channel": "instagram",
-  "due_at": "2026-12-24T21:27Z",
+  "due_at": "2026-12-25T01:05Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf89cf4001168b61bf27",
   "asset": "6b2cce94a757e353b42782a5",
@@ -537,7 +537,7 @@
  {
   "key": "h-25",
   "channel": "instagram",
-  "due_at": "2026-12-24T21:57Z",
+  "due_at": "2026-12-27T14:17Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf89a67e7d5caa7b928d",
   "asset": "6b2cce952549fc126c0d3432",
@@ -558,12 +558,12 @@
  {
   "key": "l-rain",
   "channel": "instagram",
-  "due_at": "2026-12-24T22:46Z",
+  "due_at": "2027-01-06T17:19Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca3419ced2050a9d1913",
   "asset": "6b2cbaad2549fc126c0d1cb2",
   "film": "5 seconds",
-  "caption": "Can I pray for you? Five words you can say to a stranger who is sick.\n\nOne umbrella, two people, a wet street. He asked, and look what the rain did.\n\nWho will you ask this week? Tell us how it went.\n\nFor a free prayer that you can read out loud, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#caniprayforyou #prayforsomeone #prayforthesick #healingprayer #jesus",
+  "caption": "Can I pray for you? Five words you can say to a stranger who is sick.\n\nOne umbrella, two people, a wet street. He asked, and look what the rain did.\n\nWho will you ask this week? Tell us how it went.\n\nTo learn how to pray for a sick friend, type this into your phone: howtoprayforthesickandexpectamiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#caniprayforyou #prayforsomeone #prayforthesick #healingprayer #jesus",
   "hashtags": [
    "#caniprayforyou",
    "#prayforsomeone",
@@ -600,7 +600,7 @@
  {
   "key": "g02",
   "channel": "instagram",
-  "due_at": "2026-12-24T23:51Z",
+  "due_at": "2027-01-11T03:11Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc1ca19ced2050a9a542c",
   "asset": "6b2cc184a8521f015f9af236",
@@ -621,7 +621,7 @@
  {
   "key": "p-land",
   "channel": "instagram",
-  "due_at": "2026-12-25T00:41Z",
+  "due_at": "2027-01-13T17:04Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf8a19ced2050a9e6b9b",
   "asset": "6b2cce97a058d7495b465fd9",
@@ -642,12 +642,12 @@
  {
   "key": "BOOK90",
   "channel": "instagram",
-  "due_at": "2026-12-25T01:20Z",
+  "due_at": "2027-01-05T01:06Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfd719ced2050a9e8197",
   "asset": "6b2cce886d3bd61a1126f8b5",
   "film": "90 seconds",
-  "caption": "Which of these 18 questions is yours? How to pray for someone who is sick.\n\nWhat can I do for her? Does He want to heal her? What if they stare at me? Is it my fault? Eighteen questions that people really ask, and eighteen short answers.\n\nThe light does not come from the book. It comes from Jesus.\n\nSend this to somebody who is asking one of them.\n\nThe book is How to Pray for the Sick and Expect a Miracle, by Graham Marsland. To find it, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#howtopray #prayforthesick #prayerforhealing #healingscriptures #jesus",
+  "caption": "Which of these 18 questions is yours? How to pray for someone who is sick.\n\nWhat can I do for her? Does He want to heal her? What if they stare at me? Is it my fault? Eighteen questions that people really ask, and eighteen short answers.\n\nThe light does not come from the book. It comes from Jesus.\n\nSend this to somebody who is asking one of them.\n\nThe book is How to Pray for the Sick and Expect a Miracle, by Graham Marsland. To find it, type this into your phone: howtoprayforthesickandexpectamiracle.com/book\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#howtopray #prayforthesick #prayerforhealing #healingscriptures #jesus",
   "hashtags": [
    "#howtopray",
    "#prayforthesick",
@@ -663,7 +663,7 @@
  {
   "key": "x-crumbs",
   "channel": "instagram",
-  "due_at": "2026-12-25T01:36Z",
+  "due_at": "2026-12-24T20:19Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf8acf4001168b61bf28",
   "asset": "6b2cce99a058d7495b465fdb",
@@ -684,7 +684,7 @@
  {
   "key": "ckitchen",
   "channel": "instagram",
-  "due_at": "2026-12-25T01:59Z",
+  "due_at": "2027-01-12T21:24Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc250f3f624c49fc3b24b",
   "asset": "6b2cc6096d3bd61a1126ee9a",
@@ -705,7 +705,7 @@
  {
   "key": "p-chair",
   "channel": "instagram",
-  "due_at": "2026-12-25T02:35Z",
+  "due_at": "2027-01-08T12:52Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccf8bfbf01ead73fae427",
   "asset": "6b2cce9a2b17905d139dc6af",
@@ -726,7 +726,7 @@
  {
   "key": "x-name",
   "channel": "instagram",
-  "due_at": "2026-12-25T03:20Z",
+  "due_at": "2026-12-24T18:48Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfd8f3f624c49fc843ce",
   "asset": "6b2cce9ca2e584b19b5522d6",
@@ -747,7 +747,7 @@
  {
   "key": "g06",
   "channel": "instagram",
-  "due_at": "2026-12-25T03:53Z",
+  "due_at": "2027-01-14T03:07Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc1cbf4651c6202ddf435",
   "asset": "6b2cc18aa058d7495b465072",
@@ -768,12 +768,12 @@
  {
   "key": "p-snow",
   "channel": "instagram",
-  "due_at": "2026-12-25T04:28Z",
+  "due_at": "2027-01-07T20:27Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfd9cf4001168b61d3f5",
   "asset": "6b2cce9da8521f015f9b01ad",
   "film": "5 seconds",
-  "caption": "Who is waiting in that house? Jesus is home.\n\nIt is dark, it is cold, and it is a long walk. Then the door opens a little.\n\nWho has been out in the cold for a long time? Tell them that the light is on.\n\nFor a free prayer tonight, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#comehome #lostandfound #prayerforhope #snow #jesus",
+  "caption": "Who is waiting in that house? Jesus is home.\n\nIt is dark, it is cold, and it is a long walk. Then the door opens a little.\n\nWho has been out in the cold for a long time? Tell them that the light is on.\n\nFor a free prayer tonight, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#comehome #lostandfound #prayerforhope #snow #jesus",
   "hashtags": [
    "#comehome",
    "#lostandfound",
@@ -789,12 +789,12 @@
  {
   "key": "x-sick",
   "channel": "instagram",
-  "due_at": "2026-12-25T05:17Z",
+  "due_at": "2026-12-26T04:33Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfd9f4651c6202e2160f",
   "asset": "6b2cce9f6d3bd61a1126f8d4",
   "film": "5 seconds",
-  "caption": "Who is sick tonight, on Christmas night? Go and pray for them.\n\nOne small light in one window. Count the windows afterwards.\n\nWho is in hospital this Christmas? Say their first name, and pray.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#christmasnight #prayforthesick #hospital #prayerforsomeoneinhospital #jesus",
+  "caption": "Who is sick tonight, on Christmas night? Go and pray for them.\n\nOne small light in one window. Count the windows afterwards.\n\nWho is in hospital this Christmas? Say their first name, and pray.\n\nTo learn how to pray for a sick friend, type this into your phone: howtoprayforthesickandexpectamiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#christmasnight #prayforthesick #hospital #prayerforsomeoneinhospital #jesus",
   "hashtags": [
    "#christmasnight",
    "#prayforthesick",
@@ -810,7 +810,7 @@
  {
   "key": "g07",
   "channel": "instagram",
-  "due_at": "2026-12-25T06:08Z",
+  "due_at": "2027-01-09T03:06Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc1cba67e7d5caa7736bc",
   "asset": "6b2cc18ce38776fb6ffd66fd",
@@ -831,7 +831,7 @@
  {
   "key": "b-hands",
   "channel": "instagram",
-  "due_at": "2026-12-25T07:10Z",
+  "due_at": "2027-01-02T08:37Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfdafbf01ead73faf4d6",
   "asset": "6b2ccea0e38776fb6ffd769f",
@@ -852,7 +852,7 @@
  {
   "key": "x-cake",
   "channel": "instagram",
-  "due_at": "2026-12-25T07:58Z",
+  "due_at": "2026-12-25T23:34Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfdaa67e7d5caa7ba394",
   "asset": "6b2ccea1e38776fb6ffd76a1",
@@ -873,7 +873,7 @@
  {
   "key": "m-04",
   "channel": "instagram",
-  "due_at": "2026-12-25T08:54Z",
+  "due_at": "2027-01-11T08:32Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfdbfbf01ead73faf4d7",
   "asset": "6b2ccea22b17905d139dc6ba",
@@ -894,7 +894,7 @@
  {
   "key": "h-24",
   "channel": "instagram",
-  "due_at": "2026-12-25T09:46Z",
+  "due_at": "2027-01-01T18:59Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfdbfbf01ead73faf4da",
   "asset": "6b2ccea4a8521f015f9b01b5",
@@ -915,7 +915,7 @@
  {
   "key": "x-line",
   "channel": "instagram",
-  "due_at": "2026-12-25T10:46Z",
+  "due_at": "2026-12-25T04:34Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfdccf4001168b61d443",
   "asset": "6b2ccea5a2e584b19b5522e2",
@@ -936,7 +936,7 @@
  {
   "key": "m-02",
   "channel": "instagram",
-  "due_at": "2026-12-25T11:41Z",
+  "due_at": "2027-01-08T10:52Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfdccf4001168b61d444",
   "asset": "6b2ccea76d3bd61a1126f8dd",
@@ -978,7 +978,7 @@
  {
   "key": "p-coat",
   "channel": "instagram",
-  "due_at": "2026-12-25T12:32Z",
+  "due_at": "2027-01-11T17:12Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfdda67e7d5caa7ba3a8",
   "asset": "6b2ccea86d3bd61a1126f8df",
@@ -999,12 +999,12 @@
  {
   "key": "x-far",
   "channel": "instagram",
-  "due_at": "2026-12-25T13:29Z",
+  "due_at": "2026-12-25T08:28Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfdd19ced2050a9e81b0",
   "asset": "6b2cceaae38776fb6ffd76b3",
   "film": "5 seconds",
-  "caption": "What if they are too far away at Christmas? You can still pray together.\n\nA whole ocean stands between two kitchens. Look at the table.\n\nWho is on the other side of the world today? Send it to them.\n\nA prayer app opens in January 2027. To hear about it, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#longdistancefamily #christmasabroad #prayforfamily #prayerapp #jesus",
+  "caption": "What if they are too far away at Christmas? You can still pray together.\n\nA whole ocean stands between two kitchens. Look at the table.\n\nWho is on the other side of the world today? Send it to them.\n\nA prayer app opens in January 2027. To hear about it, type this into your phone: howtoprayforthesickandexpectamiracle.com/the-app\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#longdistancefamily #christmasabroad #prayforfamily #prayerapp #jesus",
   "hashtags": [
    "#longdistancefamily",
    "#christmasabroad",
@@ -1020,7 +1020,7 @@
  {
   "key": "g01",
   "channel": "instagram",
-  "due_at": "2026-12-25T14:18Z",
+  "due_at": "2027-01-13T08:34Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc1c9fbf01ead73f69479",
   "asset": "6b2cc1832549fc126c0d24a6",
@@ -1041,7 +1041,7 @@
  {
   "key": "l-disco2",
   "channel": "instagram",
-  "due_at": "2026-12-25T15:33Z",
+  "due_at": "2027-01-09T10:53Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfdea67e7d5caa7ba3aa",
   "asset": "6b2cbaaee38776fb6ffd5f08",
@@ -1062,7 +1062,7 @@
  {
   "key": "x-cold",
   "channel": "instagram",
-  "due_at": "2026-12-25T16:20Z",
+  "due_at": "2026-12-24T14:17Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfde2880381f19415628",
   "asset": "6b2cceac6d3bd61a1126f8e7",
@@ -1104,7 +1104,7 @@
  {
   "key": "m-14",
   "channel": "instagram",
-  "due_at": "2026-12-25T17:17Z",
+  "due_at": "2027-01-07T23:28Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfdfcf4001168b61d44d",
   "asset": "6b2cceada757e353b42782cc",
@@ -1125,7 +1125,7 @@
  {
   "key": "cchair",
   "channel": "instagram",
-  "due_at": "2026-12-25T17:48Z",
+  "due_at": "2026-12-27T20:22Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ca6802880381f19353ffd",
   "asset": "6b2cc606a2e584b19b55188a",
@@ -1167,12 +1167,12 @@
  {
   "key": "l-lion",
   "channel": "instagram",
-  "due_at": "2026-12-25T19:15Z",
+  "due_at": "2027-01-10T03:14Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca33cf4001168b605b8a",
   "asset": "6b2cbaa72b17905d139daecd",
   "film": "5 seconds",
-  "caption": "What if I am frightened? Prayer for fear, and one step anyway.\n\nHe turned round to look at what was following him. Watch the shadow.\n\nWho is about to do something hard this week? Send them this before they go.\n\nFor a free prayer when you are frightened, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayerforfear #christianencouragement #prayforthesick #faith #jesus",
+  "caption": "What if I am frightened? Prayer for fear, and one step anyway.\n\nHe turned round to look at what was following him. Watch the shadow.\n\nWho is about to do something hard this week? Send them this before they go.\n\nFor a free prayer when you are frightened, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayerforfear #christianencouragement #prayforthesick #faith #jesus",
   "hashtags": [
    "#prayerforfear",
    "#christianencouragement",
@@ -1188,7 +1188,7 @@
  {
   "key": "b-mustard",
   "channel": "instagram",
-  "due_at": "2026-12-25T20:22Z",
+  "due_at": "2026-12-29T17:23Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfe0a67e7d5caa7ba3b9",
   "asset": "6b2cceb0e38776fb6ffd76bc",
@@ -1209,7 +1209,7 @@
  {
   "key": "x-awake",
   "channel": "instagram",
-  "due_at": "2026-12-25T20:58Z",
+  "due_at": "2026-12-25T02:40Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfe0f4651c6202e21734",
   "asset": "6b2cceb2a058d7495b465ffd",
@@ -1230,7 +1230,7 @@
  {
   "key": "g04",
   "channel": "instagram",
-  "due_at": "2026-12-25T21:29Z",
+  "due_at": "2027-01-07T08:37Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc1cda67e7d5caa7736bd",
   "asset": "6b2cc187a757e353b427730e",
@@ -1272,7 +1272,7 @@
  {
   "key": "x-own",
   "channel": "instagram",
-  "due_at": "2026-12-25T22:47Z",
+  "due_at": "2026-12-24T21:58Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfe1f4651c6202e21736",
   "asset": "6b2ccedea8521f015f9b0206",
@@ -1293,7 +1293,7 @@
  {
   "key": "l-hall",
   "channel": "instagram",
-  "due_at": "2026-12-25T23:11Z",
+  "due_at": "2027-01-12T23:26Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfe119ced2050a9e82c5",
   "asset": "6b2cbceda757e353b4276d67",
@@ -1314,7 +1314,7 @@
  {
   "key": "p-rugby",
   "channel": "instagram",
-  "due_at": "2026-12-25T23:51Z",
+  "due_at": "2027-01-11T10:56Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ccfe2fbf01ead73faf4f6",
   "asset": "6b2ccee0a2e584b19b552332",
@@ -1356,7 +1356,7 @@
  {
   "key": "b-train",
   "channel": "instagram",
-  "due_at": "2026-12-26T01:09Z",
+  "due_at": "2026-12-31T08:39Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd09019ced2050a9ea23d",
   "asset": "6b2ccee52b17905d139dc714",
@@ -1377,12 +1377,12 @@
  {
   "key": "IMP90",
   "channel": "instagram",
-  "due_at": "2026-12-26T01:24Z",
+  "due_at": "2027-01-06T01:04Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2272880381f1947d1b4",
-  "asset": "6b2cf02f6d3bd61a11272761",
+  "asset": "6b2cf8982b17905d139e011c",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "That's impossible! Not with Jesus!\n\nHe fished all day and caught a boot. Six firefighters, and one small candle. Friday, and what came after it. Eighteen little things, and eighteen turnarounds.\n\nWhich one is yours? Tell us the second, and send it to the friend who needs that one.\n\nTo see the gifts, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#nothingisimpossible #fishing #christiangifts #funnychristian #jesus",
+  "caption": "That's impossible! Not with Jesus!\n\nHe fished all day and caught a boot. Six firefighters, and one small candle. Friday, and what came after it. Eighteen little things, and eighteen turnarounds.\n\nWhich one is yours? Tell us the second, and send it to the friend who needs that one.\n\nTo see the gifts, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#nothingisimpossible #fishing #christiangifts #funnychristian #jesus",
   "hashtags": [
    "#nothingisimpossible",
    "#fishing",
@@ -1394,17 +1394,17 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf02f6d3bd61a11272761"
  },
  {
   "key": "m-33",
   "channel": "instagram",
-  "due_at": "2026-12-26T01:39Z",
+  "due_at": "2027-01-12T17:12Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd091b187c1e57ca84bd3",
   "asset": "6b2ccee7a8521f015f9b020b",
   "film": "5 seconds",
-  "caption": "Who goes the other way? Jesus came to serve.\n\nEverybody is going up. One man comes down, with a bowl and a towel. (Mark 10:45)\n\nWho serves, and nobody sees it? Thank a nurse or a carer today.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#servantleadership #nurses #carers #mark1045 #jesus",
+  "caption": "Who goes the other way? Jesus came to serve.\n\nEverybody is going up. One man comes down, with a bowl and a towel. (Mark 10:45)\n\nWho serves, and nobody sees it? Thank a nurse or a carer today.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#servantleadership #nurses #carers #mark1045 #jesus",
   "hashtags": [
    "#servantleadership",
    "#nurses",
@@ -1420,7 +1420,7 @@
  {
   "key": "WEAR",
   "channel": "instagram",
-  "due_at": "2026-12-26T02:10Z",
+  "due_at": "2026-12-28T01:04Z",
   "status": "scheduled",
   "buffer_post_id": "6b2bcc810425e4b2e9324c8a",
   "asset": "6b2bd21373a2d20aa6ce1e26",
@@ -1462,7 +1462,7 @@
  {
   "key": "cqr",
   "channel": "instagram",
-  "due_at": "2026-12-26T03:13Z",
+  "due_at": "2027-01-03T23:31Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc25119ced2050a9a736c",
   "asset": "6b2ca60ba2e584b19b54f4db",
@@ -1483,7 +1483,7 @@
  {
   "key": "m-17",
   "channel": "instagram",
-  "due_at": "2026-12-26T03:32Z",
+  "due_at": "2027-01-10T19:17Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd0912880381f194180c0",
   "asset": "6b2ccee8e38776fb6ffd7703",
@@ -1504,7 +1504,7 @@
  {
   "key": "x-book",
   "channel": "instagram",
-  "due_at": "2026-12-26T04:39Z",
+  "due_at": "2026-12-25T14:16Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd092cf4001168b61fae4",
   "asset": "6b2ccee4a757e353b4278318",
@@ -1525,7 +1525,7 @@
  {
   "key": "l-roses",
   "channel": "instagram",
-  "due_at": "2026-12-26T05:13Z",
+  "due_at": "2027-01-08T17:10Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca35f3f624c49fc69dc1",
   "asset": "6b2cbab0a8521f015f9aea18",
@@ -1546,7 +1546,7 @@
  {
   "key": "b-open",
   "channel": "instagram",
-  "due_at": "2026-12-26T06:25Z",
+  "due_at": "2027-01-04T12:49Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd092f3f624c49fc86ebb",
   "asset": "6b2cceea2549fc126c0d34a7",
@@ -1567,7 +1567,7 @@
  {
   "key": "n-up",
   "channel": "instagram",
-  "due_at": "2026-12-26T07:05Z",
+  "due_at": "2026-12-30T18:56Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd093a67e7d5caa7bcaed",
   "asset": "6b2cceeca2e584b19b55233c",
@@ -1588,7 +1588,7 @@
  {
   "key": "h-27",
   "channel": "instagram",
-  "due_at": "2026-12-26T07:53Z",
+  "due_at": "2026-12-30T08:28Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1292880381f1941db02",
   "asset": "6b2cceeda757e353b4278324",
@@ -1609,7 +1609,7 @@
  {
   "key": "l-bird",
   "channel": "instagram",
-  "due_at": "2026-12-26T08:46Z",
+  "due_at": "2027-01-13T21:18Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd129f3f624c49fc8e1c6",
   "asset": "6b2cceefa2e584b19b552344",
@@ -1630,7 +1630,7 @@
  {
   "key": "p-stone",
   "channel": "instagram",
-  "due_at": "2026-12-26T09:51Z",
+  "due_at": "2027-01-06T12:47Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca36fbf01ead73f97bcf",
   "asset": "6b2cc2d3a8521f015f9af3b3",
@@ -1651,7 +1651,7 @@
  {
   "key": "m-19",
   "channel": "instagram",
-  "due_at": "2026-12-26T10:43Z",
+  "due_at": "2027-01-09T08:33Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1362880381f1941e676",
   "asset": "6b2ccef02b17905d139dc720",
@@ -1672,7 +1672,7 @@
  {
   "key": "l-board",
   "channel": "instagram",
-  "due_at": "2026-12-26T11:35Z",
+  "due_at": "2027-01-06T02:42Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca37f3f624c49fc69dc7",
   "asset": "6b2cbaace38776fb6ffd5f04",
@@ -1693,7 +1693,7 @@
  {
   "key": "b-coin",
   "channel": "instagram",
-  "due_at": "2026-12-26T12:27Z",
+  "due_at": "2027-01-03T04:26Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1382880381f1941e6c0",
   "asset": "6b2ccef1a757e353b4278329",
@@ -1714,7 +1714,7 @@
  {
   "key": "w-6",
   "channel": "instagram",
-  "due_at": "2026-12-26T13:44Z",
+  "due_at": "2026-12-26T15:56Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd13af3f624c49fc8ebbf",
   "asset": "6b2ccef3a8521f015f9b021d",
@@ -1735,7 +1735,7 @@
  {
   "key": "l-knee",
   "channel": "instagram",
-  "due_at": "2026-12-26T14:40Z",
+  "due_at": "2027-01-08T08:36Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd09319ced2050a9ea24f",
   "asset": "6b2cbcebe38776fb6ffd6162",
@@ -1756,12 +1756,12 @@
  {
   "key": "p-name",
   "channel": "instagram",
-  "due_at": "2026-12-26T15:31Z",
+  "due_at": "2027-01-10T14:53Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca3419ced2050a9d1912",
   "asset": "6b2cc142a757e353b42772b3",
   "film": "5 seconds",
-  "caption": "What if I have never prayed before? How to pray for the first time.\n\nHe pushed one small tile over. Watch the floor of the whole station.\n\nKnow somebody who would like to pray and does not know how? Send them this.\n\nFor a first prayer that is free, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#howtopray #firstprayer #dominoes #newbeliever #jesus",
+  "caption": "What if I have never prayed before? How to pray for the first time.\n\nHe pushed one small tile over. Watch the floor of the whole station.\n\nKnow somebody who would like to pray and does not know how? Send them this.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#howtopray #firstprayer #dominoes #newbeliever #jesus",
   "hashtags": [
    "#howtopray",
    "#firstprayer",
@@ -1777,7 +1777,7 @@
  {
   "key": "m-18",
   "channel": "instagram",
-  "due_at": "2026-12-26T16:28Z",
+  "due_at": "2027-01-12T08:37Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd094f3f624c49fc86f17",
   "asset": "6b2ccef42549fc126c0d34b8",
@@ -1798,7 +1798,7 @@
  {
   "key": "real-recording-1",
   "channel": "instagram",
-  "due_at": "2026-12-26T17:00Z",
+  "due_at": "2026-12-26T17:15Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ca932a67e7d5caa70628e",
   "asset": "6b2ca8eaa757e353b42757b8",
@@ -1811,7 +1811,7 @@
  {
   "key": "n-birds",
   "channel": "instagram",
-  "due_at": "2026-12-26T17:16Z",
+  "due_at": "2026-12-28T15:48Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd094b187c1e57ca84cfc",
   "asset": "6b2ccef62b17905d139dc72a",
@@ -1832,7 +1832,7 @@
  {
   "key": "p-breath",
   "channel": "instagram",
-  "due_at": "2026-12-26T17:47Z",
+  "due_at": "2027-01-13T23:36Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd095fbf01ead73fb13d1",
   "asset": "6b2ccef7a058d7495b466061",
@@ -1853,7 +1853,7 @@
  {
   "key": "g10",
   "channel": "instagram",
-  "due_at": "2026-12-26T18:49Z",
+  "due_at": "2027-01-10T17:08Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc1cdf4651c6202ddf438",
   "asset": "6b2cc190a2e584b19b55133a",
@@ -1874,7 +1874,7 @@
  {
   "key": "h-16",
   "channel": "instagram",
-  "due_at": "2026-12-26T19:31Z",
+  "due_at": "2027-01-02T14:22Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd095b187c1e57ca84cfd",
   "asset": "6b2ccef92b17905d139dc730",
@@ -1895,7 +1895,7 @@
  {
   "key": "clock",
   "channel": "instagram",
-  "due_at": "2026-12-26T20:16Z",
+  "due_at": "2027-01-11T12:42Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc2502880381f193d1ddb",
   "asset": "6b2ca6092549fc126c0d0673",
@@ -1916,12 +1916,12 @@
  {
   "key": "n-bus",
   "channel": "instagram",
-  "due_at": "2026-12-26T20:34Z",
+  "due_at": "2026-12-31T12:54Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd096cf4001168b61fb39",
   "asset": "6b2ccefa2549fc126c0d34c1",
   "film": "5 seconds",
-  "caption": "Too old to make a difference? He is ninety, and he uses one finger.\n\nSix strong men could not move that bus.\n\nSend this to the oldest person who still prays for you.\n\nFor a free prayer to say today, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#nevertoolate #grandparents #prayforothers #snowday #jesus",
+  "caption": "Too old to make a difference? He is ninety, and he uses one finger.\n\nSix strong men could not move that bus.\n\nSend this to the oldest person who still prays for you.\n\nFor a free prayer to say today, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#nevertoolate #grandparents #prayforothers #snowday #jesus",
   "hashtags": [
    "#nevertoolate",
    "#grandparents",
@@ -1937,7 +1937,7 @@
  {
   "key": "HOW35",
   "channel": "instagram",
-  "due_at": "2026-12-26T21:30Z",
+  "due_at": "2027-01-03T01:05Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd0972880381f194180fd",
   "asset": "6b2ccbb7e38776fb6ffd72f3",
@@ -1958,7 +1958,7 @@
  {
   "key": "b-stripes",
   "channel": "instagram",
-  "due_at": "2026-12-26T21:46Z",
+  "due_at": "2026-12-28T02:43Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd097fbf01ead73fb13d5",
   "asset": "6b2ccefb2b17905d139dc735",
@@ -1979,7 +1979,7 @@
  {
   "key": "g12",
   "channel": "instagram",
-  "due_at": "2026-12-26T21:57Z",
+  "due_at": "2026-12-29T20:25Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc1c919ced2050a9a539f",
   "asset": "6b2cc192a757e353b4277319",
@@ -2000,12 +2000,12 @@
  {
   "key": "n-sea",
   "channel": "instagram",
-  "due_at": "2026-12-26T22:49Z",
+  "due_at": "2026-12-30T23:37Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd098f3f624c49fc8707b",
   "asset": "6b2ccefea2e584b19b55235d",
   "film": "5 seconds",
-  "caption": "Never prayed in your life? How to pray your first prayer.\n\nStart with one word. Watch what it does to the sea.\n\nDo you know somebody who has never prayed? Send it to them tonight.\n\nFor a first prayer that is free, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#howtopray #firstprayer #newtofaith #bioluminescence #jesus",
+  "caption": "Never prayed in your life? How to pray your first prayer.\n\nStart with one word. Watch what it does to the sea.\n\nDo you know somebody who has never prayed? Send it to them tonight.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#howtopray #firstprayer #newtofaith #bioluminescence #jesus",
   "hashtags": [
    "#howtopray",
    "#firstprayer",
@@ -2021,7 +2021,7 @@
  {
   "key": "p-mat",
   "channel": "instagram",
-  "due_at": "2026-12-26T23:23Z",
+  "due_at": "2027-01-12T12:45Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd099f4651c6202e25105",
   "asset": "6b2cceffe38776fb6ffd772b",
@@ -2042,7 +2042,7 @@
  {
   "key": "LEARN90",
   "channel": "instagram",
-  "due_at": "2026-12-26T23:44Z",
+  "due_at": "2026-12-30T01:07Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2e1fbf01ead73fc1051",
   "asset": "6b2cd1da6d3bd61a1126fd0b",
@@ -2063,7 +2063,7 @@
  {
   "key": "b-stone",
   "channel": "instagram",
-  "due_at": "2026-12-27T00:07Z",
+  "due_at": "2027-01-04T21:56Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd13cb187c1e57ca8c416",
   "asset": "6b2ccf01a8521f015f9b0236",
@@ -2084,7 +2084,7 @@
  {
   "key": "w-4",
   "channel": "instagram",
-  "due_at": "2026-12-27T00:32Z",
+  "due_at": "2026-12-26T11:16Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd13db187c1e57ca8c431",
   "asset": "6b2ccf026d3bd61a1126f961",
@@ -2105,7 +2105,7 @@
  {
   "key": "p-sheet",
   "channel": "instagram",
-  "due_at": "2026-12-27T01:19Z",
+  "due_at": "2027-01-10T08:32Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd13eb187c1e57ca8c56c",
   "asset": "6b2ccf03a058d7495b466075",
@@ -2126,7 +2126,7 @@
  {
   "key": "l-arcade2",
   "channel": "instagram",
-  "due_at": "2026-12-27T01:54Z",
+  "due_at": "2027-01-09T19:18Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd141fbf01ead73fb7497",
   "asset": "6b2cbaa4a757e353b4276ae5",
@@ -2168,7 +2168,7 @@
  {
   "key": "b-church",
   "channel": "instagram",
-  "due_at": "2026-12-27T02:54Z",
+  "due_at": "2027-01-03T12:50Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd147a67e7d5caa7c0d87",
   "asset": "6b2cd006e38776fb6ffd7865",
@@ -2189,12 +2189,12 @@
  {
   "key": "p-taxi",
   "channel": "instagram",
-  "due_at": "2026-12-27T03:44Z",
+  "due_at": "2027-01-05T08:30Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca3719ced2050a9d191a",
   "asset": "6b2cc143a8521f015f9af1df",
   "film": "5 seconds",
-  "caption": "What if nothing moves? Pray for a friend, and find another way.\n\nA thousand taxis, one sick friend, and four people who will not turn round.\n\nWho are your other three? Send it to them.\n\nFor a free prayer to say together, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforafriend #friendship #prayforthesick #healingprayer #jesus",
+  "caption": "What if nothing moves? Pray for a friend, and find another way.\n\nA thousand taxis, one sick friend, and four people who will not turn round.\n\nWho are your other three? Send it to them.\n\nTo learn how to pray for a sick friend, type this into your phone: howtoprayforthesickandexpectamiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayforafriend #friendship #prayforthesick #healingprayer #jesus",
   "hashtags": [
    "#prayforafriend",
    "#friendship",
@@ -2231,7 +2231,7 @@
  {
   "key": "b-fault",
   "channel": "instagram",
-  "due_at": "2026-12-27T05:09Z",
+  "due_at": "2027-01-01T14:27Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd14cb187c1e57ca8ca09",
   "asset": "6b2cd00aa757e353b4278487",
@@ -2252,7 +2252,7 @@
  {
   "key": "e-lift",
   "channel": "instagram",
-  "due_at": "2026-12-27T05:45Z",
+  "due_at": "2026-12-25T20:21Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2e219ced2050a9f873b",
   "asset": "6b2cd234e38776fb6ffd7b2f",
@@ -2273,7 +2273,7 @@
  {
   "key": "p-tower",
   "channel": "instagram",
-  "due_at": "2026-12-27T06:18Z",
+  "due_at": "2027-01-09T23:25Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd14ef3f624c49fc8f170",
   "asset": "6b2cc2d52b17905d139db883",
@@ -2294,7 +2294,7 @@
  {
   "key": "cget",
   "channel": "instagram",
-  "due_at": "2026-12-27T07:04Z",
+  "due_at": "2027-01-10T23:26Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc251cf4001168b5dcbc7",
   "asset": "6b2cc60ba2e584b19b55188f",
@@ -2315,7 +2315,7 @@
  {
   "key": "m-28",
   "channel": "instagram",
-  "due_at": "2026-12-27T08:14Z",
+  "due_at": "2027-01-08T19:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd15019ced2050a9ef831",
   "asset": "6b2cd00b2b17905d139dc87d",
@@ -2336,7 +2336,7 @@
  {
   "key": "l-balls2",
   "channel": "instagram",
-  "due_at": "2026-12-27T08:43Z",
+  "due_at": "2027-01-11T14:57Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd153f3f624c49fc8f216",
   "asset": "6b2cbaa52b17905d139daeca",
@@ -2357,7 +2357,7 @@
  {
   "key": "e-peter",
   "channel": "instagram",
-  "due_at": "2026-12-27T09:21Z",
+  "due_at": "2026-12-27T08:36Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2e3f4651c6202e33911",
   "asset": "6b2cd23ba2e584b19b55277a",
@@ -2378,7 +2378,7 @@
  {
   "key": "b-dawn",
   "channel": "instagram",
-  "due_at": "2026-12-27T10:02Z",
+  "due_at": "2027-01-01T02:52Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd15519ced2050a9ef888",
   "asset": "6b2cd00ca2e584b19b5524ac",
@@ -2399,7 +2399,7 @@
  {
   "key": "w-1",
   "channel": "instagram",
-  "due_at": "2026-12-27T10:31Z",
+  "due_at": "2026-12-26T21:56Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1572880381f1941ecfa",
   "asset": "6b2cd00e2b17905d139dc883",
@@ -2420,7 +2420,7 @@
  {
   "key": "l-lift",
   "channel": "instagram",
-  "due_at": "2026-12-27T11:34Z",
+  "due_at": "2027-01-12T14:57Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd158cf4001168b6253cd",
   "asset": "6b2cd00fe38776fb6ffd7873",
@@ -2441,7 +2441,7 @@
  {
   "key": "e-motel",
   "channel": "instagram",
-  "due_at": "2026-12-27T12:20Z",
+  "due_at": "2026-12-31T14:21Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2e419ced2050a9f8828",
   "asset": "6b2cd237a2e584b19b552775",
@@ -2462,7 +2462,7 @@
  {
   "key": "w-2",
   "channel": "instagram",
-  "due_at": "2026-12-27T13:33Z",
+  "due_at": "2026-12-27T12:52Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd159f3f624c49fc8f720",
   "asset": "6b2cd013e38776fb6ffd7877",
@@ -2483,7 +2483,7 @@
  {
   "key": "m-21",
   "channel": "instagram",
-  "due_at": "2026-12-27T14:37Z",
+  "due_at": "2027-01-13T19:10Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd15acf4001168b625542",
   "asset": "6b2cd015a757e353b4278494",
@@ -2504,7 +2504,7 @@
  {
   "key": "n-letters",
   "channel": "instagram",
-  "due_at": "2026-12-27T15:16Z",
+  "due_at": "2026-12-29T15:52Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd15bf4651c6202e2ac5e",
   "asset": "6b2cd016e38776fb6ffd787e",
@@ -2546,7 +2546,7 @@
  {
   "key": "h-23",
   "channel": "instagram",
-  "due_at": "2026-12-27T16:23Z",
+  "due_at": "2027-01-01T11:13Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd15ccf4001168b625562",
   "asset": "6b2cd018a757e353b427849a",
@@ -2567,12 +2567,12 @@
  {
   "key": "NY30",
   "channel": "instagram",
-  "due_at": "2026-12-27T17:00Z",
+  "due_at": "2027-01-01T01:03Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd15dfbf01ead73fb838e",
   "asset": "6b2ccbb7a8521f015f9afe15",
   "film": "30 seconds",
-  "caption": "Nobody knows what is in the new year. We know who is in it.\n\n“Jesus Christ is the same yesterday and today and forever.” (Hebrews 13:8)\n\nWho would you like to walk into this year with? Send it to them.\n\nFor a prayer to start the year, free, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#newyearprayer #newyear2027 #hebrews138 #hopefortheyear #jesus",
+  "caption": "Nobody knows what is in the new year. We know who is in it.\n\n“Jesus Christ is the same yesterday and today and forever.” (Hebrews 13:8)\n\nWho would you like to walk into this year with? Send it to them.\n\nFor a prayer to start the year, free, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#newyearprayer #newyear2027 #hebrews138 #hopefortheyear #jesus",
   "hashtags": [
    "#newyearprayer",
    "#newyear2027",
@@ -2588,7 +2588,7 @@
  {
   "key": "l-card",
   "channel": "instagram",
-  "due_at": "2026-12-27T17:16Z",
+  "due_at": "2027-01-10T12:43Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1cfcf4001168b627421",
   "asset": "6b2cbab1a058d7495b464868",
@@ -2609,7 +2609,7 @@
  {
   "key": "b-steps",
   "channel": "instagram",
-  "due_at": "2026-12-27T17:46Z",
+  "due_at": "2027-01-04T04:27Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d0f4651c6202e2d234",
   "asset": "6b2cd019a757e353b427849c",
@@ -2651,7 +2651,7 @@
  {
   "key": "p-seasons",
   "channel": "instagram",
-  "due_at": "2026-12-27T19:10Z",
+  "due_at": "2027-01-08T21:27Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d1a67e7d5caa7c478f",
   "asset": "6b2cd01ce38776fb6ffd7882",
@@ -2672,7 +2672,7 @@
  {
   "key": "cboard",
   "channel": "instagram",
-  "due_at": "2026-12-27T20:20Z",
+  "due_at": "2027-01-06T08:31Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ca67fa67e7d5caa6f5fde",
   "asset": "6b2ca600a058d7495b46324f",
@@ -2693,12 +2693,12 @@
  {
   "key": "m-13",
   "channel": "instagram",
-  "due_at": "2026-12-27T20:38Z",
+  "due_at": "2027-01-13T10:53Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d1f3f624c49fc92310",
   "asset": "6b2cd01e6d3bd61a1126fac6",
   "film": "5 seconds",
-  "caption": "What if God answers my prayer? Try to say it quietly.\n\nThey are in a library. It does not stay quiet.\n\nWhat has He done for you? We would love to read it.\n\nA prayer app is coming. To hear about it, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#answeredprayer #testimony #library #godisgood #jesus",
+  "caption": "What if God answers my prayer? Try to say it quietly.\n\nThey are in a library. It does not stay quiet.\n\nWhat has He done for you? We would love to read it.\n\nA prayer app is coming. To hear about it, type this into your phone: howtoprayforthesickandexpectamiracle.com/the-app\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#answeredprayer #testimony #library #godisgood #jesus",
   "hashtags": [
    "#answeredprayer",
    "#testimony",
@@ -2714,7 +2714,7 @@
  {
   "key": "e-police",
   "channel": "instagram",
-  "due_at": "2026-12-27T21:18Z",
+  "due_at": "2026-12-26T18:57Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2e6fbf01ead73fc1071",
   "asset": "6b2cd23ce38776fb6ffd7b3d",
@@ -2756,7 +2756,7 @@
  {
   "key": "cpews",
   "channel": "instagram",
-  "due_at": "2026-12-27T22:45Z",
+  "due_at": "2026-12-26T23:26Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc24f2880381f193d1dda",
   "asset": "6b2ca607a757e353b4275509",
@@ -2777,7 +2777,7 @@
  {
   "key": "b-stare",
   "channel": "instagram",
-  "due_at": "2026-12-27T23:08Z",
+  "due_at": "2026-12-30T21:55Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d32880381f1942128e",
   "asset": "6b2cd023e38776fb6ffd788e",
@@ -2819,7 +2819,7 @@
  {
   "key": "e-exam",
   "channel": "instagram",
-  "due_at": "2026-12-28T00:34Z",
+  "due_at": "2026-12-31T18:53Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2e7cf4001168b62e507",
   "asset": "6b2cd22c2b17905d139dcb46",
@@ -2840,12 +2840,12 @@
  {
   "key": "p-ceiling",
   "channel": "instagram",
-  "due_at": "2026-12-28T01:07Z",
+  "due_at": "2027-01-12T03:12Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d5f3f624c49fc925c4",
   "asset": "6b2cc145a2e584b19b5512d9",
   "film": "5 seconds",
-  "caption": "What did Jesus see when He looked up? Friends with a lot of faith.\n\nYou are lying on the mat. Something is happening to the ceiling.\n\nWho would open a roof for you? Tell them today.\n\nFor a free prayer for a friend, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#faithfulfriends #biblestory #prayforafriend #healing #jesus",
+  "caption": "What did Jesus see when He looked up? Friends with a lot of faith.\n\nYou are lying on the mat. Something is happening to the ceiling.\n\nWho would open a roof for you? Tell them today.\n\nTo learn how to pray for a sick friend, type this into your phone: howtoprayforthesickandexpectamiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#faithfulfriends #biblestory #prayforafriend #healing #jesus",
   "hashtags": [
    "#faithfulfriends",
    "#biblestory",
@@ -2861,12 +2861,12 @@
  {
   "key": "ASK",
   "channel": "instagram",
-  "due_at": "2026-12-28T01:30Z",
+  "due_at": "2026-12-27T01:06Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cb920fbf01ead73f44a1c",
   "asset": "6b2cc61da8521f015f9af799",
   "film": "30 seconds",
-  "caption": "How do I pray for someone who is sick? What do I say to God? What if I still have doubts?\n\nSix questions about praying for healing, and six answers. Which one is yours? Send it to the friend who asked you the same thing.\n\nThe answers are in the book, How to Pray for the Sick and Expect a Miracle. The link is in our profile.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#howtopray #prayforthesick #prayerforhealing #christianbook #jesus",
+  "caption": "How do I pray for someone who is sick? What do I say to God? What if I still have doubts?\n\nSix questions about praying for healing, and six answers. Which one is yours? Send it to the friend who asked you the same thing.\n\nThe answers are in the book, How to Pray for the Sick and Expect a Miracle. To find it, type this into your phone: howtoprayforthesickandexpectamiracle.com/book\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#howtopray #prayforthesick #prayerforhealing #christianbook #jesus",
   "hashtags": [
    "#howtopray",
    "#prayforthesick",
@@ -2882,7 +2882,7 @@
  {
   "key": "w-3",
   "channel": "instagram",
-  "due_at": "2026-12-28T01:46Z",
+  "due_at": "2026-12-27T17:17Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d519ced2050a9f2579",
   "asset": "6b2cd0272b17905d139dc8a5",
@@ -2903,7 +2903,7 @@
  {
   "key": "g08",
   "channel": "instagram",
-  "due_at": "2026-12-28T02:31Z",
+  "due_at": "2027-01-06T18:58Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc1cc2880381f193d097a",
   "asset": "6b2cc18da2e584b19b551338",
@@ -2924,7 +2924,7 @@
  {
   "key": "b-cranes",
   "channel": "instagram",
-  "due_at": "2026-12-28T03:14Z",
+  "due_at": "2027-01-04T17:18Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d6f4651c6202e2d2ad",
   "asset": "6b2cd028a058d7495b4661e4",
@@ -2945,12 +2945,12 @@
  {
   "key": "m-32",
   "channel": "instagram",
-  "due_at": "2026-12-28T03:31Z",
+  "due_at": "2026-12-24T15:53Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d6fbf01ead73fba2b5",
   "asset": "6b2cd02a2b17905d139dc8a7",
   "film": "5 seconds",
-  "caption": "Who is missing from the table? A Bible invitation for someone who feels left out.\n\nIt is the loudest table in the world, and one chair is empty. “Come, for everything is now ready.” (Luke 14:17)\n\nSend it to somebody who thinks that they are not invited.\n\nTo begin, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#youareinvited #lonely #roomatthetable #welcome #jesus",
+  "caption": "Who is missing from the table? A Bible invitation for someone who feels left out.\n\nIt is the loudest table in the world, and one chair is empty. “Come, for everything is now ready.” (Luke 14:17)\n\nSend it to somebody who thinks that they are not invited.\n\nTo begin, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#youareinvited #lonely #roomatthetable #welcome #jesus",
   "hashtags": [
    "#youareinvited",
    "#lonely",
@@ -2966,7 +2966,7 @@
  {
   "key": "e-carpark",
   "channel": "instagram",
-  "due_at": "2026-12-28T04:02Z",
+  "due_at": "2026-12-29T14:27Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2e7fbf01ead73fc1075",
   "asset": "6b2cd22aa2e584b19b552761",
@@ -2987,7 +2987,7 @@
  {
   "key": "croster",
   "channel": "instagram",
-  "due_at": "2026-12-28T04:33Z",
+  "due_at": "2027-01-03T15:53Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ca680b187c1e57c9b91ea",
   "asset": "6b2ca605e38776fb6ffd48be",
@@ -3008,7 +3008,7 @@
  {
   "key": "b-seed",
   "channel": "instagram",
-  "due_at": "2026-12-28T05:32Z",
+  "due_at": "2026-12-29T21:55Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d7a67e7d5caa7c4aec",
   "asset": "6b2cd02ca2e584b19b5524d3",
@@ -3029,7 +3029,7 @@
  {
   "key": "l-fall",
   "channel": "instagram",
-  "due_at": "2026-12-28T06:00Z",
+  "due_at": "2027-01-10T21:17Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d7b187c1e57ca903bc",
   "asset": "6b2cd02d2549fc126c0d3632",
@@ -3050,7 +3050,7 @@
  {
   "key": "e-boards",
   "channel": "instagram",
-  "due_at": "2026-12-28T06:36Z",
+  "due_at": "2026-12-30T15:56Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2e8f3f624c49fc98f9d",
   "asset": "6b2cd2282b17905d139dcb41",
@@ -3071,7 +3071,7 @@
  {
   "key": "chospital",
   "channel": "instagram",
-  "due_at": "2026-12-28T07:13Z",
+  "due_at": "2027-01-11T21:18Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc24fb187c1e57ca3d522",
   "asset": "6b2ce590a058d7495b467fc0",
@@ -3093,7 +3093,7 @@
  {
   "key": "b-bell",
   "channel": "instagram",
-  "due_at": "2026-12-28T07:51Z",
+  "due_at": "2027-01-03T18:53Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d8b187c1e57ca903bd",
   "asset": "6b2cd02ea058d7495b4661e8",
@@ -3135,7 +3135,7 @@
  {
   "key": "l-listen2",
   "channel": "instagram",
-  "due_at": "2026-12-28T09:08Z",
+  "due_at": "2027-01-11T23:28Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d9cf4001168b62777a",
   "asset": "6b2cd030a058d7495b4661ea",
@@ -3156,12 +3156,12 @@
  {
   "key": "m-30",
   "channel": "instagram",
-  "due_at": "2026-12-28T09:34Z",
+  "due_at": "2027-01-09T17:10Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d919ced2050a9f25a3",
   "asset": "6b2cd032e38776fb6ffd789e",
   "film": "5 seconds",
-  "caption": "Can I pray for healing more than once? Jesus touched his eyes twice.\n\nThe first time, the man saw people like trees, walking around. (Mark 8:24) So Jesus put His hands on him again.\n\nWho have you prayed for once already? Pray again today.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#prayagain #keeppraying #healinginthebible #prayerforhealing #jesus",
+  "caption": "Can I pray for healing more than once? Jesus touched his eyes twice.\n\nThe first time, the man saw people like trees, walking around. (Mark 8:24) So Jesus put His hands on him again.\n\nWho have you prayed for once already? Pray again today.\n\nFor what to do after you have prayed, type this into your phone: howtoprayforthesickandexpectamiracle.com/next\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#prayagain #keeppraying #healinginthebible #prayerforhealing #jesus",
   "hashtags": [
    "#prayagain",
    "#keeppraying",
@@ -3177,7 +3177,7 @@
  {
   "key": "e-waterfall",
   "channel": "instagram",
-  "due_at": "2026-12-28T10:12Z",
+  "due_at": "2026-12-26T08:29Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2e9fbf01ead73fc107a",
   "asset": "6b2cd2446d3bd61a1126fd8f",
@@ -3198,7 +3198,7 @@
  {
   "key": "b-rail",
   "channel": "instagram",
-  "due_at": "2026-12-28T10:48Z",
+  "due_at": "2026-12-28T11:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1dafbf01ead73fba2b8",
   "asset": "6b2cd050a2e584b19b5524fa",
@@ -3219,7 +3219,7 @@
  {
   "key": "e-mountain",
   "channel": "instagram",
-  "due_at": "2026-12-28T12:06Z",
+  "due_at": "2026-12-30T20:25Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2eaa67e7d5caa7cad7a",
   "asset": "6b2cd239e38776fb6ffd7b37",
@@ -3240,7 +3240,7 @@
  {
   "key": "p-home",
   "channel": "instagram",
-  "due_at": "2026-12-28T13:21Z",
+  "due_at": "2027-01-07T11:22Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd159cf4001168b625534",
   "asset": "6b2cd011a8521f015f9b0380",
@@ -3261,7 +3261,7 @@
  {
   "key": "e-trees",
   "channel": "instagram",
-  "due_at": "2026-12-28T14:52Z",
+  "due_at": "2026-12-30T04:34Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2ebcf4001168b62e51b",
   "asset": "6b2cd243a8521f015f9b0666",
@@ -3282,12 +3282,12 @@
  {
   "key": "m-31",
   "channel": "instagram",
-  "due_at": "2026-12-28T16:20Z",
+  "due_at": "2027-01-07T15:55Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d0cf4001168b627422",
   "asset": "6b2cd01b2b17905d139dc894",
   "film": "5 seconds",
-  "caption": "How do I thank God for healing? Ten were healed, and one came back.\n\nNine of them ran home. Watch the one who turns round. (Luke 17:15)\n\nWhat do you want to thank Him for today?\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#thankyougod #gratitude #tenlepers #healinginthebible #jesus",
+  "caption": "How do I thank God for healing? Ten were healed, and one came back.\n\nNine of them ran home. Watch the one who turns round. (Luke 17:15)\n\nWhat do you want to thank Him for today?\n\nFor a prayer to say thank you, type this into your phone: howtoprayforthesickandexpectamiracle.com/prayer/thank-you-for-healing\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#thankyougod #gratitude #tenlepers #healinginthebible #jesus",
   "hashtags": [
    "#thankyougod",
    "#gratitude",
@@ -3303,7 +3303,7 @@
  {
   "key": "e-lazarus",
   "channel": "instagram",
-  "due_at": "2026-12-28T17:24Z",
+  "due_at": "2026-12-28T14:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2ebb187c1e57ca967cc",
   "asset": "6b2cd232a8521f015f9b0651",
@@ -3324,7 +3324,7 @@
  {
   "key": "e-stairs",
   "channel": "instagram",
-  "due_at": "2026-12-28T18:33Z",
+  "due_at": "2026-12-31T23:32Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2ecf4651c6202e33b4b",
   "asset": "6b2cd23ea058d7495b4664b0",
@@ -3345,7 +3345,7 @@
  {
   "key": "b-again",
   "channel": "instagram",
-  "due_at": "2026-12-28T19:48Z",
+  "due_at": "2027-01-02T20:18Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d2fbf01ead73fba1cb",
   "asset": "6b2cd01f2b17905d139dc89c",
@@ -3366,7 +3366,7 @@
  {
   "key": "e-theatre",
   "channel": "instagram",
-  "due_at": "2026-12-28T21:02Z",
+  "due_at": "2026-12-31T04:26Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2edb187c1e57ca96889",
   "asset": "6b2cd2412b17905d139dcb68",
@@ -3387,12 +3387,12 @@
  {
   "key": "m-29",
   "channel": "instagram",
-  "due_at": "2026-12-28T22:21Z",
+  "due_at": "2027-01-11T19:08Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd1d419ced2050a9f256b",
   "asset": "6b2cd0266d3bd61a1126fad1",
   "film": "5 seconds",
-  "caption": "Is it my fault that I am sick? His friends asked Jesus that question.\n\nShe has written two words in the sand. Watch what the sea does.\n\nSick people ask this at night, and nobody hears it. Send this to somebody who blames themselves.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#isitmyfault #chronicillness #invisibleillness #hope #jesus",
+  "caption": "Is it my fault that I am sick? His friends asked Jesus that question.\n\nShe has written two words in the sand. Watch what the sea does.\n\nSick people ask this at night, and nobody hears it. Send this to somebody who blames themselves.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people and places are made with AI.\n\n#isitmyfault #chronicillness #invisibleillness #hope #jesus",
   "hashtags": [
    "#isitmyfault",
    "#chronicillness",
@@ -3408,7 +3408,7 @@
  {
   "key": "e-tea",
   "channel": "instagram",
-  "due_at": "2026-12-28T23:12Z",
+  "due_at": "2026-12-26T14:25Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2edf4651c6202e33b4e",
   "asset": "6b2cd23f2b17905d139dcb64",
@@ -3429,7 +3429,7 @@
  {
   "key": "e-last",
   "channel": "instagram",
-  "due_at": "2026-12-29T00:40Z",
+  "due_at": "2026-12-29T18:57Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd2eef4651c6202e33b4f",
   "asset": "6b2cd231e38776fb6ffd7b2c",
@@ -3472,12 +3472,12 @@
  {
   "key": "u-bones",
   "channel": "instagram",
-  "due_at": "2026-12-29T02:14Z",
+  "due_at": "2027-01-01T21:59Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cecb62880381f194adcdf",
-  "asset": "6b2cec78e38776fb6ffd9fa6",
+  "asset": "6b2cf75e2549fc126c0d6ca3",
   "film": "Rise up! (new)",
-  "caption": "Can dry bones live? Can they dance?\n\nGod showed Ezekiel a valley full of bones and asked him, “Son of man, can these bones come to life?” (From Ezekiel 37:3) Watch what they do.\n\nFor somebody who says that it is too late.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#ezekiel37 #drybones #tambourine #praisedance #jesus",
+  "caption": "Can dry bones live? Can they dance?\n\nGod showed Ezekiel a valley full of bones and asked him, “Son of man, can these bones come to life?” (From Ezekiel 37:3) Watch what they do.\n\nFor somebody who says that it is too late.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#ezekiel37 #drybones #tambourine #praisedance #jesus",
   "hashtags": [
    "#ezekiel37",
    "#drybones",
@@ -3488,12 +3488,13 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cec78e38776fb6ffd9fa6"
  },
  {
   "key": "AWAKE90",
   "channel": "instagram",
-  "due_at": "2026-12-29T03:30Z",
+  "due_at": "2027-01-04T02:50Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce228fbf01ead73015f6f",
   "asset": "6b2cdeada757e353b42797d0",
@@ -3514,7 +3515,7 @@
  {
   "key": "s-moon",
   "channel": "instagram",
-  "due_at": "2026-12-29T05:20Z",
+  "due_at": "2026-12-30T11:13Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce270fbf01ead73017845",
   "asset": "6b2ce152a2e584b19b553c42",
@@ -3557,7 +3558,7 @@
  {
   "key": "u-bent",
   "channel": "instagram",
-  "due_at": "2026-12-29T06:38Z",
+  "due_at": "2026-12-31T15:49Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cecb719ced2050aa813ac",
   "asset": "6b2cec79e38776fb6ffd9faa",
@@ -3600,12 +3601,12 @@
  {
   "key": "u-pit",
   "channel": "instagram",
-  "due_at": "2026-12-29T12:05Z",
+  "due_at": "2027-01-01T17:21Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cecb82880381f194adcf2",
-  "asset": "6b2cec7b2b17905d139defe3",
+  "asset": "6b2cf7606d3bd61a112731a2",
   "film": "Rise up! (new)",
-  "caption": "What if I don't believe? He came down for you.\n\nHe did not wait at the top until you climbed out. “He lifted me up from the pit of despair.” (From Psalm 40:2)\n\nSend it to a friend who does not believe, and say nothing else.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#psalm40 #doubt #whatifidontbelieve #mountains #jesus",
+  "caption": "What if I don't believe? He came down for you.\n\nHe did not wait at the top until you climbed out. “He lifted me up from the pit of despair.” (From Psalm 40:2)\n\nSend it to a friend who does not believe, and say nothing else.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#psalm40 #doubt #whatifidontbelieve #mountains #jesus",
   "hashtags": [
    "#psalm40",
    "#doubt",
@@ -3616,12 +3617,13 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cec7b2b17905d139defe3"
  },
  {
   "key": "BRING90",
   "channel": "instagram",
-  "due_at": "2026-12-29T15:30Z",
+  "due_at": "2027-01-08T01:07Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce229fbf01ead73015f72",
   "asset": "6b2cdf4b2549fc126c0d4a3a",
@@ -3664,12 +3666,12 @@
  {
   "key": "u-sea",
   "channel": "instagram",
-  "due_at": "2026-12-29T17:41Z",
+  "due_at": "2026-12-30T17:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cecb9f4651c6202ec3662",
-  "asset": "6b2cec7da757e353b427abde",
+  "asset": "6b2cf762a058d7495b4698c0",
   "film": "Rise up! (new)",
-  "caption": "What can I say to somebody who is sick? In Jesus' name.\n\nPeter had no silver and no gold. He had a name, and he held out his hand. “In the name of Jesus Christ of Nazareth, get up and walk!” (From Acts 3:6)\n\nIf you never know what to say when somebody is sick, begin there. Send it to a friend who wants to learn too.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#howtopray #acts3 #injesusname #fishingboat #jesus",
+  "caption": "What can I say to somebody who is sick? In Jesus' name.\n\nPeter had no silver and no gold. He had a name, and he held out his hand. “In the name of Jesus Christ of Nazareth, get up and walk!” (From Acts 3:6)\n\nIf you never know what to say when somebody is sick, begin there. Send it to a friend who wants to learn too.\n\nTo learn how to pray for a sick friend, type this into your phone: howtoprayforthesickandexpectamiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#howtopray #acts3 #injesusname #fishingboat #jesus",
   "hashtags": [
    "#howtopray",
    "#acts3",
@@ -3680,12 +3682,13 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cec7da757e353b427abde"
  },
  {
   "key": "real-recording-2",
   "channel": "instagram",
-  "due_at": "2026-12-29T21:00Z",
+  "due_at": "2026-12-31T21:55Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ca933a67e7d5caa70628f",
   "asset": "6b2ca8eaa2e584b19b54f77a",
@@ -3720,10 +3723,10 @@
  {
   "key": "RISEN33",
   "channel": "instagram",
-  "due_at": "2026-12-30T00:52Z",
+  "due_at": "2027-01-02T01:08Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cecb5b187c1e57cb1dbf9",
-  "asset": "6b2cec326d3bd61a112721af",
+  "asset": "6b2cf7142b17905d139dfee7",
   "film": "Rise up! (new)",
   "caption": "Is it too late? Can dry bones dance?\n\nA valley of bones. A street where nobody looks up. The bottom of a well. A sea without water. A girl of stone. A closed tomb. Six times it is over, and six times it is not, because Jesus is alive.\n\nWho needs to get up today? Send it to them.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#riseup #heisrisen #drybones #hopeinjesus #jesus",
   "hashtags": [
@@ -3736,7 +3739,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cec326d3bd61a112721af"
  },
  {
   "key": "s-nurse",
@@ -3762,12 +3766,12 @@
  {
   "key": "i-hat",
   "channel": "instagram",
-  "due_at": "2026-12-30T03:20Z",
+  "due_at": "2027-01-01T20:23Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce27119ced2050aa4e753",
   "asset": "6b2cf16da058d7495b469070",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "What did you catch today? One old boot.\n\nHe fished all day, and he caught nothing that he could eat. Then somebody pointed.\n\nSend this to the one who has prayed all night. (Luke 5:5)\n\nTo see the shop, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#troutfishing #flyfishing #fishinglife #luke5 #jesus",
+  "caption": "What did you catch today? One old boot.\n\nHe fished all day, and he caught nothing that he could eat. Then somebody pointed.\n\nSend this to the one who has prayed all night. (Luke 5:5)\n\nTo see the shop, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#troutfishing #flyfishing #fishinglife #luke5 #jesus",
   "hashtags": [
    "#troutfishing",
    "#flyfishing",
@@ -3784,7 +3788,7 @@
  {
   "key": "s-geyser",
   "channel": "instagram",
-  "due_at": "2026-12-30T04:10Z",
+  "due_at": "2026-12-26T20:27Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2722880381f1947ef94",
   "asset": "6b2ce1556d3bd61a11271242",
@@ -3805,7 +3809,7 @@
  {
   "key": "s-lighthouse",
   "channel": "instagram",
-  "due_at": "2026-12-30T05:55Z",
+  "due_at": "2026-12-31T11:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce273f4651c6202e8d847",
   "asset": "6b2ce1572549fc126c0d4d6f",
@@ -3848,12 +3852,12 @@
  {
   "key": "u-stone",
   "channel": "instagram",
-  "due_at": "2026-12-30T12:20Z",
+  "due_at": "2026-12-30T12:49Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cecb9f4651c6202ec3663",
-  "asset": "6b2cec7f2549fc126c0d5d6e",
+  "asset": "6b2cf763a8521f015f9b3a72",
   "film": "Rise up! (new)",
-  "caption": "Is she too far gone? A prayer for somebody you have not given up on.\n\nEverybody in the house said that it was over. Jesus took the girl by the hand. “Little girl, I say to you, get up!” (From Mark 5:41)\n\nWho could you hold by the hand today?\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#talithakoum #mark5 #prayerforfamily #dontgiveup #jesus",
+  "caption": "Is she too far gone? A prayer for somebody you have not given up on.\n\nEverybody in the house said that it was over. Jesus took the girl by the hand. “Little girl, I say to you, get up!” (From Mark 5:41)\n\nWho could you hold by the hand today?\n\nFor a prayer for a sick child, type this into your phone: howtoprayforthesickandexpectamiracle.com/prayer-for-my-sick-child\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#talithakoum #mark5 #prayerforfamily #dontgiveup #jesus",
   "hashtags": [
    "#talithakoum",
    "#mark5",
@@ -3864,7 +3868,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cec7f2549fc126c0d5d6e"
  },
  {
   "key": "k-boy",
@@ -3890,12 +3895,12 @@
  {
   "key": "COURSE",
   "channel": "instagram",
-  "due_at": "2026-12-30T17:00Z",
+  "due_at": "2026-12-31T17:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cbdeda67e7d5caa760092",
   "asset": "6b2cbdbba757e353b4276e49",
   "film": "picture",
-  "caption": "Somebody you love is sick. Would you know how to pray for them?\n\nLearn how, in fourteen short video lessons with Graham Marsland, and one small step to do each week.\n\nThe link is in our profile.\n\nUS$25 until 31 December. US$100 from 1 January. Tax included.\n\nThis is a pre-order. The first lesson opens on 1 January 2027, then two each Friday until 19 February. If a lesson does not open on its day, you can have all your money back. If you change your mind for any reason, tell us by 31 January 2027 and you will have all your money back.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor.\n\n#prayforthesick #howtopray #healingprayer #christianlife #jesusheals",
+  "caption": "Somebody you love is sick. Would you know how to pray for them?\n\nLearn how, in fourteen short video lessons with Graham Marsland, and one small step to do each week.\n\nTo see the course, type this into your phone: howtoprayforthesickandexpectamiracle.com/course\n\nUS$25 until 31 December. US$100 from 1 January. Tax included.\n\nThis is a pre-order. The first lesson opens on 1 January 2027, then two each Friday until 19 February. If a lesson does not open on its day, you can have all your money back. If you change your mind for any reason, tell us by 31 January 2027 and you will have all your money back.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor.\n\n#prayforthesick #howtopray #healingprayer #christianlife #jesusheals",
   "hashtags": [
    "#prayforthesick",
    "#howtopray",
@@ -3911,7 +3916,7 @@
  {
   "key": "PLAY30",
   "channel": "instagram",
-  "due_at": "2026-12-30T19:20Z",
+  "due_at": "2026-12-31T01:05Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce22af4651c6202e8c1b7",
   "asset": "6b2cdeada2e584b19b553815",
@@ -3932,7 +3937,7 @@
  {
   "key": "k-lasagne",
   "channel": "instagram",
-  "due_at": "2026-12-30T21:10Z",
+  "due_at": "2027-01-05T12:54Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce274fbf01ead73017a33",
   "asset": "6b2cdf4b2b17905d139ddcc8",
@@ -3975,12 +3980,12 @@
  {
   "key": "u-sun",
   "channel": "instagram",
-  "due_at": "2026-12-30T22:33Z",
+  "due_at": "2027-01-01T08:28Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cecbaa67e7d5caa848520",
-  "asset": "6b2cec81a058d7495b46897d",
+  "asset": "6b2cf765a757e353b427bb45",
   "film": "Rise up! (new)",
-  "caption": "Who can do all this? Jesus is alive!\n\nEarly in the morning she came to a grave, and it was open. “He is not here; He has risen, just as He said!” (From Matthew 28:6)\n\nWho told you first? Tell us their name.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#emptytomb #matthew28 #jesusisalive #sunrise #jesus",
+  "caption": "Who can do all this? Jesus is alive!\n\nEarly in the morning she came to a grave, and it was open. “He is not here; He has risen, just as He said!” (From Matthew 28:6)\n\nWho told you first? Tell us their name.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#emptytomb #matthew28 #jesusisalive #sunrise #jesus",
   "hashtags": [
    "#emptytomb",
    "#matthew28",
@@ -3991,17 +3996,18 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cec81a058d7495b46897d"
  },
  {
   "key": "i-cushion",
   "channel": "instagram",
-  "due_at": "2026-12-31T01:05Z",
+  "due_at": "2027-01-02T02:50Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce275b187c1e57cae7828",
-  "asset": "6b2cf16f2b17905d139df6db",
+  "asset": "6b2cf89ba058d7495b469a81",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "How can I sleep in this storm? Rest for a tired nurse.\n\nNight shift is over, and a cow has just gone past the window. Jesus slept through a storm, on a cushion.\n\nFor a nurse you love.\n\nTo see the cushion, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#tirednurse #storm #cushion #restinjesus #jesus",
+  "caption": "How can I sleep in this storm? Rest for a tired nurse.\n\nNight shift is over, and a cow has just gone past the window. Jesus slept through a storm, on a cushion.\n\nFor a nurse you love.\n\nTo see the cushion, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#tirednurse #storm #cushion #restinjesus #jesus",
   "hashtags": [
    "#tirednurse",
    "#storm",
@@ -4013,7 +4019,7 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf16f2b17905d139df6db"
  },
  {
   "key": "s-baker",
@@ -4039,7 +4045,7 @@
  {
   "key": "s-armchair",
   "channel": "instagram",
-  "due_at": "2026-12-31T04:15Z",
+  "due_at": "2027-01-03T21:57Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce276f3f624c49fcf30ca",
   "asset": "6b2ce15a2b17905d139de001",
@@ -4060,7 +4066,7 @@
  {
   "key": "s-truck",
   "channel": "instagram",
-  "due_at": "2026-12-31T06:00Z",
+  "due_at": "2027-01-02T17:26Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce277fbf01ead73017a51",
   "asset": "6b2ce15ce38776fb6ffd8fb7",
@@ -4081,7 +4087,7 @@
  {
   "key": "k-violins",
   "channel": "instagram",
-  "due_at": "2026-12-31T12:25Z",
+  "due_at": "2027-01-04T23:32Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce278cf4001168b689806",
   "asset": "6b2cdf4d2549fc126c0d4a3e",
@@ -4102,7 +4108,7 @@
  {
   "key": "k-elephant",
   "channel": "instagram",
-  "due_at": "2026-12-31T14:50Z",
+  "due_at": "2027-01-06T15:49Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce27819ced2050aa4ec5a",
   "asset": "6b2cdf4ce38776fb6ffd8c78",
@@ -4123,7 +4129,7 @@
  {
   "key": "k-conga",
   "channel": "instagram",
-  "due_at": "2026-12-31T17:10Z",
+  "due_at": "2027-01-04T08:34Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce279f3f624c49fcf340d",
   "asset": "6b2cdf4ca757e353b42798bd",
@@ -4144,7 +4150,7 @@
  {
   "key": "k-rain",
   "channel": "instagram",
-  "due_at": "2026-12-31T19:45Z",
+  "due_at": "2027-01-07T12:48Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce27acf4001168b68980a",
   "asset": "6b2cdf4da8521f015f9b17b6",
@@ -4165,12 +4171,12 @@
  {
   "key": "i-calendar",
   "channel": "instagram",
-  "due_at": "2026-12-31T21:10Z",
+  "due_at": "2026-12-31T20:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce27b2880381f1947efa0",
-  "asset": "6b2cf1706d3bd61a11272937",
+  "asset": "6b2cf8afa2e584b19b555d85",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "What comes after Friday? Sunday! Jesus lives!\n\nA grey square, a black umbrella, and one very big page. Watch it fall.\n\nIs somebody you know still in Friday? Send them this.\n\nTo see the 2027 calendar, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#sundayiscoming #heisalive #wallcalendar2027 #newyear #jesus",
+  "caption": "What comes after Friday? Sunday! Jesus lives!\n\nA grey square, a black umbrella, and one very big page. Watch it fall.\n\nIs somebody you know still in Friday? Send them this.\n\nTo see the 2027 calendar, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#sundayiscoming #heisalive #wallcalendar2027 #newyear #jesus",
   "hashtags": [
    "#sundayiscoming",
    "#heisalive",
@@ -4182,17 +4188,17 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf1706d3bd61a11272937"
  },
  {
   "key": "i-bus",
   "channel": "instagram",
-  "due_at": "2027-01-01T00:50Z",
+  "due_at": "2027-01-02T11:19Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2b6f4651c6202e901c2",
-  "asset": "6b2cf172a757e353b427b2d8",
+  "asset": "6b2cf8aa2b17905d139e0137",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "Who goes back for one? Jesus always does.\n\nThe bus has gone, and she is still standing there. Then look at the windows.\n\nWho is the one you are thinking of?\n\nTo see the puzzle of the ninety-nine. It is sent to the US, Canada, the UK, Australia and New Zealand. Type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#theninetynine #lostsheep #puzzlelover #busstop #jesus",
+  "caption": "Who goes back for one? Jesus always does.\n\nThe bus has gone, and she is still standing there. Then look at the windows.\n\nWho is the one you are thinking of?\n\nTo see the puzzle of the ninety-nine, type this into your phone: JesusIsTheHealer.shop/impossible (It is sent to the US, Canada, the UK, Australia and New Zealand.)\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#theninetynine #lostsheep #puzzlelover #busstop #jesus",
   "hashtags": [
    "#theninetynine",
    "#lostsheep",
@@ -4204,12 +4210,12 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf172a757e353b427b2d8"
  },
  {
   "key": "s-liftdoors",
   "channel": "instagram",
-  "due_at": "2027-01-01T02:35Z",
+  "due_at": "2026-12-27T11:22Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2b719ced2050aa4fc49",
   "asset": "6b2ce15da2e584b19b553c57",
@@ -4251,7 +4257,7 @@
  {
   "key": "s-alps",
   "channel": "instagram",
-  "due_at": "2027-01-01T06:05Z",
+  "due_at": "2027-01-02T22:01Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2b92880381f194802ab",
   "asset": "6b2ce1602549fc126c0d4d7d",
@@ -4272,12 +4278,12 @@
  {
   "key": "i-crumbs",
   "channel": "instagram",
-  "due_at": "2027-01-01T11:15Z",
+  "due_at": "2027-01-04T11:18Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2b919ced2050aa4fcf8",
   "asset": "6b2cf174a8521f015f9b3207",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "Is there some for us? One crumb, and a hungry dog.\n\nShe has one slice left, and she breaks it in two.\n\nWho shared with you when there was not much? Thank them here.\n\nTo see the dog’s bowl, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#doglover #dogbowl #breadoflife #sharing #jesus",
+  "caption": "Is there some for us? One crumb, and a hungry dog.\n\nShe has one slice left, and she breaks it in two.\n\nWho shared with you when there was not much? Thank them here.\n\nTo see the dog’s bowl, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#doglover #dogbowl #breadoflife #sharing #jesus",
   "hashtags": [
    "#doglover",
    "#dogbowl",
@@ -4315,7 +4321,7 @@
  {
   "key": "k-wedding",
   "channel": "instagram",
-  "due_at": "2027-01-01T16:25Z",
+  "due_at": "2027-01-07T17:21Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2bbf3f624c49fcf51bb",
   "asset": "6b2cdf50a8521f015f9b17ba",
@@ -4336,7 +4342,7 @@
  {
   "key": "k-dogs",
   "channel": "instagram",
-  "due_at": "2027-01-01T19:40Z",
+  "due_at": "2027-01-06T21:50Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2bbcf4001168b68bc6e",
   "asset": "6b2cdf4e6d3bd61a11270f05",
@@ -4357,7 +4363,7 @@
  {
   "key": "k-hen",
   "channel": "instagram",
-  "due_at": "2027-01-01T22:30Z",
+  "due_at": "2027-01-07T04:34Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2bc2880381f1948033d",
   "asset": "6b2cdf4ee38776fb6ffd8c7b",
@@ -4378,7 +4384,7 @@
  {
   "key": "s-pool",
   "channel": "instagram",
-  "due_at": "2027-01-02T00:50Z",
+  "due_at": "2027-01-01T23:33Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2bdfbf01ead73019940",
   "asset": "6b2ce1622549fc126c0d4d7f",
@@ -4399,12 +4405,12 @@
  {
   "key": "i-card",
   "channel": "instagram",
-  "due_at": "2027-01-02T01:55Z",
+  "due_at": "2027-01-05T11:14Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2bd19ced2050aa4fe3b",
   "asset": "6b2cf176e38776fb6ffda6df",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "Who left this for me? He thought that it was a parking fine.\n\nIt was a card, and somebody had prayed for him.\n\nWho could you leave one for today?\n\nTo see the card, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#parkingticket #randomactsofkindness #prayercard #goodsurprise #jesus",
+  "caption": "Who left this for me? He thought that it was a parking fine.\n\nIt was a card, and somebody had prayed for him.\n\nWho could you leave one for today?\n\nTo see the card, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#parkingticket #randomactsofkindness #prayercard #goodsurprise #jesus",
   "hashtags": [
    "#parkingticket",
    "#randomactsofkindness",
@@ -4442,7 +4448,7 @@
  {
   "key": "s-giraffes",
   "channel": "instagram",
-  "due_at": "2027-01-02T06:10Z",
+  "due_at": "2027-01-02T12:50Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2bff3f624c49fcf53b5",
   "asset": "6b2ce1652549fc126c0d4d81",
@@ -4463,12 +4469,12 @@
  {
   "key": "i-candle",
   "channel": "instagram",
-  "due_at": "2027-01-02T10:40Z",
+  "due_at": "2027-01-04T01:06Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2c0cf4001168b68bc9d",
-  "asset": "6b2cf177a757e353b427b2dc",
+  "asset": "6b2cf8a6a058d7495b469a95",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "Can you put out this light? Six firefighters tried.\n\n“The Light shines in the darkness, and the darkness has not overcome it.” (John 1:5)\n\nSend this to a firefighter, or to anybody whose light is small tonight.\n\nTo see the candle, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#firefighter #candlelover #john1 #lightintheworld #jesus",
+  "caption": "Can you put out this light? Six firefighters tried.\n\n“The Light shines in the darkness, and the darkness has not overcome it.” (John 1:5)\n\nSend this to a firefighter, or to anybody whose light is small tonight.\n\nTo see the candle, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#firefighter #candlelover #john1 #lightintheworld #jesus",
   "hashtags": [
    "#firefighter",
    "#candlelover",
@@ -4480,12 +4486,12 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf177a757e353b427b2dc"
  },
  {
   "key": "k-trees",
   "channel": "instagram",
-  "due_at": "2027-01-02T12:50Z",
+  "due_at": "2027-01-06T04:29Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2c1f4651c6202e903b4",
   "asset": "6b2cdf506d3bd61a11270f08",
@@ -4527,12 +4533,12 @@
  {
   "key": "i-beanie",
   "channel": "instagram",
-  "due_at": "2027-01-02T18:20Z",
+  "due_at": "2027-01-03T08:34Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2c2b187c1e57cae95d0",
   "asset": "6b2cf179a757e353b427b2de",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "How many hairs are left? God has counted all three.\n\n“And even the very hairs of your head are all numbered.” (From Luke 12:7)\n\nFor someone who is going through it, and still laughs.\n\nTo see the beanie, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#hairloss #luke12 #beanie #laughter #jesus",
+  "caption": "How many hairs are left? God has counted all three.\n\n“And even the very hairs of your head are all numbered.” (From Luke 12:7)\n\nFor someone who is going through it, and still laughs.\n\nTo see the beanie, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#hairloss #luke12 #beanie #laughter #jesus",
   "hashtags": [
    "#hairloss",
    "#luke12",
@@ -4549,7 +4555,7 @@
  {
   "key": "k-sheep",
   "channel": "instagram",
-  "due_at": "2027-01-02T21:50Z",
+  "due_at": "2027-01-05T22:01Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2c2a67e7d5caa819859",
   "asset": "6b2cdf4c2549fc126c0d4a3c",
@@ -4573,9 +4579,9 @@
   "due_at": "2027-01-02T23:55Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2c3a67e7d5caa81985b",
-  "asset": "6b2cf17be38776fb6ffda6e6",
+  "asset": "6b2cf8a56d3bd61a11273380",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "Is anybody there? What do I write in a prayer journal?\n\nShe has sand, a pen, and one question. Then the sand begins to move.\n\nFor the friend who does not believe. Send it without a word.\n\nTo see the prayer journal, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayerjournal #journaling #doesgodexist #sailing #jesus",
+  "caption": "Is anybody there? What do I write in a prayer journal?\n\nShe has sand, a pen, and one question. Then the sand begins to move.\n\nFor the friend who does not believe. Send it without a word.\n\nTo see the prayer journal, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayerjournal #journaling #doesgodexist #sailing #jesus",
   "hashtags": [
    "#prayerjournal",
    "#journaling",
@@ -4587,7 +4593,7 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf17be38776fb6ffda6e6"
  },
  {
   "key": "s-fridge",
@@ -4613,7 +4619,7 @@
  {
   "key": "s-whale",
   "channel": "instagram",
-  "due_at": "2027-01-03T04:30Z",
+  "due_at": "2026-12-28T04:32Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2fff4651c6202e928cb",
   "asset": "6b2ce168a757e353b4279c16",
@@ -4634,7 +4640,7 @@
  {
   "key": "s-street",
   "channel": "instagram",
-  "due_at": "2027-01-03T06:15Z",
+  "due_at": "2026-12-28T12:49Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce300cf4001168b68ce24",
   "asset": "6b2ce16aa757e353b4279c19",
@@ -4655,12 +4661,12 @@
  {
   "key": "i-hem",
   "channel": "instagram",
-  "due_at": "2027-01-03T10:05Z",
+  "due_at": "2027-01-01T15:52Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce300b187c1e57caeada8",
-  "asset": "6b2cf17ca757e353b427b2e3",
+  "asset": "6b2cf8a1a2e584b19b555d6e",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "How long will it rain on me?\n\nThe sun is out for everybody else in the park.\n\nWho has had rain for too long? Sit beside them this week.\n\nTo see the blanket, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#depressionsupport #knitting #blanket #sunshineafterrain #jesus",
+  "caption": "How long will it rain on me?\n\nThe sun is out for everybody else in the park.\n\nWho has had rain for too long? Sit beside them this week.\n\nTo see the blanket, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#depressionsupport #knitting #blanket #sunshineafterrain #jesus",
   "hashtags": [
    "#depressionsupport",
    "#knitting",
@@ -4672,17 +4678,17 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf17ca757e353b427b2e3"
  },
  {
   "key": "i-mat",
   "channel": "instagram",
-  "due_at": "2027-01-03T12:15Z",
+  "due_at": "2026-12-29T23:30Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce301f3f624c49fcf64ab",
-  "asset": "6b2cf17ea058d7495b46908a",
+  "asset": "6b2cf8ab2b17905d139e0138",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "Can I still come home? Love runs all the way.\n\n“He ran to his son, embraced him, and kissed him.” (From Luke 15:20) Watch the mat.\n\nIs there somebody you would run to meet? Tell them that the door is open.\n\nTo see the mat, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prodigalson #luke15 #comehome #fatherslove #jesus",
+  "caption": "Can I still come home? Love runs all the way.\n\n“He ran to his son, embraced him, and kissed him.” (From Luke 15:20) Watch the mat.\n\nIs there somebody you would run to meet? Tell them that the door is open.\n\nTo see the mat, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prodigalson #luke15 #comehome #fatherslove #jesus",
   "hashtags": [
    "#prodigalson",
    "#luke15",
@@ -4694,7 +4700,7 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf17ea058d7495b46908a"
  },
  {
   "key": "k-turn",
@@ -4720,7 +4726,7 @@
  {
   "key": "k-baggage",
   "channel": "instagram",
-  "due_at": "2027-01-03T17:00Z",
+  "due_at": "2027-01-07T21:55Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce303cf4001168b68d146",
   "asset": "6b2cdf4f6d3bd61a11270f06",
@@ -4762,12 +4768,12 @@
  {
   "key": "i-socks",
   "channel": "instagram",
-  "due_at": "2027-01-03T22:45Z",
+  "due_at": "2027-01-04T20:21Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce3042880381f19481521",
-  "asset": "6b2cf180a8521f015f9b3217",
+  "asset": "6b2cf8a32b17905d139e012e",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "Where are you off to in those socks?\n\nA desk, a chair, and one very ordinary day at work. He has good news.\n\nTag somebody who needs to get out of the office.\n\nTo see the socks, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#sockstyle #officelife #mondaymotivation #goodnews #jesus",
+  "caption": "Where are you off to in those socks?\n\nA desk, a chair, and one very ordinary day at work. He has good news.\n\nTag somebody who needs to get out of the office.\n\nTo see the socks, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#sockstyle #officelife #mondaymotivation #goodnews #jesus",
   "hashtags": [
    "#sockstyle",
    "#officelife",
@@ -4779,12 +4785,12 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf180a8521f015f9b3217"
  },
  {
   "key": "s-ladder",
   "channel": "instagram",
-  "due_at": "2027-01-04T02:45Z",
+  "due_at": "2027-01-03T11:12Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce305b187c1e57caeb0c2",
   "asset": "6b2ce16ca2e584b19b553c6c",
@@ -4805,7 +4811,7 @@
  {
   "key": "s-space",
   "channel": "instagram",
-  "due_at": "2027-01-04T04:35Z",
+  "due_at": "2026-12-26T12:56Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce305f3f624c49fcf65ba",
   "asset": "6b2ce16da757e353b4279c1e",
@@ -4826,12 +4832,12 @@
  {
   "key": "i-mark",
   "channel": "instagram",
-  "due_at": "2027-01-04T10:30Z",
+  "due_at": "2027-01-05T02:50Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce306f4651c6202e928e5",
-  "asset": "6b2cf1826d3bd61a1127294a",
+  "asset": "6b2cf89d6d3bd61a1127336e",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "Will the Bible hold me up? Every single word.\n\nHe has a box of pieces, and there is a canyon in front of him. This puzzle holds every word of the Gospel of Mark.\n\nWho is standing at an edge this week? Send it to them.\n\nTo see the puzzle. It is sent to the US, Canada, the UK, Australia and New Zealand. Type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#gospelofmark #puzzletime #grandcanyon #trustgod #jesus",
+  "caption": "Will the Bible hold me up? Every single word.\n\nHe has a box of pieces, and there is a canyon in front of him. This puzzle holds every word of the Gospel of Mark.\n\nWho is standing at an edge this week? Send it to them.\n\nTo see the puzzle, type this into your phone: JesusIsTheHealer.shop/impossible (It is sent to the US, Canada, the UK, Australia and New Zealand.)\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#gospelofmark #puzzletime #grandcanyon #trustgod #jesus",
   "hashtags": [
    "#gospelofmark",
    "#puzzletime",
@@ -4843,7 +4849,7 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf1826d3bd61a1127294a"
  },
  {
   "key": "k-optician",
@@ -4869,12 +4875,12 @@
  {
   "key": "i-sign",
   "channel": "instagram",
-  "due_at": "2027-01-04T17:05Z",
+  "due_at": "2027-01-04T15:51Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce3072880381f1948161b",
   "asset": "6b2cf183a8521f015f9b321d",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "Who would come if I offered to pray? Put up a sign and see.\n\nHe has laid the table, and nobody is in the street.\n\nSend this to your pastor, or to a neighbor who would sit there with you.\n\nTo see the garden sign, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#neighborhood #prayerministry #hospitality #yardsign #jesus",
+  "caption": "Who would come if I offered to pray? Put up a sign and see.\n\nHe has laid the table, and nobody is in the street.\n\nSend this to your pastor, or to a neighbor who would sit there with you.\n\nTo see the garden sign, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#neighborhood #prayerministry #hospitality #yardsign #jesus",
   "hashtags": [
    "#neighborhood",
    "#prayerministry",
@@ -4891,12 +4897,12 @@
  {
   "key": "i-poster",
   "channel": "instagram",
-  "due_at": "2027-01-04T21:30Z",
+  "due_at": "2027-01-05T20:22Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce308a67e7d5caa81afca",
-  "asset": "6b2cf1852b17905d139df6fc",
+  "asset": "6b2cf8ad2549fc126c0d6e84",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "How did you get out? He said, “I am willing.”\n\nA cell, a bed, and one poster on the wall. She takes hold of a corner.\n\nFor somebody who feels shut in.\n\nTo see the poster, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prisonministry #breakthrough #freedominchrist #posterart #jesus",
+  "caption": "How did you get out? He said, “I am willing.”\n\nA cell, a bed, and one poster on the wall. She takes hold of a corner.\n\nFor somebody who feels shut in.\n\nTo see the poster, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prisonministry #breakthrough #freedominchrist #posterart #jesus",
   "hashtags": [
    "#prisonministry",
    "#breakthrough",
@@ -4908,17 +4914,17 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf1852b17905d139df6fc"
  },
  {
   "key": "i-blanket",
   "channel": "instagram",
-  "due_at": "2027-01-05T12:40Z",
+  "due_at": "2027-01-02T18:49Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce309cf4001168b68e294",
-  "asset": "6b2cf187a757e353b427b2ef",
+  "asset": "6b2cf8a86d3bd61a11273387",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "Is there room for me at the table?\n\nOne old coat, one washing line, and snow on the ground. Look behind the blanket.\n\nFor the one who eats alone. Lay one more place tonight.\n\nTo see the blanket, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#lonelydinner #roomatthetable #winter #blessing #jesus",
+  "caption": "Is there room for me at the table?\n\nOne old coat, one washing line, and snow on the ground. Look behind the blanket.\n\nFor the one who eats alone. Lay one more place tonight.\n\nTo see the blanket, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#lonelydinner #roomatthetable #winter #blessing #jesus",
   "hashtags": [
    "#lonelydinner",
    "#roomatthetable",
@@ -4930,7 +4936,7 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf187a757e353b427b2ef"
  },
  {
   "key": "k-finale",
@@ -4956,12 +4962,12 @@
  {
   "key": "i-coaster",
   "channel": "instagram",
-  "due_at": "2027-01-05T21:15Z",
+  "due_at": "2027-01-03T17:26Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce30acf4001168b68e2a9",
-  "asset": "6b2cf189a8521f015f9b3223",
+  "asset": "6b2cf89fa8521f015f9b3c16",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "Is your table wobbling? That's impossible!\n\nA waiter, a very famous tower, and one little cork coaster.\n\nSend this to the friend who can fix anything.\n\nTo see the coaster, type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#leaningtowerofpisa #waiter #italytravel #dadjokes #jesus",
+  "caption": "Is your table wobbling? That's impossible!\n\nA waiter, a very famous tower, and one little cork coaster.\n\nSend this to the friend who can fix anything.\n\nTo see the coaster, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#leaningtowerofpisa #waiter #italytravel #dadjokes #jesus",
   "hashtags": [
    "#leaningtowerofpisa",
    "#waiter",
@@ -4973,17 +4979,17 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf189a8521f015f9b3223"
  },
  {
   "key": "i-code",
   "channel": "instagram",
-  "due_at": "2027-01-06T01:20Z",
+  "due_at": "2027-01-05T15:49Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce30af3f624c49fcf66df",
-  "asset": "6b2cf18aa058d7495b469099",
+  "asset": "6b2cf8b02b17905d139e0140",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "What happens when everybody brings one piece?\n\nThat's impossible, says everyone in the square. Not with Jesus.\n\nPoint your phone at the last picture.\n\nTo see the puzzle. It is sent to the US, Canada, the UK, Australia and New Zealand. Type this into your phone: JesusIsTheHealer.shop\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#puzzle #teamwork #qrcode #churchfamily #jesus",
+  "caption": "What happens when everybody brings one piece?\n\nThat's impossible, says everyone in the square. Not with Jesus.\n\nPoint your phone at the last picture.\n\nTo see the puzzle, type this into your phone: JesusIsTheHealer.shop/impossible (It is sent to the US, Canada, the UK, Australia and New Zealand.)\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#puzzle #teamwork #qrcode #churchfamily #jesus",
   "hashtags": [
    "#puzzle",
    "#teamwork",
@@ -4995,7 +5001,7 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf18aa058d7495b469099"
  },
  {
   "key": "BDAY",
@@ -5057,7 +5063,7 @@
  {
   "key": "STM90",
   "channel": "youtube",
-  "due_at": "2026-12-26T02:00Z",
+  "due_at": "2027-01-05T03:05Z",
   "status": "scheduled",
   "buffer_post_id": "6b2be6acff3a78fdea5adab9",
   "asset": "6b2ca5b32b17905d139d9868",
@@ -5078,7 +5084,7 @@
  {
   "key": "LEARN90",
   "channel": "youtube",
-  "due_at": "2026-12-26T14:35Z",
+  "due_at": "2026-12-26T19:40Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd3c319ced2050a9ff55f",
   "asset": "6b2cd1da6d3bd61a1126fd0b",
@@ -5097,7 +5103,7 @@
  {
   "key": "WEAR",
   "channel": "youtube",
-  "due_at": "2026-12-26T19:40Z",
+  "due_at": "2026-12-30T15:35Z",
   "status": "scheduled",
   "buffer_post_id": "6b2bcc813d29d26256e52f77",
   "asset": "6b2bd21373a2d20aa6ce1e26",
@@ -5118,7 +5124,7 @@
  {
   "key": "cloak",
   "channel": "youtube",
-  "due_at": "2026-12-27T02:05Z",
+  "due_at": "2027-01-03T02:55Z",
   "status": "scheduled",
   "buffer_post_id": "6b2be6aeff3a78fdea5adbbc",
   "asset": "6b2c8912a2e584b19b54d6d7",
@@ -5150,7 +5156,7 @@
  {
   "key": "BOOK90",
   "channel": "youtube",
-  "due_at": "2026-12-27T19:50Z",
+  "due_at": "2027-01-02T21:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd3c4cf4001168b63313a",
   "asset": "6b2cce886d3bd61a1126f8b5",
@@ -5169,7 +5175,7 @@
  {
   "key": "OTP90",
   "channel": "youtube",
-  "due_at": "2026-12-28T02:20Z",
+  "due_at": "2026-12-26T02:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cc2e0f3f624c49fc3ca9c",
   "asset": "6b2cc05a2b17905d139db596",
@@ -5188,7 +5194,7 @@
  {
   "key": "NY30",
   "channel": "youtube",
-  "due_at": "2026-12-28T14:55Z",
+  "due_at": "2026-12-29T20:11Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd3c4f3f624c49fc9f7d1",
   "asset": "6b2ccbb7a8521f015f9afe15",
@@ -5210,7 +5216,7 @@
   "due_at": "2026-12-28T20:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce26da67e7d5caa81777e",
-  "asset": "6b2cf02f6d3bd61a11272761",
+  "asset": "6b2cf8982b17905d139e011c",
   "film": "That's impossible! Not with Jesus!",
   "caption": "See the gifts: https://jesusisthehealer.shop/?utm_source=youtube&utm_medium=short&utm_content=impossible-90\nA link cannot be pressed in a Short, so type the address into your phone.\n\nThat's impossible! Not with Jesus!\n\nHe fished all day and caught a boot. Six firefighters, and one small candle. Friday, and what came after it. Eighteen little things, and eighteen turnarounds.\n\nWhich one is yours? Tell us the second, and send it to the friend who needs that one.\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#nothingisimpossible #fishing #christiangifts #jesus",
   "hashtags": [
@@ -5223,12 +5229,12 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne."
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf02f6d3bd61a11272761"
  },
  {
   "key": "AWAKE90",
   "channel": "youtube",
-  "due_at": "2026-12-29T02:30Z",
+  "due_at": "2027-01-01T02:45Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce26ef3f624c49fcf2bfd",
   "asset": "6b2cdeada757e353b42797d0",
@@ -5248,7 +5254,7 @@
  {
   "key": "m-04",
   "channel": "youtube",
-  "due_at": "2026-12-29T15:10Z",
+  "due_at": "2026-12-26T14:35Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd41ea67e7d5caa7d25a0",
   "asset": "6b2ccea22b17905d139dc6ba",
@@ -5268,7 +5274,7 @@
  {
   "key": "e-moses",
   "channel": "youtube",
-  "due_at": "2026-12-29T20:10Z",
+  "due_at": "2026-12-28T14:55Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd41fcf4001168b634591",
   "asset": "6b2cd236a8521f015f9b0653",
@@ -5288,7 +5294,7 @@
  {
   "key": "HOW35",
   "channel": "youtube",
-  "due_at": "2026-12-30T02:35Z",
+  "due_at": "2027-01-03T21:05Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd420b187c1e57ca9c8b6",
   "asset": "6b2ccbb7e38776fb6ffd72f3",
@@ -5307,7 +5313,7 @@
  {
   "key": "real-recording-2",
   "channel": "youtube",
-  "due_at": "2026-12-30T15:35Z",
+  "due_at": "2027-01-06T03:10Z",
   "status": "scheduled",
   "buffer_post_id": "6b2871cc1ade8fa540d3cb23",
   "asset": "6b2ca8eaa2e584b19b54f77a",
@@ -5320,7 +5326,7 @@
  {
   "key": "WANT",
   "channel": "youtube",
-  "due_at": "2026-12-30T20:20Z",
+  "due_at": "2026-12-31T02:40Z",
   "status": "scheduled",
   "buffer_post_id": "6b29aa66de49ca2bc5fe21c1",
   "asset": "6b2c8910e38776fb6ffd2aaf",
@@ -5339,7 +5345,7 @@
  {
   "key": "e-gate",
   "channel": "youtube",
-  "due_at": "2026-12-31T02:40Z",
+  "due_at": "2026-12-27T02:05Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd420f3f624c49fca1280",
   "asset": "6b2cd22da757e353b427875d",
@@ -5379,7 +5385,7 @@
  {
   "key": "m-19",
   "channel": "youtube",
-  "due_at": "2026-12-31T20:30Z",
+  "due_at": "2027-01-07T21:35Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd421a67e7d5caa7d25b6",
   "asset": "6b2ccef02b17905d139dc720",
@@ -5399,7 +5405,7 @@
  {
   "key": "m-30",
   "channel": "youtube",
-  "due_at": "2027-01-01T02:45Z",
+  "due_at": "2027-01-07T03:15Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd421f4651c6202e3b177",
   "asset": "6b2cd032e38776fb6ffd789e",
@@ -5419,7 +5425,7 @@
  {
   "key": "croster",
   "channel": "youtube",
-  "due_at": "2027-01-01T16:05Z",
+  "due_at": "2027-01-03T16:35Z",
   "status": "scheduled",
   "buffer_post_id": "6b2a6c987e85aa5318d39fd4",
   "asset": "6b2ca605e38776fb6ffd48be",
@@ -5438,7 +5444,7 @@
  {
   "key": "m-21",
   "channel": "youtube",
-  "due_at": "2027-01-12T03:00Z",
+  "due_at": "2027-01-09T21:45Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd4222880381f1943152d",
   "asset": "6b2cd015a757e353b4278494",
@@ -5502,7 +5508,7 @@
   "due_at": "2027-01-02T16:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cecbb2880381f194add5d",
-  "asset": "6b2cec326d3bd61a112721af",
+  "asset": "6b2cf7142b17905d139dfee7",
   "film": "Rise up! (new)",
   "caption": "A free prayer for tonight: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=rise-up-new\nA link cannot be pressed in a Short, so type the address into your phone.\n\nIs it too late? Can dry bones dance?\n\nA valley of bones. A street where nobody looks up. The bottom of a well. A sea without water. A girl of stone. A closed tomb. Six times it is over, and six times it is not, because Jesus is alive.\n\nWho needs to get up today? Send it to them.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#riseup #heisrisen #christiansong #hope #jesus",
   "hashtags": [
@@ -5515,12 +5521,13 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cec326d3bd61a112721af"
  },
  {
   "key": "ASK",
   "channel": "youtube",
-  "due_at": "2027-01-02T21:00Z",
+  "due_at": "2027-01-08T03:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cb939fbf01ead73f44f98",
   "asset": "6b2cc61da8521f015f9af799",
@@ -5539,7 +5546,7 @@
  {
   "key": "m-03",
   "channel": "youtube",
-  "due_at": "2027-01-03T02:55Z",
+  "due_at": "2027-01-08T21:40Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd4232880381f19431530",
   "asset": "6b2cce8b2b17905d139dc698",
@@ -5559,7 +5566,7 @@
  {
   "key": "does",
   "channel": "youtube",
-  "due_at": "2027-01-03T16:35Z",
+  "due_at": "2027-01-04T03:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2a7197567320170e7926c2",
   "asset": "6b2cc181a2e584b19b55132e",
@@ -5578,7 +5585,7 @@
  {
   "key": "m-31",
   "channel": "youtube",
-  "due_at": "2027-01-03T21:05Z",
+  "due_at": "2026-12-29T15:10Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd423f3f624c49fca1285",
   "asset": "6b2cd01b2b17905d139dc894",
@@ -5598,7 +5605,7 @@
  {
   "key": "cduel",
   "channel": "youtube",
-  "due_at": "2027-01-04T03:00Z",
+  "due_at": "2027-01-05T17:05Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ca681a67e7d5caa6f5fdf",
   "asset": "6b2ca6012b17905d139d98b7",
@@ -5657,7 +5664,7 @@
  {
   "key": "m-14",
   "channel": "youtube",
-  "due_at": "2027-01-05T03:05Z",
+  "due_at": "2027-01-09T17:35Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd425f4651c6202e3b179",
   "asset": "6b2cceada757e353b42782cc",
@@ -5677,7 +5684,7 @@
  {
   "key": "m-33",
   "channel": "youtube",
-  "due_at": "2027-01-05T17:05Z",
+  "due_at": "2026-12-27T19:50Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd425b187c1e57ca9cdb8",
   "asset": "6b2ccee7a8521f015f9b020b",
@@ -5716,7 +5723,7 @@
  {
   "key": "cturn",
   "channel": "youtube",
-  "due_at": "2027-01-06T03:10Z",
+  "due_at": "2026-12-28T02:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ca681f3f624c49fbb28ea",
   "asset": "6b2cc5bee38776fb6ffd6bea",
@@ -5796,7 +5803,7 @@
  {
   "key": "cboard",
   "channel": "youtube",
-  "due_at": "2027-01-08T02:00Z",
+  "due_at": "2026-12-30T20:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2be6af99c01d442d620a9d",
   "asset": "6b2ca600a058d7495b46324f",
@@ -5815,7 +5822,7 @@
  {
   "key": "m-18",
   "channel": "youtube",
-  "due_at": "2027-01-09T02:15Z",
+  "due_at": "2027-01-07T17:25Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd421cf4001168b634634",
   "asset": "6b2ccef42549fc126c0d34b8",
@@ -5835,7 +5842,7 @@
  {
   "key": "m-20",
   "channel": "youtube",
-  "due_at": "2027-01-10T02:30Z",
+  "due_at": "2027-01-08T17:30Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd423a67e7d5caa7d25b7",
   "asset": "6b2cce922549fc126c0d342d",
@@ -5855,7 +5862,7 @@
  {
   "key": "m-02",
   "channel": "youtube",
-  "due_at": "2027-01-11T02:45Z",
+  "due_at": "2027-01-09T03:25Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd41df4651c6202e3b09e",
   "asset": "6b2ccea76d3bd61a1126f8dd",
@@ -5875,12 +5882,12 @@
  {
   "key": "d-shadows",
   "channel": "instagram",
-  "due_at": "2027-01-04T00:20Z",
+  "due_at": "2027-01-09T12:47Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2bff3f624c49fd4ac72",
-  "asset": "6b2cf203a757e353b427b38e",
+  "asset": "6b2cf67f6d3bd61a11273051",
   "film": "Downhill",
-  "caption": "Is it too late for me?\n\nOne man asked Him with only hours left. “Truly I tell you, today you will be with Me in Paradise.” (From Luke 23:43)\n\nFor somebody who does not know Jesus yet. Send it kindly.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#isittoolate #nevertoolate #luke23 #secondchances #jesus",
+  "caption": "Is it too late for me?\n\nOne man asked Him with only hours left. “Truly I tell you, today you will be with Me in Paradise.” (From Luke 23:43)\n\nFor somebody who does not know Jesus yet. Send it kindly.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#isittoolate #nevertoolate #luke23 #secondchances #jesus",
   "hashtags": [
    "#isittoolate",
    "#nevertoolate",
@@ -5891,15 +5898,16 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf203a757e353b427b38e"
  },
  {
   "key": "d-ceiling",
   "channel": "instagram",
-  "due_at": "2027-01-04T06:20Z",
+  "due_at": "2027-01-08T14:52Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2bf2880381f194d103f",
-  "asset": "6b2cf1a42549fc126c0d649e",
+  "asset": "6b2cf66da8521f015f9b3908",
   "film": "Downhill",
   "caption": "What time did Jesus walk on the water?\n\n“During the fourth watch of the night, Jesus went out to them.” (From Matthew 14:25) Those are the hours just before the morning.\n\nSend this to somebody who will be awake tonight.\n\nFor the night, type this into your phone: howtoprayforthesickandexpectamiracle.com/night\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#cantsleep #awakeat3am #walkingonwater #matthew14 #jesus",
   "hashtags": [
@@ -5912,17 +5920,18 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1a42549fc126c0d649e"
  },
  {
   "key": "d-lunch",
   "channel": "instagram",
-  "due_at": "2027-01-04T12:20Z",
+  "due_at": "2027-01-07T02:48Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c1fbf01ead7307361d",
-  "asset": "6b2cf1ad6d3bd61a1127298e",
+  "asset": "6b2cf676a8521f015f9b3914",
   "film": "Downhill",
-  "caption": "What did Jesus think of next? Lunch.\n\nA girl got up, and everybody stared. “He told them to give her something to eat.” (From Mark 5:43)\n\nFor a mother or a father who thinks of everybody’s lunch. Tag them.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#momlife #dadlife #lunchtime #mark5 #jesus",
+  "caption": "What did Jesus think of next? Lunch.\n\nA girl got up, and everybody stared. “He told them to give her something to eat.” (From Mark 5:43)\n\nFor a mother or a father who thinks of everybody’s lunch. Tag them.\n\nTo learn how to pray for a sick friend, type this into your phone: howtoprayforthesickandexpectamiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#momlife #dadlife #lunchtime #mark5 #jesus",
   "hashtags": [
    "#momlife",
    "#dadlife",
@@ -5933,7 +5942,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1ad6d3bd61a1127298e"
  },
  {
   "key": "d-shop",
@@ -5941,7 +5951,7 @@
   "due_at": "2027-01-04T19:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c1cf4001168b6e13ca",
-  "asset": "6b2cf1a82b17905d139df72c",
+  "asset": "6b2cf6722549fc126c0d6b57",
   "film": "Downhill",
   "caption": "What if I look stupid when I pray for a stranger?\n\nEleven men stayed in the boat. Peter climbed over the side. (Matthew 14:29)\n\nWho would you pray for, if nobody was watching? Tell us below.\n\nFor a short prayer you can say out loud, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#praywithsomeone #socialanxiety #stepoutinfaith #peter #jesus",
   "hashtags": [
@@ -5954,15 +5964,16 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1a82b17905d139df72c"
  },
  {
   "key": "d-martha",
   "channel": "instagram",
-  "due_at": "2027-01-05T00:10Z",
+  "due_at": "2027-01-07T14:21Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c2f3f624c49fd4ae40",
-  "asset": "6b2cf1aba8521f015f9b3257",
+  "asset": "6b2cf675a8521f015f9b3910",
   "film": "Downhill",
   "caption": "Can I be angry with Jesus? Martha was.\n\n“Lord, if You had been here, my brother would not have died.” She said it to His face, and He stayed. (From John 11:21)\n\nFor somebody who prayed and saw nothing. Send it, and sit with them.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#angryatgod #unansweredprayer #griefsupport #martha #jesus",
   "hashtags": [
@@ -5975,17 +5986,18 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1aba8521f015f9b3257"
  },
  {
   "key": "d-basin",
   "channel": "instagram",
-  "due_at": "2027-01-05T02:30Z",
+  "due_at": "2027-01-09T21:23Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c3a67e7d5caa86a4b4",
-  "asset": "6b2cf1a5e38776fb6ffda71a",
+  "asset": "6b2cf66fa2e584b19b555a31",
   "film": "Downhill",
-  "caption": "Who had this job before him?\n\n“He poured water into a basin and began to wash the disciples’ feet.” (From John 13:5)\n\nSend this to a nurse or a carer. Somebody very great did their work first.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#caregiver #nurselife #agedcare #john13 #jesus",
+  "caption": "Who had this job before him?\n\n“He poured water into a basin and began to wash the disciples’ feet.” (From John 13:5)\n\nSend this to a nurse or a carer. Somebody very great did their work first.\n\nTo learn how to pray for a sick friend, type this into your phone: howtoprayforthesickandexpectamiracle.com/how-to-pray-for-a-sick-friend\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#caregiver #nurselife #agedcare #john13 #jesus",
   "hashtags": [
    "#caregiver",
    "#nurselife",
@@ -5996,7 +6008,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1a5e38776fb6ffda71a"
  },
  {
   "key": "d-you",
@@ -6004,9 +6017,9 @@
   "due_at": "2027-01-05T04:40Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c4cf4001168b6e13d5",
-  "asset": "6b2cf208a058d7495b469143",
+  "asset": "6b2cf6832b17905d139dfe0b",
   "film": "Downhill",
-  "caption": "Where is it all going? To you.\n\n“If anyone is thirsty, let him come to Me and drink.” (From John 7:37)\n\nTell us where you are watching from.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#thirsty #livingwater #john7 #comeasyouare #jesus",
+  "caption": "Where is it all going? To you.\n\n“If anyone is thirsty, let him come to Me and drink.” (From John 7:37)\n\nTell us where you are watching from.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#thirsty #livingwater #john7 #comeasyouare #jesus",
   "hashtags": [
    "#thirsty",
    "#livingwater",
@@ -6017,17 +6030,18 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf208a058d7495b469143"
  },
  {
   "key": "d-step",
   "channel": "instagram",
-  "due_at": "2027-01-05T10:20Z",
+  "due_at": "2027-01-07T18:57Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c4b187c1e57cb44202",
-  "asset": "6b2cf1b02b17905d139df738",
+  "asset": "6b2cf67ae38776fb6ffdade7",
   "film": "Downhill",
-  "caption": "Hurt by the church? Who is out here with me?\n\n“Jesus also suffered outside the city gate.” (From Hebrews 13:12)\n\nFor somebody who sits outside. You do not have to go in today.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#churchhurt #outsider #hebrews13 #youarenotalone #jesus",
+  "caption": "Hurt by the church? Who is out here with me?\n\n“Jesus also suffered outside the city gate.” (From Hebrews 13:12)\n\nFor somebody who sits outside. You do not have to go in today.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#churchhurt #outsider #hebrews13 #youarenotalone #jesus",
   "hashtags": [
    "#churchhurt",
    "#outsider",
@@ -6038,15 +6052,16 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1b02b17905d139df738"
  },
  {
   "key": "d-digger",
   "channel": "instagram",
-  "due_at": "2027-01-05T14:50Z",
+  "due_at": "2027-01-05T14:19Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c5fbf01ead730739fc",
-  "asset": "6b2cf1b2a058d7495b4690d0",
+  "asset": "6b2cf67be38776fb6ffdaded",
   "film": "Downhill",
   "caption": "What happens when death is over?\n\n“There will be no more death or mourning or crying or pain.” (From Revelation 21:4)\n\nWhose name would you like to say today? Write it here.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#griefandloss #missingyou #revelation21 #hopeinheaven #jesus",
   "hashtags": [
@@ -6059,7 +6074,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1b2a058d7495b4690d0"
  },
  {
   "key": "d-pool",
@@ -6067,9 +6083,9 @@
   "due_at": "2027-01-05T19:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c5cf4001168b6e13db",
-  "asset": "6b2cf1aaa8521f015f9b3256",
+  "asset": "6b2cf673a757e353b427b9d5",
   "film": "Downhill",
-  "caption": "What if I can’t get to Him?\n\n“Sir, I have no one to help me into the pool.” He had been ill for thirty-eight years, and Jesus came to him. (From John 5:7)\n\nWho has nobody to take them? Call them today.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#chronicillness #housebound #poolofbethesda #john5 #jesus",
+  "caption": "What if I can’t get to Him?\n\n“Sir, I have no one to help me into the pool.” He had been ill for thirty-eight years, and Jesus came to him. (From John 5:7)\n\nWho has nobody to take them? Call them today.\n\nTo read what happened, type this into your phone: howtoprayforthesickandexpectamiracle.com/healings\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#chronicillness #housebound #poolofbethesda #john5 #jesus",
   "hashtags": [
    "#chronicillness",
    "#housebound",
@@ -6080,7 +6096,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1aaa8521f015f9b3256"
  },
  {
   "key": "d-wall",
@@ -6088,9 +6105,9 @@
   "due_at": "2027-01-05T23:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c6b187c1e57cb443bb",
-  "asset": "6b2cf1a7e38776fb6ffda71e",
+  "asset": "6b2cf6702549fc126c0d6b54",
   "film": "Downhill",
-  "caption": "How do I help someone I love who is far away?\n\nA father walked a long way to ask Jesus for his son. The boy was in another town. “The man took Jesus at His word.” (From John 4:50)\n\nWho is far from you tonight? Send them this, and say that you are praying.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#longdistancefamily #prayforfamily #farfromhome #john4 #jesus",
+  "caption": "How do I help someone I love who is far away?\n\nA father walked a long way to ask Jesus for his son. The boy was in another town. “The man took Jesus at His word.” (From John 4:50)\n\nWho is far from you tonight? Send them this, and say that you are praying.\n\nFor a prayer for a sick child, type this into your phone: howtoprayforthesickandexpectamiracle.com/prayer-for-my-sick-child\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#longdistancefamily #prayforfamily #farfromhome #john4 #jesus",
   "hashtags": [
    "#longdistancefamily",
    "#prayforfamily",
@@ -6101,17 +6118,18 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1a7e38776fb6ffda71e"
  },
  {
   "key": "d-door",
   "channel": "instagram",
-  "due_at": "2027-01-06T03:20Z",
+  "due_at": "2027-01-08T23:37Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c7b187c1e57cb443bc",
-  "asset": "6b2cf1b4a8521f015f9b3264",
+  "asset": "6b2cf67d2549fc126c0d6b66",
   "film": "Downhill",
-  "caption": "Who do I tell first?\n\nHe had lived among the tombs. Jesus said, “Go home to your own people.” (From Mark 5:19)\n\nWho is behind your door? Tell them today.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#sharethegoodnews #homecoming #familyreunion #frontdoor #jesus",
+  "caption": "Who do I tell first?\n\nHe had lived among the tombs. Jesus said, “Go home to your own people.” (From Mark 5:19)\n\nWho is behind your door? Tell them today.\n\nFor what to do next, type this into your phone: howtoprayforthesickandexpectamiracle.com/next\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#sharethegoodnews #homecoming #familyreunion #frontdoor #jesus",
   "hashtags": [
    "#sharethegoodnews",
    "#homecoming",
@@ -6122,17 +6140,18 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1b4a8521f015f9b3264"
  },
  {
   "key": "d-source",
   "channel": "instagram",
-  "due_at": "2027-01-06T05:30Z",
+  "due_at": "2027-01-06T14:17Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2c8f3f624c49fd4ae97",
-  "asset": "6b2cf205e38776fb6ffda795",
+  "asset": "6b2cf681a757e353b427b9ea",
   "film": "Downhill",
-  "caption": "Where does the stream come from?\n\nA soldier pierced His side with a spear, “and immediately blood and water flowed out.” (From John 19:34)\n\nIt came down for everybody. Who needs to hear that today?\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#thecross #mountainstream #john19 #graceupongrace #jesus",
+  "caption": "Where does the stream come from?\n\nA soldier pierced His side with a spear, “and immediately blood and water flowed out.” (From John 19:34)\n\nIt came down for everybody. Who needs to hear that today?\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#thecross #mountainstream #john19 #graceupongrace #jesus",
   "hashtags": [
    "#thecross",
    "#mountainstream",
@@ -6143,7 +6162,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf205e38776fb6ffda795"
  },
  {
   "key": "DOWN70",
@@ -6151,7 +6171,7 @@
   "due_at": "2027-01-01T20:35Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2bda67e7d5caa86a3e7",
-  "asset": "6b2cf0976d3bd61a112727f8",
+  "asset": "6b2cf625a2e584b19b5559d1",
   "film": "Downhill",
   "caption": "A free prayer: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=downhill-70\nA link cannot be pressed in a Short, so type the address into your phone.\n\nWhat time did Jesus walk on the water? Fourteen questions that people ask at night, at work, at a grave, and at the back of a church. Every answer runs downhill, to you.\n\nWhich question is yours? Send it to the friend who asks another one.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#jesus #walkingonwater #biblequestions #livingwater",
   "hashtags": [
@@ -6163,17 +6183,18 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf0976d3bd61a112727f8"
  },
  {
   "key": "DOWN70",
   "channel": "instagram",
-  "due_at": "2027-01-01T23:40Z",
+  "due_at": "2027-01-10T01:05Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2bdfbf01ead730735b6",
-  "asset": "6b2cf0976d3bd61a112727f8",
+  "asset": "6b2cf625a2e584b19b5559d1",
   "film": "Downhill",
-  "caption": "What time did He walk on the water?\n\nFourteen questions that people ask at night, at work, at a grave, and at the back of a church. Every answer runs downhill, to you.\n\nWhich question is yours? Send it to the friend who asks another one.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#jesus #biblequestions #walkingonwater #livingwater #faithquestions",
+  "caption": "What time did He walk on the water?\n\nFourteen questions that people ask at night, at work, at a grave, and at the back of a church. Every answer runs downhill, to you.\n\nWhich question is yours? Send it to the friend who asks another one.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#jesus #biblequestions #walkingonwater #livingwater #faithquestions",
   "hashtags": [
    "#jesus",
    "#biblequestions",
@@ -6184,17 +6205,18 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf0976d3bd61a112727f8"
  },
  {
   "key": "d-church",
   "channel": "instagram",
-  "due_at": "2027-01-03T18:50Z",
+  "due_at": "2027-01-08T03:11Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cf2be19ced2050aaa9827",
-  "asset": "6b2cf1afa2e584b19b55538c",
+  "asset": "6b2cf6782549fc126c0d6b5e",
   "film": "Downhill",
-  "caption": "Is the church over now?\n\n“Come, follow Me,” Jesus said, “and I will make you fishers of men.” (Matthew 4:19)\n\nSend this to your pastor before the week begins.\n\nFor a free prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#pastorlife #fishersofmen #emptychurch #matthew4 #jesus",
+  "caption": "Is the church over now?\n\n“Come, follow Me,” Jesus said, “and I will make you fishers of men.” (Matthew 4:19)\n\nSend this to your pastor before the week begins.\n\nTo see what is ready for your church, type this into your phone: howtoprayforthesickandexpectamiracle.com/church\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#pastorlife #fishersofmen #emptychurch #matthew4 #jesus",
   "hashtags": [
    "#pastorlife",
    "#fishersofmen",
@@ -6205,6 +6227,349 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "note": " File changed 24 December for the cut with quieter angels; before: 6b2cf1afa2e584b19b55538c"
+ },
+ {
+  "key": "j-pot",
+  "channel": "instagram",
+  "due_at": "2026-12-28T18:52Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf807b187c1e57cb5c346",
+  "asset": "6b2cf730a058d7495b469872",
+  "caption": "When you pray and nothing happens, look under the floor.\n\nShe waters bare soil. She sees nothing. You see what she cannot see yet.\n\n“Behold, I am about to do something new; even now it is coming. Do you not see it?” Isaiah 43:19\n\nWho is still waiting? Send them this.\n\nFor a free prayer while you wait, type this into your phone: howtoprayforthesickandexpectamiracle.com/pray\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#whenyoupray #prayerforhealing #trustgod",
+  "hashtags": [
+   "#whenyoupray",
+   "#prayerforhealing",
+   "#trustgod"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "5 seconds",
+  "url": null
+ },
+ {
+  "key": "j-trust",
+  "channel": "instagram",
+  "due_at": "2026-12-28T20:23Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf807a67e7d5caa881e8b",
+  "asset": "6b2cf7316d3bd61a11273161",
+  "caption": "A Bible verse for trusting God, for the days when nothing has changed yet.\n\n“Trust in the LORD with all your heart, and lean not on your own understanding.” Proverbs 3:5\n\nRead it slowly, once, before you look at your phone again.\n\nFor what to do after you have prayed, type this into your phone: howtoprayforthesickandexpectamiracle.com/next\n\nKeep seeing your doctor.\n\n#trustgod #bibleverse #proverbs3",
+  "hashtags": [
+   "#trustgod",
+   "#bibleverse",
+   "#proverbs3"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "picture",
+  "url": null
+ },
+ {
+  "key": "j-sheep",
+  "channel": "instagram",
+  "due_at": "2026-12-28T21:41Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf808fbf01ead7308b333",
+  "asset": "6b2cf732a2e584b19b555b55",
+  "caption": "For the nurse after a night shift: may somebody carry you home, to your own bed.\n\n“And when he finds it, he joyfully puts it on his shoulders.” Luke 15:5\n\nSend this to somebody who looks after other people.\n\nFor a free page to pray with in the night, type this into your phone: howtoprayforthesickandexpectamiracle.com/night\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#prayerfornurses #nurses #carers",
+  "hashtags": [
+   "#prayerfornurses",
+   "#nurses",
+   "#carers"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "5 seconds",
+  "url": null
+ },
+ {
+  "key": "j-ship",
+  "channel": "instagram",
+  "due_at": "2026-12-28T23:07Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf809fbf01ead7308b335",
+  "asset": "6b2cf734e38776fb6ffdaf02",
+  "caption": "Does God hear my prayers? A crowd told a blind man to be quiet. Jesus stopped.\n\nYou can read it in Mark 10:46 to 52. It takes two minutes.\n\nTo read more of the healings of Jesus, type this into your phone: howtoprayforthesickandexpectamiracle.com/healings\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#doesgodhearme #prayer #mark10",
+  "hashtags": [
+   "#doesgodhearme",
+   "#prayer",
+   "#mark10"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "5 seconds",
+  "url": null
+ },
+ {
+  "key": "JUST53",
+  "channel": "instagram",
+  "due_at": "2026-12-29T00:36Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf809fbf01ead7308b336",
+  "asset": "6b2cf72d6d3bd61a1127315a",
+  "caption": "A new gospel song about Jesus, in ten pictures.\n\nI can't see it yet, but I trust in You!\n\nTurn the sound on. By the third line you will be singing. Which picture is yours: the ship, the tree, the cactus, the mud, the storm?\n\nFor a prayer to say thank you, type this into your phone: howtoprayforthesickandexpectamiracle.com/prayer/thank-you-for-healing\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#gospelsong #praisesong #trustgod #jesus",
+  "hashtags": [
+   "#gospelsong",
+   "#praisesong",
+   "#trustgod",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "53 seconds",
+  "url": null
+ },
+ {
+  "key": "JUST53",
+  "channel": "youtube",
+  "due_at": "2026-12-29T00:36Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf80f19ced2050aac0e18",
+  "asset": "6b2cf72d6d3bd61a1127315a",
+  "caption": "A prayer to say thank You: https://howtoprayforthesickandexpectamiracle.com/prayer/thank-you-for-healing?utm_source=youtube&utm_medium=short&utm_content=thats-just-like-you\nA link cannot be pressed in a Short, so type the address into your phone.\n\nA new gospel song about Jesus, in ten pictures.\n\nI can't see it yet, but I trust in You!\n\nTurn the sound on. By the third line you will be singing. Which picture is yours: the ship, the tree, the cactus, the mud, the storm?\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The song, the people and the places are made with AI.\n\n#gospelsong #praisesong #trustgod #jesus",
+  "hashtags": [
+   "#gospelsong",
+   "#praisesong",
+   "#trustgod",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "53 seconds",
+  "url": null
+ },
+ {
+  "key": "j-tree",
+  "channel": "instagram",
+  "due_at": "2026-12-29T01:58Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf80af3f624c49fd63256",
+  "asset": "6b2cf7356d3bd61a11273168",
+  "caption": "If you do not believe in God, this one is for you. Nobody wants to argue with you.\n\nA man hid in a tree to look at Jesus from far away. Jesus knew his name, and came to dinner. Luke 19:1 to 10\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#notreligious #whoisjesus #zacchaeus",
+  "hashtags": [
+   "#notreligious",
+   "#whoisjesus",
+   "#zacchaeus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "5 seconds",
+  "url": null
+ },
+ {
+  "key": "j-cactus",
+  "channel": "instagram",
+  "due_at": "2026-12-29T03:19Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf80bb187c1e57cb5c34e",
+  "asset": "6b2cf737a757e353b427bafd",
+  "caption": "Feeling alone when you are sick? People stood far away from this man. Jesus did not.\n\n“Moved with compassion, Jesus reached out His hand and touched the man.” Mark 1:41\n\nIs there somebody who has not been hugged for a long time?\n\nTo send a prayer to somebody who feels alone, type this into your phone: howtoprayforthesickandexpectamiracle.com/send\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#chronicillness #lonely #mark1",
+  "hashtags": [
+   "#chronicillness",
+   "#lonely",
+   "#mark1"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "5 seconds",
+  "url": null
+ },
+ {
+  "key": "j-mud",
+  "channel": "instagram",
+  "due_at": "2026-12-29T04:44Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf80bb187c1e57cb5c34f",
+  "asset": "6b2cf739a757e353b427bafe",
+  "caption": "A Bible story about shame, told with one puddle.\n\n“… who for the joy set before Him endured the cross, scorning its shame.” Hebrews 12:2\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#shame #grace #jesus",
+  "hashtags": [
+   "#shame",
+   "#grace",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "5 seconds",
+  "url": null
+ },
+ {
+  "key": "j-words",
+  "channel": "instagram",
+  "due_at": "2026-12-29T06:11Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf80cf3f624c49fd63258",
+  "asset": "6b2cf73ba2e584b19b555b63",
+  "caption": "The words to “That's Just Like You”, so that you can sing it in the car.\n\nFor a prayer to say thank you, type this into your phone: howtoprayforthesickandexpectamiracle.com/prayer/thank-you-for-healing\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#gospelsong #lyrics #praisesong",
+  "hashtags": [
+   "#gospelsong",
+   "#lyrics",
+   "#praisesong"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "picture",
+  "url": null
+ },
+ {
+  "key": "j-stone",
+  "channel": "instagram",
+  "due_at": "2026-12-29T07:27Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf80ccf4001168b6f8412",
+  "asset": "6b2cf73ba058d7495b469885",
+  "caption": "What does the resurrection of Jesus change today? The stone that was rolled away keeps rolling.\n\n“They found the stone rolled away from the tomb.” Luke 24:2\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#heisrisen #emptytomb #hope",
+  "hashtags": [
+   "#heisrisen",
+   "#emptytomb",
+   "#hope"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "5 seconds",
+  "url": null
+ },
+ {
+  "key": "j-kerb",
+  "channel": "instagram",
+  "due_at": "2026-12-29T08:49Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf80df4651c6202f024b6",
+  "asset": "6b2cf73da8521f015f9b3a40",
+  "caption": "What to say to someone who is grieving? Perhaps nothing. Sit down beside them.\n\n“Jesus wept.” John 11:35\n\nThis one is quiet. Send it to one person only.\n\nTo send somebody a prayer, type this into your phone: howtoprayforthesickandexpectamiracle.com/send\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#grief #grieving #jesuswept",
+  "hashtags": [
+   "#grief",
+   "#grieving",
+   "#jesuswept"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "5 seconds",
+  "url": null
+ },
+ {
+  "key": "j-fog",
+  "channel": "instagram",
+  "due_at": "2026-12-29T10:08Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf80ea67e7d5caa881e9f",
+  "asset": "6b2cf73fe38776fb6ffdaf0f",
+  "caption": "Faith when you cannot see the way: one step, then another.\n\n“For we walk by faith, not by sight.” 2 Corinthians 5:7\n\nFor what to do after you have prayed, type this into your phone: howtoprayforthesickandexpectamiracle.com/next\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#walkbyfaith #faith #trustgod",
+  "hashtags": [
+   "#walkbyfaith",
+   "#faith",
+   "#trustgod"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "5 seconds",
+  "url": null
+ },
+ {
+  "key": "j-storm",
+  "channel": "instagram",
+  "due_at": "2026-12-29T11:34Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cf80eb187c1e57cb5c353",
+  "asset": "6b2cf740a8521f015f9b3a44",
+  "caption": "A Bible verse for sleep, when you are ill and awake.\n\n“I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety.” Psalm 4:8\n\nFor a free page to pray with at this hour, type this into your phone: howtoprayforthesickandexpectamiracle.com/night\n\nKeep seeing your doctor. The song, the people and the places are made with AI.\n\n#bibleverseforsleep #cantsleep #psalm4",
+  "hashtags": [
+   "#bibleverseforsleep",
+   "#cantsleep",
+   "#psalm4"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "5 seconds",
+  "url": null
+ },
+ {
+  "key": "n-up",
+  "channel": "youtube",
+  "due_at": "2026-12-30T02:35Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cff0fa67e7d5caa8a8dcd",
+  "asset": "6b2cceeca2e584b19b55233c",
+  "caption": "The jumper in this film: https://jesusisthehealer.shop/?utm_source=youtube&utm_medium=short&utm_content=n-up\nA link cannot be pressed in a Short, so type JesusIsTheHealer.shop into your phone.\n\nWhich way are we going in the new year? All the way up.\n\nOne scooter, one old town, and a very big balloon.\n\nWho is on the back of your scooter this year? Send it to them.\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#newyear2027 #vespa #christianclothing #jesus",
+  "hashtags": [
+   "#newyear2027",
+   "#vespa",
+   "#christianclothing",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "A new year"
+ },
+ {
+  "key": "n-year",
+  "channel": "youtube",
+  "due_at": "2026-12-31T20:30Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cff10cf4001168b720f85",
+  "asset": "6b2cd0212549fc126c0d3623",
+  "caption": "The calendar for 2027: https://jesusisthehealer.shop/?utm_source=youtube&utm_medium=short&utm_content=n-year\nA link cannot be pressed in a Short, so type JesusIsTheHealer.shop into your phone.\n\nWhich month is yours? A house with twelve windows, for the new year.\n\nTwelve windows, and Jesus is the same behind every one of them. The 2027 calendar has a healing scripture for each month.\n\nWhich month is your birthday? Look for your window.\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI. The calendar is the one in the shop.\n\n#2027calendar #newyear2027 #healingscriptures #jesus",
+  "hashtags": [
+   "#2027calendar",
+   "#newyear2027",
+   "#healingscriptures",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "A new year"
+ },
+ {
+  "key": "n-bus",
+  "channel": "youtube",
+  "due_at": "2027-01-01T16:05Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2cff10b187c1e57cb81c10",
+  "asset": "6b2ccefa2549fc126c0d34c1",
+  "caption": "A free prayer to say today: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=n-bus\nA link cannot be pressed in a Short, so type the address into your phone.\n\nToo old to make a difference? He is ninety, and he uses one finger.\n\nSix strong men could not move that bus.\n\nSend this to the oldest person who still prays for you.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#nevertoolate #grandparents #prayforothers #jesus",
+  "hashtags": [
+   "#nevertoolate",
+   "#grandparents",
+   "#prayforothers",
+   "#jesus"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "film": "A new year"
  }
 ]
