@@ -9,6 +9,9 @@
   const count = name => window.va && va('event', { name });
   const from = new URLSearchParams(location.search), source = ['utm_source', 'utm_medium', 'utm_campaign'].map(k => from.get(k)).filter(Boolean).join(' / ').slice(0, 120);
   $('[name=source]').forEach(i => i.value = source);
+  $('#send')[0].addEventListener('click', async () => { const out = $('#sent')[0], url = 'https://howtoprayforthesickandexpectamiracle.com/course?utm_source=friend', text = 'This course teaches you how to pray for the sick. Would you like to learn it with me?'; out.textContent = ''; count('Course: send to a friend');
+    if (navigator.share) try { return await navigator.share({ title: document.title, text, url }); } catch (e) { if (e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(text + ' ' + url); out.textContent = 'Copied. Paste it in a message to your friend.'; } catch { out.textContent = url; } });
   $('[data-buy]').forEach(a => a.addEventListener('click', () => count('Course: button ' + a.dataset.buy)));
   $('[data-checkout]').forEach(f => f.addEventListener('submit', async e => { e.preventDefault(); const b = f.querySelector('button'), m = f.querySelector('.msg'); if (b.getAttribute('aria-busy') === 'true') return;
     b.setAttribute('aria-busy', 'true'); m.textContent = ''; count('Course: to the pay page');

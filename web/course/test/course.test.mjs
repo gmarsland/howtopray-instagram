@@ -44,6 +44,11 @@ test('lessons open by day, and a missing one says that it is late', async () => 
   const s = async (t) => (await course.lessons(t, { have, signWith })).map((l) => l.state);
   assert.deepEqual((await s(O - 1)).slice(0, 3), ['soon', 'soon', 'soon']); assert.deepEqual((await s(O)).slice(0, 4), ['open', 'late', 'soon', 'soon']); assert.deepEqual((await s(O + 7 * 86400e3)).slice(0, 5), ['open', 'late', 'open', 'late', 'soon']);
   assert.equal((await course.lessons(O, { have, signWith }))[0].video, 'signed:course/00.mp4');
+  // The words beside a lesson come with an open lesson only, and a fault there never stops the lesson.
+  have.set('course/words.json', { pathname: 'course/words.json', url: 'https://a.private.blob.vercel-storage.com/' });
+  const asked = [], read = async (u) => { asked.push(u); return { 0: { verse: ['a', 'b'] }, 1: { verse: ['c', 'd'] }, 2: { verse: ['e', 'f'] } }; }, w = async (t, r = read) => (await course.lessons(t, { have, signWith, read: r })).slice(0, 4).map((l) => l.words?.verse[0] || null);
+  assert.deepEqual(await w(O - 1), [null, null, null, null]); assert.equal(asked.length, 0); assert.deepEqual(await w(O), ['a', null, null, null]); assert.deepEqual(asked, ['signed:course/words.json']); assert.deepEqual(await w(O + 7 * 86400e3), ['a', null, 'e', null]);
+  assert.deepEqual(await w(O, async () => { throw new Error('no'); }), [null, null, null, null]); assert.equal((await course.lessons(O, { have, signWith, read: async () => { throw new Error('no'); } }))[0].state, 'open');
   const last = course.LESSONS[14]; assert.equal(new Date(last.opens).toISOString(), '2027-02-19T08:00:00.000Z'); assert.ok(course.LESSONS.every((l) => new Date(l.opens).getUTCDay() === 5));
 });
 test('Stripe’s message sends the course email once, and leaves other sales alone', async () => {

@@ -2,6 +2,7 @@
 // Nothing about a buyer is stored here. Stripe keeps the payment, and the link is signed.
 //
 // Lessons are private files in the Blob store: course/00.mp4 (the welcome), course/01.mp4 and so on, with course/01.vtt for the words.
+// course/words.json holds what stands beside each lesson: its verse, its questions, more to try. A buyer gets the words of open lessons only.
 // A lesson opens when its day has come AND its file is there. If the day comes without the file, the page says so and offers the money back.
 //   COURSE_SALE=off   closes the sale (Vercel, Settings, Environment Variables, then a new release)
 import { esc, secretFor, sign, safeEqual } from './util.js';
@@ -52,7 +53,8 @@ async function signer() {
   const validUntil = Math.min(want, token.validUntil || want);
   return async (pathname) => (await presignUrl(token, { operation: 'get', pathname, access: 'private', validUntil })).presignedUrl;
 }
-export async function lessons(now = Date.now(), { have = null, signWith = null } = {}) {
+const readJson = async (url) => { const r = await fetch(url, { signal: AbortSignal.timeout(5000) }); if (!r.ok) throw new Error('status ' + r.status); return r.json(); };
+export async function lessons(now = Date.now(), { have = null, signWith = null, read = readJson } = {}) {
   const due = LESSONS.some((l) => l.opens <= now);
   const blobs = have || (due ? await files() : new Map());
   let sign = signWith;
@@ -63,12 +65,14 @@ export async function lessons(now = Date.now(), { have = null, signWith = null }
     sign = sign || await signer();
     return sign(path);
   };
-  const out = [];
+  const out = [], page = due ? await link('course/words.json') : null;
+  // Without the words the lessons still play.
+  const words = (page && await read(page).catch((e) => { console.error('course: the words beside the lessons', e.message); return null; })) || {};
   for (const l of LESSONS) {
     const name = 'course/' + String(l.n).padStart(2, '0');
     if (l.opens > now) { out.push({ ...l, state: 'soon' }); continue; }
     const video = await link(name + '.mp4');
-    out.push(video ? { ...l, state: 'open', video, captions: await link(name + '.vtt') } : { ...l, state: 'late' });
+    out.push(video ? { ...l, state: 'open', video, captions: await link(name + '.vtt'), words: words[l.n] || null } : { ...l, state: 'late' });
   }
   return out;
 }

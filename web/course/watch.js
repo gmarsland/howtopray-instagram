@@ -6,7 +6,14 @@
     try { return await (await fetch('/api/course/open', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(q) })).json(); } catch { return { ok: false, why: 'later' }; } };
   const load = (l, at) => { playing = l.n; video.textContent = ''; video.src = l.video; if (l.captions) { video.crossOrigin = 'anonymous'; video.append(make('track', { kind: 'captions', srclang: 'en', label: 'English', src: l.captions })); }
     if (at) video.addEventListener('loadedmetadata', () => video.currentTime = at, { once: true }); };
-  const play = l => { load(l); $('#player').hidden = false; $('#now').textContent = (l.n ? 'Lesson ' + l.n + ': ' : 'Welcome: ') + l.title; $('#step').textContent = 'Your step this week: ' + STEPS[l.n][0];
+  // What stands beside a lesson: its verse, its questions, more to try. Only an open lesson brings them.
+  const part = (h, body, all) => make('section', { className: all ? 'all' : '' }, make('h3', { textContent: h }), ...body), rows = (tag, l) => [make(tag, {}, ...l.map(textContent => make('li', { textContent })))];
+  const verse = ([v, ref]) => make('blockquote', {}, v, make('footer', { textContent: ref })), fold = (s, ...c) => make('details', {}, make('summary', { textContent: s }), ...c);
+  const beside = w => $('#words').replaceChildren(...!w ? [] : [part('This week’s verse', [verse(w.verse)], true),
+    ...w.steps ? [part('The nine steps', rows('ol', w.steps), true)] : [],
+    part('Quick questions', w.quick.map(([q, a]) => fold(q, make('p', { textContent: a })))), part('Questions for your group', rows('ul', w.group)), part('More to try', rows('ul', w.try), true),
+    ...w.stand ? [part('Healing scriptures to stand on', w.stand.map(([h, vs]) => fold(h, ...vs.map(verse))), true)] : []]);
+  const play = l => { load(l); beside(l.words); $('#player').hidden = false; $('#now').textContent = (l.n ? 'Lesson ' + l.n + ': ' : 'Welcome: ') + l.title; $('#step').textContent = 'Your step this week: ' + STEPS[l.n][0];
     $('#player').scrollIntoView({ block: 'start' }); video.play().catch(() => {}); };
   // The film's address works for some hours. When it has run out, a new one is fetched and the film goes on from the same place.
   let renewed = 0; video.addEventListener('error', async () => { if (playing === null || Date.now() - renewed < 30000) return; renewed = Date.now(); const at = video.currentTime, d = await get();
