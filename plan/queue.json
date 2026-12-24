@@ -6193,7 +6193,6 @@
  {
   "id": "film-call-him-short",
   "kind": "short",
-  "day": "2026-12-28",
   "series": "film",
   "layout": null,
   "ai": true,
@@ -6218,7 +6217,10 @@
   "channels": [
    "youtube"
   ],
-  "note": "Booked by \"Grow followers and book sales\"."
+  "note": "Booked by \"Grow followers and book sales\".",
+  "was_day": "2026-12-28",
+  "held": true,
+  "held_note": "24 December 2026: gave its place to film-my-friend-is-sick; film-what-do-you-want tells the same verses on 25 December and paper-blind-man on 28 January, so February at the earliest. Afterwards set its related video to the night prayer."
  },
  {
   "id": "film-get-up-and-walk",
@@ -6313,5 +6315,34 @@
    "madeForKids": false
   },
   "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). From /mnt/project-files/shop-reels/vision-film/gospel-films/; last version, said by its film thread. YouTube only until he says otherwise. Took the place of reel-1-john-5-14-15-short."
+ },
+ {
+  "id": "film-my-friend-is-sick",
+  "kind": "short",
+  "day": "2026-12-28",
+  "series": "living-film",
+  "layout": "living-film",
+  "ai": true,
+  "topic": "My friend is sick. What do I say?",
+  "verses": [],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/410e850289ee4406718bf846282b7dcb6fdd1fdc/media/clothing-youtube/somebody-told-me/friend.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c895ba058d7495b461494",
+    "seconds": 30
+   }
+  ],
+  "youtube": {
+   "title": "My friend is sick. What do I say?",
+   "description": "Somebody you love is sick? Pray here, free: https://howtoprayforthesickandexpectamiracle.com/someone-i-love-is-sick?utm_source=youtube&utm_medium=short&utm_content=my-friend-is-sick\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nMy friend is sick. What do I bring her? What do I say? What if I’m frightened?\n\nBring a prayer. Go anyway.\n\nPut this where all your friends will see it, and ask them: who can we go and see this week?\n\nThe people, places and song are made with AI. The book, the cards and the clothes are real.\n\nIf you are still sick, you are not to blame. This is not a promise of healing.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#PrayForTheSick #Jesus #ChristianFriends",
+   "categoryId": "22",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). The shop's channel shows it on 24 December US; that channel leaves 28 December US free of it. Took the place of film-call-him-short."
  }
 ]

@@ -1397,14 +1397,14 @@
   "note": "Booked 24 Dec 04:20 Melbourne and read back.; 24 Dec 12:43 Melbourne: \"Grow followers and book sales\" put the book film here in place of the old laundromat clip (Graham, 12.39 pm: the films, the book, the audiobook \"and all of it\" are promoted); asset 6b2aaae43acf0e4fb4cc4a60; read back here: words equal to the queue, AI mark on"
  },
  {
-  "queue_id": "film-call-him-short",
+  "queue_id": "film-my-friend-is-sick",
   "channel": "youtube",
   "buffer_post_id": "6b2c41ad19ced2050a731890",
   "kind": "short",
-  "slot": "16:00 Eastern",
+  "slot": "asked for by Graham",
   "due_at": "2026-12-28T16:00:00-05:00",
   "status": "scheduled",
-  "note": "Booked by \"Grow followers and book sales\" on 24 Dec 08:48 Melbourne; read back here: public, AI mark on, not for children. After it is out, set its related video to the night prayer."
+  "note": "24 Dec 13:56 Melbourne: this booked post was given the new film, new words and AI mark in place of film-call-him-short; asset 6b2c895ba058d7495b461494; read back, equal to the queue"
  },
  {
   "queue_id": "outside-film-90",
