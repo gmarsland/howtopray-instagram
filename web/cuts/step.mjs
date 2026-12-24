@@ -8,5 +8,5 @@ export default (get, root = '') => {
   const swap = FILMS.flatMap(([n, a, b]) => ['.mp4', '-first.mp4', '.webp', '.vtt'].filter((e) => have.includes(`${n}-v${b}${e}`)).map((e) => [`${AT}${n}-v${a}${e}`, `${AT}${n}-v${b}${e}`]));
   const seen = new Set(); let pages = 0;
   for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html'))) { const old = readFileSync(P + f, 'utf8'); let t = old; for (const [a, b] of swap) if (t.includes(a)) { t = t.replaceAll(a, b); seen.add(a); } if (t !== old) { writeFileSync(P + f, t); pages++; } }
-  const done = new Set([...seen].map((a) => a.replace(/-v\d+/, ''))), not = swap.filter(([a]) => !done.has(a.replace(/-v\d+/, ''))).map(([a]) => a); console.log(`New cuts: ${new Set(FILMS.map(([n]) => n)).size} films on ${pages} pages.${not.length ? ' NOT FOUND: ' + not.join(' ') : ''}`);
+  const done = new Set([...seen].map((a) => a.replace(/-v\d+(?=[.-])/, ''))), not = swap.filter(([a]) => !done.has(a.replace(/-v\d+(?=[.-])/, ''))).map(([a]) => a); console.log(`New cuts: ${new Set(FILMS.map(([n]) => n)).size} films on ${pages} pages.${not.length ? ' NOT FOUND: ' + not.join(' ') : ''}`);
 };
