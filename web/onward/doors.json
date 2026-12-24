@@ -1,0 +1,594 @@
+{
+ "about": {
+  "/pray": [
+   "Short and slow, with a place for their name.",
+   "prayer"
+  ],
+  "/next": [
+   "Choose one small step from here.",
+   "candle"
+  ],
+  "/40": [
+   "One short page a day, with a verse and a prayer.",
+   "roses"
+  ],
+  "/40/*": [
+   "A short page: one verse, one prayer.",
+   "roses"
+  ],
+  "/hand": [
+   "Four friends carried him to Jesus.",
+   "prayer"
+  ],
+  "/evening": [
+   "A verse and a short prayer, in your own calendar.",
+   "candle"
+  ],
+  "/night": [
+   "Somebody sits up with you here.",
+   "candle"
+  ],
+  "/read": [
+   "It opens like a book, and each word lights as Graham reads it.",
+   "book"
+  ],
+  "/free": [
+   "Fourteen chapters, read by the author.",
+   "listen"
+  ],
+  "/start": [
+   "Choose the window that sounds most like you.",
+   "podcast"
+  ],
+  "/send": [
+   "Their name, one letter, less than a minute.",
+   "greeting"
+  ],
+  "/healing-scriptures": [
+   "Sixteen verses, one at a time, until morning.",
+   "book"
+  ],
+  "/church/kit": [
+   "Everything for this Sunday, in ten minutes.",
+   "stage"
+  ],
+  "/prayed": [
+   "One press, and the count goes up.",
+   "candle"
+  ],
+  "/church": [
+   "What a church receives, and how to begin.",
+   "stage"
+  ],
+  "/help": [
+   "Answers to the things people ask.",
+   "podcast"
+  ],
+  "/crowd": [
+   "Walk through one evening with Jesus.",
+   "arcade"
+  ],
+  "https://jesusisthehealer.shop/": [
+   "Quiet words that start a conversation.",
+   "bounce"
+  ],
+  "/quizzes": [
+   "Nobody keeps score. A window lights for each answer.",
+   "balls"
+  ]
+ },
+ "next": {
+  "start": [
+   "/pray",
+   "Pray with me now"
+  ],
+  "pray": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "next": [
+   "/40",
+   "Keep praying, for forty days"
+  ],
+  "send": [
+   "/next",
+   "I have sent it. What now?"
+  ],
+  "give": [
+   "/next",
+   "I have sent it. What now?"
+  ],
+  "prayed": [
+   "/next",
+   "I prayed for someone. What now?"
+  ],
+  "someone-i-love-is-sick": [
+   "/pray#them",
+   "Pray for them, step by step"
+  ],
+  "prayer-for-healing": [
+   "/pray#them",
+   "Pray for them, step by step"
+  ],
+  "prayer-for-my-sick-child": [
+   "/pray#them",
+   "Pray for them, step by step"
+  ],
+  "how-to-pray-for-a-sick-friend": [
+   "/pray#them",
+   "Pray for them, step by step"
+  ],
+  "is-it-gods-will-to-heal-me": [
+   "/healing-scriptures",
+   "Read what God has said"
+  ],
+  "healing-scriptures": [
+   "/pray",
+   "Pray with one of these verses"
+  ],
+  "cards": [
+   "/send",
+   "Send one to somebody"
+  ],
+  "hand": [
+   "/evening",
+   "Pray for them again tomorrow"
+  ],
+  "evening": [
+   "/pray",
+   "Learn how to pray beside them"
+  ],
+  "night": [
+   "/evening",
+   "One prayer, the same hour every evening"
+  ],
+  "hardest": [
+   "/next",
+   "What now?"
+  ],
+  "healings": [
+   "/hand",
+   "Write a name, and pray"
+  ],
+  "crowd": [
+   "/pray",
+   "Pray for someone now"
+  ],
+  "quizzes": [
+   "/crowd",
+   "Where are you in the crowd?"
+  ],
+  "jesus": [
+   "/pray#me",
+   "Pray with me now"
+  ],
+  "about": [
+   "/read",
+   "Read Chapter One, free"
+  ],
+  "read": [
+   "/free",
+   "Hear the whole book, free"
+  ],
+  "audiobook": [
+   "/free",
+   "Hear the whole book, free"
+  ],
+  "podcast": [
+   "/pray",
+   "Pray tonight"
+  ],
+  "40": [
+   "/40/1",
+   "Read day one"
+  ],
+  "40/easter": [
+   "/next",
+   "The forty days are done. What now?"
+  ],
+  "40/1": [
+   "/40/2",
+   "Day 2"
+  ],
+  "40/2": [
+   "/40/3",
+   "Day 3"
+  ],
+  "40/3": [
+   "/40/4",
+   "Day 4"
+  ],
+  "40/4": [
+   "/40/5",
+   "Day 5"
+  ],
+  "40/5": [
+   "/40/6",
+   "Day 6"
+  ],
+  "40/6": [
+   "/40/7",
+   "Day 7"
+  ],
+  "40/7": [
+   "/40/8",
+   "Day 8"
+  ],
+  "40/8": [
+   "/40/9",
+   "Day 9"
+  ],
+  "40/9": [
+   "/40/10",
+   "Day 10"
+  ],
+  "40/10": [
+   "/40/11",
+   "Day 11"
+  ],
+  "40/11": [
+   "/40/12",
+   "Day 12"
+  ],
+  "40/12": [
+   "/40/13",
+   "Day 13"
+  ],
+  "40/13": [
+   "/40/14",
+   "Day 14"
+  ],
+  "40/14": [
+   "/40/15",
+   "Day 15"
+  ],
+  "40/15": [
+   "/40/16",
+   "Day 16"
+  ],
+  "40/16": [
+   "/40/17",
+   "Day 17"
+  ],
+  "40/17": [
+   "/40/18",
+   "Day 18"
+  ],
+  "40/18": [
+   "/40/19",
+   "Day 19"
+  ],
+  "40/19": [
+   "/40/20",
+   "Day 20"
+  ],
+  "40/20": [
+   "/40/21",
+   "Day 21"
+  ],
+  "40/21": [
+   "/40/22",
+   "Day 22"
+  ],
+  "40/22": [
+   "/40/23",
+   "Day 23"
+  ],
+  "40/23": [
+   "/40/24",
+   "Day 24"
+  ],
+  "40/24": [
+   "/40/25",
+   "Day 25"
+  ],
+  "40/25": [
+   "/40/26",
+   "Day 26"
+  ],
+  "40/26": [
+   "/40/27",
+   "Day 27"
+  ],
+  "40/27": [
+   "/40/28",
+   "Day 28"
+  ],
+  "40/28": [
+   "/40/29",
+   "Day 29"
+  ],
+  "40/29": [
+   "/40/30",
+   "Day 30"
+  ],
+  "40/30": [
+   "/40/31",
+   "Day 31"
+  ],
+  "40/31": [
+   "/40/32",
+   "Day 32"
+  ],
+  "40/32": [
+   "/40/33",
+   "Day 33"
+  ],
+  "40/33": [
+   "/40/34",
+   "Day 34"
+  ],
+  "40/34": [
+   "/40/35",
+   "Day 35"
+  ],
+  "40/35": [
+   "/40/36",
+   "Day 36"
+  ],
+  "40/36": [
+   "/40/37",
+   "Day 37"
+  ],
+  "40/37": [
+   "/40/38",
+   "Day 38"
+  ],
+  "40/38": [
+   "/40/39",
+   "Day 39"
+  ],
+  "40/39": [
+   "/40/40",
+   "Day 40"
+  ],
+  "40/40": [
+   "/40/easter",
+   "Easter Sunday"
+  ],
+  "films": [
+   "/pray",
+   "Now pray for somebody"
+  ],
+  "watch": [
+   "/pray",
+   "Now pray for somebody"
+  ],
+  "church": [
+   "/church/kit",
+   "Take the free kit for Sunday"
+  ],
+  "church/kit": [
+   "/prayed",
+   "Did your church pray this week? Count it"
+  ],
+  "church/gift": [
+   "/pray",
+   "Pray now"
+  ],
+  "wear": [
+   "https://jesusisthehealer.shop/",
+   "See the clothes"
+  ],
+  "christmas": [
+   "/send",
+   "Send them a prayer"
+  ],
+  "help": [
+   "/pray",
+   "Pray with us now"
+  ],
+  "home": [
+   "/start",
+   "Not sure? Begin here"
+  ],
+  "prayer/ask-the-church-to-pray": [
+   "/church",
+   "Ask your pastor"
+  ],
+  "prayer/before-an-operation": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/beside-a-hospital-bed": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/for-a-broken-heart": [
+   "/night",
+   "Awake in the night? A quiet page"
+  ],
+  "prayer/for-a-carer": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/for-an-older-person": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/for-someone-far-away": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/for-someone-who-is-grieving": [
+   "/night",
+   "Awake in the night? A quiet page"
+  ],
+  "prayer/in-the-darkest-valley": [
+   "/night",
+   "Awake in the night? A quiet page"
+  ],
+  "prayer/thank-you-for-healing": [
+   "/next",
+   "What now?"
+  ],
+  "prayer/when-it-has-been-years": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/when-the-news-is-bad": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/when-the-treatment-is-long": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/when-they-say-it-is-impossible": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/when-worry-will-not-leave": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/when-you-are-afraid": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/when-you-are-in-pain": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/when-you-are-worn-out": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/when-you-cannot-sleep": [
+   "/night",
+   "Listen, and rest"
+  ],
+  "prayer/when-you-feel-alone": [
+   "/night",
+   "Awake in the night? A quiet page"
+  ],
+  "prayer/when-you-have-doubts": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/when-you-lay-hands-on-the-sick": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/when-you-want-to-stop-praying": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "prayer/while-you-wait-for-results": [
+   "/next",
+   "I have prayed. What now?"
+  ],
+  "quiz-finish-the-promise": [
+   "/crowd",
+   "Where are you in the crowd?"
+  ],
+  "quiz-true-or-not-quite": [
+   "/crowd",
+   "Where are you in the crowd?"
+  ],
+  "quiz-what-did-he-promise": [
+   "/crowd",
+   "Where are you in the crowd?"
+  ],
+  "quiz-what-happened-next": [
+   "/crowd",
+   "Where are you in the crowd?"
+  ],
+  "quiz-what-would-you-say": [
+   "/crowd",
+   "Where are you in the crowd?"
+  ],
+  "quiz-where-am-i-today": [
+   "/crowd",
+   "Where are you in the crowd?"
+  ],
+  "quiz-which-promise": [
+   "/crowd",
+   "Where are you in the crowd?"
+  ],
+  "quiz-who-met-jesus": [
+   "/crowd",
+   "Where are you in the crowd?"
+  ],
+  "free-copy": [
+   "/next",
+   "What now?"
+  ],
+  "finished": [
+   "/quizzes",
+   "One more? Quizzes to do with a friend"
+  ]
+ },
+ "none": [
+  "index",
+  "free",
+  "watch/*",
+  "course",
+  "course/*",
+  "the-app",
+  "hosts",
+  "privacy"
+ ],
+ "skip": [
+  "es",
+  "pt",
+  "church/slides",
+  "audiobook/listen",
+  "404"
+ ],
+ "say": {
+  "pray": "I found this short prayer for somebody who is sick. There is a place for their name.",
+  "send": "Do you know somebody who is sick? You can send them this prayer in less than a minute.",
+  "hand": "Put your hand on the screen and pray for somebody you love. I did it today.",
+  "evening": "Would you pray for somebody sick with me, at the same hour every evening?",
+  "night": "For the nights when you cannot sleep: somebody sits up with you here.",
+  "healings": "Twelve people asked Jesus for somebody they loved. This is what He did.",
+  "crowd": "Where are you in the crowd? Walk through this evening with Jesus and tell me where you stood.",
+  "hardest": "What is the hardest part of praying for somebody who is sick? See what other people say.",
+  "read": "Read this first chapter. It is free, and the book opens in front of you.",
+  "audiobook": "The whole book, read by the man who wrote it.",
+  "healing-scriptures": "Sixteen Bible verses on healing, one at a time. Read them aloud for somebody.",
+  "quizzes": "Shall we do one of these quizzes together? Nobody keeps score.",
+  "quiz-*": "Try this quiz about Jesus and tell me how you did. A window lights for each answer.",
+  "start": "Where are you today? Choose the window that sounds like you.",
+  "watch": "Which question is yours? There is a short film for each one.",
+  "films": "These films show how Jesus healed. Which one do you like most?",
+  "cards": "A prayer for each kind of day. Which one would you send?",
+  "40": "Forty days of praying for the sick, one short page a day. Will you do it with me?",
+  "40/*": "I am praying for the sick for forty days. This is today’s page. Will you join me?",
+  "christmas": "Is somebody you know sick this Christmas? Here is a prayer for them.",
+  "jesus": "Who is Jesus? This page tells it simply.",
+  "course": "Would you like to learn how to pray for somebody who is sick? We could do it together.",
+  "the-app": "An app where people pray for you by name, face to face. It opens first to people who are invited.",
+  "church": "Could our church do this? Everybody who is sick would be prayed for by name.",
+  "is-it-gods-will-to-heal-me": "Does God want to heal? This page lets the Bible answer.",
+  "prayer-for-my-sick-child": "Short prayers for a child who is sick.",
+  "someone-i-love-is-sick": "When somebody you love is sick: what to say, and what to pray.",
+  "how-to-pray-for-a-sick-friend": "How do you pray for a sick friend? It is simpler than you think.",
+  "prayer-for-healing": "A prayer for healing, with a place for the name of the person you love.",
+  "*": "I thought of you when I saw this."
+ },
+ "bare": [
+  "church/slides",
+  "404"
+ ],
+ "noPill": [
+  "pray",
+  "es",
+  "pt",
+  "prayer/*"
+ ],
+ "smallFirst": [
+  "index",
+  "hand",
+  "evening"
+ ],
+ "quiet": [
+  "read",
+  "free",
+  "finished",
+  "church/gift",
+  "audiobook/listen",
+  "course/watch"
+ ]
+}
