@@ -88,7 +88,7 @@ if (process.env.PAGES_ONLY) { console.log('Course: pages only'); } else {
   // Somebody who has just asked for the free audiobook sees the course too: one line below the player, and one at the end of the first email.
   // The line below the player shows itself only when the server says that the course is on sale, and at which price.
   const player = SITE + '/audiobook/listen.html', before = '<p>Would you like a copy to underline, or to give to a friend?';
-  writeFileSync(player, put(put(readFileSync(player, 'utf8'), before, `<p id="learn" hidden>Would you like to be shown how? <span></span> <b><a href="/course?utm_source=listen">See the course.</a></b></p>\n      ` + before), '</body>', `<script>${here('./listen.js')}</script>\n</body>`));
+  writeFileSync(player, put(put(readFileSync(player, 'utf8'), before, `<p id="learn" hidden>Would you like to be shown how? <span></span> <b><a href="/course?utm_source=listen">See the course.</a></b></p>\n      ` + before), '</body>', `<style>.more a{overflow-wrap:anywhere}</style>\n<script>${here('./listen.js')}</script>\n</body>`));
   renameSync(ROOT + '/lib/gift.js', ROOT + '/lib/gift-before-course.js');
   writeFileSync(ROOT + '/lib/gift.js', here('./gift.js'));
   // Each sign-up form says what the emails tell about. The course belongs in that line.
