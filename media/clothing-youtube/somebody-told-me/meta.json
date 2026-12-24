@@ -426,8 +426,8 @@
   "cover": "l-balls2.jpg",
   "comment": "How many people did you count? (The shop is the first link on our channel. Tap our name.)",
   "size": 7065624,
-  "et_day": "2026-12-28",
-  "melbourne": "Dec 29, 2026 2:30 PM"
+  "et_day": "",
+  "melbourne": "waits: after 7 January"
  },
  "l-lion": {
   "title": "What if I'm frightened? | Go anyway.",
@@ -869,5 +869,15 @@
   "comment": "Which of the seven questions is yours?",
   "et_day": "2027-01-01",
   "melbourne": "Jan 2, 2027 4:00 AM"
+ },
+ "learner90": {
+  "title": "Do you know how to pray for the sick? | Everybody is a learner",
+  "desc": "Do you know how to pray for the sick? Nobody is born knowing. You learn it. This is the course: a welcome and fourteen lessons, about ten minutes each, one cup of tea.\n\nOrder now for US$25 until 31 December 2026. After that it is US$100. It opens on 1 January 2027, then two lessons each week. If a lesson does not open on its day, you get all your money back.\n\nThe course: https://howtoprayforthesickandexpectamiracle.com\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=course\n\nEverybody in this film wears an L. Even Peter. Which one are you?\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor and taking your medicine while you pray.\nThe people, places and voices are made with AI. Tabitha and Lazarus are from the Bible: Acts 9 and John 11.\n\n#jesusisthehealer #howtopray #prayforthesick #onlinecourse #healingprayer",
+  "desc_from_1_january_7pm": "Do you know how to pray for the sick? Nobody is born knowing. You learn it. This is the course: a welcome and fourteen lessons, about ten minutes each, one cup of tea.\n\nThe course opens in weekly parts.\n\nThe course: https://howtoprayforthesickandexpectamiracle.com\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=course\n\nEverybody in this film wears an L. Even Peter. Which one are you?\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor and taking your medicine while you pray.\nThe people, places and voices are made with AI. Tabitha and Lazarus are from the Bible: Acts 9 and John 11.\n\n#jesusisthehealer #howtopray #prayforthesick #onlinecourse #healingprayer",
+  "list": "Learn to pray for someone who is sick",
+  "cover": "learner90.jpg",
+  "comment": "Everybody in this film wears an L. Which one are you?",
+  "et_day": "2026-12-28",
+  "melbourne": "Dec 29, 2026 2:30 PM"
  }
 }
