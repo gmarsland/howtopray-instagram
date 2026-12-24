@@ -1621,8 +1621,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2cb920fbf01ead73f44a1c",
   "kind": "reel",
-  "slot": "02:32 Eastern",
-  "due_at": "2026-12-24T02:32:00-05:00",
+  "slot": "07:32 Eastern",
+  "due_at": "2026-12-24T07:32:00-05:00",
   "status": "scheduled",
   "note": "booked by another task on 24 Dec 17:18 Melbourne; read in Buffer here at 17:20, film looked at"
  },
@@ -1681,8 +1681,8 @@
   "channel": "instagram",
   "buffer_post_id": "6b2cba82f4651c6202dbc986",
   "kind": "reel",
-  "slot": "02:52 Eastern",
-  "due_at": "2026-12-24T02:52:00-05:00",
+  "slot": "07:42 Eastern",
+  "due_at": "2026-12-24T07:42:00-05:00",
   "status": "scheduled",
   "note": "24 Dec Melbourne: booked here at 17:24. The film says that the app is coming: if the app has opened, back to draft"
  },
