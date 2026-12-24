@@ -772,14 +772,14 @@
   "url": "https://www.instagram.com/reel/DhS0qa_h3NX/"
  },
  {
-  "queue_id": "matthew-8-17-short",
+  "queue_id": "film-get-up-and-walk",
   "channel": "youtube",
   "buffer_post_id": "6b27218c8853afb10bf7bada",
   "kind": "short",
-  "slot": "21:00 Eastern",
-  "due_at": "2026-12-24T16:00:00-05:00",
+  "slot": "asked for by Graham",
+  "due_at": "2026-12-23T22:10:00-05:00",
   "status": "scheduled",
-  "note": "daily task 20 Dec 11:21 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b272185c7a6e541bdfc90e2, same day; asset 6b27217f4068b6b35bd35128; description and title equal to the queue; growth chat 21 Dec 19:10 Melbourne: moved from 2026-12-23T08:00:00-05:00 (scheduled) to keep 24 h 15 min between Shorts; moved 23 Dec 21:55 Melbourne on Graham's word (\"replace things with them now\"); draft, planned for 28 Jan Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne.; 24 Dec 12:41 Melbourne: moved by \"Grow followers and book sales\" from 02:00 UTC to 21:00 UTC, for the new laundromat clip"
+  "note": "24 Dec 13:53 Melbourne: this booked post was given the new film, new words and AI mark in place of matthew-8-17-short; asset 6b2c890fa2e584b19b54d6d3; read back, equal to the queue"
  },
  {
   "queue_id": "story-stand-12",
@@ -832,14 +832,14 @@
   "note": "daily task 22 Dec 09:35 Melbourne; Reel, isAiGenerated false, thumbnailOffset 90133; Matthew 17:20 (on screen: The disciples. “Because you have so little faith,” He told them. Matthew 17:20.) checked word for word against the line labelled Berean Standard Bible on biblehub.com/matthew/17-20.htm (“Because you have so little faith,” He answered. ...; the quoted words match exactly; “He told them” is Graham's own reading, outside the quotation marks); cover and a sheet of frames looked at (arch layout): never blame the sick, no promise, nothing against treatment (“Never suggest they stop their treatment to prove their faith.”); video committed on main, 1080 x 1920, H.264 and AAC, 93.63 s, uploaded to Buffer as asset 6b29aa522c2725a38c571fd0; goes with story-book-is-it-my-fault (6b2871cd544619e1604b4f03) and its Short 6b29aa66de49ca2bc5fe21c1, same day; caption equal to the queue; one of the videos Graham was asked to look at before it goes out (claude/status-instagram-2026-12-02.md; no answer found); repaired 23 Dec 23:48 Melbourne: the 19 second \"Never blame the sick\" (6b2bc3067ed41666992291fd) and new caption, isAiGenerated true, thumbnailOffset 500, read back; moved to 17:00 UTC for the Christmas film"
  },
  {
-  "queue_id": "book-is-it-my-fault",
+  "queue_id": "film-what-do-you-want",
   "channel": "youtube",
   "buffer_post_id": "6b29aa66de49ca2bc5fe21c1",
-  "kind": "reel",
-  "slot": "morning",
+  "kind": "short",
+  "slot": "asked for by Graham",
   "due_at": "2026-12-25T09:20:00-05:00",
   "status": "scheduled",
-  "note": "daily task 22 Dec 09:35 Melbourne; Short, isAiGenerated false, madeForKids false, category 22, notifySubscribers true; booked with its Reel 6b29aa5fde49ca2bc5fe201c, same day; 09:20 Eastern = 24 h 15 min after the stand-12 Short (09:05 Eastern on 24 Dec); asset 6b29aa522c2725a38c571fd0; description and title equal to the queue; repaired 23 Dec 23:48 Melbourne: the same 19 second video, new title and description, isAiGenerated true, read back"
+  "note": "24 Dec 13:53 Melbourne: this booked post was given the new film, new words and AI mark in place of book-is-it-my-fault; asset 6b2c8910e38776fb6ffd2aaf; read back, equal to the queue"
  },
  {
   "queue_id": "story-matthew-10-8-1226",
@@ -1127,14 +1127,14 @@
   "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
  },
  {
-  "queue_id": "reel-1-john-5-14-15-short",
+  "queue_id": "film-touch-his-cloak",
   "channel": "youtube",
   "buffer_post_id": "6b2be6aeff3a78fdea5adbbc",
   "kind": "short",
-  "slot": "21:00 Eastern",
+  "slot": "asked for by Graham",
   "due_at": "2026-12-26T21:00:00-05:00",
   "status": "scheduled",
-  "note": "Two Shorts a day to 6 January; read back when booked, 24 Dec 02:20 Melbourne."
+  "note": "24 Dec 13:53 Melbourne: this booked post was given the new film, new words and AI mark in place of reel-1-john-5-14-15-short; asset 6b2c8912a2e584b19b54d6d7; read back, equal to the queue"
  },
  {
   "queue_id": "jeremiah-17-14-short",
@@ -1433,7 +1433,7 @@
   "kind": "reel",
   "slot": "asked for by Graham",
   "due_at": "2026-12-23T20:52:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:41 Melbourne at Graham's word (the new laundromat clip everywhere today). That thread owns it. Asset 6b2c77f2a757e353b42723e0."
  },
  {
@@ -1443,7 +1443,7 @@
   "kind": "short",
   "slot": "asked for by Graham",
   "due_at": "2026-12-23T20:56:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "note": "Booked by \"Grow followers and book sales\" on 24 Dec 12:41 Melbourne at Graham's word (the new laundromat clip everywhere today). That thread owns it. Asset 6b2c77f2a757e353b42723e0."
  },
  {

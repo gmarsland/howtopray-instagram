@@ -1554,7 +1554,11 @@
    }
   ],
   "caption": "Is it my fault I am still sick?\n\n“Never blame the sick. There is not a single place in the Gospels where someone came to Jesus for healing, and He sent them away, telling them their faith was too small to be healed. Not one.”\n\nSend it to someone who needs to hear it.\n\nFrom my book, How to Pray for the Sick and Expect a Miracle, read by me (Chapter Thirteen). Jesus is the healer. Keep seeing your doctor. The pictures are made with AI.\n\n#HowToPrayForTheSick #JesusHeals #PrayerForHealing #PrayForTheSick #ChristianEncouragement",
-  "youtube": {
+  "text_source": "the recording's word-timing file, checked against the reading (the book's own text for Chapter Thirteen is not on the website)",
+  "repaired": true,
+  "note": "Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/.",
+  "time_eastern": "12:00",
+  "youtube_held": {
    "title": "Is it my fault I am still sick?",
    "description": "A free prayer for tonight: https://howtoprayforthesickandexpectamiracle.com/pray\n\n“Never blame the sick. There is not a single place in the Gospels where someone came to Jesus for healing, and He sent them away, telling them their faith was too small to be healed. Not one.”\n\nSend it to someone who needs to hear it.\n\nFrom How to Pray for the Sick and Expect a Miracle (Chapter Thirteen: When You Do Not See It Yet), read by Graham Marsland from the audiobook. The pictures are made with AI.\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#JesusHeals #PrayerForHealing #PrayForTheSick",
    "categoryId": "22",
@@ -1567,10 +1571,7 @@
     "until_then": "Film 3: In the name of Jesus (https://youtu.be/PBH1Pfe7t-o)"
    }
   },
-  "text_source": "the recording's word-timing file, checked against the reading (the book's own text for Chapter Thirteen is not on the website)",
-  "repaired": true,
-  "note": "Repaired on 23 December 2026 (plan/instagram-repair/README.md in the project files): a person who moves, the question first, his voice at once. The old video is in media/reels/.",
-  "time_eastern": "12:00"
+  "youtube_held_note": "24 December 2026: its Short gave its place to film-what-do-you-want. The video is ready for a later place (a new post is needed, the old one is used)."
  },
  {
   "id": "clothing-prayer",
@@ -3422,7 +3423,6 @@
    },
    "madeForKids": false
   },
-  "day": "2026-12-23",
   "verses": [
    "From Matthew 8:17"
   ],
@@ -3430,8 +3430,10 @@
    "youtube"
   ],
   "note": "Its Reel kept its day; the Short gave way to the clothing clips on 23 December 2026. In Buffer as draft 6b27218c8853afb10bf7bada: give the draft its date rather than make a second post. Repaired video since 23 December 2026. Moved to the evening place on 24 December 2026 (two Shorts a day to 6 January).",
-  "buffer_draft": "6b27218c8853afb10bf7bada",
-  "repaired": true
+  "repaired": true,
+  "was_day": "2026-12-23",
+  "held": true,
+  "held_note": "24 December 2026: its Short gave its place to film-get-up-and-walk. The video is ready for a later place (a new post is needed, the old one is used)."
  },
  {
   "id": "matthew-10-8",
@@ -5216,7 +5218,6 @@
  {
   "id": "reel-1-john-5-14-15-short",
   "kind": "short",
-  "day": "2026-12-26",
   "slot": "evening",
   "topic": "Does God hear me when I pray?",
   "layout": "person",
@@ -5252,7 +5253,10 @@
   "channels": [
    "youtube"
   ],
-  "repaired": true
+  "repaired": true,
+  "was_day": "2026-12-26",
+  "held": true,
+  "held_note": "24 December 2026: its Short gave its place to film-touch-his-cloak. The video is ready for a later place (a new post is needed, the old one is used)."
  },
  {
   "id": "christmas-film-short",
@@ -6215,5 +6219,99 @@
    "youtube"
   ],
   "note": "Booked by \"Grow followers and book sales\"."
+ },
+ {
+  "id": "film-get-up-and-walk",
+  "kind": "short",
+  "day": "2026-12-23",
+  "series": "film",
+  "layout": "gospel-film",
+  "ai": true,
+  "topic": "He asked for a coin. He got up and walked!",
+  "verses": [
+   "Acts 3:6"
+  ],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/get-up-and-walk-14s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c890fa2e584b19b54d6d3",
+    "seconds": 13.75
+   }
+  ],
+  "youtube": {
+   "title": "He asked for a coin. He got up and walked! | Acts 3:6",
+   "description": "Pray for somebody who is sick, tonight and free: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=get-up-and-walk\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nHe asked for a coin. He got up and walked.\n\n“Silver or gold I do not have, but what I have I give you: In the name of Jesus Christ of Nazareth, get up and walk!” (Acts 3:6)\n\nPut this in your church chat, and ask everybody: who can we pray for today?\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle. The people, the pictures and the music are made with AI. The words are from the Bible (Berean Standard Bible).\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#Jesus #BibleStory #PrayForTheSick",
+   "categoryId": "1",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). From /mnt/project-files/shop-reels/vision-film/gospel-films/; last version, said by its film thread. YouTube only until he says otherwise. Took the place of matthew-8-17-short."
+ },
+ {
+  "id": "film-what-do-you-want",
+  "kind": "short",
+  "day": "2026-12-25",
+  "series": "film",
+  "layout": "gospel-film",
+  "ai": true,
+  "topic": "What do you want Me to do for you?",
+  "verses": [
+   "Mark 10:51",
+   "Hebrews 13:8"
+  ],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/what-do-you-want-me-to-do-for-you-30s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c8910e38776fb6ffd2aaf",
+    "seconds": 30
+   }
+  ],
+  "youtube": {
+   "title": "“What do you want Me to do for you?” Jesus is still asking | Mark 10:51",
+   "description": "Tell Him tonight, with a free prayer: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=what-do-you-want\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nImagine you cannot see. Then you hear Him ask you: “What do you want Me to do for you?” (Mark 10:51)\n\n“Jesus Christ is the same yesterday and today and forever.” (Hebrews 13:8) He is still asking.\n\nWhat would you say to Him? Ask everybody at your table the same question.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle. The people, the pictures and the music are made with AI. The words are from the Bible (Berean Standard Bible).\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#Jesus #BibleStory #PrayForTheSick",
+   "categoryId": "1",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). From /mnt/project-files/shop-reels/vision-film/gospel-films/; last version, said by its film thread. YouTube only until he says otherwise. Took the place of book-is-it-my-fault."
+ },
+ {
+  "id": "film-touch-his-cloak",
+  "kind": "short",
+  "day": "2026-12-26",
+  "series": "film",
+  "layout": "gospel-film",
+  "ai": true,
+  "topic": "What if I only touch His cloak?",
+  "verses": [
+   "Mark 5:34"
+  ],
+  "channels": [
+   "youtube"
+  ],
+  "media": [
+   {
+    "url": "https://raw.githubusercontent.com/gmarsland/howtopray-instagram/main/media/films/what-if-i-only-touch-his-cloak-10s.mp4",
+    "type": "video",
+    "buffer_asset": "6b2c8912a2e584b19b54d6d7",
+    "seconds": 10
+   }
+  ],
+  "youtube": {
+   "title": "What if I only touch His cloak? | Mark 5:34",
+   "description": "Are you the one who is sick? Pray here, free: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=touch-his-cloak\nA link cannot be pressed in a Short, so type the address you see in the film into your phone.\n\nWhat if I only touch His cloak?\n\n“Daughter,” said Jesus, “your faith has healed you. Go in peace and be free of your affliction.” (Mark 5:34)\n\nSend this to someone who has been sick for a long time, and pray for them by name.\n\nRead by Graham Marsland, from the audiobook of How to Pray for the Sick and Expect a Miracle. The people, the pictures and the music are made with AI. The words of Jesus are from the Bible (Berean Standard Bible).\n\nIf you are still sick, you are not to blame.\n\nJesus is the healer.\nKeep seeing your doctor.\n\n#Jesus #BibleStory #PrayForTheSick",
+   "categoryId": "1",
+   "isAiGenerated": true,
+   "madeForKids": false
+  },
+  "note": "Graham, 24 December 2026, 1.48 pm Melbourne: \"add the films to the page\" (YouTube). From /mnt/project-files/shop-reels/vision-film/gospel-films/; last version, said by its film thread. YouTube only until he says otherwise. Took the place of reel-1-john-5-14-15-short."
  }
 ]
