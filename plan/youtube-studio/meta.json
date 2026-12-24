@@ -35,7 +35,8 @@
   "asset": "6b2d17eb2549fc126c0d9ba7",
   "by": "studio",
   "commit": "574168e47855a747edb3e79df3accbe659b815af",
-  "replaces_studio_id": null
+  "replaces_studio_id": null,
+  "id": "bs7awhX7c9s"
  },
  "l-roses": {
   "title": "Who came to see you when you were sick? Somebody came!",
@@ -44,7 +45,8 @@
   "title_form": "answer",
   "file": "media/repaired/clips-v2/l-roses-v2.mp4",
   "asset": "6b2d0cd12549fc126c0d8b4d",
-  "by": "studio"
+  "by": "studio",
+  "id": "CgAj143WKwo"
  },
  "k-elephant": {
   "title": "What if I don’t believe in God? The elephant in the room",
@@ -64,7 +66,8 @@
   "title_form": "answer",
   "file": "media/repaired/impossible-choir/i-bus-v4.mp4",
   "asset": "6b2cf8aa2b17905d139e0137",
-  "by": "studio"
+  "by": "studio",
+  "id": "dRKsk3ct8Bg"
  },
  "l-rain": {
   "title": "Can I pray for you? Five words to a stranger in the rain",
@@ -82,7 +85,8 @@
   "title_form": "answer",
   "file": "media/repaired/clips-v3/l-knit-v2.mp4",
   "asset": "6b2d11d0a757e353b427e194",
-  "by": "studio"
+  "by": "studio",
+  "id": "EWyx7AgSTVg"
  },
  "k-wedding": {
   "title": "Can I come to God like this? One muddy boy at a wedding",
@@ -113,7 +117,8 @@
   "title_form": "question",
   "file": "media/repaired/imp-v2/calendar-v2.mp4",
   "asset": "6b2d4d1f10687ba0faffb2ae",
-  "by": "studio"
+  "by": "studio",
+  "id": "bMEX23qErM0"
  },
  "l-lion": {
   "title": "What if I’m frightened? Go anyway. A prayer for fear",
@@ -131,7 +136,8 @@
   "title_form": "question",
   "file": "media/repaired/impossible-choir/i-card-v4.mp4",
   "asset": "6b2d0b9ba058d7495b46b5a3",
-  "by": "studio"
+  "by": "studio",
+  "id": "2EwZc-KhjwM"
  },
  "i-mat": {
   "title": "Can I still come home? Love runs all the way! (Luke 15:20)",
@@ -140,7 +146,8 @@
   "title_form": "answer",
   "file": "media/repaired/impossible-choir/i-mat-v4.mp4",
   "asset": "6b2d0b9d2549fc126c0d897f",
-  "by": "studio"
+  "by": "studio",
+  "id": "BSZtivIcLaM"
  },
  "k-conga": {
   "title": "Does my job count? For everyone who only brings the tea",
@@ -160,7 +167,8 @@
   "title_form": "answer",
   "file": "media/repaired/impossible-choir/i-sign-v4.mp4",
   "asset": "6b2cf183a8521f015f9b321d",
-  "by": "studio"
+  "by": "studio",
+  "id": "tcxgijohy0k"
  },
  "k-rain": {
   "title": "Does God see me when I cry? (Psalm 56:8)",
@@ -171,7 +179,8 @@
   "asset": "6b2d17f46d3bd61a11276120",
   "by": "studio",
   "commit": "574168e47855a747edb3e79df3accbe659b815af",
-  "replaces_studio_id": null
+  "replaces_studio_id": null,
+  "id": "2SDPD-uwq6M"
  },
  "church1m": {
   "title": "Who is praying for the sick in your church? (a one minute film)",
@@ -190,7 +199,8 @@
   "title_form": "answer",
   "file": "media/repaired/learner-v4/e-lift-v4.mp4",
   "asset": "6b2d0d27a058d7495b46b7f5",
-  "by": "studio"
+  "by": "studio",
+  "id": "RIbpC908WiM"
  },
  "l-disco2": {
   "title": "What did her T-shirt say?",
@@ -199,7 +209,8 @@
   "title_form": "question",
   "file": "media/repaired/clips-v4/l-disco2-v3.mp4",
   "asset": "6b2d18046d3bd61a1127613a",
-  "by": "studio"
+  "by": "studio",
+  "id": "jezrhsDquCg"
  },
  "l-fall": {
   "title": "Where will you wear your faith? Everywhere I go!",
@@ -208,7 +219,8 @@
   "title_form": "answer",
   "file": "media/repaired/clips-v2/l-fall-v2.mp4",
   "asset": "6b2d0da1a2e584b19b557bc3",
-  "by": "studio"
+  "by": "studio",
+  "id": "NhBBAlRz0Sc"
  },
  "l-arcade2": {
   "title": "Where did you read it? Watch the claw",
@@ -217,7 +229,8 @@
   "title_form": "question",
   "file": "media/repaired/clips-v2/l-arcade2-v2.mp4",
   "asset": "6b2d0d9fa2e584b19b557bc0",
-  "by": "studio"
+  "by": "studio",
+  "id": "Y0pKL8tHQvI"
  },
  "l-knee": {
   "title": "The elephant knelt at the name of Jesus",
@@ -226,7 +239,8 @@
   "title_form": "answer",
   "file": "media/repaired/clips-v2/l-knee-v2.mp4",
   "asset": "6b2d0cd16d3bd61a11275069",
-  "by": "studio"
+  "by": "studio",
+  "id": "QMjSAWxP39g"
  },
  "b-coin": {
   "title": "Does God want to heal her? He tossed a coin to find out",
@@ -234,7 +248,8 @@
   "melbourne": "Jan 5, 2027 10:30 PM",
   "title_form": "question",
   "file": "media/repaired/book-v3/b-coin-v4.mp4",
-  "by": "studio"
+  "by": "studio",
+  "id": "o1jjqjPiuPQ"
  },
  "i-blanket": {
   "title": "Is there room for me? One coat, one washing line, and snow",
@@ -242,7 +257,8 @@
   "melbourne": "Jan 6, 2027 6:15 PM",
   "title_form": "question",
   "file": "media/repaired/impossible-choir/i-blanket-v4.mp4",
-  "by": "studio"
+  "by": "studio",
+  "id": "gmMSiS_I2sc"
  },
  "b-mustard": {
   "title": "How much faith do I need? This much (Matthew 17:20)",
@@ -250,7 +266,8 @@
   "melbourne": "Jan 6, 2027 10:30 PM",
   "title_form": "question",
   "file": "media/repaired/book-v3/b-mustard-v4.mp4",
-  "by": "studio"
+  "by": "studio",
+  "id": "gIp6bdV8GaE"
  },
  "b-fault": {
   "title": "Is it my fault that I am sick? Every sign points at her",
@@ -258,7 +275,8 @@
   "melbourne": "Jan 7, 2027 10:30 PM",
   "title_form": "question",
   "file": "media/repaired/book-v3/b-fault-v4.mp4",
-  "by": "studio"
+  "by": "studio",
+  "id": "Hj0TwWWTH44"
  },
  "i-cushion": {
   "title": "How can I sleep in this? The cow has gone past the window",
@@ -266,7 +284,8 @@
   "melbourne": "Jan 8, 2027 6:15 PM",
   "title_form": "question",
   "file": "media/repaired/impossible-choir/i-cushion-v4.mp4",
-  "by": "studio"
+  "by": "studio",
+  "id": "ZP_WVE4iHfI"
  },
  "b-seed": {
   "title": "What do I say when I pray for the sick? Watch the words fall",
@@ -274,7 +293,8 @@
   "melbourne": "Jan 9, 2027 6:15 PM",
   "title_form": "question",
   "file": "media/repaired/book-v3/b-seed-v4.mp4",
-  "by": "studio"
+  "by": "studio",
+  "id": "-gGDguh7Cmg"
  },
  "i-beanie": {
   "title": "How many hairs are left? God has counted all three (Luke 12:7)",
@@ -282,7 +302,8 @@
   "melbourne": "Jan 10, 2027 6:15 PM",
   "title_form": "question",
   "file": "media/repaired/impossible-choir/i-beanie-v4.mp4",
-  "by": "studio"
+  "by": "studio",
+  "id": "gXD3FtRIFFM"
  },
  "sf-tell": {
   "title": "The best “no” in the Bible: go home and tell them (Mark 5:19)",
@@ -290,7 +311,8 @@
   "melbourne": "Jan 7, 2027 6:15 PM",
   "title_form": "answer",
   "file": "media/short-films/clips/tell.mp4",
-  "by": "studio"
+  "by": "studio",
+  "id": "z9EBVvdWDuo"
  },
  "sf-hides": {
   "title": "Should I clean up first? Jesus is already in the kitchen (Luke 19:5)",
@@ -298,7 +320,8 @@
   "melbourne": "Jan 8, 2027 10:30 PM",
   "title_form": "answer",
   "file": "media/short-films/clips/hides.mp4",
-  "by": "studio"
+  "by": "studio",
+  "id": "ZkZCArH-myc"
  },
  "sf-queue": {
   "title": "Who looks after the nurse? A prayer for carers",
@@ -306,7 +329,8 @@
   "melbourne": "Jan 9, 2027 10:30 PM",
   "title_form": "answer",
   "file": "media/short-films/clips/queue.mp4",
-  "by": "studio"
+  "by": "studio",
+  "id": "Q5mUiGs3mTo"
  },
  "sf-boat": {
   "title": "Which one walked on the water? Only the wet one (Matthew 14:29)",
@@ -314,6 +338,20 @@
   "melbourne": "Jan 10, 2027 10:30 PM",
   "title_form": "answer",
   "file": "media/short-films/clips/boat.mp4",
+  "by": "studio",
+  "id": "_i44Pd-5K4Y"
+ },
+ "full-movie": {
+  "title": "My friend is sick. What do I say? | Whose door will you knock on? (Full movie)",
+  "desc": "What now? One small step for the person you are thinking of: https://howtoprayforthesickandexpectamiracle.com/next?utm_source=youtube&utm_medium=video&utm_content=full-movie\nA free prayer you can say tonight for somebody who is sick: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=video&utm_content=full-movie\n\nIt is three in the morning, and one light is still on.\nHer friend is sick. She does not know what to say. She goes anyway.\n\nEleven minutes, one story, and one question at the end: whose door will you knock on? Watch it with somebody you love.\n\nWho needs the light next? Send it to one person. The film has its own page: https://howtoprayforthesickandexpectamiracle.com/watch/the-full-movie\n\nFOR AN EVENING TOGETHER (at home, or in a small group; it is free to show)\n1. Where did you see yourself?\n2. What did Jesus do that you did not expect?\n3. Who needs the light next?\n\n0:00 The night: one light is still on\n0:55 The morning\n1:25 The visit: what do I bring?\n2:40 The hospital: how do I pray?\n3:51 The friends\n5:41 Friday\n7:34 Sunday\n9:37 Next door\n\nThis is not a promise of healing. Jesus is the healer. Keep seeing your doctor. Ruth is a story we made. The people and places are made with AI.\n\n#myfriendissick #prayerforthesick #christianmovie",
+  "melbourne": "Dec 28, 2026 10:15 AM",
+  "title_form": "question",
+  "files": [
+   "media/repaired/full-movie/part-0.bin",
+   "media/repaired/full-movie/part-1.bin",
+   "media/repaired/full-movie/part-2.bin"
+  ],
+  "thumb": "media/repaired/full-movie/cover-wide.jpg",
   "by": "studio"
  }
 }
