@@ -1005,3 +1005,49 @@ video:focus, video:focus-visible { outline: 3px solid #f0d896; outline-offset: 3
 .lx-pass { padding-block: clamp(2.4rem, 5vw, 4rem); }
 .lx-pass .lx-tell { margin-top: 0; padding-top: 0; border: 0; }
 .lx-pass .lx-words { max-width: 46rem; margin: 1rem auto 0; text-align: center; }
+
+/* The page of one piece (24 December 2026): the back comes out of the picture, and the words fill a screen of their own. */
+.lx-leap { position: absolute; right: 4%; bottom: 4%; width: 36%; height: auto; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 10px; background: #efe9db; box-shadow: 0 18px 44px rgba(6, 14, 30, 0.5), 0 0 0 3px #f5f0e4; transform: rotate(4deg); z-index: 2; }
+.lx-gf .lx-leap { border-radius: 10px; inset: auto 4% 4% auto; }
+.lx-leap img { width: 100%; height: 100%; object-fit: cover; }
+.lx-leap:focus-visible { outline: 3px solid #13233f; outline-offset: 5px; }
+.lx-cine { position: relative; overflow: hidden; background: #13233f; color: #f5f0e4; padding: clamp(2.6rem, 6vw, 5.5rem) 0; margin-top: clamp(2rem, 4vw, 3.4rem); }
+.lx-cine-in { position: relative; }
+.lx-cine-w { max-width: 46rem; margin-inline: auto; text-align: center; }
+.lx-cine h2 { font-size: clamp(2.5rem, 7.6vw, 6rem); line-height: 1.02; letter-spacing: -0.015em; color: #f0d896; text-wrap: balance; overflow-wrap: break-word; }
+.lx-cine h2 span { display: inline-block; }
+.lx-cine-v { margin-top: 1.3rem; font: italic 1.3rem/1.5 var(--serif); color: #f5f0e4; }
+.lx-cine-r { margin-top: 0.7rem; font: 700 0.95rem var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: #d6b668; }
+.lx-cine-g { margin-top: 1.3rem; font-size: 1.12rem; line-height: 1.65; color: #e9e2d0; }
+.lx-cine .lx-scene, .lx-cine .lx-scene:first-child { width: min(100%, 21rem); aspect-ratio: 9 / 16; margin: 1.8rem auto 0; border-radius: 14px; box-shadow: 0 24px 60px rgba(4, 10, 24, 0.55); }
+.lx-cine :focus-visible { outline: 3px solid #f5f0e4; outline-offset: 3px; }
+.lx-rest { padding-top: clamp(2.2rem, 5vw, 4rem); }
+.lx-rest h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); color: var(--title); }
+@media (min-width: 960px) {
+  .lx-leap { width: 32%; }
+  /* no tile stands alone in its row, whatever the number of pictures */
+  .lx-gal { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .lx-gf { grid-column: span 3; }
+  .lx-gal > .lx-gf:first-child { aspect-ratio: 1; }
+  .lx-gf:first-child .g-z:first-child img { object-position: 50% 18%; }
+  .lx-gal.c2 .lx-gf { grid-column: 1 / -1; }
+  .lx-gal.c4 .lx-gf:nth-child(n + 2), .lx-gal.c6 .lx-gf:nth-child(n + 4), .lx-gal.c7 .lx-gf:nth-child(n + 2) { grid-column: span 2; }
+  .lx-rest { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+  .lx-rest .lx-acc { margin-top: 0; }
+  .lx-cine.film .lx-cine-in { display: grid; grid-template-columns: minmax(0, 1.25fr) auto; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+  .lx-cine.film .lx-cine-w { text-align: left; margin: 0; }
+  .lx-cine.film h2 { font-size: clamp(2.5rem, 5.4vw, 5rem); }
+  .lx-cine.film .lx-scene, .lx-cine.film .lx-scene:first-child { grid-column: auto; margin: 0; width: min(24rem, calc((100vh - 170px) * 0.5625)); min-width: 17rem; }
+}
+@media (max-width: 959px) {
+  .lx-gal { padding-inline: 0; }
+  .lx-gf, .lx-gf:first-child { flex-basis: 92%; border-radius: 0; }
+  .lx-gf:first-child { aspect-ratio: 4 / 4.6; }
+  .lx-gal .lx-gf { height: auto; aspect-ratio: 4 / 4.6; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lx-leap { animation: lx-leap 0.75s 0.35s cubic-bezier(0.2, 1.45, 0.4, 1) backwards; }
+  @keyframes lx-leap { from { transform: translate(-70%, -60%) rotate(-10deg) scale(0.3); opacity: 0; } }
+  .lx-cine.moves h2 span { transition: transform 0.55s cubic-bezier(0.2, 1.4, 0.4, 1), opacity 0.3s; transition-delay: calc(0.1s + var(--k) * 0.09s); }
+  .lx-cine.moves:not(.on) h2 span { transform: translateY(0.5em) scale(0.92); opacity: 0.3; }
+}

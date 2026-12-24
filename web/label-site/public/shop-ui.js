@@ -909,8 +909,10 @@
     return '<section class="lx-sec" id="in-the-film" aria-labelledby="film-in-h"><div class="sh-wide"><div class="lx-hd"><div><h2 id="film-in-h">The clothes in the film</h2><p class="lx-sub">Each one, in its own scene.</p></div></div>' +
       '<ul class="lx-start-grid">' + list.map(function (x) { return card(songGroup(x), { colour: x[1], sizes: '(min-width: 760px) 23vw, 46vw' }); }).join('') + '</ul></div></section>';
   }
+  var AGAIN = /^(candle|greeting)$/; // these two scenes are still the first ones; every other was filmed again (v2, 24 December 2026)
   function sceneTile(name, i) {
-    return '<figure class="lx-gf lx-scene" data-i="' + i + '"><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="/song/' + name + '-v1.webp" src="/song/' + name + '-v1.mp4" aria-label="A five second film of this piece, with a line from the song Somebody told me"></video>' +
+    var file = '/song/' + name + (AGAIN.test(name) ? '-v1' : '-v2');
+    return '<figure class="lx-gf lx-scene" data-i="' + i + '"><video data-scene playsinline muted loop preload="none" width="720" height="1280" poster="' + file + '.webp" src="' + file + '.mp4" aria-label="A five second film of this piece, with a line from the song Somebody told me"></video>' +
       '<div class="lx-scene-b"><button type="button" data-scene-play aria-label="Stop the film">Stop</button><button type="button" class="lx-sound" data-scene-sound>' + soundText(false) + '</button></div></figure>';
   }
   function scene() {
@@ -1227,10 +1229,12 @@
     var all = photosOf(ch.g, ch.c), max = 6;
     var list = ST.all || all.length <= max + 1 ? all : all.slice(0, max), n = list.length;
     GAL = all;
-    var film = sceneOf(ch.g, ch.c);
-    var h = '<div class="lx-gal" role="group" aria-label="' + esc('Pictures of ' + title(ch.g)) + '">' + list.map(function (ph, i) {
+    var film = told(ch.g) ? '' : sceneOf(ch.g, ch.c); // a piece with its own words plays its film beside them (cine)
+    var back = ch.g.base && !ch.g.quiet ? pics(ch.g, ch.c).back : null, bi = back ? all.map(function (p) { return p.src; }).indexOf(back.src) : -1;
+    var h = '<div class="lx-gal c' + (n + (film ? 1 : 0)) + '" role="group" aria-label="' + esc('Pictures of ' + title(ch.g)) + '">' + list.map(function (ph, i) {
       return (film && i === 1 ? sceneTile(film, 1) : '') + '<figure class="lx-gf" data-i="' + (film && i ? i + 1 : i) + '"><button type="button" class="g-z" data-z="' + i + '" aria-label="' + esc('See larger: picture ' + (i + 1) + ' of ' + all.length) + '">' +
         img(ph.src, ph.alt || title(ch.g), { eager: i < 2, sizes: '(min-width: 960px) 28vw, ' + (OWN.test(ph.src) ? '50vw' : '70vw'), w: 828, style: i === 0 ? 'view-transition-name: pp-hero' : '' }) + '</button>' +
+        (i === 0 && bi > 0 ? '<button type="button" class="g-z lx-leap" data-z="' + bi + '" aria-label="See the back, larger">' + img(back.src, '', { eager: true, sizes: '(min-width: 960px) 15rem, 40vw' }) + '</button>' : '') +
         (ph.caption ? '<figcaption>' + esc(ph.caption) + '</figcaption>' : '') + '</figure>';
     }).join('') + (film && n === 1 ? sceneTile(film, 1) : '') + '</div>';
     if (n > 1 || film) h += '<p class="lx-gal-n" aria-hidden="true"><span id="lx-gi">1</span> / ' + (n + (film ? 1 : 0)) + '</p>';
@@ -1317,14 +1321,20 @@
       '<li>' + ICONS.lock + 'Secure checkout by Fourthwall, in US dollars</li>' +
       '<li>' + ICONS.who + '<span>From Graham Marsland in Australia, who wrote the book <i>How to Pray for the Sick and Expect a Miracle</i></span></li></ul>' +
       '<div class="lx-tell one"><button type="button" class="btn line" data-tell="piece">Tell somebody about this one</button><p class="lx-tell-said" role="status"></p></div>';
+    return h;
+  }
+  // what a careful buyer reads before paying: under the picture and the button, not between them
+  function rest(ch) {
+    var g = ch.g, p = ch.p, w = p.words || {}, h = '<div class="sh-wide lx-rest"><div class="lx-rest-a"><h2>Before you buy</h2>';
     // There are no reviews yet, and none is ever invented: this says so, and says what a buyer can rely on in their place.
     h += '<div class="lx-true"><p><b>A new shop, and honest about it.</b> There are no reviews here yet, and we will never write our own.' +
       (p._file ? '' : ' The designs in the pictures are the real ones. The sizes and materials are the maker\u2019s own figures. A faulty piece is replaced or refunded.') + '</p><p><a href="/postage-and-returns">Postage, returns and how to reach us</a></p></div>';
     // Graham's own words as the founder (23 December 2026), on the piece that he bought. Never shown as a customer's review.
     if (g.key === 'heavyweight-hoodie--jesus-is-the-healer' && ch.c && ch.c.key === 'navy') h += '<blockquote class="lx-founder"><p>\u201cI ordered one and it fit and it\u2019s good.\u201d</p><cite>Graham Marsland, who wrote the book and began this label</cite></blockquote>';
-    h += '<div class="lx-acc">';
-    if (w.gospel || (w.more && w.more.length)) h += '<details open><summary>' + (p._file ? 'About it' : 'The words on it') + '</summary><div>' + (w.gospel ? '<p class="lead">' + esc(w.gospel) + '</p>' : '') +
-      (w.more || []).map(function (m) { return '<p>' + esc(m) + '</p>'; }).join('') + '</div></details>';
+    h += '</div><div class="lx-acc">';
+    var cine = told(g), more = (w.more || []).filter(function (m) { return !cine || m !== verseOf(g, w); });
+    if ((!cine && w.gospel) || more.length) h += '<details open><summary>' + (p._file ? 'About it' : cine ? 'What is on it' : 'The words on it') + '</summary><div>' + (w.gospel && !cine ? '<p class="lead">' + esc(w.gospel) + '</p>' : '') +
+      more.map(function (m) { return '<p>' + esc(m) + '</p>'; }).join('') + '</div></details>';
     h += sizeTable(g);
     if (w.receive) h += '<details><summary>' + (g.base ? 'Fabric and fit' : 'What you receive') + '</summary><div><p>' + esc(w.receive) + '</p></div></details>';
     if (careOf(g)) h += '<details><summary>Washing and care</summary><div><p>' + careOf(g) + '</p></div></details>';
@@ -1334,9 +1344,24 @@
     else h += '<details><summary>Postage and delivery</summary><div>' + postTable(g) + '<p>' + (postOf(g) ? 'Making it takes about 2 to 5 working days. After that, delivery takes about 3 to 7 working days inside the United States, and about 2 to 4 weeks to other countries.' : 'It is made for you' + madeIn(g) + ', then posted. The checkout shows the postage to your address before you pay.') + '</p>' +
       '<p>The checkout shows the exact postage and any tax before you pay. Some countries charge import duty, which the buyer pays. The checkout is in US dollars, and your bank changes it to your own money. Our shop partner, Fourthwall, takes the payment and posts your order to you.</p></div></details>' +
       '<details><summary>If something is wrong</summary><div><p>If the print is faulty or the piece is damaged, tell us within 30 days of receiving it, with a clear photograph. Fourthwall replaces it or refunds it.</p><p>Each piece is made for you, so it cannot be sent back because of its size' + (chartOf(g) ? '. Please look at the size guide first' : '') + '. If you notice a mistake soon after you order, the link in your confirmation email lets you change it until we begin to make it. Your rights under the law where you live stay the same.</p><p><a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/pages/returns-faq">The full returns page</a> \u00b7 <a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/contact">Write to us</a></p></div></details>';
-    h += '</div>';
-    h += '<p class="sh-small lx-fine">' + (p.scripture ? 'Scripture from the Berean Standard Bible. ' : '') + 'Nothing sold here is a promise of healing.</p>';
+    h += '<p class="sh-small lx-fine">' + (p.scripture ? 'Scripture from the Berean Standard Bible. ' : '') + 'Nothing sold here is a promise of healing.</p></div></div>';
     return h;
+  }
+  // The words of the piece, told as in the films (24 December 2026): the line in large letters, its verse, and the piece in its own scene.
+  function told(g) { var w = g.items[0].words || {}; return !!(g.wear && g.base && (g.label || g.hero) && w.gospel); }
+  function verseOf(g, w) { return (w.more || []).filter(function (m) { return g.ref && /\d+:\d+(-\d+)?\.?$/.test(m); })[0] || ''; }
+  function cine(ch) {
+    var g = ch.g, w = ch.p.words || {}; if (!told(g)) return '';
+    var film = sceneOf(g, ch.c), one = photosOf(g, ch.c)[0], v = verseOf(g, w);
+    var at = (/(?:[1-3] )?[A-Z][a-z]+ \d+:\d+(?:-\d+)?\.?$/.exec(v) || [''])[0], said = v.slice(0, v.length - at.length).trim(); // the words stay exact; three points show that the sentence began earlier or goes on
+    if (/^[a-z]/.test(said)) said = '\u2026 ' + said; if (/[,;]$/.test(said)) said += ' \u2026'; if (said.split('\u201c').length > said.split('\u201d').length) said += '\u201d';
+    return '<section class="lx-cine' + (film ? ' film' : '') + '" aria-labelledby="cine-h"><div class="lx-say-room" aria-hidden="true"' + (one ? ' style="background-image:url(&quot;' + esc(opt(one.src, 128)) + '&quot;)"' : '') + '></div><div class="sh-wide lx-cine-in">' +
+      '<div class="lx-cine-w"><h2 id="cine-h">' + esc(g.words).split(' ').map(function (t, k) { return '<span style="--k:' + k + '">' + t + '</span>'; }).join(' ') + '</h2>' +
+      (said ? '<p class="lx-cine-v">' + esc(said) + '</p><p class="lx-cine-r">' + esc(at) + '</p>' : '') + '<p class="lx-cine-g">' + esc(w.gospel) + '</p></div>' + (film ? sceneTile(film, 0) : '') + '</div></section>';
+  }
+  function cineLive() {
+    var c = $('.lx-cine'); if (!c || REDUCE || !('IntersectionObserver' in window)) return;
+    c.classList.add('moves'); new IntersectionObserver(function (es, me) { if (es[0].isIntersecting) { me.disconnect(); c.classList.add('on'); } }, { threshold: 0.25 }).observe(c);
   }
   // PART: the page has drawn itself from what it carried (window.lxOne, api/piece.mjs), and the whole list is still on its way
   var PART = false;
@@ -1371,7 +1396,7 @@
     if (ST.size) { var ch0 = chosen(); if (sizesOf(ch0.p, ch0.c).indexOf(ST.size) < 0) ST.size = ''; }
     box.innerHTML = '<div class="sh-wide">' + (S.sample ? SAMPLE_NOTE : '') +
       '<nav class="sh-crumbs" aria-label="Where you are"><a href="' + esc(shopHref()) + '">Shop</a><span aria-hidden="true">/</span><a id="lx-crumb" href="#"></a></nav>' +
-      '<div class="lx-pd"><div class="lx-pd-media"></div><div class="lx-pd-info"></div></div></div><div class="lx-pd-after"></div>';
+      '<div class="lx-pd"><div class="lx-pd-media"></div><div class="lx-pd-info"></div></div></div><div class="lx-pd-cine"></div><div class="lx-pd-rest"></div><div class="lx-pd-after"></div>';
     document.body.classList.add('lx');
     var served = document.title;
     drawPiece();
@@ -1386,10 +1411,15 @@
     var ch = chosen(), g = ch.g;
     var media = $('.lx-pd-media'), inf = $('.lx-pd-info');
     media.innerHTML = gallery(ch); inf.innerHTML = info(ch);
+    var ci = $('.lx-pd-cine'), re = $('.lx-pd-rest'), html = cine(ch), fresh = !re.innerHTML;
+    if (ci.told !== html) { ci.told = html; ci.innerHTML = html; cineLive(); scene(); }
+    var open = $$('details[open] > summary', re).map(function (e) { return e.textContent; });
+    re.innerHTML = rest(ch);
+    if (!fresh) $$('details', re).forEach(function (e) { e.open = open.indexOf($('summary', e).textContent) >= 0; });
     var first = $('img', media); if (first) first.classList.remove('fd'); // it stands on the page already: no second fading in
     var cr = $('#lx-crumb'); if (cr) { cr.textContent = CAT_NAME[g.cat] || 'Shop'; cr.setAttribute('href', shopHref('cat=' + g.cat, '#shop-all')); }
     afterPiece(g);
-    shown(media); galWatch(); scene(); setPrice(); watchAdd(); teamSum();
+    shown(media); galWatch(); if (!ci.told) scene(); setPrice(); watchAdd(); teamSum();
     var sb = $('#sh-stick b'); if (sb) sb.textContent = title(g);
     try { history.replaceState(history.state, '', groupHref(g, ch.c && ch.c.key)); } catch (e) { /* sandbox */ }
     document.title = title(g) + (g.label || g.hero ? ' · ' + g.kind : '') + (title(g) === 'Jesus is the healer' ? '' : ' · Jesus is the healer');
