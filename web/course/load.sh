@@ -24,3 +24,4 @@ cat <<X
 }));
 await import('./course/step.mjs');
 X
+# The result is committed too (course-load.mjs), and the website holds only a few lines that fetch it from that second commit.
