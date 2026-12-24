@@ -1399,6 +1399,7 @@
   function linesOf(g) { return GROUPS.filter(function (h) { return h.kind === g.kind && h.quiet === g.quiet; }); }
   // the same piece with the other size of code
   function otherBack(g) { return GROUPS.filter(function (h) { return g.label && h.kind === g.kind && h.lineKey === g.lineKey && h.quiet !== g.quiet; })[0] || null; }
+  var SENDI = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 10 14M21 3l-6.5 18L10 14 3 9.5z"/></svg>';
   function gallery(ch) {
     var all = photosOf(ch.g, ch.c), max = 6;
     var list = ST.all || all.length <= max + 1 ? all : all.slice(0, max), n = list.length;
@@ -1412,6 +1413,7 @@
         (ph.caption ? '<figcaption>' + esc(ph.caption) + '</figcaption>' : '') + '</figure>';
     }).join('') + (film && n === 1 ? sceneTile(film, 1) : '') + '</div>';
     if (n > 1 || film) h += '<p class="lx-gal-n" aria-hidden="true"><span id="lx-gi">1</span> / ' + (n + (film ? 1 : 0)) + '</p>';
+    h += '<div class="lx-tell lx-onpic"><button type="button" class="lx-send" data-tell="piece" aria-label="Send this piece to somebody">' + SENDI + '<span>Send</span></button><p class="lx-tell-said" role="status"></p></div>';
     if (n < all.length) h += '<p class="g-more"><button type="button" class="btn line" data-gmore>See all ' + all.length + ' pictures</button></p>';
     if ((ch.g.ai && !ch.g.quiet) || shotOf(ch.g, ch.c)) h += '<p class="sh-small g-ai">Some pictures show the real design in a scene made with artificial intelligence.</p>';
     return h;
@@ -1695,13 +1697,45 @@
     var pp = pics(g, c), ph = pp.back || pp.a;
     var key = v ? v.id : g.key + '|' + o.join('|');
     var line = BAG.filter(function (l) { return l.k === key; })[0];
+    NEWLINE = line ? BAG.indexOf(line) : BAG.length;
     if (line) line.q = Math.min(20, line.q + n);
     else BAG.push({ k: key, v: v ? v.id : '', slug: g.piece.slug, g: g.key, t: g.label || g.hero ? g.kind : title(g), o: o.join(', ') || g.words || '', p: v && v.p != null ? v.p : p.price, im: ph ? ph.src : p.image, q: n });
   }
   function inBag() {
     var g = ST.g;
     count('Bag: ' + g.piece.slug + (g.label ? ', ' + g.lineKey : ''));
-    say(''); saveBag(); drawBag(); openBag(); teamSum();
+    var pic = seenPic(), from = pic && pic.getBoundingClientRect(), src = pic && (pic.currentSrc || pic.src);
+    say(''); saveBag(); drawBag(); openBag(); teamSum(); if (from) flyIn(src, from);
+  }
+  // ---------- small movements where a hand touches; none of them for people who asked for less movement ----------
+  // the picture on the screen; if none is there, the button that was pressed has no picture to send
+  function seenPic() {
+    if (REDUCE) return null;
+    return $$('.lx-gal .lx-gf img').filter(function (e) { var q = e.getBoundingClientRect(); return !e.closest('.lx-leap') && q.width && q.left > -q.width / 2 && q.right < innerWidth + q.width / 2 && q.bottom > 80 && q.top < innerHeight - 80; })[0] || null;
+  }
+  // the piece leaves its picture and lands in its line in the bag
+  function flyIn(src, from) {
+    var li = NEWLINE != null && $$('.bag-li img', BAGD)[NEWLINE], el = document.createElement('img');
+    if (!li || !el.animate || !el.showPopover) return;
+    var q = li.getBoundingClientRect(), d = BAGD.getBoundingClientRect(), left = innerWidth - d.width + (q.left - d.left);
+    if (q.top > innerHeight - 40) return;
+    el.src = src; el.alt = ''; el.className = 'lx-fly'; el.setAttribute('popover', 'manual'); el.setAttribute('aria-hidden', 'true');
+    el.style.cssText = 'left:' + left + 'px;top:' + q.top + 'px;width:' + q.width + 'px;height:' + q.height + 'px';
+    document.body.appendChild(el); try { el.showPopover(); } catch (e) { el.remove(); return; }
+    var k = Math.max(from.width / q.width, 1), dx = from.left + from.width / 2 - left - q.width / 2, dy = from.top + from.height / 2 - q.top - q.height / 2;
+    li.style.opacity = 0;
+    var end = function () { li.style.opacity = ''; var f = el.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 180, fill: 'forwards' }); f.onfinish = f.oncancel = function () { el.remove(); }; };
+    var a = el.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px) scale(' + k + ')', opacity: 0.95 }, { transform: 'translate(' + dx * 0.45 + 'px,' + (dy * 0.45 - 40) + 'px) scale(' + (1 + (k - 1) * 0.35) + ') rotate(-4deg)', offset: 0.55 }, { transform: 'none', opacity: 1 }], { duration: 620, easing: 'cubic-bezier(0.3, 0.1, 0.2, 1)' });
+    a.onfinish = a.oncancel = end;
+  }
+  // a new colour spreads over the picture from below, where the colours are
+  function dye(old) {
+    var im = $('.lx-gal .lx-gf img'); if (REDUCE || !old || !im || !im.animate || old === (im.currentSrc || im.src)) return;
+    var box = im.parentNode, was = document.createElement('img'); was.src = old; was.alt = ''; was.className = 'lx-was'; was.setAttribute('aria-hidden', 'true'); box.insertBefore(was, im);
+    im.style.opacity = 0;
+    var go = function () { im.style.opacity = ''; var a = im.animate([{ clipPath: 'circle(0% at 14% 100%)' }, { clipPath: 'circle(150% at 14% 100%)' }], { duration: 640, easing: 'cubic-bezier(0.4, 0, 0.3, 1)' }); a.onfinish = a.oncancel = function () { was.remove(); }; };
+    var t = setTimeout(function () { t = 0; im.style.opacity = ''; was.remove(); }, 2500), start = function () { if (!t) return; clearTimeout(t); t = 0; go(); };
+    if (im.decode) im.decode().then(start, start); else start();
   }
   function addToBag() {
     var ch = chosen(), g = ch.g, p = ch.p, c = ch.c, sz = sizesOf(p, c);
@@ -1769,7 +1803,7 @@
 
   // ---------- the bag ----------
   // It lives in the buyer's own browser (localStorage). Nothing about the buyer is sent to us or stored by us.
-  var BAG = [], BAGD = null;
+  var BAG = [], BAGD = null, NEWLINE = null;
   var UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
   function loadBag() {
     var b = [];
@@ -1907,7 +1941,8 @@
     if ((b = c('[data-colour]'))) {
       ST.colour = b.getAttribute('data-colour'); say('');
       var ch = chosen(); if (ST.size && sizesOf(ch.p, ch.c).indexOf(ST.size) < 0) ST.size = '';
-      drawPiece('[data-colour="' + ST.colour + '"]'); return;
+      var pi = $('.lx-gal .lx-gf img:not(.lx-was)'), old = pi && (pi.currentSrc || pi.src);
+      drawPiece('[data-colour="' + ST.colour + '"]'); dye(old); return;
     }
     if ((b = c('[data-size]'))) {
       ST.size = b.getAttribute('data-size'); once('Size chosen');
