@@ -42,7 +42,7 @@ ${M.parts.map((p, i) => `<li><button type="button"><img src="${AT}p${i + 1}-v1.w
 <div class="nd-bar"><p></p><div><button type="button" data-do="pp" aria-label="Pause"></button><input type="range" min="0" max="100" step="1" value="0" aria-label="Place in the movie"><output>0:00</output></div></div>
 <div class="nd-last" hidden><h2>Who needs the light next?</h2><button type="button" class="b" data-nd-send>Send it to one person</button><a class="b line" href="${from('/next')}">What can I do now?</a><button type="button" class="b line" data-do="again">Watch it again</button><p role="status"></p></div>
 <button type="button" class="nd-x" aria-label="Close the movie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></dialog>
-<script type="application/json" id="nd-movie">${JSON.stringify({ title: M.title, long: M.long, say: M.say, parts: M.parts.map((p, i) => ({ t: p.t, f: `${AT}part-${i + 1}-v1.mp4`, p: `${AT}p${i + 1}-v1.webp`, s: p.s })) }).replace(/</g, '\\u003c')}</script>
+<script type="application/json" id="nd-movie">${JSON.stringify({ title: M.title, long: M.long, say: M.say, parts: M.parts.map((p, i) => ({ t: p.t, f: `${AT}part-${i + 1}-v${i === 6 ? 2 : 1}.mp4`, p: `${AT}p${i + 1}-v1.webp`, s: p.s })) }).replace(/</g, '\\u003c')}</script>
 `;
   t = t.slice(0, a) + main + t.slice(b);
   t = t.replace('<body class="wp">', '<body class="wp nd">').replace(/<script src="\/films\/watch-v1\/watch\.js[^>]*><\/script>/, () => `<script src="${AT}cinema.js?${V}" defer></script>`);
