@@ -1,0 +1,29 @@
+{ const $ = (s, r = document) => [...r.querySelectorAll(s)], OPENS = Date.parse('2027-01-01T08:00:00Z'), root = document.documentElement;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, thin = navigator.connection && navigator.connection.saveData;
+  let cents = 2500, timer;
+  const show = now => { const after = now >= OPENS; cents = after ? 10000 : 2500; $('[data-before]').forEach(e => e.hidden = after); $('[data-after]').forEach(e => e.hidden = !after);
+    clearTimeout(timer); if (!after && OPENS - now < 2e9) timer = setTimeout(show, OPENS - now + 50, OPENS); };
+  show(Date.now());
+  // The clock of a phone can be wrong, so the server's time decides.
+  fetch('/api/course/status').then(r => r.json()).then(s => s.now && show(s.now)).catch(() => {});
+  const count = name => window.va && va('event', { name });
+  const from = new URLSearchParams(location.search), source = ['utm_source', 'utm_medium', 'utm_campaign'].map(k => from.get(k)).filter(Boolean).join(' / ').slice(0, 120);
+  $('[name=source]').forEach(i => i.value = source);
+  $('[data-buy]').forEach(a => a.addEventListener('click', () => count('Course: button ' + a.dataset.buy)));
+  $('[data-checkout]').forEach(f => f.addEventListener('submit', async e => { e.preventDefault(); const b = f.querySelector('button'), m = f.querySelector('.msg'); if (b.getAttribute('aria-busy') === 'true') return;
+    b.setAttribute('aria-busy', 'true'); m.textContent = ''; count('Course: to the pay page');
+    try { const r = await fetch(f.action, { method: 'POST', headers: { accept: 'application/json', 'content-type': 'application/json' }, body: JSON.stringify({ source, cents }) }), d = await r.json();
+      if (d.ok) { location.href = d.url; return; } m.textContent = d.message; if (d.changed) show(OPENS); }
+    catch { m.textContent = 'The pay page did not open. Please try again in a minute.'; }
+    b.removeAttribute('aria-busy'); }));
+  addEventListener('pageshow', () => $('[aria-busy]').forEach(b => b.removeAttribute('aria-busy')));
+  if (from.get('checkout') === 'unavailable') $('[data-checkout] .msg')[0].textContent = 'The pay page did not open. Please try again in a minute.';
+  $('[data-again]').forEach(f => f.addEventListener('submit', async e => { e.preventDefault(); const p = f.querySelector('p'); p.textContent = 'One moment.';
+    try { p.textContent = (await (await fetch(f.action, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: f.email.value }) })).json()).message; } catch { p.textContent = 'That did not work. Please try again in a minute.'; } }));
+  // The shutters open as each week comes into view.
+  if (calm || !('IntersectionObserver' in window)) root.classList.add('still');
+  else { const o = new IntersectionObserver(l => l.forEach(x => { if (x.isIntersecting) { x.target.classList.add('on'); o.unobserve(x.target); } }), { rootMargin: '0px 0px -28% 0px' }); $('.week').forEach(w => o.observe(w)); }
+  // The street moves only for those who want it to.
+  const s = document.querySelector('.scene');
+  if (s && !calm && !thin) { const v = Object.assign(document.createElement('video'), { muted: true, loop: true, playsInline: true, src: '/films/course-v1/rain.mp4' }); v.style.opacity = 0;
+    v.addEventListener('playing', () => v.style.opacity = 1); s.append(v); new IntersectionObserver(([x]) => x.isIntersecting ? v.play().catch(() => {}) : v.pause()).observe(s); } }

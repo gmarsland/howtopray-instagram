@@ -1,0 +1,105 @@
+// The course "How to Pray for the Sick": its price, its days, the buyer's private link, the lessons and the emails.
+// Nothing about a buyer is stored here. Stripe keeps the payment, and the link is signed.
+//
+// Lessons are private files in the Blob store: course/00.mp4 (the welcome), course/01.mp4 and so on, with course/01.vtt for the words.
+// A lesson opens when its day has come AND its file is there. If the day comes without the file, the page says so and offers the money back.
+//   COURSE_SALE=off   closes the sale (Vercel, Settings, Environment Variables, then a new release)
+import { esc, secretFor, sign, safeEqual } from './util.js';
+import { stripe, stripeReady } from './stripe.js';
+import { resendReady, sendEmail } from './resend.js';
+
+// One moment for everything: midnight in Los Angeles, 3 am in New York, 7 pm on 1 January in Melbourne.
+export const OPENS = Date.parse('2027-01-01T08:00:00Z');
+const WEEK = 7 * 24 * 3600 * 1000;
+export const LESSONS = [
+  'The Key to Prayer', 'The God Who Heals', 'By His Stripes', 'Lay Hands on the Sick', 'He Sent His Word', 'Ask', 'Expectation', 'No Doubt',
+  'Do Not Let Me Be Put to Shame', 'In the Name of Jesus Christ of Nazareth', 'Moved with Compassion', 'How to Pray for the Sick',
+  'What I Have Seen', 'When You Do Not See It Yet', 'Go',
+].map((title, n) => ({ n, title, opens: OPENS + Math.floor(n / 2) * WEEK }));
+
+export const saleOn = () => process.env.COURSE_SALE !== 'off' && stripeReady();
+export const price = (now = Date.now()) => ({ cents: now < OPENS ? 2500 : 10000, currency: 'usd' });
+
+// ---- the link ----
+export function makeKey(id) {
+  const s = secretFor('course', 'STRIPE_SECRET_KEY');
+  return s && id ? id + '.' + sign(s, 'course:' + id) : null;
+}
+export function checkKey(key) {
+  if (typeof key !== 'string' || key.length > 400) return null;
+  const i = key.lastIndexOf('.'), s = secretFor('course', 'STRIPE_SECRET_KEY');
+  if (i < 1 || !s) return null;
+  const id = key.slice(0, i);
+  return safeEqual(key.slice(i + 1), sign(s, 'course:' + id)) ? id : null;
+}
+
+export const isCourse = (session) => session?.metadata?.product === 'course';
+export const isPaid = (session) => isCourse(session) && session.status === 'complete' && ['paid', 'no_payment_required'].includes(session.payment_status);
+export const readSession = (id) => stripe('GET', '/checkout/sessions/' + encodeURIComponent(id));
+
+// ---- the lessons ----
+async function files() {
+  if (!process.env.BLOB_READ_WRITE_TOKEN && !process.env.BLOB_STORE_ID) return new Map();
+  const { list } = await import('@vercel/blob');
+  const r = await list({ prefix: 'course/', limit: 200 });
+  return new Map(r.blobs.map((b) => [b.pathname, b]));
+}
+// Links that stop working after some hours. The page asks for new ones when that happens.
+async function signer() {
+  const { issueSignedToken, presignUrl } = await import('@vercel/blob');
+  const want = Date.now() + 12 * 3600 * 1000;
+  const token = await issueSignedToken({ pathname: '*', operations: ['get'], validUntil: want }).catch(() => issueSignedToken({ pathname: '*', operations: ['get'] }));
+  const validUntil = Math.min(want, token.validUntil || want);
+  return async (pathname) => (await presignUrl(token, { operation: 'get', pathname, access: 'private', validUntil })).presignedUrl;
+}
+export async function lessons(now = Date.now(), { have = null, signWith = null } = {}) {
+  const due = LESSONS.some((l) => l.opens <= now);
+  const blobs = have || (due ? await files() : new Map());
+  let sign = signWith;
+  const link = async (path) => {
+    const b = blobs.get(path);
+    if (!b) return null;
+    if (!/\.private\.blob\.vercel-storage\.com\//.test(b.url || '')) return b.url;
+    sign = sign || await signer();
+    return sign(path);
+  };
+  const out = [];
+  for (const l of LESSONS) {
+    const name = 'course/' + String(l.n).padStart(2, '0');
+    if (l.opens > now) { out.push({ ...l, state: 'soon' }); continue; }
+    const video = await link(name + '.mp4');
+    out.push(video ? { ...l, state: 'open', video, captions: await link(name + '.vtt') } : { ...l, state: 'late' });
+  }
+  return out;
+}
+
+// ---- the emails ----
+const P = (html) => `<p style="margin:0 0 16px;">${html}</p>`;
+const FOOT = 'You bought the course at howtoprayforthesickandexpectamiracle.com.';
+function letter(subject, lines, button) {
+  const postal = process.env.POSTAL_ADDRESS || '';
+  return {
+    subject,
+    html: `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0;background:#f3f5f9;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-top:4px solid #a98431;"><tr><td style="padding:28px;font:17px/1.6 Georgia,'Times New Roman',serif;color:#262a31;">${P(esc(lines[0]))}<p style="margin:22px 0;"><a href="${esc(button[1])}" style="display:inline-block;background:#1f3a63;color:#ffffff;text-decoration:none;font:bold 17px Arial,sans-serif;padding:14px 22px;border-radius:6px;">${esc(button[0])}</a></p>${lines.slice(1).map((l) => P(esc(l))).join('')}</td></tr><tr><td style="padding:0 28px 28px;font:13px/1.5 Arial,sans-serif;color:#5a6371;">${esc(FOOT)}${postal ? '<br>' + esc(postal) : ''}</td></tr></table></td></tr></table></body></html>`,
+    text: [lines[0], button.join(': '), ...lines.slice(1), FOOT, postal].filter(Boolean).join('\n\n') + '\n',
+  };
+}
+export function linkEmail(link, now = Date.now()) {
+  const before = now < OPENS;
+  return letter(before ? 'Your place in the course is kept' : 'Your course is open', [
+    before ? 'Thank you. Your place in the course How to Pray for the Sick is kept. This button opens your own page:' : 'Thank you. The course How to Pray for the Sick is yours. This button opens your own page:',
+    before ? 'The Welcome and Lesson One open on Friday, 1 January 2027 (midnight in Los Angeles, 3 am in New York, 8 am in London, 7 pm in Melbourne). After that two lessons open each Friday, until the last one on 19 February.' : 'Two lessons open each Friday, from 1 January to 19 February 2027. Your page shows which ones are open.',
+    'You watch on your own page, on a phone, a tablet or a computer. There is no password. Keep this email: the button is the way back to your page, and it is only for you.',
+    'If a lesson does not open on its day, reply to this email and you will have all your money back. If you change your mind for any reason, reply by 31 January 2027 and you will have all your money back.',
+    'Please keep seeing your doctor, and ask everyone you pray for to do the same.',
+    'Jesus is the healer.', 'Graham Marsland',
+  ], ['Open my course', link]);
+}
+// The same payment can arrive here twice (from Stripe, and when the buyer comes back). Resend sends one email for one idempotency key.
+export async function sendLink(session, origin, again = '') {
+  const to = session.customer_details?.email, key = makeKey(session.id);
+  if (!to || !key || !resendReady()) { console.error('course: the link was not emailed', !!to, !!key, resendReady()); return false; }
+  const r = await sendEmail({ to, ...linkEmail(origin + '/course/watch#' + key), idempotencyKey: 'course-link-' + session.id + again });
+  if (!r.ok) console.error('course: email failed', r.status, r.data && r.data.message);
+  return r.ok;
+}

@@ -1,0 +1,60 @@
+// node --test, with SITE_COPY = a folder that holds the site's api/ and lib/ (Stripe and the post are pretend ones there).
+import { test, mock } from 'node:test';
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+const at = process.env.SITE_COPY + '/';
+process.env.STRIPE_SECRET_KEY = 'pretend'; process.env.LINK_SECRET = 'pretend-link'; process.env.STRIPE_WEBHOOK_SECRET = 'pretend-hook';
+const course = await import(at + 'lib/course.js'), { calls, box } = await import(at + 'lib/stripe.js'), { mails } = await import(at + 'lib/resend.js');
+const post = async (name, body, headers = {}) => (await import(at + `api/${name}.js`)).POST(new Request('https://x.test/', { method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json', ...headers }, body: typeof body === 'string' ? body : JSON.stringify(body) }));
+const O = course.OPENS, clock = (t) => mock.timers.enable({ apis: ['Date'], now: t }), done = () => mock.timers.reset();
+const ID = 'cs_test_abcdefghijklmnop', session = (o = {}) => ({ id: ID, status: 'complete', payment_status: 'paid', created: Math.floor(Date.now() / 1000), metadata: { product: 'course' }, customer_details: { email: 'buyer@example.com' }, ...o });
+
+test('the price changes at the moment, and not before', async () => {
+  box.answer = () => ({ ok: true, status: 200, data: { url: 'https://pay' } });
+  for (const [t, cents] of [[O - 9 * 86400e3, 2500], [O - 1, 2500], [O, 10000], [O + 1e9, 10000]]) {
+    clock(t); calls.length = 0;
+    assert.equal((await post('course/checkout', { source: 'a' })).status, 200);
+    const p = calls[0].params, d = p.line_items[0].price_data; done();
+    assert.equal(d.unit_amount, cents); assert.equal(d.tax_behavior, 'inclusive'); assert.equal(p.managed_payments.enabled, 'true'); assert.equal(p.allow_promotion_codes, undefined);
+    assert.equal(/pre-order/.test(d.product_data.name), t < O);
+    if (t === O - 1) assert.equal(p.expires_at, Math.floor((t + 31 * 60e3) / 1000));
+  }
+});
+test('an old page never leads to a higher price without a word', async () => {
+  clock(O + 1); const r = await post('course/checkout', { cents: 2500 }); done();
+  assert.equal(r.status, 409); assert.equal((await r.json()).changed, true);
+});
+test('a refused look is sent again without it; a broken Stripe says so', async () => {
+  calls.length = 0; box.answer = ({ params }) => params.branding_settings ? { ok: false, status: 400 } : { ok: true, data: { url: 'https://pay' } };
+  assert.equal((await post('course/checkout', {})).status, 200); assert.equal(calls.length, 2);
+  box.answer = () => ({ ok: false, status: 500 }); assert.equal((await post('course/checkout', {})).status, 502);
+});
+test('the sale can be closed', async () => { process.env.COURSE_SALE = 'off'; assert.equal((await post('course/checkout', {})).status, 409); delete process.env.COURSE_SALE; });
+test('links: only the right one opens, and only for a paid course', async () => {
+  const k = course.makeKey(ID); assert.equal(course.checkKey(k), ID); assert.equal(course.checkKey(k.slice(0, -1) + (k.endsWith('A') ? 'B' : 'A')), null); assert.equal(course.checkKey('x'), null); assert.equal(course.checkKey(null), null);
+  box.answer = () => ({ ok: true, data: session() }); clock(O - 1e6); mails.length = 0;
+  let r = await post('course/open', { key: k }); assert.equal(r.status, 200); let d = await r.json(); assert.ok(d.lessons.every((l) => l.state === 'soon' && !l.video)); assert.equal(mails.length, 0);
+  assert.equal((await post('course/open', { session_id: ID })).status, 200); assert.equal(mails.length, 1); done();
+  for (const [bad, why] of [[{ payment_status: 'unpaid' }, 'waiting'], [{ metadata: { product: 'audiobook' } }, 'link'], [{ status: 'open', payment_status: 'unpaid' }, 'link']]) { box.answer = () => ({ ok: true, data: session(bad) }); r = await post('course/open', { session_id: ID }); assert.equal(r.status, 403); assert.equal((await r.json()).why, why); }
+  assert.equal((await post('course/open', {})).status, 403); assert.equal((await post('course/open', { session_id: '../customers' })).status, 403);
+  box.answer = () => ({ ok: false, status: 500 }); assert.equal((await post('course/open', { key: k })).status, 503);
+});
+test('lessons open by day, and a missing one says that it is late', async () => {
+  const have = new Map(['00', '02'].map((n) => ['course/' + n + '.mp4', { pathname: 'course/' + n + '.mp4', url: 'https://a.private.blob.vercel-storage.com/' }])), signWith = async (p) => 'signed:' + p;
+  const s = async (t) => (await course.lessons(t, { have, signWith })).map((l) => l.state);
+  assert.deepEqual((await s(O - 1)).slice(0, 3), ['soon', 'soon', 'soon']); assert.deepEqual((await s(O)).slice(0, 4), ['open', 'late', 'soon', 'soon']); assert.deepEqual((await s(O + 7 * 86400e3)).slice(0, 5), ['open', 'late', 'open', 'late', 'soon']);
+  assert.equal((await course.lessons(O, { have, signWith }))[0].video, 'signed:course/00.mp4');
+  const last = course.LESSONS[14]; assert.equal(new Date(last.opens).toISOString(), '2027-02-19T08:00:00.000Z'); assert.ok(course.LESSONS.every((l) => new Date(l.opens).getUTCDay() === 5));
+});
+test('Stripe’s message sends the course email once, and leaves other sales alone', async () => {
+  const send = (o, good = true) => { const raw = JSON.stringify(o), t = Math.floor(Date.now() / 1000); return post('audiobook/webhook', raw, { 'stripe-signature': `t=${t},v1=${good ? crypto.createHmac('sha256', 'pretend-hook').update(`${t}.${raw}`).digest('hex') : 'aa'}` }); };
+  mails.length = 0; const e = (type, o) => ({ type, data: { object: session(o) } });
+  assert.equal((await send(e('checkout.session.completed'))).status, 200); assert.equal(mails.length, 1); assert.match(mails[0].text, /\/course\/watch#cs_test_/); assert.equal(mails[0].idempotencyKey, 'course-link-' + ID);
+  assert.equal((await send(e('checkout.session.completed'), false)).status, 400); await send(e('checkout.session.completed', { payment_status: 'unpaid' })); assert.equal(mails.length, 1);
+  assert.equal(await (await send(e('checkout.session.completed', { metadata: { product: 'audiobook' } }))).text(), 'audiobook step'); assert.equal(await (await send(e('checkout.session.completed', { metadata: { product: 'church-pack' } }), false)).text(), '{"ok":false}');
+});
+test('sending the link again says the same to everyone', async () => {
+  mails.length = 0; box.answer = () => ({ ok: true, data: { data: [session()] } }); const a = await (await post('course/send-link', { email: 'buyer@example.com' })).text(); assert.equal(mails.length, 1);
+  box.answer = () => ({ ok: true, data: { data: [session({ metadata: { product: 'audiobook' } })] } }); assert.equal(await (await post('course/send-link', { email: 'other@example.com' })).text(), a); assert.equal(mails.length, 1);
+  assert.equal((await post('course/send-link', { email: 'no' })).status, 400);
+});

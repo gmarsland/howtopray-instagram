@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Your course: How to Pray for the Sick</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d1a2e">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Carlito:wght@400;700&display=swap">
+<style>/*COMMON*/
+main{min-height:80svh;padding-top:64px;background:linear-gradient(#0d1a2e,#13233f)}main .wrap{padding-block:clamp(30px,6vw,70px);max-width:980px}
+#next{font-size:21px;max-width:32em;margin:16px 0 0}.keep{border-left:3px solid var(--gold);padding:4px 0 4px 16px;margin:24px 0 0;max-width:36em}
+#player{margin:28px 0 0}#player video{width:100%;aspect-ratio:16/9;background:#000;display:block;border-radius:6px}#player h2{font-size:clamp(28px,4vw,42px);margin:16px 0 6px}
+#list{list-style:none;margin:36px 0 0;padding:0;border-top:1px solid #d6b66859}
+#list li{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid #d6b66859}
+#list .p{height:76px;display:grid;place-items:center;background:#0d1a2e;border-radius:4px}#list .p img{max-width:80%;max-height:80%}
+#list .open .p{background:radial-gradient(#6b4c1f,#1a2b49)}#list h2{letter-spacing:0;font:600 23px/1.2 var(--serif);margin:0}#list p{margin:4px 0 0;line-height:1.35}#list small{font:700 17px var(--sans);color:var(--gold)}
+#list .btn{grid-column:1/-1}@media(min-width:700px){#list li{grid-template-columns:96px 1fr auto}#list .btn{grid-column:auto;min-width:150px}}
+form div{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}form input{flex:1 1 240px;min-height:56px;font:19px var(--sans);padding:0 14px;border:1.5px solid #d6b668;border-radius:4px;background:#fff;color:#262a31}
+</style>
+</head>
+<body>
+<header id="bar"><a class="brand" href="/"><!--EMBLEM--><span>How to Pray for the Sick</span></a></header>
+<main><div class="wrap">
+  <h1 id="title" tabindex="-1">Your course</h1>
+  <p id="next" role="status">One moment. We are opening your page.</p>
+  <noscript><p>This page needs JavaScript to open your course.</p></noscript>
+  <div id="yours" hidden>
+    <p class="keep" id="keep">Your link is also in the email we sent you. Keep that email, or save this page. If it is not there in a few minutes, look in your junk folder.</p>
+    <section id="player" hidden aria-labelledby="now"><video controls playsinline preload="metadata"></video><h2 id="now"></h2><p id="step"></p></section>
+    <ol id="list"></ol>
+    <p class="keep">Please keep seeing your doctor, and ask everyone you pray for to do the same. For any question, or to have your money back, reply to the email with your link.</p>
+  </div>
+  <form id="again" action="/api/course/send-link" method="post" hidden><label for="em">Type the email address you paid with, and we will send your link again.</label><div><input id="em" name="email" type="email" autocomplete="email" required maxlength="254"><button class="btn" type="submit">Send my link</button></div><p role="status"></p></form>
+</div></main>
+<!--FOOTER-->
+<script>const STEPS = /*STEPS*/;
+/*SCRIPT*/</script>
+</body>
+</html>
