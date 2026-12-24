@@ -1,0 +1,14 @@
+/* READING RULES for every page. One file, linked last.
+   1. A long prayer and a Bible verse stand upright. Italic stays for one short line (subtitles, a single quotation in a head). */
+.prayer p,.prayer .words,.verse,.verse p,.pray-it{font-style:normal}
+.verse,.prayer{text-align:left}
+.verse{border-left:3px solid #b8913a}
+/* 2. No lonely last word */
+p,li,blockquote{text-wrap:pretty}
+h1,h2,h3,.lede{text-wrap:balance}
+/* 3. Air between things that touch: a verse under its paragraph, a list under its heading */
+body main p+blockquote.verse,body main .stack>p+.verse{margin-top:1rem}
+body main .stack>h2+ol,body main .stack>h2+ul,body main .stack>h3+ul,body main .stack>h3+ol{margin-top:1rem}
+body main .stack>p+h3,body main .stack>ul+h3,body main .stack>p+.days,body main .stack>p+section{margin-top:1.6rem}
+/* 4. Never a prayer cut in two on paper */
+@media print{.prayer,.verse{break-inside:avoid}}

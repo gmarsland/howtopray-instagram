@@ -1,0 +1,14 @@
+.tl-form{background:#13233f;color:#f5f0e4;padding:2.6rem 0 2.8rem}
+.tl-form .wrap{display:grid;gap:1.5rem;max-width:34rem}
+.tl-form label.f,.tl-form legend{display:block;font:600 1.45rem/1.2 var(--serif);color:#fffaf0;padding:0}
+.tl-form .f span{display:block;font:400 1rem/1.4 var(--sans,Carlito,sans-serif);color:#d5dcea;margin-top:.2rem}
+.tl-form input[type=text]{width:100%;min-height:50px;margin-top:.5rem;padding:.4rem .7rem;border:1.5px solid #d6b668;border-radius:4px;background:#0b142b;color:#fffaf0;font:500 1.15rem var(--serif)}
+.tl-form fieldset{border:0;margin:0;padding:0;display:grid;gap:.6rem}
+.tl-form fieldset div{position:relative}
+.tl-form [type=radio]{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0}
+.tl-form fieldset label{display:block;padding:.85rem 1rem;border:1.5px solid #d6b66880;border-radius:4px;font-size:1.12rem;line-height:1.35}
+.tl-form :checked+label{background:#d6b668;color:#13233f;border-color:#d6b668;font-weight:700}
+.tl-form :focus-visible,.tl-form :focus-visible+label{outline:3px solid #f7dc93;outline-offset:3px}
+.tl-letter{background:#f8f2e2;color:#13233f;padding:1.25rem 1.3rem;border-radius:3px;font:italic 1.18rem/1.55 var(--serif);margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.tl-row{display:grid;gap:.7rem}.tl-row .btn{width:100%;justify-content:center;background:#d6b668;color:#13233f;border-color:#d6b668}.tl-row .btn.line{background:#0b142b;color:#f5f0e4}
+.tl-small{color:#d5dcea;margin:0}

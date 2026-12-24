@@ -1,0 +1,27 @@
+/* One light, passed on: the page a friend opens. Uses /films/street-v1/street.css for the windows. */
+.pl .s-their .s-name{pointer-events:none}
+.pl-on{display:block;font:italic 600 max(16px,min(calc(var(--u)*.2),calc(var(--u)*1.55/var(--n,8))))/1.2 var(--serif);color:#f7dc93;text-shadow:0 1px 8px #060d1a,0 0 18px #060d1a;margin:.3em 0 0!important;overflow-wrap:anywhere}
+.pl .lede{max-width:22rem}
+.pl-far{font-family:var(--serif);font-style:italic;margin:.9rem 0 0;color:#f0d690!important}
+.pl-pray{background:#13233f;color:#f5f0e4;padding:3rem 0 2.6rem}
+.pl-pray h2{color:#fffaf0;font-size:clamp(1.8rem,7vw,2.4rem);line-height:1.12}
+.pl-pray .words{font:italic 500 1.36rem/1.52 var(--serif);margin:0;text-wrap:pretty}
+.pl-pray .words b{font-style:normal;font-weight:700;color:#f7dc93}
+.pl-pray cite{display:block;font-style:normal;font-weight:700;color:#f0d690;margin-top:.35rem}
+.pl-pray .pl-v{border-left:3px solid #d6b668;padding-left:1rem;font:italic 1.14rem/1.5 var(--serif);margin:0}
+.pl-care{color:#d5dcea;font-size:1rem;margin:0}
+.pl-next{padding-bottom:0}
+.pl-next h2{color:#fffaf0;font-size:clamp(1.9rem,7.6vw,2.5rem);line-height:1.1;margin:.3rem 0 0;text-shadow:0 3px 18px #060d1a}
+.pl-next .s-name{pointer-events:auto}
+.pl-after{position:relative;z-index:3;padding:0 0 2.6rem}
+.pl-after .btn{min-width:min(17.5rem,82vw)}
+.pl-send{display:grid;gap:.7rem;justify-items:center}
+.pl-msg{margin:0 0 .4rem;padding:1rem 1.1rem;background:#f8f2e2;color:#13233f!important;text-shadow:none!important;border-radius:3px;text-align:left;font:italic 1.08rem/1.5 var(--serif);overflow-wrap:anywhere;max-width:22rem}
+.pl [hidden]{display:none!important}
+.pl-small{font-size:1rem;margin:1rem 0 0}
+.pl .pl-msg.pl-msg{color:#13233f!important;text-shadow:none!important}
+.pl .lede,.pl-small,.pl-far{text-wrap:balance}
+.pl-pray h2{margin-bottom:1.3rem}.pl-pray .words+.words{margin-top:1rem}.pl-pray .pl-v{margin:1.8rem 0 1.4rem}
+
+/* long prayers stand upright: easier to read for tired eyes */
+.pl .words{font-style:normal}

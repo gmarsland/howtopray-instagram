@@ -1,0 +1,65 @@
+<!-- IN ONE HAND: the whole prayer on one screen, to read aloud beside a bed.
+     Any <a data-hold="them"> or <a data-hold="me"> opens it. /pray#hold and /pray#hold-me open it directly.
+     It uses the words that already stand on / and /pray. Nothing is sent or saved. -->
+<style>
+#hold{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#0b1530;color:#fbf5e6;overflow:hidden}
+#hold[open]{display:flex;flex-direction:column}
+#hold .hd-w{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;display:flex;padding:calc(env(safe-area-inset-top) + 18px) 22px 10px}
+#hold .hd-t{margin:auto;max-width:30em;font:400 var(--hs,22px)/1.42 Gelasio,Georgia,serif;outline:none}
+#hold .hd-t p{margin:0 0 .72em;font-style:normal;text-wrap:pretty;hyphens:manual}
+#hold .hd-t p:last-child{margin:0}
+#hold .hd-t b{font-weight:600;color:#f6dc94}
+#hold .hd-b{display:grid;grid-template-columns:3.4rem 3.4rem 1fr 1fr;gap:8px;padding:10px 16px calc(env(safe-area-inset-bottom) + 12px);border-top:1px solid #d6b66855}
+#hold button{min-height:48px;border:1.5px solid #d6b66899;border-radius:8px;background:none;color:#fbf5e6;font:700 1.05rem Carlito,Calibri,sans-serif;cursor:pointer}
+#hold button:focus-visible{outline:3px solid #f6dc94;outline-offset:2px}
+#hold .up{font-size:1.4rem}
+#hold-paper{display:none}
+.hold-go{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.4rem;margin:0 0 1rem;padding:.5rem 1rem;border-radius:10px;background:#d6b668;color:#0f1f3f!important;font:700 1.15rem Carlito,Calibri,sans-serif;text-decoration:none}
+@page{margin:16mm}
+@media print{
+ body>*:not(#hold-paper){display:none!important}
+ html,body{background:#fff!important}
+ #hold-paper{display:block;color:#000;font:400 25pt/1.42 Gelasio,Georgia,serif}
+ #hold-paper p{margin:0 0 .6em;font-style:normal;break-inside:avoid}
+ #hold-paper .ln{display:inline-block;min-width:5.2em;border-bottom:1.5pt solid #000}
+ #hold-paper footer{margin-top:1.4em;padding-top:.7em;border-top:1pt solid #888;font:400 11pt/1.4 Carlito,Calibri,sans-serif;color:#222}
+}
+</style>
+<dialog id="hold" aria-label="The prayer, on one page">
+  <div class="hd-w"><div class="hd-t" tabindex="-1"></div></div>
+  <div class="hd-b"><button type="button" data-z="-1" aria-label="Smaller letters">A</button><button type="button" class="up" data-z="1" aria-label="Larger letters">A</button><button type="button" data-print>Print it</button><button type="button" data-shut>Close</button></div>
+</dialog>
+<div id="hold-paper" aria-hidden="true"></div>
+<script>
+(function(){
+ var d=document.getElementById('hold'),t=d.querySelector('.hd-t'),w=d.querySelector('.hd-w'),paper=document.getElementById('hold-paper'),lock=null,who='them',own=0;
+ function val(s){var e=document.querySelector(s);return e?e.value.trim().replace(/[.\s]+$/,''):''}
+ function b(s){var x=document.createElement('b');x.textContent=s;return x.outerHTML}
+ function words(k,name,ask){
+  var plain=ask?'So I tell You plainly what I am asking: I ask You to '+b(ask)+'. ':'';
+  return k==='me'?[
+   'Father, thank You that You are the LORD who heals. Thank You that I can come to You just as I am, in the name of Jesus.',
+   'Your Word says that Jesus took up our infirmities and carried our diseases, and that by His stripes we are healed.',
+   'Jesus, when a man asked if You were willing, You said, “I am willing,” and You are the same yesterday and today and forever. '+plain+'I ask You to heal me completely.',
+   'In the name of Jesus Christ of Nazareth, I speak to this pain or sickness: go, now.',
+   'Thank You, Father, that You hear me. I expect You to do what You have said. All the glory goes to Jesus. Amen.'
+  ]:[
+   'Father, thank You that You are the LORD who heals. Your Word says that Jesus took up our infirmities and carried our diseases, and that by His stripes we are healed.',
+   'So I bring '+name+' to You now. Jesus, when a man asked if You were willing, You said, “I am willing,” and You are the same yesterday and today and forever. '+plain+'I ask You to heal '+name+' completely.',
+   'In the name of Jesus Christ of Nazareth, I speak to this pain or sickness: go, now.',
+   'Thank You, Father, that You hear me. I expect You to do what You have said. All the glory goes to Jesus. Amen.'];
+ }
+ function html(a){return a.map(function(x){return '<p>'+x+'</p>'}).join('')}
+ function ink(){var n=val('#name-them')||val('#name'),a=val(who==='me'?'#ask-me':'#ask-them');
+  t.innerHTML=html(words(who,b(n||'the one I love'),a));
+  paper.innerHTML=html(words(who,n?b(n):'<span class="ln">&nbsp;</span>',a))+'<footer>Please keep seeing your doctor. In an emergency, call emergency services first.<br>howtoprayforthesickandexpectamiracle.com/pray</footer>'}
+ function fit(){var s=30;do{t.style.setProperty('--hs',s+'px')}while(w.scrollHeight>w.clientHeight+1&&--s>=17);own=s}
+ function awake(){if(d.open&&'wakeLock' in navigator&&document.visibilityState==='visible')navigator.wakeLock.request('screen').then(function(l){lock=l;if(!d.open)l.release()}).catch(function(){})}
+ function open(k){who=k==='me'?'me':'them';ink();if(!d.open)d.showModal();fit();t.focus();awake();if(document.fonts)document.fonts.ready.then(function(){d.open&&fit()})}
+ document.addEventListener('click',function(e){var a=e.target.closest('[data-hold]');if(a){e.preventDefault();open(a.dataset.hold)}});
+ d.addEventListener('click',function(e){var x=e.target.closest('button');if(!x)return;if(x.dataset.z){own=Math.max(16,Math.min(44,own+2*x.dataset.z));t.style.setProperty('--hs',own+'px')}else if('print' in x.dataset){ink();window.print()}else d.close()});
+ d.addEventListener('close',function(){if(lock){lock.release();lock=null}if(/^#hold/.test(location.hash))history.replaceState(null,'',location.pathname+location.search)});
+ document.addEventListener('visibilitychange',awake);window.addEventListener('beforeprint',ink);window.addEventListener('resize',function(){d.open&&fit()});
+ ink();if(location.hash==='#hold')open('them');if(location.hash==='#hold-me')open('me');
+})();
+</script>

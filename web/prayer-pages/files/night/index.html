@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>You are awake. So is He. | How to Pray for the Sick</title>
+<meta name="description" content="For the night, for one thumb and tired eyes. If you are sick, if you are beside someone, or if someone has died. Big words, one at a time, or read aloud. Free.">
+<meta name="theme-color" content="#05090f">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://howtoprayforthesickandexpectamiracle.com/night">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&family=Gelasio:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* One thumb, tired eyes. No picture, no movement, nothing white, nothing to buy.
+   Every button is as wide as the screen, so either thumb reaches it. */
+:root{color-scheme:dark;--ink:#e0d8c6;--soft:#a9a698;--gold:#d6b668;--bg:#05090f;--line:#4a4636;--z:1;font-size:calc(100% * var(--z))}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{font:400 1.25rem/1.45 Carlito,Calibri,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);min-height:100svh;display:flex;flex-direction:column;overscroll-behavior:none}
+body.dim{--ink:#978f7d;--soft:#8a8576;--gold:#a48c55;--line:#38352a}
+button,a.b{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:16px;width:100%;min-height:4rem;padding:.7rem 1.1rem;display:flex;align-items:center;text-align:left;text-decoration:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:active,a.b:active{background:#141b26}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+main{flex:1;display:flex;flex-direction:column;width:100%;max-width:34rem;margin:0 auto;padding:max(1.1rem,env(safe-area-inset-top)) 1.1rem .8rem}
+.quiet a{display:block;padding:.6rem 0}
+#words{flex:1;display:flex;flex-direction:column;justify-content:center;padding:.6rem 0 1.4rem;outline:0}
+.big{font:400 clamp(1.95rem,8.4vw,2.7rem)/1.24 Gelasio,Georgia,serif;text-wrap:balance;overflow-wrap:break-word}
+.big+.big{margin-top:.9rem}
+.big.v{color:var(--gold)}
+.ref,.plain{color:var(--soft);margin-top:.7rem;font-size:1.25rem}
+.clock{color:var(--soft);margin-bottom:.5rem}
+#acts{display:grid;gap:.6rem}
+.go{background:#352d17;border-color:#d6b668;color:#f1dfae;font-weight:700;justify-content:center;min-height:5.2rem;font-size:1.5rem}
+.dim .go{background:#1c180d;border-color:#7d6a3e;color:#a99a72}
+.go:active{background:#4a3f20}
+.door{font-size:1.4rem}
+.call{border-color:var(--gold);justify-content:space-between;gap:1rem;font-size:1.35rem}
+.call b{font-weight:700;color:var(--gold);white-space:nowrap}
+.call.sos b{font-size:1.7rem}
+.tools{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.6rem;margin-top:.6rem}
+.tools button{min-height:3.4rem;justify-content:center;text-align:center;padding:.3rem;font-size:1.0625rem;color:var(--soft);line-height:1.15}
+.tools [aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+footer{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:.6rem 1.1rem max(.7rem,env(safe-area-inset-bottom))}
+footer button{max-width:32rem;margin:0 auto;border-color:var(--gold);color:var(--gold);justify-content:center;min-height:3.6rem;font-size:1.3rem;font-weight:700}
+.quiet{color:var(--soft);font-size:1.0625rem;margin-top:.8rem}
+.quiet a{color:var(--soft)}
+h2{font:400 1.75rem/1.2 Gelasio,Georgia,serif;margin:.2rem 0 .6rem}
+.list{display:grid;gap:.6rem;margin:0 0 1.1rem}
+details{margin:.4rem 0 1rem}summary{min-height:3.4rem;border:1px solid var(--line);border-radius:16px;padding:0 1.1rem;display:flex;align-items:center;color:var(--soft);cursor:pointer}
+[hidden]{display:none!important}
+@media (max-height:640px){.big{font-size:clamp(1.7rem,7.4vw,2.3rem)}button,a.b{min-height:3.5rem}.go{min-height:4.4rem}.door{font-size:1.25rem}}
+@media (min-width:700px){#words{padding-top:12vh}}
+</style>
+</head>
+<body>
+<main>
+  <div id="words" tabindex="-1"></div>
+  <div id="acts"></div>
+  <div class="tools" id="tools">
+    <button type="button" id="t-read" aria-pressed="false">Read it aloud</button>
+    <button type="button" id="t-big">Bigger</button>
+    <button type="button" id="t-dim" aria-pressed="false">Darker</button>
+  </div>
+</main>
+<footer><button type="button" id="person">I need a real person</button></footer>
+<audio id="au" preload="none" src="/night/2am.m4a"></audio>
+
+<script>
+(function(){
+'use strict';
+// ---------------------------------------------------------------- the words
+// t: big words. v: true for Bible words. r: where it is written. p: a small plain line. b: extra buttons.
+var PATHS={
+ sick:[
+  {t:'You do not have to pray well tonight.',p:'Breathe out slowly. Then press Next.'},
+  {t:'“I am willing,” He said.',v:1,r:'Jesus, to a man who was very sick. Mark 1:41'},
+  {t:'Father, it is late, and I am awake. You are awake too.',p:'Tell Him what hurts, or what you are afraid of. Plain words are enough.'},
+  {t:'Lord Jesus, You healed the people who came to You. I am coming to You now.'},
+  {t:'Please heal me, in the name of Jesus Christ of Nazareth.'},
+  {t:'Have you asked Him a hundred times?',p:'He is not tired of you. Being still sick is not your fault.'},
+  {t:'If the pain is bad, press the button for the nurse. At home, ring your night number.',p:'You are not a nuisance. Asking for medicine is not a lack of faith.',b:'person'},
+  {t:'Thank You that I am not alone in this room. Give me sleep. Stay with me until the morning. Amen.',s:1},
+  {t:'Rest now. He is awake.',end:1}
+ ],
+ beside:[
+  {t:'You came, and you stayed. That is love already.'},
+  {t:'Put your hand on theirs, if they are happy for you to.',p:'You do not have to say anything. If it is quiet, let it be quiet.'},
+  {t:'“Lord, the one You love is sick.”',v:1,r:'Two sisters sent Jesus only this. John 11:3'},
+  {t:'Father, You see the one I love tonight. You love the one I love more than I do.',s:1},
+  {t:'In the name of Jesus Christ of Nazareth, I ask You to heal the one I love. Let the pain go. Let rest come.',s:1},
+  {t:'And give me rest too. I do not have to hold this alone. Amen.'},
+  {t:'Are they in pain, or worse, or do you simply not know?',p:'Then ring now. The nurse, the night number, or an ambulance. You do not have to be sure.',b:'person'},
+  {t:'When did you last drink some water?',p:'Drink some now. You may close your eyes as well.'},
+  {t:'Whatever this night brings, it is not because you did not pray well enough.'},
+  {t:'Rest a little. He is awake.',end:1}
+ ],
+ died:[
+  {t:'We are so sorry.',p:'You do not have to do anything here. You can stop at any time.'},
+  {t:'“Jesus wept.”',v:1,r:'Beside people who had lost their brother and their friend. John 11:35',p:'He was about to raise him, and He still wept.'},
+  {t:'You did not pray too little. You did not believe too little. It is not your fault.'},
+  {t:'“Sometimes people we love are not healed in this life, and it hurts deeply. I will not pretend to have every answer.”',s:1,r:'Graham Marsland, who wrote the book this page belongs to'},
+  {t:'Do you want to ask Him why? You may.',p:'Martha said to Him, “Lord, if You had been here, my brother would not have died.” (John 11:21) He did not send her away.'},
+  {t:'What was their name?',p:'Say it aloud, or in your heart. He knows it.'},
+  {t:'“I am the resurrection and the life.”',v:1,r:'Jesus, to Martha, before the grave was opened. John 11:25'},
+  {t:'You should not be alone with this tonight.',p:'Who would want you to wake them? Wake them. If there is nobody, press the gold line at the bottom.',b:'friend-died'},
+  {t:'“Even though I walk through the valley of the shadow of death, I will fear no evil, for You are with me.”',v:1,s:1,r:'Words to say to Him. From Psalm 23:4'},
+  {t:'You can come back at any hour.',end:1,died:1}
+ ]};
+// Graham's own voice, from his audiobook: the times are those of the page /night
+var LINES=[{"k": "v", "s": 7, "e": 9.84, "t": "“I have heard your prayer; I have seen your tears.”", "r": "From 2 Kings 20:5"}, {"k": "g", "s": 12.04, "e": 22.51, "t": "God heard the prayer, and He saw the tears. Honest, desperate asking moves the heart of God. You do not need to dress it up. Just ask.", "r": ""}, {"k": "v", "s": 28.51, "e": 33.78, "t": "For I am the LORD who heals you.", "r": "From Exodus 15:26"}, {"k": "v", "s": 39.78, "e": 54.21, "t": "Bless the LORD, O my soul, and do not forget all His kind deeds: He who forgives all your iniquities and heals all your diseases.", "r": "Psalm 103:2–3"}, {"k": "v", "s": 60.21, "e": 69.0, "t": "He sent forth His word and healed them; He rescued them from the Pit.", "r": "Psalm 107:20"}, {"k": "v", "s": 75.0, "e": 86.3, "t": "Heal me, O LORD, and I will be healed; save me, and I will be saved, for You are my praise.", "r": "Jeremiah 17:14"}, {"k": "v", "s": 92.3, "e": 101.35, "t": "When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.", "r": "Matthew 14:14"}, {"k": "v", "s": 107.35, "e": 113.8, "t": "When the Lord saw her, He had compassion on her and said, “Do not weep.”", "r": "Luke 7:13"}, {"k": "v", "s": 119.8, "e": 130.63, "t": "So if you who are evil know how to give good gifts to your children, how much more will your Father in heaven give good things to those who ask Him!", "r": "Matthew 7:11"}, {"k": "v", "s": 136.63, "e": 151.26, "t": "He who did not spare His own Son but gave Him up for us all, how will He not also, along with Him, freely give us all things?", "r": "Romans 8:32"}, {"k": "v", "s": 157.26, "e": 167.55, "t": "Call to Me, and I will answer and show you great and unsearchable things you do not know.", "r": "Jeremiah 33:3"}, {"k": "v", "s": 173.55, "e": 181.86, "t": "Jesus Christ is the same yesterday and today and forever.", "r": "Hebrews 13:8"}, {"k": "p", "s": 188.86, "e": 197.38, "t": "Lord Jesus, thank You for Your compassion. Thank You that You saw me and loved me before I ever asked You for anything.", "r": ""}, {"k": "p", "s": 201.38, "e": 212.02, "t": "Father, I bring You my disappointments. You know every prayer I prayed that did not seem to be answered. I choose not to lose heart.", "r": ""}, {"k": "p", "s": 215.22, "e": 224.17, "t": "I trust You with the things I do not understand, and I will keep obeying what You have shown me. In the name of Jesus, amen.", "r": ""}];
+var $=function(i){return document.getElementById(i)},W=$('words'),A=$('acts'),au=$('au'),path='',step=0,aloud=false,lock=null;
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function btn(txt,cls,fn){var b=el('button',cls,txt);b.type='button';b.addEventListener('click',fn);return b}
+function clear(){W.textContent='';A.textContent='';W.style.justifyContent='';stopAudio()}
+function go(h){if(location.hash.slice(1)===h)draw();else location.hash=h}
+function smsTo(t){return 'sms:?&body='+encodeURIComponent(t)}
+function link0(t,h){var a=el('a','',t);a.href=h;return a}
+function link(txt,href,cls,num){var a=el('a','b '+(cls||''),txt);a.href=href;if(num){a.appendChild(el('b','',num))}return a}
+
+// ---------------------------------------------------------------- which country's numbers come first
+function where(){var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+ if(/^Australia\//.test(z))return 'au';
+ if(/^Europe\/(London|Belfast|Jersey|Guernsey|Isle_of_Man)$/.test(z))return 'uk';
+ if(z==='Europe/Dublin')return 'ie';
+ if(/^(US|Canada)\//.test(z)||/^America\/(New_York|Detroit|Kentucky|Indiana|Chicago|Menominee|North_Dakota|Denver|Boise|Phoenix|Los_Angeles|Anchorage|Juneau|Sitka|Nome|Adak|Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Moncton|St_Johns|Regina|Whitehorse|Yellowknife|Iqaluit)/.test(z)||z==='Pacific/Honolulu')return 'us';
+ return ''}
+// Read on their own pages on 25 December 2026: Lifeline, Samaritans, Red Nose, The Compassionate Friends (tcf.org.uk/helpline: closed until 4 January 2027; after that take the words "from 4 January" away).
+var P={
+ au:{n:'Australia',sos:'000',call:[['Lifeline, any hour','13 11 14','131114']],child:[['Red Nose, if a baby or a child has died, any hour','1300 308 307','1300308307']]},
+ us:{n:'United States and Canada',sos:'911',call:[['Call 988, any hour','988','988']],text:['Text 988 instead','988'],child:[]},
+ uk:{n:'United Kingdom',sos:'999',call:[['Samaritans, any hour','116 123','116123']],child:[['The Compassionate Friends, if your child has died. In the daytime, Monday to Friday, from 4 January','0345 123 2304','03451232304']]},
+ ie:{n:'Ireland',sos:'112',call:[['Samaritans, any hour','116 123','116123']],child:[]}
+};
+function numbers(k,box,died){var c=P[k];
+ c.call.forEach(function(x){box.appendChild(link(x[0],'tel:'+x[2],'call',x[1]))});
+ if(c.text)box.appendChild(link(c.text[0],'sms:'+c.text[1],'call'));
+ if(died)c.child.forEach(function(x){box.appendChild(link(x[0],'tel:'+x[2],'call',x[1]))});
+ box.appendChild(link('In danger, or very unwell',  'tel:'+c.sos,'call sos',c.sos))}
+function person(died){
+ clear();W.style.justifyContent='flex-start';
+ W.appendChild(el('h2','','A real person, now'));
+ var k=where(),box=el('div','list');
+ W.appendChild(el('p','plain','If you do not want to live, ring now and say so. You matter. They will not be shocked.'));W.lastChild.style.cssText='margin:0 0 .8rem;color:var(--ink)';
+ if(k)numbers(k,box,died);else{box.appendChild(link('Find somebody to ring in your country','https://findahelpline.com','call'));box.appendChild(el('p','plain','In danger, or very unwell? Ring the emergency number of your country. In Europe it is 112.'))}
+ box.appendChild(link('Write to a friend: the words are ready',smsTo(died?'Are you awake? Someone I love has died. Please ring me.':'Are you awake? It is a hard night. Please ring me.'),''));
+ W.appendChild(box);
+ W.appendChild(el('p','plain','In hospital, press the call button. That is what it is for. At home, ring the night number of your nurse or your hospice.'));
+ var d=el('details'),s=el('summary','','Other countries');d.appendChild(s);var all=el('div','list');
+ Object.keys(P).forEach(function(c){if(c===k)return;all.appendChild(el('p','plain',P[c].n));numbers(c,all,died)});
+ all.appendChild(link('Every other country','https://findahelpline.com','call'));d.appendChild(all);W.appendChild(d);
+ A.appendChild(btn('Go back','go',function(){history.length>1?history.back():go('')}));
+ say(W.querySelector('h2').textContent)}
+
+// ---------------------------------------------------------------- the first screen
+function home(){
+ clear();var n=new Date(),h=n.getHours(),m=('0'+n.getMinutes()).slice(-2),night=h>=21||h<6;
+ W.appendChild(el('p','clock','It is '+((h%12)||12)+'.'+m+(h<12?' am.':' pm.')));
+ var a=el('h1','big','You are awake. So is He.');W.appendChild(a);
+ A.appendChild(btn('Read to me','go',listen));
+ A.appendChild(btn('I am sick','door',function(){go('sick-1')}));
+ A.appendChild(btn('I am beside someone who is sick','door',function(){go('beside-1')}));
+ A.appendChild(btn('Someone has died','door',function(){go('died-1')}));
+ var q=el('p','quiet','Free. Nothing to buy here. We do not count what you press. Keep seeing your doctor. ');q.appendChild(link0('The lamp, the film, and words to send','/night/lamp'));A.appendChild(q);
+ say('You are awake. So is He. Four buttons. Read to me. I am sick. I am beside someone who is sick. Someone has died.')}
+
+// ---------------------------------------------------------------- one screen at a time
+function one(){
+ clear();var L=PATHS[path],s=L[step];
+ var b=el('p','big'+(s.v?' v':''),s.t);if(s.s)b.style.fontSize='clamp(1.6rem,6.6vw,2.1rem)';W.appendChild(b);
+ if(s.r)W.appendChild(el('p','ref',s.r));if(s.p)W.appendChild(el('p','plain',s.p));
+ if(s.b==='person')A.appendChild(btn('Show me who to ring','door',function(){go('person')}));
+ if(s.b==='friend-died')A.appendChild(link('Write to them: the words are ready',smsTo('Are you awake? Someone I love has died. Please ring me.'),'door'));
+ if(s.end){
+  if(!s.died)A.appendChild(btn('Read to me','go',listen));
+  A.appendChild(btn('Pray it again',s.died?'go':'door',function(){go(path+'-1')}));
+  if(s.died)A.appendChild(btn('Someone to talk to','door',function(){go('person-died')}));
+ }else A.appendChild(btn('Next','go',function(){go(path+'-'+(step+2))}));
+ A.appendChild(btn('Back','',function(){step?go(path+'-'+step):go('')}));
+ say(s.t+' '+(s.p||''))}
+
+// ---------------------------------------------------------------- Graham reads
+function listen(){go('listen')}
+function draw_listen(){
+ clear();var big=el('p','big','Turn the sound on low.'),ref=el('p','ref','Graham Marsland reads. Four minutes.');W.appendChild(big);W.appendChild(ref);
+ var b=btn('Stop','go',function(){if(au.paused)start();else{au.pause();b.textContent='Go on';wake(0)}});
+ function start(){if(window.speechSynthesis)speechSynthesis.cancel();au.play().then(function(){b.textContent='Stop';wake(1)},function(){b.textContent='Press here to begin'})}
+ A.appendChild(b);A.appendChild(btn('Back','',function(){go('')}));
+ var cur=-1;au.ontimeupdate=function(){var t=au.currentTime,n=-1;for(var i=0;i<LINES.length;i++)if(t>=LINES[i].s-.6)n=i;if(n===cur||n<0)return;cur=n;
+  big.className='big'+(LINES[n].k==='v'?' v':'');big.textContent=LINES[n].t;big.style.fontSize=LINES[n].t.length>90?'clamp(1.6rem,6.6vw,2.1rem)':'';ref.textContent=LINES[n].r||''};
+ au.onended=function(){wake(0);big.className='big';big.textContent='Rest now. He is awake.';ref.textContent='';b.textContent='Read it again'};
+ start()}
+function stopAudio(){au.ontimeupdate=au.onended=null;if(!au.paused)au.pause();wake(0)}
+function wake(on){if(on&&navigator.wakeLock)navigator.wakeLock.request('screen').then(function(l){lock=l},function(){});if(!on&&lock){lock.release();lock=null}}
+
+// ---------------------------------------------------------------- the phone reads any screen aloud (its own voice, off until asked for)
+function say(t){if(!aloud||!window.speechSynthesis)return;speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t),v=speechSynthesis.getVoices(),x=v.filter(function(o){return /^en[-_](AU|GB|NZ)/i.test(o.lang)&&o.localService})[0]||v.filter(function(o){return /^en/i.test(o.lang)})[0];if(x)u.voice=x;u.lang='en-AU';u.rate=.86;speechSynthesis.speak(u)}
+if(!window.speechSynthesis)$('t-read').hidden=true;
+$('t-read').addEventListener('click',function(){aloud=!aloud;this.setAttribute('aria-pressed',aloud);this.textContent=aloud?'Reading aloud':'Read it aloud';if(aloud)draw();else speechSynthesis.cancel()});
+var Z=[1,1.2,1.45],z=0,keep=function(k,v){try{if(v==null)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}};
+function size(){document.documentElement.style.setProperty('--z',Z[z]);$('t-big').textContent=z===2?'Smaller':'Bigger'}
+function dark(d){document.body.classList.toggle('dim',d);$('t-dim').setAttribute('aria-pressed',d);$('t-dim').textContent=d?'Lighter':'Darker'}
+z=(+keep('nightSize')||0)%3;size();dark(keep('nightDark')==='1');
+$('t-big').addEventListener('click',function(){z=(z+1)%3;keep('nightSize',z);size()});
+$('t-dim').addEventListener('click',function(){var d=!document.body.classList.contains('dim');keep('nightDark',d?'1':'0');dark(d)});
+$('person').addEventListener('click',function(){go(path==='died'?'person-died':'person')});
+
+// ---------------------------------------------------------------- the address holds the place, so the phone's own Back works
+function draw(){var h=location.hash.slice(1),m=/^(sick|beside|died)(?:-(\d+))?$/.exec(h);
+ document.body.querySelector('footer').hidden=/^person/.test(h);
+ if(/^person/.test(h))person(h==='person-died');
+ else if(h==='listen')draw_listen();
+ else if(m){path=m[1];step=Math.min(PATHS[path].length,Math.max(1,+m[2]||1))-1;one()}
+ else if(/^(film|send|tonight|short|lamp|pray|read|flame)$/.test(h)){location.replace('/night/lamp#'+h);return} // addresses that were sent out before
+ else{path='';home()}
+ scrollTo(0,0);W.focus({preventScroll:true})}
+addEventListener('hashchange',draw);draw();
+})();
+</script>
+</body>
+</html>

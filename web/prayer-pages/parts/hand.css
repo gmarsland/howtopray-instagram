@@ -1,0 +1,4 @@
+/* /hand: on a real phone the thread between the name and the light pushed the words off the screen. It now takes only the room that is left. */
+.thread{flex:none!important;height:clamp(56px,calc(100svh - 580px),320px)!important;min-height:0!important}
+.line{min-height:5.2rem}
+@media(min-height:721px){.thread{height:clamp(56px,calc(100svh - 644px),320px)!important}}

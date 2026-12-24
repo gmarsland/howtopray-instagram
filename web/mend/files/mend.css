@@ -1,0 +1,10 @@
+/* Who is this prayer for? Two large choices, no grammar */
+.mn-who{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.6rem}
+.mn-who[hidden],.prayer[hidden]{display:none}
+.mn-who legend{font-weight:700;margin-bottom:.5rem;padding:0}
+.mn-who label{position:relative;cursor:pointer}
+.mn-who input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.mn-who span{display:flex;align-items:center;justify-content:center;min-height:3.4rem;padding:.6rem 1rem;border:1.5px solid currentColor;border-radius:10px;font-weight:700;text-align:center;transition:background-color .25s,color .25s}
+.mn-who input:checked+span{background:#d6b668;color:#13233f;border-color:#d6b668}
+.mn-who input:focus-visible+span{outline:3px solid #d6b668;outline-offset:3px}
+.prayer[hidden]+.hold-go{display:none}

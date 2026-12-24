@@ -1,0 +1,14 @@
+/* Front page of the book website, first screen of a phone: one light, one question, one gold button. Nothing is deleted from the page. */
+@media (max-width:700px){
+  /* the switch stays, but the chosen side is marked by a gold line, not by the brightest block on the screen */
+  .side a[aria-current]{color:#f0cf85!important}
+  .side a[aria-current]::before{background:rgb(19,35,63);border-color:rgb(214,182,104)}
+  .side a:not([aria-current])::before{background:transparent;border-color:rgba(214,182,104,.28)}
+  header .toshop{border-color:transparent!important;padding-inline:0!important}
+  /* their window stays dark: the first light on this page is the one that the visitor puts on */
+  #nameform label,#nameform input{text-shadow:0 1px 10px rgba(6,12,26,.9)}
+  /* the second button becomes a line of words */
+  .under .btn.quiet{background:none!important;border:0!important;min-height:44px!important;height:44px!important;margin-top:2px;font-weight:400;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;box-shadow:none!important}
+  .under .btn.quiet svg{display:none}
+  .under>p:not(.me){font-size:.86em;opacity:.78}
+}
