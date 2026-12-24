@@ -978,6 +978,8 @@
   function trust() {
     return '<section class="lx-trust" aria-label="How the shop works"><ul class="sh-wide">' +
       '<li>' + ICONS.who + '<span><b>Who is behind it</b>Graham Marsland, in Australia. He wrote the book <i>How to Pray for the Sick and Expect a Miracle</i>.</span></li>' +
+      // Graham's yes on 24 December 2026. When the app is open: "for the prayer app". No share, no amount, and no word of a gift: it is a purchase.
+      '<li>' + ICONS.cross + '<span><b>Where it helps</b>When you buy here, you help pay for the prayer app we are building, so that every person can use it free.</span></li>' +
       '<li>' + ICONS.made + '<span><b>Made for you</b>Clothes are made in about 2 to 5 working days, ' + arrives() + '.</span></li>' +
       '<li>' + ICONS.back + '<span><b>If something is wrong</b>Tell us within 30 days if it is faulty or damaged. It is replaced or refunded. <a href="' + esc(S.shopUrl.replace(/\/+$/, '')) + '/contact">Write to us</a></span></li>' +
       '<li>' + ICONS.lock + '<span><b>Secure checkout</b>By our shop partner, Fourthwall. You can pay by card, PayPal or Google Pay.</span></li>' +

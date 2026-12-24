@@ -26,6 +26,7 @@ export const toldPage = () => page({
   <canvas class="td-pic" width="1080" height="1350" role="img" aria-label="The picture: Somebody told me about Jesus. It was you. Thank you."></canvas>
 </div></section>
 <section class="td-next"><div class="td-in3">
+<div><h2>Ask everybody.</h2><p>Put the question in your church chat, your family chat or your story. Every answer will be a different name.</p><p><button type="button" class="btn navy" data-told-ask>Ask my group</button></p><p class="td-said3" role="status" aria-live="polite"></p></div>
   <div><h2>Now be somebody.</h2><p>Is there a person who came to mind, who is sick or worried? Send them a short, free prayer.</p><p><button type="button" class="btn navy" data-told-prayer>Send the free prayer</button></p><p class="td-said2" role="status" aria-live="polite"></p></div>
   <div><h2>Did nobody tell you?</h2><p>Then let this be the day. Jesus loves you, and you can speak to Him now. The words are ready for you.</p><p><a class="btn line" href="${BOOK}/pray${TAG}prayer">Read the prayer</a></p></div>
   <div><h2>Let your back tell them.</h2><p>Hoodies, jumpers and T-shirts with JESUS is the healer on the front, and a line on the back that people ask about.</p><p><a class="btn line" href="/${TAG}shop">See the clothes</a></p></div>
