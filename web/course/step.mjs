@@ -80,7 +80,7 @@ if (process.env.PAGES_ONLY) { console.log('Course: pages only'); } else {
   // The privacy page names people who buy the course, beside those who buy the audiobook.
   const priv = SITE + '/privacy.html';
   let pv = readFileSync(priv, 'utf8');
-  for (const [from, to] of [['If you buy the audiobook: your', 'If you buy the audiobook or the course: your'], ['To send you the audiobook you bought,', 'To send you the audiobook or the course you bought,'], ['this site and the audiobook files are hosted', 'this site, the audiobook files and the lessons of the course are hosted']])
+  for (const [from, to] of [['If you buy the audiobook: your', 'If you buy the audiobook or the course: your'], ['To send you the audiobook you bought,', 'To send you the audiobook or the course you bought,'], ['this site and the audiobook files are hosted', 'this site, the audiobook files and the lessons of the course are hosted'], ['Last updated 23 December 2026', 'Last updated 24 December 2026']])
     if (pv.includes(from)) pv = pv.replace(from, to); else if (!pv.includes(to)) console.error('Course: the privacy page has other words now, look at: ' + to);
   writeFileSync(priv, pv);
   console.log('Course: the page, the watch page, the pay page and the emails are in place.');
