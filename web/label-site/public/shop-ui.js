@@ -426,16 +426,24 @@
   // Graham, 24 December 2026: "I want the image of the person on the cover photo, not another person." So a card plays only the person and the place
   // on its own cover: SONG goes with SHOTS, and a cover filmed later stands here, by the name of its picture: /song/card/<name>-v1.mp4.
   var FILMED = { '28a2d607': 'bridge', cafe: 'cafe', '51eeb198': 'truck', '3b397217': 'car', '9c3b80d0': 'tower', '68d8563f': 'studio', '10302802': 'jump', '3a9a2732': 'kayak' };
+  // Graham, 24 December 2026, on the first picture of every piece: "a couple of seconds clip that does something kind of subtle and nice".
+  // A moment made from the picture itself: /song/card/m-<name>-v1.mp4. The name is the picture's (a person), or the piece's key with its colour (a thing).
+  // After it the card turns to its back, where there is one. The list holds only what has been made.
+  var MOMENTS = ' ';
+  function momentOf(g, c, sh) {
+    var name = sh ? sh.src.replace(/^.*\/|\.webp$/g, '') : g.key.replace(/--x$/, '').replace('--', '-') + (c && g.colours.length > 1 ? '-' + c.key : '');
+    return MOMENTS.indexOf(' ' + name + ' ') < 0 ? '' : 'm-' + name;
+  }
   var LIT = null, backT = 0, SLOW = /2g|3g/.test((navigator.connection && navigator.connection.effectiveType) || ''), STILL = REDUCE || SLOW || !!(navigator.connection && navigator.connection.saveData);
   function liveOf(g, c) {
-    if (g.quiet || !g.wear) return ''; // the candle and the card were filmed in another room than their cover shows
+    if (g.quiet) return ''; if (!g.wear) return momentOf(g, c, null); // the candle and the card were filmed in another room than their cover shows
     for (var i = 0; i < SONG.length; i++) if (SONG[i][2] && songGroup(SONG[i]) === g && (!SONG[i][1] || (c && c.key === SONG[i][1]))) return SONG[i][2];
     var sh = shotOf(g, c), up = sh && /^\/rise\/([a-z]+)\.webp$/.exec(sh.src); if (up) return 'rise-' + up[1];
     var own = sh && FILMED[sh.src.replace(/^.*\/|\.webp$/g, '')]; if (own) return own;
-    var id = sh && /([0-9a-f]{8})\.webp$/.exec(sh.src); return id && ASKS[id[1]] ? ASKS[id[1]] + '-ask' : '';
+    var id = sh && /([0-9a-f]{8})\.webp$/.exec(sh.src); return id && ASKS[id[1]] ? ASKS[id[1]] + '-ask' : momentOf(g, c, sh);
   }
   function picAttrs(g, c, pp) {
-    var live = STILL ? '' : liveOf(g, c), ask = /-ask$/.test(live) && !!pp.back, two = ask ? pp.back.src : !live && pp.b && pp.b.src !== pp.a.src ? pp.b.src : '';
+    var live = STILL ? '' : liveOf(g, c), ask = /-ask$|^m-/.test(live) && !!pp.back, two = ask ? pp.back.src : !live && pp.b && pp.b.src !== pp.a.src ? pp.b.src : '';
     return [['data-live', live], ['data-second', two], ['data-ask', ask ? '1' : ''], ['data-turn', !live && two && pp.back && !REDUCE ? '1' : '']];
   }
   function liveVideo(name) {
@@ -448,12 +456,12 @@
   function light(box) {
     var name = box.getAttribute('data-live'); if (!name || LIT === box) return;
     unlight(); LIT = box;
-    var v = liveVideo(name), li = box.closest('.lx-card'), ask = box.hasAttribute('data-ask'); v.className = 'card-live'; v.loop = FINE && !ask && name.indexOf('rise-') !== 0; // whoever got up stays up
+    var v = liveVideo(name), li = box.closest('.lx-card'), ask = box.hasAttribute('data-ask'); v.className = 'card-live'; v.loop = FINE && !ask && !/^(rise|m)-/.test(name); // whoever got up stays up
     if (ask) loadSecond(box);
     v.addEventListener('playing', function () { v.classList.add('on'); });
     v.addEventListener('ended', function () {
       if (LIT !== box) return;
-      if (!ask) { nextLive(box); return; }
+      if (!ask) { if (!FINE || !/^m-/.test(name)) nextLive(box); return; } // a moment under the pointer ends where it began, and rests
       li.classList.add('shown'); // the question is asked: the card turns to its back, then back to the person
       backT = setTimeout(function () { if (LIT !== box) return; li.classList.remove('shown'); if (FINE) start(v); else nextLive(box); }, 2600);
     });

@@ -8,7 +8,7 @@ const book = (path, place) => { const [p, h] = path.split('#'); return BOOK + p 
 const NAV = [['/pray', 'Free prayer', 'Prayer'], ['/cards', 'Prayer cards', 'Cards'], ['/films', 'The films', 'Films'], ['/books', 'The book', 'Book'], ['/audiobook', 'The audiobook', 'Audiobook'], ['/podcast', 'The podcast', 'Podcast']];
 const OURS = ['/books']; // these stand in the shop itself
 const at = (p, place) => (OURS.includes(p) ? p : book(p, place));
-const FOOT = [['/pray', 'Free prayer'], ['/cards', 'Prayer cards'], ['/films', 'The films'], ['/books', 'The book'], ['/audiobook', 'The audiobook'], ['/podcast', 'The podcast'], ['/40', 'Forty days of prayer'], ['/church', 'For churches'], ['/app', 'Help build the prayer app'], ['/privacy', 'Privacy']];
+const FOOT = [['/pray', 'Free prayer'], ['/course', 'The course'], ['/cards', 'Prayer cards'], ['/films', 'The films'], ['/books', 'The book'], ['/audiobook', 'The audiobook'], ['/podcast', 'The podcast'], ['/40', 'Forty days of prayer'], ['/church', 'For churches'], ['/app', 'Help build the prayer app'], ['/privacy', 'Privacy']];
 
 // Runs before anything is drawn: the list of pieces is asked for at once, beside the script and not after it (shop-ui.js takes window.lxList),
 // (a piece's page carries its own piece, api/piece.mjs, so there the list is asked for after the piece is drawn)
