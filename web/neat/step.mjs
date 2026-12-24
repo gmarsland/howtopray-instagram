@@ -33,6 +33,30 @@ export default (get, root = '') => {
   for (const f of ['forty.js', 'crowd.js']) { const J = P + f, js = existsSync(J) ? readFileSync(J, 'utf8') : '', k = short(js).replace('?utm_source=crowd&utm_medium=share', '?friend'); if (k === js) console.log(`Neat: the address in ${f} NOT FOUND`); else writeFileSync(J, k); }
   let now = 0; for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html') && !/^films[\\/]/.test(x))) { const t = readFileSync(P + f, 'utf8'); let u = t; for (const [j, n] of FILES) u = u.replace(new RegExp(`(/films/${j.replace('.', '\\.')})(\\?\\d+)?`, 'g'), `$1?${n}`); if (u !== t) { writeFileSync(P + f, u); now++; } }
   done.push(`and in 7 send buttons on ${now} pages`);
+  // a person who listens to the page heard "Send it" twelve times: each button now says what it belongs to
+  const html = readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html') && !/^films[\\/]/.test(x)); let told = 0;
+  const say = (t) => { let i = 0; const many = (t.match(/ data-from=/g) || []).length > 2; return t
+    .replace(/<button(?![^>]*aria-label)([^>]*) data-from=(["'])([\w-]+)\2([^>]*)>([^<]+)</g, (all, a, q, id, z, word) => { // the first words of the note, never all of it
+      const own = many && (t.match(new RegExp(`id=["']${id}["'][^>]*>([^<]+)`)) || [])[1]; if (!own) return all; told++;
+      return `<button${a} data-from=${q}${id}${q}${z} aria-label="${word}: ${own.replace(/["&]/g, '').split(' ').slice(0, 6).join(' ')} …">${word}<`; })
+    .replace(/<h3>([^<]+)<\/h3>(<button type="button" class="sf-b")/g, (all, h, b) => (told++, `<h3 id="sf-n${++i}">${h}</h3>${b} aria-describedby="sf-n${i}"`))
+    .replace(/<p class="for">((?:(?!<\/p>).)*<\/p>(?:(?!class="for"|class="hear")[\s\S])*?<button class="hear")/g, (all, rest) => (told++, `<p class="for" id="for-n${++i}">${rest} aria-describedby="for-n${i}"`))
+    .replace(/(data-send-film="[^"]+" data-title="([^"]+)"[^>]*)>Send this film</g, (all, a, n) => (told++, `${a} aria-label="Send this film: ${n}">Send this film<`)); };
+  // the app is not open yet, and a visitor of the front page has not heard of it
+  const APP = 'You can use the app free, whatever your church decides.'; let app = 0;
+  for (const f of html) { const t = readFileSync(P + f, 'utf8'); if (t.includes(APP)) app++; const u = say(t).replaceAll(APP, 'Our prayer app is free for every person, whatever your church decides.'); if (u !== t) writeFileSync(P + f, u); }
+  if (!told || !app) console.log(`Neat: buttons ${told}, the app ${app} NOT FOUND`);
+  done.push(`${told} buttons say what they belong to`, `the prayer app by its name on ${app} pages`);
+  edit('church/order', 'the price fits with very large letters', (t) => t.replace('.paper .sum b { font: 700 2.3rem/1.15', '.paper .sum b { font: 700 min(2.3rem, 13vw)/1.15'));
+  // a page that is printed for a bedside: one clear sheet with the title, the verse, the prayer and the address (it had blurred titles, pale letters and up to seven sheets)
+  const PAPER = '<style id="paper">@media print{@page{margin:15mm 17mm}*{text-shadow:none!important;box-shadow:none!important}html,body,main *{background:none!important}'
+    + 'main *::before,main *::after{display:none!important}:root:root:root main :is(h1,h2,h3){color:#13233f!important}html body main .xm h1{position:static!important;width:auto!important;height:auto!important;clip:auto!important}:root:root:root main :is(p,li,blockquote,cite,.say,.nm){color:#222!important}h2,h3{break-after:avoid}main .band p,main blockquote{margin:0 0 3mm!important}main h2{margin:4mm 0 2mm!important}main section,main .wrap{padding:0 0 3mm!important;margin:0!important;max-width:none!important;min-height:0!important;display:block!important}'
+    + 'button,.btn,.acts,form,input,main label,main video,.scene,.sky,.s-row,.s-band,.s-forty,.side-with,.printset,.tn,.nm-label,.xm .sky,footer .follow,footer .follow-us,footer .fine,main fieldset,main .who,main .small.muted,main .turn,main~p,.skip,.pn-one,[data-side]:not([data-side=me]){display:none!important}.prayer{border:0!important;padding:0!important}.prayer p{font-size:17pt!important;line-height:1.5!important;margin:0 0 4mm!important}'
+    + 'footer .wrap{padding:0!important}footer{padding:3mm 0 0!important;border-top:1px solid #999!important;background:none!important}footer p{color:#444!important;margin:0 0 1mm!important}footer::after{content:"howtoprayforthesickandexpectamiracle.com";font:400 10pt Carlito,Calibri,sans-serif;color:#444}';
+  const ONE = 'main section:not(:has(.prayer)):not(:has(h1)),main .prayer~*:not(.prayer){display:none!important}', DAY = 'main section:has(.turn)~section{display:none!important}'; let sheets = 0;
+  for (const f of html) { if (!/^(prayer|40|es|pt)[\\/]|^(christmas|grief|prayer-for-healing|es|pt|healing-scriptures|prayer-for-my-sick-child)\.html$/.test(f)) continue; const t = readFileSync(P + f, 'utf8');
+    if (/enviar|carta/.test(f) || t.includes('id="paper"')) continue; writeFileSync(P + f, t.replace('</head>', () => `${PAPER}${/class="prayer"/.test(t) ? ONE : DAY}}</style></head>`)); sheets++; }
+  done.push(`one clear sheet when ${sheets} pages are printed`);
   // our long email address breaks after the @, not in the middle of a word
   let n = 0; for (const f of readdirSync(P, { recursive: true }).filter((x) => x.endsWith('.html'))) { const t = readFileSync(P + f, 'utf8'), u = t.replace(/>(\s*[a-z]+)@howtopray/g, '>$1@<wbr>howtopray'); if (u !== t) { writeFileSync(P + f, u); n++; } }
   done.push(`the email address on ${n} pages`);
