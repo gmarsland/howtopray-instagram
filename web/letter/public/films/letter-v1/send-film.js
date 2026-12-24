@@ -11,23 +11,25 @@ if (box && name) {
   const enc = s => encodeURIComponent(s.replace(/’/g, "'")).replace(/%20/g, '+').replace(/[!'()*.]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase());
   /* the letter, as send.js wrote it, with the film's link in place of its own */
   const letter = () => { const s = document.querySelector('.l-here'), p = s.querySelector('.msg'); p.style.removeProperty('--film'); p.classList.toggle('f-with', !!film); if (!film) return;
-    const n = clean(name.value), url = `${base}${WHO[s.id].page}/${film}${n ? '#' + enc(n) : ''}`; let t = p.textContent.replace(/https:\S+$/, url); const typed = name.value.trim(); if (n && t.startsWith(typed)) t = n + t.slice(typed.length); p.textContent = t; p.style.setProperty('--film', `url(${dir}${film}-small-v1.webp)`);
+    const n = clean(name.value), f = clean(document.getElementById('l-from')?.value || ''), url = `${base}${WHO[s.id].page}/${film}${f ? `#${n ? `to=${enc(n)}&` : ''}from=${enc(f)}` : n ? '#' + enc(n) : ''}`; let t = p.textContent.replace(/https:\S+$/, url); const typed = name.value.trim(); if (n && t.startsWith(typed)) t = n + t.slice(typed.length); p.textContent = t; p.style.setProperty('--film', `url(${dir}${film}-small-v1.webp)`);
     s.querySelectorAll('.sendrow a').forEach(a => a.setAttribute('href', a.getAttribute('href').replace(/((?:text|body)=).*$/, (m, k) => k + encodeURIComponent(p.textContent)))); };
+  const busy = on => document.documentElement.classList.toggle('f-busy', on);          /* the candle rests while somebody chooses a film */
   const again = () => name.dispatchEvent(new Event('input', { bubbles: true }));          /* send.js writes its own words first, then letter() runs */
   const fan = () => { q('.f-fan').innerHTML = film ? `<img src="${dir}${film}-small-v1.webp" alt="">` : WHO[now()].clips.slice(0, 3).map(c => `<img src="${dir}${c}-small-v1.webp" alt="">`).join(''); q('.f-say').innerHTML = film ? 'Your little film is in the letter' : 'Add a little film <small>(if you like)</small>'; };
   const fill = () => { shown = now(); list.innerHTML = WHO[shown].clips.map(c => `<button type="button" aria-pressed="${c === film}" data-c="${c}"><img src="${dir}${c}-small-v1.webp" alt="" width="240" height="427"><span>${CLIPS[c].q} <b>${CLIPS[c].a}</b></span></button>`).join(''); list.scrollLeft = 0; };
   const take = c => { film = c; v.pause(); see.hidden = !c; list.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.c === c)); fan(); again(); };
   const play = () => { screen.classList.remove('said'); v.currentTime = 0; v.play().catch(() => {}); };
-  open.onclick = () => { const on = row.hidden; row.hidden = !on; open.setAttribute('aria-expanded', on); if (on) { if (shown !== now()) fill(); count('Send: films opened'); } else v.pause(); };
+  open.onclick = () => { const on = row.hidden; row.hidden = !on; busy(on); open.setAttribute('aria-expanded', on); if (on) { if (shown !== now()) fill(); count('Send: films opened'); } else v.pause(); };
   const show = c => { take(c); screen.classList.toggle('low', !!CLIPS[c].low); q('.f-q').textContent = CLIPS[c].q; q('.f-a').textContent = CLIPS[c].a; q('.f-in').textContent = 'This film is in your letter now.'; v.poster = `${dir}${c}-first-v1.webp`; v.src = `${dir}${c}-v1.mp4`; };
   list.onclick = e => { const b = e.target.closest('button'); if (!b) return; count('Send: film ' + b.dataset.c); show(b.dataset.c); play(); if (matchMedia('(max-width: 60rem)').matches) see.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
   v.ontimeupdate = () => screen.classList.toggle('said', v.currentTime > 2.25); q('.f-again').onclick = play;
   q('.f-out').onclick = () => { take(''); q('.f-in').textContent = ''; open.focus(); };
   const other = () => { if (film && !WHO[now()].clips.includes(film)) take(''); else again(); fan(); if (!row.hidden) fill(); };
-  box.addEventListener('change', e => { if (e.target.name === 'l-who') other(); }); addEventListener('hashchange', other); name.addEventListener('input', letter); fan();
-  document.addEventListener('click', e => { const b = film && e.target.closest('.l-here .sendrow :is(a, button)'); if (b) count(`Send: ${film}, ${{ h: 'WhatsApp', s: 'text', m: 'email' }[(b.getAttribute('href') || '')[0]] || 'copy'}`); });
+  document.addEventListener('change', e => { if (e.target.name === 'l-who') other(); });          /* on the document: send.js, which listens lower down, has chosen the letter by then */ addEventListener('hashchange', other); document.addEventListener('input', e => { if (e.target.matches('#l-name, #l-from')) letter(); }); fan();
+  document.addEventListener('click', e => { const b = film && e.target.closest('.l-here .sendrow :is(a, button)'); if (b) busy(false); if (b) count(`Send: ${film}, ${{ h: 'WhatsApp', s: 'text', m: 'email' }[(b.getAttribute('href') || '')[0]] || 'copy'}`); });
   /* from the end of a letter: the same film is chosen already */
   const same = new URLSearchParams(location.search).get('film');
-  if (same && WHO[now()].clips.includes(same)) { open.click(); show(same); list.querySelector(`[data-c="${same}"]`).scrollIntoView({ block: 'nearest', inline: 'center' }); const see1 = () => setTimeout(() => box.querySelector('.l-n').scrollIntoView({ behavior: 'instant' }), 60); document.readyState === 'complete' ? see1() : addEventListener('load', see1); }
+  if (same && WHO[now()].clips.includes(same)) { open.click(); show(same); list.querySelector(`[data-c="${same}"]`).scrollIntoView({ block: 'nearest', inline: 'center' }); let n = 0; const stop = () => { n = 9; }, there = () => { if (n++ > 7) return; box.querySelector('.l-n').scrollIntoView({ behavior: 'instant' }); setTimeout(there, 90); };          /* send.js glides to its own place first: stay here for the first moment, until a finger or a key says otherwise */
+    ['touchstart', 'wheel', 'keydown', 'pointerdown'].forEach(e => addEventListener(e, stop, { once: true, passive: true })); document.readyState === 'complete' ? there() : addEventListener('load', there); }
 }
 }

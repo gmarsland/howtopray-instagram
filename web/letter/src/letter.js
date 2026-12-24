@@ -3,13 +3,16 @@ import { clean } from './names.js';
 const CLIPS = __CLIPS__;
 const lt = document.querySelector('.lt'), $ = s => lt.querySelector(s), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, who = lt.dataset.who;
 const id = lt.dataset.film, c = CLIPS[id];
-let name = ''; try { name = clean(decodeURIComponent(location.hash.slice(1).replace(/\+/g, ' '))); } catch {}
+const hash = location.hash.slice(1), both = hash.includes('=') && new URLSearchParams(hash), first = s => { try { return clean(decodeURIComponent(s.replace(/\+/g, ' '))); } catch { return ''; } };
+const name = both ? clean(both.get('to') || '') : first(hash), from = both ? clean(both.get('from') || '') : '';
 const film = $('.film'), v = $('video'), play = $('.play'), seal = $('.seal'), h1 = $('#hail'), count = n => window.va?.('event', { name: n });
 v.poster = `/films/letter-v1/${id}-first-v1.webp`; v.src = `/films/letter-v1/${id}-v1.mp4`; v.preload = navigator.connection?.saveData ? 'metadata' : 'auto';
 film.classList.toggle('low', !!c.low); $('.q').textContent = c.q; $('.a').textContent = c.a; $('.what').textContent = 'A film of five seconds. ' + c.alt;
+if (from && (who === 'sick' || who === 'carer')) h1.textContent = h1.textContent.replace('Someone', from);
+else if (from) { const p = document.createElement('p'); p.className = 'from'; p.textContent = from; p.dir = 'auto'; $('.lead').after(p); }
 if (name) {
   const on = $('.on'); on.textContent = name; on.style.fontSize = `min(${Math.min(8.6, 105 / [...name].length)}vw, 2.7rem)`;
-  h1.textContent = `${name}, ${h1.textContent[0].toLowerCase()}${h1.textContent.slice(1)}`;
+  h1.textContent = `${name}, ${from && h1.textContent.startsWith(from) ? h1.textContent : h1.textContent[0].toLowerCase() + h1.textContent.slice(1)}`;
   if (who === 'sick') { $('.nm').textContent = name; $('.nm').classList.add('own'); }
 }
 const say = t => { play.lastElementChild.textContent = t; };
