@@ -1,0 +1,60 @@
+/* The living pages. Without the class lv-on every scene is a still picture. Only transform and opacity ever move. */
+.lv { position: relative; overflow: hidden; isolation: isolate; }
+.lv > .wrap { position: relative; z-index: 2; }
+.lv-ground { position: relative; z-index: 1; height: clamp(10.6rem, 25vw, 24rem); margin-top: -1.6rem; pointer-events: none; }
+main .lv.lv { border-bottom: 0; padding-bottom: 0; }
+.lv-night { background: #13233f; background-image: linear-gradient(#13233f, #172b4d 60%, #1f3a66); }
+/* morning; a person whose phone is set to dark gets the night instead */
+main .lv.lv-dawn, .lv.lv-dawn { background: linear-gradient(#f5f0e4, #f8ecd2); }
+.lv-dawn .lv-ground { overflow: hidden; margin-top: 0; }
+.lv-dawn .lv-ground::after { content: ""; position: absolute; z-index: 3; inset: 0 0 auto; height: 46%; background: linear-gradient(#f8ecd3, rgba(248, 236, 211, .72) 38%, rgba(248, 236, 211, 0)); }
+.lv-low .lv-ground { height: clamp(8.8rem, 19vw, 17rem); }
+.lv-scene { position: absolute; left: 50%; bottom: 0; width: max(100%, 47rem); aspect-ratio: 16 / 9; transform: translateX(-50%); margin-bottom: calc(max(100vw, 47rem) * -.1); }
+.lv-low .lv-scene { margin-bottom: calc(max(100vw, 47rem) * -.15); }
+@media (prefers-color-scheme: dark) {
+  main .lv.lv-dawn, .lv.lv-dawn { background: linear-gradient(#13233f, #1c3459); }
+  .lv-dawn .lv-ground::after { background: linear-gradient(#1c3459, rgba(28, 52, 89, 0)); }
+  .lv-dawn .lv-sun, .lv-dawn .lv-bird { display: none; }
+}
+.lv-scene > *, .lv-scene img { position: absolute; }
+.lv-scene > picture { display: contents; }
+.lv-scene img { max-width: none; display: block; }
+.lv-far, .lv-mid { left: 0; top: 0; width: 100%; height: 100%; }
+.lv-scene [hidden], .lv-moves { display: none; }
+.lv-on .lv-moves { display: block; position: absolute; inset: 0; }
+.lv-moves > * { position: absolute; }
+.lv-lamp { opacity: 0; animation: lv-lamp 7s ease-in-out infinite alternate; }
+@keyframes lv-lamp { 12% { opacity: .05; } 38% { opacity: .75; } 55% { opacity: .4; } 88%, to { opacity: 1; } }
+.lv-out { opacity: 0; animation: lv-out 41s 9s linear infinite; }
+@keyframes lv-out { 2%, 46% { opacity: 1; } 48%, to { opacity: 0; } }
+.lv-stars { inset: 0 0 56%; width: 100%; height: 44%; }
+.lv-stars g { animation: lv-star 6.5s ease-in-out infinite alternate; }
+.lv-stars g + g { animation-duration: 8.3s; animation-delay: -3s; }
+.lv-stars g + g + g { animation-duration: 9.7s; animation-delay: -6s; }
+@keyframes lv-star { from { opacity: .95; } to { opacity: .25; } }
+.lv-sweep { top: 34%; bottom: 0; left: -45%; width: 42%; opacity: 0; background: radial-gradient(50% 50%, rgba(170, 200, 255, .2), transparent); animation: lv-sweep 19s 1s linear infinite; }
+@media (prefers-color-scheme: light) { .lv-dawn .lv-sweep { background: radial-gradient(50% 50%, rgba(255, 248, 214, .62), transparent); } }
+@keyframes lv-sweep { 8% { opacity: 1; } 86% { opacity: 1; } to { opacity: 0; transform: translateX(350%); } }
+.lv-sun { left: 2%; top: 18%; width: 42%; height: 46%; background: radial-gradient(50% 50%, rgba(255, 214, 128, .8), rgba(255, 224, 150, .3) 45%, transparent); animation: lv-sun 9s ease-in-out infinite alternate; }
+@keyframes lv-sun { from { opacity: .45; transform: scale(.94); } to { opacity: 1; transform: scale(1.06); } }
+.lv-bird { left: -4%; top: 30%; width: 1.5%; color: #6b7480; animation: lv-fly 34s linear infinite; }
+.lv-bird + .lv-bird { top: 27.5%; width: 1.2%; animation-delay: .9s; }
+.lv-bird + .lv-bird + .lv-bird { top: 31.6%; width: 1.1%; animation-delay: 1.7s; }
+.lv-bird svg { width: 100%; animation: lv-wing .62s ease-in-out infinite alternate; }
+@keyframes lv-fly { 45% { transform: translate(3300%, -160%); } 82%, to { transform: translate(7600%, 60%); } }
+@keyframes lv-wing { from { transform: scaleY(1); } to { transform: scaleY(.35); } }
+.lv-dust { width: .34%; aspect-ratio: 1; border-radius: 50%; background: #ffdf9a; opacity: 0; animation: lv-dust 11s linear infinite; }
+@keyframes lv-dust { 25% { opacity: .85; } 70% { opacity: .5; } to { opacity: 0; transform: translate(500%, -3400%); } }
+.lv-angel { left: 0; top: 0; width: 2.4%; aspect-ratio: 1; margin: -1.6% 0 0 -1.2%; border-radius: 50%; opacity: 0; background: radial-gradient(50% 50%, #fff 14%, rgba(255, 250, 232, .85) 32%, rgba(255, 226, 160, .35) 58%, transparent); }
+.lv-stay { left: 58.6%; top: 50.6%; width: 1.5%; height: 6.6%; opacity: 0; background: radial-gradient(50% 50% at 50% 54%, rgba(255, 249, 228, .95), rgba(255, 226, 160, .5) 45%, transparent), radial-gradient(22% 13% at 50% 15%, #fffaf0, transparent); }
+.lv-light .lv-dust, .lv-light .lv-angel, .lv-light .lv-bird { display: none; }
+.lv:not(.lv-go) *, .lv-pic:not(.lv-go) * { animation-play-state: paused !important; }
+
+/* a light that crosses a cover, and a film that breathes in its frame */
+.lv-pic { position: relative; overflow: hidden; }
+.lv-gleam { display: none; }
+.lv-on .lv-gleam { display: block; position: absolute; inset: -20% 0; pointer-events: none; background: linear-gradient(105deg, transparent 36%, rgba(255, 240, 200, .2) 50%, transparent 64%); transform: translateX(-100%); animation: lv-gleam 15s 1.2s ease-in-out infinite; }
+@keyframes lv-gleam { 24%, to { transform: translateX(100%); } }
+.lv-loop { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.4s; pointer-events: none; }
+.lv-loop.on { opacity: 1; }
+@media print { .lv-ground, .lv-loop, .lv-gleam { display: none !important; } }
