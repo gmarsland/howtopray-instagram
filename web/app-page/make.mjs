@@ -39,7 +39,7 @@ const first = [
   ['toll', 78, 'A Christian hurt me.', 'I am so sorry.', 'Nobody here will ask which church you belong to. And if you never want to see a person here again, you can hide them.'],
   ['stick', 88, 'I lost somebody.', 'You can cry on this one.', 'Ask for prayer for yourself. You do not have to look brave.'],
   ['whale', 95, 'He has already healed me.', 'Then you know what He can do.', 'Somebody may be asking for the very thing you were given. Go and pray for them.'],
-  ['chapel', 72, 'I lead a church.', 'Bring everybody.', 'A church can have a place of its own in the app.', '/church?utm_source=app', 'See it for churches'],
+  ['chapel', 72, 'I lead a church.', 'Bring everybody.', 'A place for churches that join. There, a person will be able to ask only their own church.', '/church?utm_source=app', 'See it for churches'],
 ];
 
 const page = `<!DOCTYPE html>
@@ -172,7 +172,7 @@ ${four.map(card).join('\n')}
 <section id="free" class="part light">
   <div class="wrap">
     <h2 class="big" data-in>Free.</h2>
-    <p class="lede" data-in>For every person. You pay nothing to ask, to watch or to pray. There is no advertising in it. A church can have a place of its own, and a church pays for that by its size.</p>
+    <p class="lede" data-in>For every person. You pay nothing to ask, to watch or to pray. There is no advertising in it. A church can have a place of its own, and a church pays for that by its size. When your church joins the app, you will be able to ask only your church.</p>
     <div class="row"><a class="btn line" href="/church?utm_source=app">I am here for my church</a></div>
     <div class="pair">
       <div data-in><h3>Later: pray on video</h3><p>You will be able to answer a request with a short video of your own prayer, so that a person can hear their name in it.</p></div>
