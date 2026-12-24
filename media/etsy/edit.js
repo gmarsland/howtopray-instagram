@@ -14,7 +14,9 @@ const media = () => $$('#field-listingImages [aria-roledescription=sortable]');
 const ids = window.__src = () => media().map(x => (x.querySelector('img')?.src || '').split('/').pop().slice(10, 24));
 
 window.__open = async id => {
-  const a = $$('a').find(a => (a.getAttribute('href') || '').includes('listing-editor/edit/' + id));
+  const link = () => $$('a').find(a => (a.getAttribute('href') || '').includes('listing-editor/edit/' + id));
+  let a;
+  for (let i = 0; i < 50 && !(a = link()); i++) await zz(400);          // the list needs a moment after a save
   if (a) a.click();
   else { history.pushState({}, '', '/your/shops/me/listing-editor/edit/' + id); dispatchEvent(new PopStateEvent('popstate', { state: {} })); }
   for (let i = 0; i < 75; i++) {
