@@ -3682,7 +3682,7 @@
  {
   "key": "p-stone",
   "channel": "instagram",
-  "due_at": "2027-01-01T20:23Z",
+  "due_at": "2027-01-15T21:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cca36fbf01ead73f97bcf",
   "asset": "6b2d21672549fc126c0daafc",
@@ -3723,7 +3723,7 @@
  {
   "key": "k-optician",
   "channel": "instagram",
-  "due_at": "2027-01-15T21:00Z",
+  "due_at": "2027-01-01T20:23Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce307b187c1e57caeb1ac",
   "asset": "6b2d328ddf13c6a677efa4e6",
