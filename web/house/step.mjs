@@ -15,7 +15,7 @@ export default function build(get, root = '') {          // get(path): one file 
   // 1. the head: as it is, with the style of the house in place of the wall and the small town
   let head = cut('<head>', '<body>');
   head = head.replace(/<link rel="preload"[^>]*>\n?/g, '').replace(/<noscript>[\s\S]*?<\/noscript>\n?/, '').replace(/<style>\.lv[\s\S]*?<\/style>\n?/, '').replace(/<script src="\/living\/[^>]*><\/script>\n?/, '');
-  head = head.replace(/<link rel="stylesheet" href="\/films\/front-v2\/front\.css[^>]*>/, `<link rel="stylesheet" href="${NEW}house.css?3">\n<link rel="preload" as="image" href="${NEW}brick-night.webp">\n<link rel="preload" as="image" href="${NEW}wina-night.webp">`);
+  head = head.replace(/<link rel="stylesheet" href="\/films\/front-v2\/front\.css[^>]*>/, `<link rel="stylesheet" href="${NEW}house.css?4">\n<link rel="preload" as="image" href="${NEW}brick-night.webp">\n<link rel="preload" as="image" href="${NEW}wina-night.webp">`);
   if (!head.includes(NEW + 'house.css') || /front-v2\/front\.|\.lv/.test(head)) fail('the head');
   head = swap(head, '<meta name="theme-color" content="#0d1a2e">', '<meta name="theme-color" content="#0d1a33">').replace(/(og:image" content="[^"]*)front-v2\/share\.jpg/, '$1front-v3/share.jpg').replace(/(og:image:alt" content=")[^"]*/, '$1Somebody you love is sick. A brick house at night, and somebody living behind every window.');
 
@@ -37,8 +37,10 @@ export default function build(get, root = '') {          // get(path): one file 
     <p class="small">Prices on Amazon.com.`);
   // the film of the book: film.json holds null until there is one, then { "src": "...", "poster": "...", "captions": "...", "say": "90 seconds" }
   const reel = JSON.parse(String(get('film.json')));
-  const play = (f, count, what) => `<button type="button" class="btn quiet" data-reel="${count}" data-what="${what}" data-src="${f.src}" data-poster="${f.poster}" data-captions="${f.captions}"><svg viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg><span>Watch the film, ${f.say}</span></button>`;
+  const play = (f, count, what) => `<button type="button" class="btn quiet" data-reel="${count}" data-what="${what}" data-src="${f.src}" data-poster="${f.poster}" data-captions="${f.captions}"${f.next ? ` data-next="${f.next}" data-nextsay="${f.nextSay}"` : ''}><svg viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg><span>Watch the film, ${f.say}</span></button>`;
   const watch = reel ? play(reel, 'Front: film of the book', 'The film of the book') : '';
+  // and its own house front, before the book: the poster moves when you point at it, or when it reaches the middle of a phone
+  const bill = reel ? `<section id="bill"><button type="button" class="bill" data-play data-with="watch" tabindex="-1" aria-hidden="true"><span class="film"><video data-src="${reel.first}" data-poster="${reel.poster}" muted playsinline loop preload="none" tabindex="-1"></video></span><i><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></i></button><div><h2>${reel.asks}</h2><p class="so">${reel.answers}</p>${play(reel, 'Front: film of the book, beside the book', 'The film of the book').replace('btn quiet', 'btn')}<p class="small">Music and singing, and every word is on the picture. The pictures are made with AI.</p></div></section>` : '';
   // the course: course.json holds null until its checkout is open, then { "title", "text": [..], "price", "until": "2027-01-01T..", "after", "button", "buttonAfter", "href", "small", "smallAfter", "picture", "film": null or as above }
   // "price", "button" and "small" are shown until that moment, "after", "buttonAfter" and "smallAfter" from then on, by the visitor's own clock; the checkout page has the last word on the price
   const c = JSON.parse(String(get('course.json')));
@@ -92,7 +94,7 @@ ${head}<body>
 
 <div class="street">
 <span id="start"></span>
-${birthday && `<div class="front stone">${birthday}</div>\n`}<div class="front">${book}</div>
+${birthday && `<div class="front stone">${birthday}</div>\n`}${bill && `<div class="front stone">${bill}</div>\n`}<div class="front">${book}</div>
 ${course && `<div class="front stone">${course}</div>\n`}<div class="front${course ? '' : ' stone'}">${listen}</div>
 <div class="front${course ? ' stone' : ''}">${shop}</div>
 <div class="end">
@@ -101,14 +103,14 @@ ${tell}${more}
 </div>
 ${foot}
 </div>
-${reel || c?.film ? `<div id="reel" role="dialog" aria-modal="true" hidden><video playsinline controls preload="none"></video><button id="unreel" aria-label="Close the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>\n` : ''}<div id="say" role="dialog" aria-modal="true" aria-label="Inside one window" hidden>
+${reel || c?.film ? `<div id="reel" role="dialog" aria-modal="true" hidden><p>Pictures made with AI.</p><video playsinline controls preload="none"></video><button id="roll" class="btn" hidden><svg viewBox="0 0 24 24" width="22" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg><span>Play, with sound</span></button><div id="after" hidden><a class="btn" href="#book"></a><button class="btn quiet" id="pass">Send this film</button><p role="status"></p></div><button id="unreel" aria-label="Close the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>\n` : ''}<div id="say" role="dialog" aria-modal="true" aria-label="Inside one window" hidden>
   <div id="film"><video muted playsinline loop preload="none"></video></div>
   <div class="then"><p class="asked"></p><p id="line"></p><div class="row"><a id="door" class="btn" href="#" rel="noopener"></a><button id="next" class="btn quiet">Next window</button></div></div>
   <button id="mute" aria-pressed="false" data-sound><i></i><span>Music off</span></button>
   <button id="close" aria-label="Close, and go back to the house"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
 </div>
 </main>
-<script src="${NEW}house.js?4"></script>
+<script src="${NEW}house.js?5"></script>
 ${scripts}`;
   if (/lv-|front-v2\/front\.|\{\{/.test(page)) fail('something of the page before is left: ' + page.match(/.{30}(lv-|front-v2\/front\.|\{\{).{30}/)?.[0]);
   for (const id of ['pray', 'start', 'listen-free', 'book', 'shop', 'tell', 'more', 'name', 'words', 'christmas', 'birthday']) if (page.split(` id="${id}"`).length !== 2 && old.includes(` id="${id}"`)) fail('no place called #' + id);

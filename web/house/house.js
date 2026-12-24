@@ -80,9 +80,23 @@ let tx = null; say.addEventListener('touchstart', e => { tx = [e.touches[0].clie
 addEventListener('resize', () => { if (open >= 0) put_(place()); });
 
 /* ---------- the film of the book: on the whole screen, with its sound, because somebody pressed Play */
-{ const r = $('#reel'); if (r) { let w; const m = r.querySelector('video'), shut = () => { m.pause(); r.hidden = true; root.classList.remove('held'); below.forEach(b => b.inert = false); again(); w.focus({ preventScroll: true }); };
-  document.querySelectorAll('[data-reel]').forEach(b => b.addEventListener('click', () => { w = b; const d = b.dataset; count(d.reel); r.setAttribute('aria-label', d.what); if (m.getAttribute('src') !== d.src) { m.textContent = ''; m.poster = d.poster; m.src = d.src; m.append(Object.assign(document.createElement('track'), { kind: 'captions', srclang: 'en', label: 'English', src: d.captions, default: true })); } r.hidden = false; root.classList.add('held'); below.forEach(b => b.inert = true); wins.forEach(x => x.querySelector('video')?.pause()); m.play().catch(() => {}); $('#unreel').focus({ preventScroll: true }); }));
-  $('#unreel').addEventListener('click', shut); m.addEventListener('ended', shut); addEventListener('keydown', e => { if (e.key === 'Escape' && !r.hidden) shut(); }); } }
+{ const r = $('#reel'); if (r) {
+  const m = r.querySelector('video'), roll = $('#roll'), after = $('#after'), [see, pass, said] = after.children, LINK = location.origin + '/#film'; let w = null;
+  const shut = () => { m.pause(); r.hidden = true; root.classList.remove('held'); below.forEach(b => b.inert = false); again(); if (location.hash === '#film') history.replaceState(null, '', location.pathname + location.search); (w || $('#light')).focus({ preventScroll: true }); };
+  const show = (b, from) => { w = from; const d = b.dataset; r.setAttribute('aria-label', d.what); after.hidden = roll.hidden = true; said.textContent = ''; if (d.next) { see.href = d.next; see.textContent = d.nextsay; } r.dataset.next = d.next || '';
+    if (m.getAttribute('src') !== d.src) { m.textContent = ''; m.poster = d.poster; m.src = d.src; m.append(Object.assign(document.createElement('track'), { kind: 'captions', srclang: 'en', label: 'English', src: d.captions })); }
+    r.hidden = false; root.classList.add('held'); below.forEach(b => b.inert = true); stop(); wins.forEach(x => x.querySelector('video')?.pause()); $('#unreel').focus({ preventScroll: true }); m.play().catch(() => { if (r.hidden || !m.paused) return; roll.hidden = false; roll.focus({ preventScroll: true }); }); };
+  const all = $$('[data-reel]'), book = all.find(b => b.dataset.next);
+  all.forEach(b => b.addEventListener('click', () => { count(b.dataset.reel); show(b, b); }));
+  $$('[data-with=watch]').forEach(b => b.addEventListener('click', () => { const t = b.parentNode.querySelector('[data-reel]'); count(t.dataset.reel); show(t, t); }));
+  // the address that a friend gets: the film stands ready, and one press starts it
+  const link = () => { if (location.hash === '#film' && book && r.hidden) { count('Front: film of the book, from a link'); show(book, null); } }; setTimeout(link); addEventListener('hashchange', link);
+  roll.addEventListener('click', () => { roll.hidden = true; m.play().catch(() => {}); $('#unreel').focus({ preventScroll: true }); });
+  m.addEventListener('playing', () => { roll.hidden = after.hidden = true; });
+  m.addEventListener('ended', () => { count('Front: film seen to the end'); if (!r.dataset.next) return shut(); if (document.fullscreenElement) document.exitFullscreen(); m.webkitExitFullscreen?.(); after.hidden = false; see.focus({ preventScroll: true }); });
+  see.addEventListener('click', () => { w = null; shut(); });
+  pass.addEventListener('click', async () => { count('Front: film sent'); try { if (navigator.share) return await navigator.share({ title: 'Open the book', text: 'What can I do for her? A film, 90 seconds.', url: LINK }); await navigator.clipboard.writeText(LINK); said.textContent = 'The link is copied. You can paste it into a message.'; } catch (e) { if (e.name !== 'AbortError') said.textContent = LINK; } });
+  $('#unreel').addEventListener('click', shut); addEventListener('keydown', e => { if (e.key === 'Escape' && !r.hidden) shut(); }); } }
 document.querySelectorAll('[data-until]').forEach(p => { if (Date.now() >= Date.parse(p.dataset.until)) p.textContent = p.dataset.after; });
 
 /* ---------- the song: off until somebody asks for it */

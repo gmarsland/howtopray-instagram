@@ -1,1 +1,11 @@
-null
+{
+  "src": "/films/front-v3/open-the-book-v1.mp4",
+  "first": "/films/front-v3/open-the-book-v1-first.mp4",
+  "poster": "/films/front-v3/open-the-book-v1.webp",
+  "captions": "/films/front-v3/open-the-book-v1.vtt",
+  "say": "90 seconds",
+  "asks": "What can I do for her?",
+  "answers": "Open the book.",
+  "next": "#book",
+  "nextSay": "See the book"
+}
