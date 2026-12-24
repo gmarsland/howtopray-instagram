@@ -283,8 +283,8 @@
   "comment": "Would you find it easier to wear it than to say it?\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "wear1.jpg",
   "size": 5122328,
-  "et_day": "2026-12-31",
-  "melbourne": "Jan 1, 2027 4:00 AM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "wear2": {
   "title": "Who's behind you? | Christian clothing people can read",
@@ -296,8 +296,8 @@
   "comment": "Where do you spend the most time standing in a queue?\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "wear2.jpg",
   "size": 4885829,
-  "et_day": "2027-01-04",
-  "melbourne": "Jan 5, 2027 2:30 PM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "wear3": {
   "title": "What does it say? | Christian jumper with a code to scan",
@@ -309,8 +309,8 @@
   "comment": "Would you scan it?\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "wear3.jpg",
   "size": 5063052,
-  "et_day": "2027-01-05",
-  "melbourne": "Jan 6, 2027 4:00 AM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "wear4": {
   "title": "What does it do? | The code opens a free prayer",
@@ -348,8 +348,8 @@
   "comment": "Who asked you last?\n\nThe shop is the first link on our channel. Tap our name.",
   "cover": "wear6.jpg",
   "size": 7158267,
-  "et_day": "2026-12-30",
-  "melbourne": "Dec 31, 2026 2:30 PM"
+  "et_day": "waits: after 7 January",
+  "melbourne": "waits: after 7 January"
  },
  "new30": {
   "title": "Who told you? Somebody told me! | Six people, one song",
@@ -556,8 +556,8 @@
   "cover": "l-knit.jpg",
   "comment": "Who would you knit a scarf that long for? (The shop is the first link on our channel. Tap our name.)",
   "size": 8543028,
-  "et_day": "2026-12-29",
-  "melbourne": "Dec 30, 2026 4:00 AM"
+  "et_day": "2026-12-30",
+  "melbourne": "Dec 31, 2026 2:30 PM"
  },
  "l-hall": {
   "title": "Who's coming with you? | Watch the paintings",
@@ -623,5 +623,57 @@
   "size": 7899074,
   "et_day": "2027-01-04",
   "melbourne": "Jan 5, 2027 4:00 AM"
+ },
+ "otp90": {
+  "title": "How do you lift somebody? One, two, three, pray!",
+  "desc": "Four friends carried one friend to Jesus. The door was shut, so they went through the roof (Mark 2). Who would you carry?\n\nSomebody you know cannot get up this week. Send it to the friends who will help you carry them.\n\nTo open the shop, tap our name and then the first link.\n\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=one-two-three-pray\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christianclothing #gospelmusic #prayforthesick #friends",
+  "parts": [
+   "otp90.mp4"
+  ],
+  "list": "Learn to pray for someone who is sick",
+  "cover": "otp90.jpg",
+  "comment": "Who would hold the other corner with you? Name them here. (The shop is the first link on our channel. Tap our name.)",
+  "et_day": "2026-12-29",
+  "melbourne": "Dec 30, 2026 4:00 AM",
+  "buffer_asset": "6b2cc05a2b17905d139db596"
+ },
+ "p-name": {
+  "title": "What if I've never prayed? | Watch the floor",
+  "desc": "What if you have never prayed? Start with His name. Then watch the floor of the station.\n\nThe clothes: https://jesusisthehealer.shop/?utm_source=youtube-shop&utm_medium=short&utm_content=name\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nTo open the shop, tap our name and then the first link.\n\nSend this to someone who does not know how to begin.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #christiantshirts #howtopray #prayer #dominoes",
+  "parts": [
+   "p-name.mp4"
+  ],
+  "list": "Learn to pray for someone who is sick",
+  "cover": "p-name.jpg",
+  "comment": "What was the first prayer you ever prayed? (A free prayer is the third link on our channel. Tap our name.)",
+  "et_day": "2026-12-31",
+  "melbourne": "Jan 1, 2027 4:00 AM",
+  "size": 8317331
+ },
+ "p-taxi": {
+  "title": "What if nobody moves? | Find another way",
+  "desc": "The whole street is stuck, and a friend needs help. Find another way.\n\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nTo open the shop, tap our name and then the first link.\n\nSend this to the friend who never gives up on people.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #prayforthesick #friends #taxi #mark2",
+  "parts": [
+   "p-taxi.mp4"
+  ],
+  "list": "Learn to pray for someone who is sick",
+  "cover": "p-taxi.jpg",
+  "comment": "Who has never given up on you? (A free prayer is the third link on our channel. Tap our name.)",
+  "et_day": "2027-01-04",
+  "melbourne": "Jan 5, 2027 2:30 PM",
+  "size": 8979579
+ },
+ "p-ceiling": {
+  "title": "What did the Lord see there? | Watch the ceiling",
+  "desc": "Watch the ceiling. Then read Mark 2, and see who made the hole.\n\nA free prayer: https://howtoprayforthesickandexpectamiracle.com/pray\n\nTo open the shop, tap our name and then the first link.\n\nSend this to the four friends who would do it for you.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe people, places and song are made with AI. The clothes and their words are the ones in the shop.\n\n#jesusisthehealer #prayforthesick #friends #faith #mark2",
+  "parts": [
+   "p-ceiling.mp4"
+  ],
+  "list": "Learn to pray for someone who is sick",
+  "cover": "p-ceiling.jpg",
+  "comment": "Name one friend who would go through a roof for you. (A free prayer is the third link on our channel. Tap our name.)",
+  "et_day": "2027-01-05",
+  "melbourne": "Jan 6, 2027 4:00 AM",
+  "size": 5177588
  }
 }
