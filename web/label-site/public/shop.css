@@ -940,4 +940,5 @@ video:focus, video:focus-visible { outline: 3px solid #f0d896; outline-offset: 3
 .lx-film-copy { position: relative; }
 .lx-film-wear b { font-weight: inherit; }
 @media (max-width: 759px) { .lx-film-wear a { display: flex; justify-content: center; white-space: pre; } .lx-film-wear b { overflow: hidden; text-overflow: ellipsis; } .lx-film-wear span { flex: none; } } /* always one line, so the page does not move with the scenes */
-@media (min-width: 760px) { .lx-film-box { max-width: 100%; } }
+.lx-film-in { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .lx-film-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .lx-film-box { height: min(clamp(420px, calc(100vh - var(--sh-hd) - var(--strip, 0px) - 84px), 860px), calc(50vw / 0.6353)); } }
