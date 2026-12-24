@@ -1,0 +1,10 @@
+/* Instagram and YouTube, at the foot of every page */
+.follow-us.follow-us{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem .7rem;margin:1.1rem 0;max-width:none;font-size:1.05rem;line-height:1.3}
+.follow-us span{flex-basis:100%;font-weight:700}
+.follow-us.follow-us a{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;margin:0;padding:.5rem 1.05rem;border:1.5px solid currentColor;border-radius:6px;font-weight:700;text-decoration:none;background:none}
+.follow-us svg{flex:none;width:22px;height:22px}
+.follow-us.follow-us a:hover{text-decoration:underline;text-underline-offset:.2em}
+.follow-us a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.follow-us.mid.mid{justify-content:center}.follow-us.mid span{text-align:center}
+@media(min-width:34rem){.follow-us span{flex-basis:auto;margin-right:.4rem}}
+@media print{.follow-us{display:none!important}}
