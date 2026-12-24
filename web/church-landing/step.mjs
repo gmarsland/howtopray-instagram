@@ -46,7 +46,7 @@ export default function (get) {
   const shown = `<section class="begin" id="film"><div class="stage" data-film>
   <div class="scene" aria-hidden="true"><picture><source media="(min-width: 60rem)" srcset="/church/app/scenes/first-wide.webp"><img src="/church/app/scenes/first-tall.webp" width="608" height="1000" alt="" fetchpriority="high"></picture><video muted loop playsinline preload="none" tabindex="-1" data-src="/church/app/scenes/first-tall.mp4" data-wide="/church/app/scenes/first-wide.mp4"></video></div>
   <div class="title"><h1>Someone in your church is sick tonight.</h1>
-    <p class="acts">${film ? '<button type="button" class="btn play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-play>Play the film</span></button>' : ''}<a class="down" href="#see">${film ? '81 seconds, with sound. <span>Or go in now</span>' : '<span>Go in</span>'}</a></p></div>
+    <p class="acts">${film ? '<button type="button" class="btn play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-play>Play the film</span></button>' : ''}<a class="down" href="#see">${film ? '93 seconds, with sound. <span>Or go in now</span>' : '<span>Go in</span>'}</a></p></div>
   ${film ? `<div class="movie" hidden><canvas width="48" height="27" aria-hidden="true"></canvas><video controls playsinline preload="none" width="720" height="1280" poster="${film.poster}" src="${film.mp4}" aria-label="${film.says}"></video><button type="button" class="shut" aria-label="Close the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>` : ''}
   <button type="button" class="hold" data-hold aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ii" d="M8 5v14M16 5v14"/><path class="go" d="M8 5l11 7-11 7z"/></svg><span class="vh">Pause the moving pictures</span></button>
 </div>${film ? `<details class="words"><summary>Read the words of the film</summary><p>${film.words.join('<br>')}</p></details>` : ''}</section>`;
@@ -102,7 +102,8 @@ export default function (get) {
   writeFileSync(`${ROOT}/church/order.html`, orderPage);
 
   mkdirSync(`${ROOT}/church/app/scenes`, { recursive: true });
-  for (const f of [...FILES, ...SCENES.map((f) => 'scenes/' + f), ...(film ? ['church-film.mp4', 'church-film.webp'] : [])]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
+  for (const f of [...FILES, ...SCENES.map((f) => 'scenes/' + f)]) writeFileSync(`${ROOT}/church/app/${f}`, get('files/' + f));
+  if (film) for (const [f, to] of [['church-film.mp4', film.mp4], ['church-film.webp', film.poster]]) writeFileSync(ROOT + to, get('files/' + f)); // a new cut gets a new name, so that nobody is shown the old one
 
   // The slides: a title for people who hear the page, and a list that fits a phone with large letters.
   if (existsSync(`${ROOT}/church/slides.html`)) {
