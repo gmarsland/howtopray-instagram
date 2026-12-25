@@ -2151,7 +2151,7 @@
   "due_at": "2026-12-28T20:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce26da67e7d5caa81777e",
-  "asset": "6b2d4d1a05ee39ca3ea68dec",
+  "asset": "6b2dcc221f019993af954995",
   "film": "That's impossible! Not with Jesus!",
   "caption": "He fished all day and caught a boot. Six firefighters, and one small candle. Eighteen little things, and eighteen turnarounds. Which one is yours?\n\nSee the gifts: JesusIsTheHealer.shop/impossible\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. Nothing we sell can promise healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#nothingisimpossible #fishing #christiangifts",
   "hashtags": [
@@ -2163,7 +2163,7 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf02f6d3bd61a11272761"
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf02f6d3bd61a11272761 25 December: file with the bucket hat named (v3); before: 6b2d4d1a05ee39ca3ea68dec"
  },
  {
   "key": "j-trust",
@@ -3872,24 +3872,24 @@
  {
   "key": "i-hat",
   "channel": "instagram",
-  "due_at": "2027-01-01T20:23Z",
-  "status": "draft",
+  "due_at": "2026-12-26T22:30Z",
+  "status": "scheduled",
   "buffer_post_id": "6b2ce27119ced2050aa4e753",
-  "asset": "6b2cf16da058d7495b469070",
+  "asset": "6b2dcc25ba3fcb910bbb3880",
   "film": "That's impossible! Not with Jesus!",
-  "caption": "What did you catch today? One old boot.\n\nHe fished all day, and he caught nothing that he could eat. Then somebody pointed.\n\nSend this to the one who has prayed all night. (Luke 5:5)\n\nTo see the shop, type this into your phone: JesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#troutfishing #flyfishing #fishinglife #luke5 #jesus",
+  "caption": "A fishing hat, and nothing caught all day but one old boot. Then somebody points.\n\nSimon said it to Jesus: we worked hard all night and caught nothing. Then he let down the nets. (Luke 5:5)\n\nWho do you know that has tried all day?\n\nThe bucket hat, “Jesus is the healer.” To see it, type this into your phone:\nJesusIsTheHealer.shop/hat\n\nJesus is the healer. Nothing we sell can promise healing. Keep seeing your doctor. Film made with AI.\n\n#buckethat #troutfishing #flyfishing #fishinghat #luke5",
   "hashtags": [
+   "#buckethat",
    "#troutfishing",
    "#flyfishing",
-   "#fishinglife",
-   "#luke5",
-   "#jesus"
+   "#fishinghat",
+   "#luke5"
   ],
   "numbers": {
    "48h": null,
    "7d": null
   },
-  "note": "Taken out 24 December: fails the test alone (plan/film-map/clips.json)."
+  "note": "The hat is on sale since 25 December, so the clip goes out alone."
  },
  {
   "key": "p-stone",
@@ -5615,7 +5615,7 @@
   "due_at": "2027-01-06T01:04Z",
   "status": "scheduled",
   "buffer_post_id": "6b2ce2272880381f1947d1b4",
-  "asset": "6b2d4d1a05ee39ca3ea68dec",
+  "asset": "6b2dcc221f019993af954995",
   "film": "That's impossible! Not with Jesus!",
   "caption": "He fished all day and caught a boot. Wait for it.\n\nEighteen little things, and eighteen turnarounds. Which one is yours? Tell us the second, and send it to the friend who needs that one.\n\nThe gifts:\nJesusIsTheHealer.shop/impossible\n\nJesus is the healer. Nothing we sell can promise healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#nothingisimpossible #fishing #christiangifts",
   "hashtags": [
@@ -5627,7 +5627,7 @@
    "48h": null,
    "7d": null
   },
-  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf02f6d3bd61a11272761"
+  "note": "New cut (funkier song, mended clips), Graham's yes on a card, 24 December 2026, 9.12 pm Melbourne. File changed 24 December for the cut with quieter angels; before: 6b2cf02f6d3bd61a11272761 25 December: file with the bucket hat named (v3); before: 6b2d4d1a05ee39ca3ea68dec"
  },
  {
   "key": "u-bones",
