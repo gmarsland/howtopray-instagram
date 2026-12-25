@@ -5,11 +5,11 @@ import { listOf, groupsOf, nameOf, linkOf, picsOf, describe } from '../lib/group
 
 const x = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]));
 const tag = (name, value) => (value === '' || value == null ? '' : `<g:${name}>${x(value)}</g:${name}>`);
-const KINDS = [[/hoodie/i, 'Clothing > Hoodies'], [/crew(?! socks)|jumper|sweatshirt/i, 'Clothing > Sweatshirts'], [/t-shirt/i, 'Clothing > T-Shirts'], [/cap|beanie|socks/i, 'Clothing > Hats and socks'],
+const KINDS = [[/hoodie/i, 'Clothing > Hoodies'], [/crew(?! socks)|jumper|sweatshirt/i, 'Clothing > Sweatshirts'], [/t-shirt/i, 'Clothing > T-Shirts'], [/cap|beanie|socks|\bhat\b/i, 'Clothing > Hats and socks'],
   [/poster|calendar/i, 'Home > Wall art'], [/puzzle|map in pieces/i, 'Games > Puzzles'], [/card|journal/i, 'Cards and journals'], [/case|tote|bottle/i, 'Accessories'], [/./, 'Home']];
 // Google's own number for each kind of thing (its product taxonomy, 21 September 2021), which Pinterest uses too when people search. The first match wins.
 const GOOGLE = [[/phone case/i, 2353], [/tote/i, 5608], [/bottle/i, 3809], [/mug/i, 2169], [/coaster/i, 2363], [/candle/i, 588], [/calendar/i, 927], [/poster/i, 500044], [/journal/i, 961],
-  [/puzzle|map in pieces|the last piece|ninety-nine and one|not by sight|every word of mark|where jesus healed/i, 2618], [/socks/i, 209], [/\bcap\b|beanie/i, 173], [/hoodie|crew|jumper|sweatshirt|t-shirt/i, 212],
+  [/puzzle|map in pieces|the last piece|ninety-nine and one|not by sight|every word of mark|where jesus healed/i, 2618], [/socks/i, 209], [/\bcap\b|beanie|\bhat\b/i, 173], [/hoodie|crew|jumper|sweatshirt|t-shirt/i, 212],
   [/cushion/i, 4454], [/blanket|the hem\b/i, 1985], [/the mat\b|\brug\b/i, 598], [/the crumbs|dog/i, 6252], [/sign\b/i, 6547], [/\bcards?\b/i, 95]];
 
 export default async function handler(req, res) {

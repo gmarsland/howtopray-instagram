@@ -13,7 +13,7 @@ export function read(p) {
   const line = i > 0 ? name.slice(i + 2) : plain(p.sub || ''), m = /^(.*?)\s*\(([^()]*)\)\s*$/.exec(line), words = m ? m[1] : line;
   const base = /t-shirt/i.test(kind) ? 'tee' : /hoodie/i.test(kind) ? 'hoodie' : /crew(?! socks)|jumper|sweatshirt/i.test(kind) ? 'jumper' : '';
   const hero = !!base && /^jesus is the healer$/i.test(words);
-  return { p, kind, words, ref: m ? m[2] : '', quiet, base, hero, wear: !!base || /cap|beanie|socks/i.test(kind), line: slug(words), women: /women/i.test(kind), kids: /kids/i.test(kind),
+  return { p, kind, words, ref: m ? m[2] : '', quiet, base, hero, wear: !!base || /cap|beanie|socks|\bhat\b/i.test(kind), line: slug(words), women: /women/i.test(kind), kids: /kids/i.test(kind),
     label: !!base && !hero && /premium|relaxed|heavyweight t-shirt|kids/i.test(kind), key: slug(kind) + (quiet ? '-quiet' : '') + '--' + (slug(words) || 'x') };
 }
 

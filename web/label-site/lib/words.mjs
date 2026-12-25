@@ -3,6 +3,7 @@
 // 2. A character that cannot be shown stood where an ellipsis belongs, in the verse of two puzzles.
 const mend = (t) => String(t).replace(/\u0000/g, '\u2026');
 export function withWords(s) {
+  for (const x of [...((s && s.products) || []), ...((s && s.pieces) || [])]) if ((x.piece || x.slug) === 'bucket-hat') x.order = -1; // the hat Graham asked for stands first among the hats
   for (const p of (s && s.products) || []) {
     const w = p.words; if (!w) continue;
     for (const k of ['gospel', 'receive']) if (w[k]) w[k] = mend(w[k]);

@@ -31,6 +31,7 @@
     {"source": "/laundry", "destination": "/shop/t-shirt?g=heavyweight-t-shirt--it-is-finished&c=cream&utm_source=film&utm_medium=typed&utm_content=laundry", "permanent": false},
     {"source": "/greeting", "destination": "/shop/greeting-card?utm_source=film&utm_medium=typed&utm_content=greeting", "permanent": false},
     {"source": "/candle", "destination": "/shop/candle?utm_source=film&utm_medium=typed&utm_content=candle", "permanent": false},
+    {"source": "/hat", "destination": "/shop/bucket-hat?utm_source=film&utm_medium=typed&utm_content=hat", "permanent": false},
     {"source": "/beanie", "destination": "/shop/beanie?utm_source=film&utm_medium=typed&utm_content=beanie", "permanent": false},
     {"source": "/socks", "destination": "/shop/socks?utm_source=film&utm_medium=typed&utm_content=socks", "permanent": false},
     {"source": "/blanket", "destination": "/shop/blanket?utm_source=film&utm_medium=typed&utm_content=blanket", "permanent": false},

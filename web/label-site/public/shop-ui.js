@@ -294,7 +294,7 @@
   // For the original pieces, when no person is chosen, the card's colour and picture (Graham's own Fourthwall pictures),
   // so the first row shows men and women alike, and no card leads with a picture of a back made by artificial intelligence.
   var CARD_LEAD = { 'heavyweight-t-shirt--jesus-is-the-healer': ['white', 0], 'heavyweight-crew-sweatshirt--jesus-is-the-healer': ['pink', 1], "women-s-relaxed-t-shirt--jesus-is-the-healer": ['pink', 0] };
-  var GIFT_ORDER = ['calendar', 'candle', 'tote', 'poster', 'enamel', 'coaster', 'journal', 'beanie', 'puzzle', 'blanket', 'greeting', 'mug', 'bottle', 'cap', 'socks', 'hand-out', 'case'];
+  var GIFT_ORDER = ['calendar', 'candle', 'tote', 'poster', 'enamel', 'coaster', 'journal', 'bucket hat', 'beanie', 'puzzle', 'blanket', 'greeting', 'mug', 'bottle', 'cap', 'socks', 'hand-out', 'case'];
   var CATS = [['hoodies', 'Hoodies'], ['jumpers', 'Jumpers'], ['t-shirts', 'T-shirts'], ['accessories', 'Hats and more'], ['home', 'Home'], ['wall-art', 'Wall art'], ['cards', 'Cards and journals']];
   var CAT_NAME = {}; CATS.forEach(function (c) { CAT_NAME[c[0]] = c[1]; });
   var PEOPLE = [['', 'Everyone'], ['men', 'Men'], ['women', 'Women'], ['kids', 'Kids']];
@@ -324,7 +324,7 @@
     p._file = /to print at home/i.test(name);
     p._hero = !!p._base && /^jesus is the healer$/i.test(p._words);
     p._label = !!p._base && !p._hero && /premium|relaxed|heavyweight t-shirt|kids/i.test(kind);
-    p._wear = !!p._base || /cap|beanie|socks/i.test(kind);
+    p._wear = !!p._base || /cap|beanie|socks|\bhat\b/i.test(kind);
   }
   function setData(s) {
     S = s; BY = {}; PIECE_OF = {}; GROUPS = []; GKEY = {}; LINES = [];
@@ -927,6 +927,7 @@
   var ITEM = {
     'the-cushion-from-the-boat-in-the-storm--x': ['cushion', 'How can I sleep in this?', 'Even storms obey!'],
     'the-crumbs-a-bowl-for-the-dog--x': ['crumbs', 'Is there some for us?', 'Yes, and so much more!'],
+    'bucket-hat--jesus-is-the-healer': ['hat', 'What did you catch all day?', 'Nothing, till He came!'],
     'organic-ribbed-beanie--jesus-is-the-healer': ['beanie', 'How many are left?', 'God has counted all three!'],
     'every-word-of-mark-1-000-piece-puzzle--x': ['mark', 'Will it hold me up?', 'Every single word!'],
     'cork-coaster--he-sent-forth-his-word-and-healed-them': ['coaster', 'That\u2019s impossible!', 'Not with Jesus!'],

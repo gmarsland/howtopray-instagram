@@ -1,11 +1,11 @@
 // The film "That's impossible! Not with Jesus!": eighteen moments of five seconds, in the order of the film.
 // [its picture, the question, the answer, the verse, the piece in the shop, what to call it]. The words are the ones in the film.
-// The hat is not on sale, so it names no piece. V changes when the film does: every file of it has a new name then.
+// V changes when the film does: every file of it has a new name then.
 export const V = 'v4';
 export const FILM = `/song/thats-impossible-90-${V}`; // its picture
 export const FILE = '/song/thats-impossible-90-v6.mp4'; // the same pictures as v4, sung by a choir (25 December 2026)
 export const MOMENTS = [
-  ['hat', 'What did you catch all day?', 'Nothing, till He came!', 'Luke 5:5', '', ''],
+  ['hat', 'What did you catch all day?', 'Nothing, till He came!', 'Luke 5:5', 'bucket-hat', 'The bucket hat'],
   ['cushion', 'How can I sleep in this?', 'Even storms obey!', 'Mark 4:38', 'the-cushion-from-the-boat', 'The cushion from the boat'],
   ['crumbs', 'Is there some for us?', 'Yes, and so much more!', 'Matthew 15:27', 'the-crumbs-a-bowl-for-the-dog', 'The Crumbs, a bowl for the dog'],
   ['beanie', 'How many are left?', 'God has counted all three!', 'Luke 12:7', 'beanie', 'The beanie'],
