@@ -1274,7 +1274,7 @@
  {
   "key": "m-04",
   "channel": "youtube",
-  "due_at": "2027-01-19T14:35Z",
+  "due_at": "2027-01-19T11:00Z",
   "status": "scheduled",
   "buffer_post_id": "6b2cd41ea67e7d5caa7d25a0",
   "asset": "6b2d58ca046e2402d347e189",
@@ -7794,7 +7794,7 @@
  {
   "key": "sf-arms",
   "channel": "youtube",
-  "due_at": "2027-01-12T11:30Z",
+  "due_at": "2027-01-12T10:25Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27adf4651c6202018a50",
   "asset": "6b2d25966d3bd61a11277760",
@@ -8071,7 +8071,7 @@
  {
   "key": "SF-awake",
   "channel": "youtube",
-  "due_at": "2027-01-13T11:30Z",
+  "due_at": "2027-01-13T10:30Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27aff3f624c49fe72ddf",
   "asset": "6b2d25eaa757e353b4280165",
@@ -8305,7 +8305,7 @@
  {
   "key": "SF-alone",
   "channel": "youtube",
-  "due_at": "2027-01-14T11:30Z",
+  "due_at": "2027-01-14T10:35Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27b0b187c1e57cc7382a",
   "asset": "6b2d25ec6d3bd61a11277818",
@@ -8474,7 +8474,7 @@
  {
   "key": "SF-afraid",
   "channel": "youtube",
-  "due_at": "2027-01-15T11:30Z",
+  "due_at": "2027-01-15T10:40Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27b119ced2050abcf12f",
   "asset": "6b2d25efa757e353b4280170",
@@ -8623,7 +8623,7 @@
  {
   "key": "SF-carer",
   "channel": "youtube",
-  "due_at": "2027-01-16T11:30Z",
+  "due_at": "2027-01-16T10:45Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27b22880381f195fa6c6",
   "asset": "6b2d25f1a8521f015f9b807c",
@@ -8775,7 +8775,7 @@
  {
   "key": "SF-loves",
   "channel": "youtube",
-  "due_at": "2027-01-17T11:30Z",
+  "due_at": "2027-01-17T10:50Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27b2f4651c6202018b43",
   "asset": "6b2d25f3e38776fb6ffdf5fd",
@@ -8926,7 +8926,7 @@
  {
   "key": "SF-hurt",
   "channel": "youtube",
-  "due_at": "2027-01-18T11:30Z",
+  "due_at": "2027-01-18T10:55Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27b3610abbf9523e3d70",
   "asset": "6b2d5c9baf692e3df91420c3",
@@ -9182,7 +9182,7 @@
  {
   "key": "SF-parent",
   "channel": "youtube",
-  "due_at": "2027-01-21T11:30Z",
+  "due_at": "2027-01-21T11:10Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27b519ced2050abcf263",
   "asset": "6b2d25fc2549fc126c0db2a9",
@@ -9226,7 +9226,7 @@
  {
   "key": "SF-seeker",
   "channel": "youtube",
-  "due_at": "2027-01-22T11:30Z",
+  "due_at": "2027-01-22T11:15Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27b6f3f624c49fe730bd",
   "asset": "6b2d25fe2b17905d139e45a3",
@@ -9270,7 +9270,7 @@
  {
   "key": "SF-waiting",
   "channel": "youtube",
-  "due_at": "2027-01-23T11:30Z",
+  "due_at": "2027-01-23T11:20Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27b7b187c1e57cc739cd",
   "asset": "6b2d26006d3bd61a11277832",
@@ -9314,7 +9314,7 @@
  {
   "key": "SF-pastor",
   "channel": "youtube",
-  "due_at": "2027-01-24T11:30Z",
+  "due_at": "2027-01-24T11:25Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27b7f3f624c49fe730bf",
   "asset": "6b2d2602a058d7495b46df3b",
@@ -9540,7 +9540,7 @@
  {
   "key": "parent-bus",
   "channel": "youtube",
-  "due_at": "2027-01-14T08:00Z",
+  "due_at": "2027-01-14T07:15Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d6bfe17c09749fe14844b",
   "asset": "6b2d6bd310687ba0faffdfa2",
@@ -9638,7 +9638,7 @@
  {
   "key": "SF-grieving",
   "channel": "youtube",
-  "due_at": "2027-01-20T11:30Z",
+  "due_at": "2027-01-20T11:05Z",
   "status": "scheduled",
   "buffer_post_id": "6b2d27b419ced2050abcf21a",
   "asset": "6b2dc6db1d8c8e1d2d2ff628",
@@ -9948,5 +9948,725 @@
    "48h": null,
    "7d": null
   }
+ },
+ {
+  "key": "y-chair",
+  "channel": "youtube",
+  "due_at": "2027-01-25T11:30Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42636a8dfd2bf7b97d13",
+  "asset": "6b2d2ebce100abe514838c53",
+  "film": "",
+  "caption": "In Luke 12:37 it is the Master Himself who serves.\n\nWho do you know who never sits down? Send it to them.\n\nRead the first chapter free. Type this into your phone:\nHowToPrayForTheSickAndExpectAMiracle.com/read\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#volunteerlife #churchvolunteers #hospitality",
+  "hashtags": [
+   "#volunteerlife",
+   "#churchvolunteers",
+   "#hospitality"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "s-fridge",
+  "channel": "youtube",
+  "due_at": "2027-01-26T11:35Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42872b0a871074c3d545",
+  "asset": "6b2d4a46df13c6a677efcaf8",
+  "film": "",
+  "caption": "He only wanted some milk.\n\nWho is always in the kitchen before you? Send it to them.\n\nA free page to pray with in the night:\nHowToPrayForTheSickAndExpectAMiracle.com/night\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#cantsleep #midnightsnack #funnychristian",
+  "hashtags": [
+   "#cantsleep",
+   "#midnightsnack",
+   "#funnychristian"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "sf-ear",
+  "channel": "youtube",
+  "due_at": "2027-01-27T11:40Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42882b0a871074c3d557",
+  "asset": "6b2d25a26d3bd61a1127777b",
+  "film": "",
+  "caption": "Who heals what a friend of His cut off?\n\nOne of His own friends had hurt this man. On the worst night of His life, Jesus stopped and healed him. (Luke 22:50–51)\n\nSend this, kindly, to somebody whom a Christian has hurt.\n\nTo find out where you are in the crowd, type this into your phone: howtoprayforthesickandexpectamiracle.com/crowd\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#churchhurt #forgiveness #gethsemane",
+  "hashtags": [
+   "#churchhurt",
+   "#forgiveness",
+   "#gethsemane"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "y-purse",
+  "channel": "youtube",
+  "due_at": "2027-01-28T11:45Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42883b7750b7ea811212",
+  "asset": "6b2d2ecf05ee39ca3ea65d99",
+  "film": "",
+  "caption": "Put your money away. (Romans 11:35 asks the same thing.)\n\nWhich friend never lets you pay? Send it to them.\n\nChapter One of the book is free, too:\nHowToPrayForTheSickAndExpectAMiracle.com/read\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#gracenotworks #bestfriends #whopaysthebill",
+  "hashtags": [
+   "#gracenotworks",
+   "#bestfriends",
+   "#whopaysthebill"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "e-mountain",
+  "channel": "youtube",
+  "due_at": "2027-01-29T11:50Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e428920526577bb4aff2d",
+  "asset": "6b2d3d8ddf13c6a677efb71c",
+  "film": "",
+  "caption": "He sat down in the road and said it out loud. A father said the same to Jesus (Mark 9:24), and Jesus did not send him away.\n\nWho has more doubt than faith today? Send it to them.\n\nThe course, How to Pray for the Sick:\nHowToPrayForTheSickAndExpectAMiracle.com/course\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#helpmyunbelief #honestprayer #mark924",
+  "hashtags": [
+   "#helpmyunbelief",
+   "#honestprayer",
+   "#mark924"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "sf-form",
+  "channel": "youtube",
+  "due_at": "2027-01-30T11:55Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e428a9150bd720a325658",
+  "asset": "6b2d25a6a8521f015f9b7fdc",
+  "film": "",
+  "caption": "Some people have to leave that line empty. Nobody should have to. “God settles the lonely in families.” (From Psalm 68:6)\n\nWho would write your number there? Tell them today.\n\nTo send somebody a prayer, free, type this into your phone: howtoprayforthesickandexpectamiracle.com/send\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#lonely #hospitalvisit #emergencycontact",
+  "hashtags": [
+   "#lonely",
+   "#hospitalvisit",
+   "#emergencycontact"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "s-alps",
+  "channel": "youtube",
+  "due_at": "2027-01-31T12:00Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e428b9150bd720a325659",
+  "asset": "6b2d4a4305ee39ca3ea689bf",
+  "film": "",
+  "caption": "He calls it out over the valley. Look what the lights say back.\n\nFor somebody who has never prayed. Start with His name.\n\nFor a free page to pray with in the night, type this into your phone: howtoprayforthesickandexpectamiracle.com/night\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#firstprayer #neverprayed #alps",
+  "hashtags": [
+   "#firstprayer",
+   "#neverprayed",
+   "#alps"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "d-door",
+  "channel": "youtube",
+  "due_at": "2027-02-01T12:05Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e428b20526577bb4aff33",
+  "asset": "6b2d35c201044a4fbf2fc4ea",
+  "film": "",
+  "caption": "He had lived among the tombs. Jesus said, “Go home to your own people.” (From Mark 5:19)\n\nWho is behind your door? Tell them today.\n\nWhat to do next:\nHowToPrayForTheSickAndExpectAMiracle.com/next\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#shareyourtestimony #sharethegoodnews #homecoming",
+  "hashtags": [
+   "#shareyourtestimony",
+   "#sharethegoodnews",
+   "#homecoming"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "s-ladder",
+  "channel": "youtube",
+  "due_at": "2027-02-02T12:10Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e428c1190b2fe8489df15",
+  "asset": "6b2d4a4e10687ba0faffae95",
+  "film": "",
+  "caption": "Somebody has to climb up and turn it on.\n\nSend this to a friend whose light went out this year.\n\nFor a free page to pray with in the night, type this into your phone: howtoprayforthesickandexpectamiracle.com/night\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#mentalhealthandfaith #depression #hope",
+  "hashtags": [
+   "#mentalhealthandfaith",
+   "#depression",
+   "#hope"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "y-table",
+  "channel": "youtube",
+  "due_at": "2027-02-03T12:15Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e428c3b7750b7ea8112f8",
+  "asset": "6b2d2ed2046e2402d3479f74",
+  "film": "",
+  "caption": "The song stops here for a moment. “This is My blood of the covenant, which is poured out for many for the forgiveness of sins.” (Matthew 26:28)\n\nWho thinks that they still have to pay? Send it to them.\n\nRead who He is:\nHowToPrayForTheSickAndExpectAMiracle.com/jesus\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#jesuspaiditall #bloodofjesus #communion",
+  "hashtags": [
+   "#jesuspaiditall",
+   "#bloodofjesus",
+   "#communion"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "s-lighthouse",
+  "channel": "youtube",
+  "due_at": "2027-02-04T12:20Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e428d1190b2fe8489df2b",
+  "asset": "6b2d4a4010687ba0faffae7c",
+  "film": "",
+  "caption": "The storm is big, and the light is very small. Does He ever sleep? No, He never does.\n\nWho is afraid tonight? Send this to them.\n\nA free page to pray with in the night:\nHowToPrayForTheSickAndExpectAMiracle.com/night\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#afraidatnight #prayerforanxiety #lighthouse",
+  "hashtags": [
+   "#afraidatnight",
+   "#prayerforanxiety",
+   "#lighthouse"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "ep-1822",
+  "channel": "youtube",
+  "due_at": "2027-02-05T12:25Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e428d1444d0e1aa3e6a0a",
+  "asset": "6b2d35e010687ba0faff8df4",
+  "film": "",
+  "caption": "He grew up to put the Bible into his own language. Years later he found his mother, and told her too.\n\nDid you know his name? Send it to somebody who does not.\n\nHe was freed in 1822. Write your name. You are line 81:\nHowToPrayForTheSickAndExpectAMiracle.com/81\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#ajayicrowther #yoruba #nigeria",
+  "hashtags": [
+   "#ajayicrowther",
+   "#yoruba",
+   "#nigeria"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "s-moon",
+  "channel": "youtube",
+  "due_at": "2027-02-06T12:30Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42b4b153ef714d1d83dd",
+  "asset": "6b2d4a33df13c6a677efcadb",
+  "film": "",
+  "caption": "She thought that she was the only one. Then she looked at it a little longer.\n\nWho else is awake? Send it to them, and hold up your phone to the last picture.\n\nA free page to pray with in the night:\nHowToPrayForTheSickAndExpectAMiracle.com/night\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#fullmoon #cantsleep #insomnia",
+  "hashtags": [
+   "#fullmoon",
+   "#cantsleep",
+   "#insomnia"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "o-phones",
+  "channel": "youtube",
+  "due_at": "2027-02-07T12:35Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42b53b7750b7ea811bf5",
+  "asset": "6b2d5c7caf692e3df9142098",
+  "film": "",
+  "caption": "A whole wall of telephones, and not one of them rings.\n\nHave you ever needed prayer and not known who to ask? Watch what happens when he picks one up.\n\nWrite a first name below, then pray for the name above yours.\n\nWe are making a free app for this. It opens first to people who are invited:\nHowToPrayForTheSickAndExpectAMiracle.com/the-app\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The people and places are made with AI.\n\n#prayforme #prayerrequest #notalone",
+  "hashtags": [
+   "#prayforme",
+   "#prayerrequest",
+   "#notalone"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "j-sheep",
+  "channel": "youtube",
+  "due_at": "2027-02-08T12:40Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42b520526577bb4b0698",
+  "asset": "6b2d5950b82bb738b65e94f8",
+  "film": "",
+  "caption": "“And when he finds it, he joyfully puts it on his shoulders.” (Luke 15:5)\n\nWho looks after everybody else? Send it to them.\n\nA free page to pray with in the night:\nHowToPrayForTheSickAndExpectAMiracle.com/night\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The song, the people and the places are made with AI.\n\n#prayerfornurses #nightshiftnurse #caregiver",
+  "hashtags": [
+   "#prayerfornurses",
+   "#nightshiftnurse",
+   "#caregiver"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "s-space",
+  "channel": "youtube",
+  "due_at": "2027-02-09T12:45Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42b61190b2fe8489fd5f",
+  "asset": "6b2d4a50af692e3df9140537",
+  "film": "",
+  "caption": "It is always night somewhere, and He is awake there too.\n\nWho do you love who is far away? Send it to them.\n\nA free page to pray with in the night:\nHowToPrayForTheSickAndExpectAMiracle.com/night\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#nightprayer #earthfromspace #missingyou",
+  "hashtags": [
+   "#nightprayer",
+   "#earthfromspace",
+   "#missingyou"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "y-catch",
+  "channel": "youtube",
+  "due_at": "2027-02-10T12:50Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42b720526577bb4b069b",
+  "asset": "6b2d2eba4a8aa49aaa0305b9",
+  "film": "",
+  "caption": "Everybody asks it who does not believe, and many who do.\n\nLook into the bucket. (And yes, it is in the Bible: Luke 5:10.)\n\nWho is Jesus? Read it for yourself, and nobody will argue with you. Type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, the places and the song are made with AI.\n\n#whoisjesus #notreligious #luke5",
+  "hashtags": [
+   "#whoisjesus",
+   "#notreligious",
+   "#luke5"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "s-street",
+  "channel": "youtube",
+  "due_at": "2027-02-11T12:55Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42b71444d0e1aa3e71f1",
+  "asset": "6b2d4a4c046e2402d347cbdf",
+  "film": "",
+  "caption": "One small window with a light. Then look at the whole street.\n\nIf you are awake tonight, say hello under this film. Somebody will see it.\n\nFor a free page to pray with in the night, type this into your phone: howtoprayforthesickandexpectamiracle.com/night\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#neighbours #lisbon #awakeatnight",
+  "hashtags": [
+   "#neighbours",
+   "#lisbon",
+   "#awakeatnight"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "m-13",
+  "channel": "youtube",
+  "due_at": "2027-02-12T13:00Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42b86a8dfd2bf7b99b9b",
+  "asset": "6b2d58cbdf13c6a677efe09a",
+  "film": "",
+  "caption": "It does not stay quiet.\n\nWhat has He done for you? We would love to read it.\n\nA prayer app is coming. It opens first to people who are invited:\nHowToPrayForTheSickAndExpectAMiracle.com/the-app\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#answeredprayer #testimony #librarylife",
+  "hashtags": [
+   "#answeredprayer",
+   "#testimony",
+   "#librarylife"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "ep-700",
+  "channel": "youtube",
+  "due_at": "2027-02-13T13:05Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42b820526577bb4b069d",
+  "asset": "6b2d360301044a4fbf2fc551",
+  "film": "",
+  "caption": "The bishop asked him to say yes. He talked all day and all night, and nobody could make him stop.\n\nWhich friend of yours is this? Send it to them.\n\nBede, Church History 5.2. Hexham, England. Write your name. You are line 81:\nHowToPrayForTheSickAndExpectAMiracle.com/81\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#bede #hexham #churchhistory",
+  "hashtags": [
+   "#bede",
+   "#hexham",
+   "#churchhistory"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "y-fountain",
+  "channel": "youtube",
+  "due_at": "2027-02-14T13:10Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42b91444d0e1aa3e724d",
+  "asset": "6b2d2ec2df13c6a677ef9eb7",
+  "film": "",
+  "caption": "One coin goes in. Look what comes back. The water of life is a free gift: Revelation 22:17\n\nWhere are you today? Begin there. Type this into your phone: howtoprayforthesickandexpectamiracle.com/start\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, the places and the song are made with AI.\n\n#miracle #lonely #revelation22",
+  "hashtags": [
+   "#miracle",
+   "#lonely",
+   "#revelation22"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "h-22",
+  "channel": "youtube",
+  "due_at": "2027-02-15T13:15Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42b99150bd720a3262fe",
+  "asset": "6b2d33154a8aa49aaa030ca8",
+  "film": "",
+  "caption": "What stops most of us is not doubt. It is the faces. There is a whole chapter about that.\n\nWhich friend is braver than you? Send it to them, and go together.\n\nThe book:\nHowToPrayForTheSickAndExpectAMiracle.com/book\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#prayinpublic #afraidtopray #christiancourage",
+  "hashtags": [
+   "#prayinpublic",
+   "#afraidtopray",
+   "#christiancourage"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "sf-ticket",
+  "channel": "youtube",
+  "due_at": "2027-02-16T13:20Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42ba1190b2fe8489fe42",
+  "asset": "6b2d25c02b17905d139e451b",
+  "film": "",
+  "caption": "He took a number. It will never be called, because there is no queue. “… the one who comes to Me I will never drive away.” (From John 6:37)\n\nSend this to somebody who is still looking.\n\nTo find out who Jesus is, type this into your phone: howtoprayforthesickandexpectamiracle.com/jesus\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#waitingroom #takeanumber #findinggod",
+  "hashtags": [
+   "#waitingroom",
+   "#takeanumber",
+   "#findinggod"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "o-stage",
+  "channel": "youtube",
+  "due_at": "2027-02-17T13:25Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42ba9150bd720a326301",
+  "asset": "6b2d5c914a8aa49aaa034daa",
+  "film": "",
+  "caption": "Some things are for the kitchen table, not for the stage.\n\nWhich two people from your church could you ask tonight?\n\nWe are making a free prayer app where you can ask only your own church, when your church joins. It opens first to people who are invited:\nHowToPrayForTheSickAndExpectAMiracle.com/the-app\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#ineedprayer #prayerrequest #churchfamily",
+  "hashtags": [
+   "#ineedprayer",
+   "#prayerrequest",
+   "#churchfamily"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "e-peter",
+  "channel": "youtube",
+  "due_at": "2027-02-18T13:30Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e19150bd720a32677b",
+  "asset": "6b2d3c98046e2402d347b672",
+  "film": "",
+  "caption": "One day they sent for him, because Tabitha had died. He sent everybody out, knelt down and prayed. (Acts 9:40)\n\nWho thinks that they do not know enough to pray? Send Peter to them.\n\nMy course begins at the beginning:\nHowToPrayForTheSickAndExpectAMiracle.com/course\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#learntopray #peterthefisherman #acts9",
+  "hashtags": [
+   "#learntopray",
+   "#peterthefisherman",
+   "#acts9"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "ep-bap4",
+  "channel": "youtube",
+  "due_at": "2027-02-19T13:35Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e22b0a871074c3e8da",
+  "asset": "6b2d360a4a8aa49aaa0311b8",
+  "film": "",
+  "caption": "“And a voice from heaven said, ‘This is My beloved Son, in whom I am well pleased!’” (Matthew 3:17)\n\nWere you baptised? Who was standing next to you?\n\nWrite your name. You are line 81:\nHowToPrayForTheSickAndExpectAMiracle.com/81\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#baptismofjesus #baptism #baptised",
+  "hashtags": [
+   "#baptismofjesus",
+   "#baptism",
+   "#baptised"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "s-window",
+  "channel": "youtube",
+  "due_at": "2027-02-20T13:40Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e3b153ef714d1d91b7",
+  "asset": "6b2d4a48046e2402d347cbd5",
+  "film": "",
+  "caption": "She has the best view of it in the whole city. Watch the window.\n\nWhose night is long? Send this to them.\n\nA free page to pray with in the night:\nHowToPrayForTheSickAndExpectAMiracle.com/night\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#longnight #morningwillcome #prayerforstrength",
+  "hashtags": [
+   "#longnight",
+   "#morningwillcome",
+   "#prayerforstrength"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "ep-bill",
+  "channel": "youtube",
+  "due_at": "2027-02-21T13:45Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e33b7750b7ea812811",
+  "asset": "6b2d3601df13c6a677efaad2",
+  "film": "",
+  "caption": "“When Jesus had received the sour wine, He said, ‘It is finished.’” (From John 19:30)\n\nSend this to somebody who is still trying to pay.\n\nWrite your name. You are line 81:\nHowToPrayForTheSickAndExpectAMiracle.com/81\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#itisfinished #john19 #grace",
+  "hashtags": [
+   "#itisfinished",
+   "#john19",
+   "#grace"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "s-truck",
+  "channel": "youtube",
+  "due_at": "2027-02-22T13:50Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e43b7750b7ea812819",
+  "asset": "6b2d4a3e046e2402d347cbc6",
+  "film": "",
+  "caption": "An empty desert, and nobody to talk to. Then he looks up.\n\nWho do you know who drives through the night? Send it, and let them see it when they stop.\n\nA free page to pray with in the night:\nHowToPrayForTheSickAndExpectAMiracle.com/night\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#truckdriver #truckerlife #longhaul",
+  "hashtags": [
+   "#truckdriver",
+   "#truckerlife",
+   "#longhaul"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "e-tea",
+  "channel": "youtube",
+  "due_at": "2027-02-23T13:55Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e420526577bb4b15ca",
+  "asset": "6b2d3c9810687ba0faff9906",
+  "film": "",
+  "caption": "Fourteen lessons, about ten minutes each. Put the kettle on, and watch the little tree.\n\nTea or coffee?\n\nHowToPrayForTheSickAndExpectAMiracle.com/course\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#howtopray #prayforthesick #onlinebiblestudy",
+  "hashtags": [
+   "#howtopray",
+   "#prayforthesick",
+   "#onlinebiblestudy"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "j-tree",
+  "channel": "youtube",
+  "due_at": "2027-02-24T14:00Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e5b153ef714d1d92f1",
+  "asset": "6b2d595305ee39ca3ea6a012",
+  "film": "",
+  "caption": "A man hid in a tree to look at Him from far away. Jesus knew his name, and came to dinner. (Luke 19:1–10)\n\nWhat would you ask Him over dinner?\n\nWho is Jesus?\nHowToPrayForTheSickAndExpectAMiracle.com/jesus\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. The song, the people and the places are made with AI.\n\n#whoisjesus #zacchaeus #luke19",
+  "hashtags": [
+   "#whoisjesus",
+   "#zacchaeus",
+   "#luke19"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "s-pool",
+  "channel": "youtube",
+  "due_at": "2027-02-25T14:05Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e63b7750b7ea81281b",
+  "asset": "6b2d4a3b10687ba0faffae71",
+  "film": "",
+  "caption": "If you have ever watched the clock at that hour, you know this water. He is alone in it. Then the lights come on.\n\nWho else sees that hour? Send it to them.\n\nA free page to pray with in the night:\nHowToPrayForTheSickAndExpectAMiracle.com/night\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#insomnia #awakeat3am #cantsleep",
+  "hashtags": [
+   "#insomnia",
+   "#awakeat3am",
+   "#cantsleep"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "b-stripes",
+  "channel": "youtube",
+  "due_at": "2027-02-26T14:10Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e69150bd720a3268df",
+  "asset": "6b2d48a9657974b13ac3f5c5",
+  "film": "",
+  "caption": "Watch what the light does to the flowers.\n\nWhich verse do you pray for somebody who is sick? Write it here.\n\nThe book:\nHowToPrayForTheSickAndExpectAMiracle.com/book\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#byhisstripes #healingscriptures #isaiah53",
+  "hashtags": [
+   "#byhisstripes",
+   "#healingscriptures",
+   "#isaiah53"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "ep-race",
+  "channel": "youtube",
+  "due_at": "2027-02-27T14:15Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e62b0a871074c3e956",
+  "asset": "6b2d35e2e100abe514839803",
+  "film": "",
+  "caption": "The one who wrote it down made sure that you know. “The two were running together, but the other disciple outran Peter and reached the tomb first.” (John 20:4)\n\nWhich friend would never let you forget it? Send it to them.\n\nWrite your name. You are line 81:\nHowToPrayForTheSickAndExpectAMiracle.com/81\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#emptytomb #john20 #heisrisen",
+  "hashtags": [
+   "#emptytomb",
+   "#john20",
+   "#heisrisen"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "e-stairs",
+  "channel": "youtube",
+  "due_at": "2027-02-28T14:20Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e71190b2fe848a05ba",
+  "asset": "6b2d3d8be100abe51483a49f",
+  "film": "",
+  "caption": "One step, and somebody to climb it with.\n\nWho would climb them with you?\n\nThe course:\nHowToPrayForTheSickAndExpectAMiracle.com/course\n(A link does not open in a Short, so please type it in.)\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#learntopray #prayforthesick #prayerforhealing",
+  "hashtags": [
+   "#learntopray",
+   "#prayforthesick",
+   "#prayerforhealing"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "y-station",
+  "channel": "youtube",
+  "due_at": "2027-03-01T14:25Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2e42e83b7750b7ea812833",
+  "asset": "6b2d2ed0046e2402d3479f72",
+  "film": "",
+  "caption": "He stays on his platform. But he can see the other side, and there it is already morning. (John 14:2)\n\nWho do you miss tonight? You may write their name here.\n\nA gentle prayer:\nHowToPrayForTheSickAndExpectAMiracle.com/prayer/for-someone-who-is-grieving\n(A link does not open in a Short, so please type it in.)\n\nKeep seeing your doctor. The people, the places and the song are made with AI.\n\n#grief #griefsupport #missingyou",
+  "hashtags": [
+   "#grief",
+   "#griefsupport",
+   "#missingyou"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
  }
 ]
