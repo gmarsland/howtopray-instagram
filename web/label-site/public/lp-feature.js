@@ -67,8 +67,9 @@
     var share = '<button type="button" class="btn line lp-share">Send this to someone</button><span class="lp-said" role="status"></span>';
     s.innerHTML = '<div class="sh-wide lp-in"><img class="lp-pic" src="' + esc(f.picture) + '" alt="' + esc(f.alt) + '" width="1200" height="900"><div class="lp-copy">' +
       '<p class="lp-k">' + esc(O.open ? f.kicker : 'This week') + '</p><h2 id="lp-h">' + esc(f.name) + '</h2><p>' + esc(f.words) + '</p>' +
-      (O.open ? '<p class="lp-close"><b>' + esc(closing()) + '</b> <span class="lp-left"></span></p><ul class="lp-list">' + some.map(function (p) {
-        return '<li><a href="' + esc(link(p)) + '"><span>' + esc(p.title + (p.words && p.words !== 'Jesus is the healer' ? ': ' + p.words : '')) + '</span><b>' + esc(price(p)) + '</b></a></li>'; }).join('') + '</ul>' +
+      (O.open ? '<p class="lp-close"><b>' + esc(closing()) + '</b> <span class="lp-left"></span></p><ul class="lp-list">' + (f.doors ? f.doors.map(function (d) { // too many pieces for a list: ways into the shop in place of it
+        return '<li><a href="' + esc(d[0]) + '"><span>' + esc(d[1]) + '</span><b>See them</b></a></li>'; }) : some.map(function (p) {
+        return '<li><a href="' + esc(link(p)) + '"><span>' + esc(p.title + (p.words && p.words !== 'Jesus is the healer' ? ': ' + p.words : '')) + '</span><b>' + esc(price(p)) + '</b></a></li>'; })).join('') + '</ul>' +
         '<p class="lp-small">Put three or more in your bag. The saving comes off at checkout: 34 percent off these pieces, which is never less than the cheapest one free. Postage is extra. When it closes, it closes.</p><p class="lp-go">' + share + '</p>'
         : '<p class="lp-go"><a class="btn navy" href="' + esc(link(one)) + '">See it, ' + esc(price(one).replace('From', 'from')) + '</a>' + share + '</p>') + '</div></div>';
     if (old) old.remove(); hero.insertAdjacentElement('afterend', s);
@@ -80,6 +81,8 @@
       if (navigator.clipboard) navigator.clipboard.writeText(text + ' ' + url).then(function () { say.textContent = 'Copied. Paste it into a message.'; }, function () { say.textContent = url; }); else say.textContent = url;
     });
     tick();
+    // An offer comes in above the list of pieces a moment after the page has gone there: go there again, or the pieces stand a whole screen too low.
+    if (!old && O.open && location.hash === '#shop-all' && performance.now() < 8000) { var all = document.getElementById('shop-all'); if (all) all.scrollIntoView(); }
   }
   function tick() {
     if (!O || !O.open) return;
