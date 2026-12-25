@@ -1,4 +1,4 @@
-// Seven Days to Pray for Someone You Love: the seven letters. Graham said yes to them on 25 December 2026, 12.37 am Melbourne.
+// Seven Days to Pray for Someone You Love: the seven letters. Graham said yes to them on 25 December 2026, 12.37 am Melbourne, and to the minute and the first prayer of day one the same day, 12.27 pm.
 // Used by the emails (gift.js) and by the pages /seven and /seven/1 to /seven/7 (step.mjs). Change a word here, and it changes in both.
 // blocks: a paragraph, or [kind, title, ...]: list and steps hold lines, card holds a large line and a small one. **bold**.
 export const NAME = 'Seven Days to Pray for Someone You Love';
@@ -7,14 +7,21 @@ export const LETTERS = [
   "day": 1,
   "subject": "He said, “I am willing”",
   "inbox": "The first step is not a feeling. It is a verse.",
-  "keep": "A list",
-  "what": "Who Jesus healed in Mark 1 to 3",
+  "keep": "A first prayer",
+  "what": "For one person, by name",
   "film": "“What do I say?”",
   "blocks": [
    "Today I want to give you the first step, and it is the simplest one: find what God has said.",
    "A man covered in leprosy knelt in front of Jesus and said, “If You are willing, You can make me clean.” He knew Jesus could. He was not sure Jesus would. Jesus did not say, “If it is My will.” He reached out, touched him, and said, “I am willing. Be clean!” (Mark 1:40-41)",
    "Many of us still pray the man’s question instead of Jesus’ answer. So before you pray for anyone, find out what He has already said.",
-   "**Today, do this:** Open your Bible to the Gospel of Mark. Read the first three chapters and write down every person Jesus healed. Next to each one, write whether He ever said no. It takes about twenty minutes.",
+   "**Today, do this:** Read three verses out loud: Mark 1:40-42. It takes one minute. Then say this sentence to Jesus, with the name of one person who is sick in the gap.",
+   [
+    "card",
+    "Your first prayer",
+    "Lord, You are the LORD who heals, and You are willing. I ask You to heal ________, in the name of Jesus.",
+    "Are you the one who is sick? Say “me”."
+   ],
+   "**On another day, when you have twenty minutes:** Open your Bible to the Gospel of Mark. Read the first three chapters and write down every person Jesus healed. Next to each one, write whether He ever said no.",
    [
     "list",
     "To check your list",
@@ -222,7 +229,7 @@ export const LETTERS = [
      "When I will ask again"
     ]
    ],
-   "You have your seven days now: a list, a sentence, a question, a card, two lines, nine steps and a record. Keep the nine steps, keep praying, and keep your Bible open."
+   "You have your seven days now, and one thing to keep from each of them. Keep the nine steps, keep praying, and keep your Bible open."
   ],
   "button": [
    "What now? Choose one next step",
