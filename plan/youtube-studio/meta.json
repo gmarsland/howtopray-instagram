@@ -65,12 +65,13 @@
  "i-bus": {
   "title": "Who goes back for one? Jesus always does!",
   "desc": "The puzzle of the ninety-nine: https://jesusisthehealer.shop/sheep\nA link cannot be pressed in a Short, so type JesusIsTheHealer.shop/sheep into your phone.\n\nWho goes back for one? Jesus always does.\n\nThe bus has gone, and she is still standing there. Then look at the windows.\n\nWho is the one you are thinking of?\n\nThe puzzle is sent to the US, Canada, the UK, Australia and New Zealand.\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#theninetynine #lostsheep #puzzlelover #busstop #jesus",
-  "melbourne": "Dec 27, 2026 10:00 AM",
+  "melbourne": "Jan 2, 2027 10:30 PM",
   "title_form": "answer",
   "file": "media/repaired/impossible-choir/i-bus-v4.mp4",
   "asset": "6b2cf8aa2b17905d139e0137",
   "by": "studio",
-  "id": "dRKsk3ct8Bg"
+  "id": "dRKsk3ct8Bg",
+  "note": "Moved on 25 December for friend25; took the place of l-lion, which waits for a new day."
  },
  "l-rain": {
   "title": "Can I pray for you? Five words to a stranger in the rain",
@@ -127,11 +128,12 @@
  "l-lion": {
   "title": "What if I’m frightened? Go anyway. A prayer for fear",
   "desc": "A free prayer when you are frightened: https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=youtube&utm_medium=short&utm_content=l-lion\nA link cannot be pressed in a Short, so type howtoprayforthesickandexpectamiracle.com/pray into your phone.\n\nWhat if I am frightened? Prayer for fear, and one step anyway.\n\nHe turned round to look at what was following him. Watch the shadow.\n\nWho is about to do something hard this week? Send them this before they go.\n\nJesus is the healer. This is not a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#prayerforfear #christianencouragement #prayforthesick #faith #jesus",
-  "melbourne": "Jan 2, 2027 10:30 PM",
+  "melbourne": null,
   "title_form": "answer",
   "file": "media/repaired/clips-v3/l-lion-v2.mp4",
   "asset": "6b2d11d1a2e584b19b55821f",
-  "by": "studio"
+  "by": "studio",
+  "note": "Its place went to i-bus on 25 December; needs a new day after 10 January."
  },
  "i-card": {
   "title": "Who left this on my car? He thought it was a parking fine",
@@ -390,7 +392,8 @@
   "file": "media/wide/which-one-would-you-wear.mp4",
   "thumb": "media/wide/which-one-would-you-wear.jpg",
   "by": "studio",
-  "kind": "normal video, 92 seconds"
+  "kind": "normal video, 92 seconds",
+  "id": "eOH8rtU05f4"
  },
  "wide-birthday": {
   "title": "Happy birthday, Jesus! Christmas song with lyrics | Sing along",
@@ -400,6 +403,16 @@
   "file": "media/wide/happy-birthday-jesus-sing-along.mp4",
   "thumb": "media/wide/happy-birthday-jesus-sing-along.jpg",
   "by": "studio",
-  "kind": "normal video, 65 seconds"
+  "kind": "normal video, 65 seconds",
+  "id": "Rl2amZtnEZg"
+ },
+ "friend25": {
+  "title": "Is your friend sick? Here is what to bring, and what to say",
+  "desc": "What to say when a friend is sick, and how to pray with them. It is free:\nHowToPrayForTheSickAndExpectAMiracle.com/how-to-pray-for-a-sick-friend\n(A link does not open in a Short, so please type it in.)\n\nShe is still sick. He lights a candle. Somebody brings her a prayer. Somebody is frightened, and goes anyway. And in the rain, five words: “Can I pray for you?”\n\nWho is your friend? A first name is enough, and only if they agree.\n\nJesus is the healer. I cannot promise healing. Keep seeing your doctor. Film made with AI.\n\n#PrayForTheSick #SickFriend #ChristianShorts",
+  "melbourne": "Dec 27, 2026 10:00 AM",
+  "title_form": "question, then help",
+  "file": "media/wide/is-your-friend-sick-25.mp4",
+  "by": "studio",
+  "note": "Seconds 30 to 55 of the new \"Somebody told me\". Same question as the shop clip Ia-A2BG0cL0, which took off (about 800 views, 11 followers) on 25 December. Took the place of i-bus."
  }
 }
