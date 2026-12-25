@@ -14,3 +14,7 @@ Read /mnt/project-files/plan/posts/typed-words/README.md, "The fourteen newest c
 2. YouTube, not up yet: give all fourteen their short word in meta.json before the upload. Do not upload khood and cards52 with the long address.
 3. The long film eOH8rtU05f4: the kids' hoodie line to /boots.
 The other twelve Instagram posts are right as they are.
+
+## Short addresses: done, 25 December 2026, 9.20 pm Melbourne
+- LIVE on the shop. Instagram kids' hoodie now says JesusIsTheHealer.shop/boots and the 52 prayers JesusIsTheHealer.shop/52 (Buffer and log/posts.json). All fourteen YouTube texts in plan/youtube-studio/meta.json carry the short word; these win over words.py.
+- STILL OPEN, needs Chrome: in the words of the long film eOH8rtU05f4, "The hoodie for kids" goes to https://jesusisthehealer.shop/boots.
