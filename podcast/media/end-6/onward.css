@@ -1,0 +1,51 @@
+/* The end of every page: a wall at night, one door, four houses. The light is on where you are and where you have been. */
+.onw{--u:min(22vw,104px);--t:calc(var(--u)*1.9);position:relative;clear:both;width:100%;max-width:none;margin:0;padding:0;background:#1b1418 url(/podcast/media/end-6/brick-night.webp) 50% 0/var(--t);color:#f5f0e4;font:400 18px/1.45 Carlito,Calibri,sans-serif;text-align:left;box-sizing:border-box}
+.onw *,.onw *::before,.onw *::after{box-sizing:border-box}
+.onw::before{content:"";display:block;height:calc(var(--u)*.62);background:url(/podcast/media/end-6/cornice-night.webp) 50% 0/var(--t)}
+.onw::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(#0b142b99,#0b142b00 9rem calc(100% - 5rem),#0b142b80)}
+.on-in{position:relative;z-index:1;max-width:68rem;margin:0 auto;padding:1.6rem 16px 2.6rem}
+.on-w{position:relative;display:block;width:var(--w,56px);aspect-ratio:2/3;flex:none;isolation:isolate}
+.on-w>i,.on-p{position:absolute;inset:0;display:block}
+.on-f{background:url(/podcast/media/end-6/winb-night.webp) 0 0/100% 100%}.on-f.on-l{background-image:url(/podcast/media/end-6/winb-lit.webp)}
+.on-w>.on-n,.on-w>.on-g,.on-p{inset:15.6% 16.7% 13.4%;border-radius:50% 50% 0 0/34% 34% 0 0;overflow:hidden;z-index:-1}
+.on-n{background:linear-gradient(200deg,#1a2c52,#0a1428 60%)}.on-g{background:radial-gradient(circle at 58% 62%,#fff1c9 0 9%,#ffd07a 26%,#d98a3c 62%,#8a4a25);box-shadow:0 0 26px #ffb65c80}
+.on-p img,.on-p video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;max-width:none;margin:0;border:0;border-radius:0}
+.on-g,.on-l,.on-p{opacity:0;transition:opacity 1.6s ease}
+.lit>.on-w>.on-g,.lit>.on-w>.on-l,.lit>.on-w>.on-p,.lit h2 .on-g,.lit h2 .on-l{opacity:1}
+.been:not(.lit) h2 .on-g{opacity:.42}.been:not(.lit) h2 .on-l{opacity:.5}
+/* the door */
+.onw .on-door{--w:min(27vw,132px);display:flex;align-items:center;gap:1.1rem;max-width:44rem;margin:0 auto;padding:.9rem 1.1rem .9rem .8rem;border:1.5px solid #d6b66880;border-radius:6px;background:#0d1a33ee;color:#f5f0e4;text-decoration:none;transition:border-color .4s,background .4s,transform .25s}
+.onw .on-door:hover{border-color:#f7dc93;background:#14264a;color:#f5f0e4}.onw .on-door:active{transform:scale(.985)}
+.on-t{display:block;min-width:0}.on-t small{display:block;font:700 .92rem/1.2 Carlito,Calibri,sans-serif;letter-spacing:.08em;color:#f0d690}
+.on-t b{display:block;margin:.25rem 0 .3rem;font:600 clamp(1.4rem,5.6vw,1.95rem)/1.16 Gelasio,Georgia,serif;color:#fffaf0;text-wrap:balance;overflow-wrap:break-word}.on-t b::after{content:"\00a0\2192";color:#f0d690;font-family:Carlito,Calibri,sans-serif;font-weight:400}.on-t>span{color:#e3e8f2;line-height:1.4}
+html:not(.is-church) .on-door[data-only=church],.is-church .on-door[data-only=me]{display:none}
+.on-send{display:flex;flex-direction:column;align-items:center;gap:.4rem;margin:1rem 0 0;text-align:center}
+.on-send button{min-height:52px;padding:.6rem 1.5rem;border:2px solid #d6b668;border-radius:6px;background:#0d1a33d9;color:#f5f0e4;font:700 1.08rem/1.2 Carlito,Calibri,sans-serif;cursor:pointer;transition:border-color .3s,color .3s,transform .2s}.on-send button:hover{border-color:#f7dc93;color:#f7dc93}.on-send button:active{transform:scale(.97)}
+.on-send span{min-height:1.4em;color:#f0d690;font-weight:700;text-shadow:0 1px 6px #060d1a}
+/* the houses */
+.on-row{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 1rem;margin-top:1.2rem}
+.on-h{min-width:0}.onw h2{margin:0;padding:0;border:0;font:600 1.12rem/1.2 Gelasio,Georgia,serif;color:#fffaf0;text-align:center;text-shadow:0 1px 8px #060d1a,0 0 3px #060d1a;letter-spacing:0;text-wrap:balance}
+.onw h2>.on-w,.onw h2 button>.on-w{--w:var(--u);margin:0 auto .3rem}
+.onw ul{list-style:none;margin:.6rem 0 0;padding:.4rem .9rem;border-radius:6px;background:#0d1a33e6}
+.onw li{margin:0;padding:0;border-top:1px solid #d6b6682e}.onw li:first-child{border:0}.onw li::before{content:none}
+.onw li a{display:flex;align-items:center;min-height:46px;padding:.35rem 0;color:#f5f0e4;font-size:1.05rem;line-height:1.25;text-decoration:none}.onw li a:hover{color:#f7dc93;text-decoration:underline;text-underline-offset:.2em}
+.onw :focus-visible{outline:3px solid #f7dc93;outline-offset:3px;border-radius:4px}
+@media(max-width:759px){
+ .on-js .on-row{grid-template-columns:repeat(var(--c,4),minmax(0,1fr));gap:0 .2rem}.on-js [data-n="3"]{--c:3}
+ .on-js .on-h{display:contents}.on-js h2{grid-row:1;align-self:start}
+ .onw h2 button{display:block;width:100%;height:100%;margin:0;padding:0 0 .5rem;border:0;background:none;color:inherit;font:inherit;text-shadow:inherit;cursor:pointer;text-wrap:balance;transition:transform .2s}.onw h2 button:active{transform:scale(.96)}
+ .onw h2 button[aria-expanded=true]{color:#f7dc93}.onw h2 button[aria-expanded=true]>span:last-child{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.28em}
+ .on-js ul{grid-row:2;grid-column:1/-1;display:none;columns:2;column-gap:1.2rem;margin-top:.3rem}.on-js ul.open{display:block;animation:on-in .5s both}.on-js li{break-inside:avoid}
+}
+@keyframes on-in{from{opacity:0}}
+@media(min-width:760px){.onw{--u:112px}.on-row{grid-template-columns:repeat(var(--c,4),minmax(0,1fr));gap:1.4rem;margin-top:1.8rem}.onw [data-n="3"]{--c:3;max-width:52rem;margin-inline:auto}.onw h2{font-size:1.3rem}.on-in{padding:2.4rem 32px 3.4rem}.onw ul{background:none;padding:.2rem 0;text-align:center}.onw li{border:0}.onw li a{display:inline-flex;min-height:36px;justify-content:center;text-shadow:0 1px 6px #060d1a,0 0 3px #060d1a}.on-h ul{background:#0d1a33b8;padding:.6rem}}
+.on-big .on-row{grid-template-columns:minmax(0,1fr)}.on-big .on-door{flex-direction:column;align-items:flex-start}
+/* at the end of the night it is morning */
+.onw[data-day]{background-image:url(/podcast/media/end-6/brick-morning.webp)}.onw[data-day]::before{background-image:url(/podcast/media/end-6/cornice-morning.webp)}
+.onw+footer{border-top:0;margin-top:0}
+@media(prefers-reduced-motion:reduce){.onw *{transition:none!important;animation:none!important}}
+@media print{.onw{display:none}}
+
+/* on a phone the film and its two buttons fit in one screen, above the candle */
+@media(max-width:45.99rem){.wp-top .fh .fh-look{width:clamp(50vw,calc((100svh - 412px)*.5625),76vw)}}
+

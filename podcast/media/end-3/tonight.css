@@ -1,0 +1,104 @@
+/* The free prayer, one tap away on every page: a small lit candle, and behind it the words, ready to say. */
+.tn{position:fixed;z-index:15;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:6px;min-height:50px;max-width:calc(100vw - 24px);box-sizing:border-box;padding:0 6px 0 20px;border-radius:25px;background:#13233f;color:#f5f0e4;font:600 1rem/1.1 Carlito,Calibri,sans-serif;text-decoration:none;box-shadow:inset 0 0 0 1px rgba(214,182,104,.7),0 6px 22px rgba(4,9,20,.42);clip-path:inset(-30px -30px -30px -30px round 25px);translate:0 var(--up,0px);transition:clip-path .45s cubic-bezier(.3,.7,.2,1),translate .5s,opacity .5s;-webkit-tap-highlight-color:transparent}
+.tn span{padding:6px 0;text-wrap:balance;transition:opacity .3s,translate .45s}
+.tn svg{width:38px;height:38px;flex:none;align-self:flex-end;margin-bottom:6px}
+.tn:hover{color:#fff;background:#1a2b49}
+.tn:active{scale:.98}
+.tn:focus-visible,.tnd :focus-visible{outline:3px solid #d6b668;outline-offset:3px}
+/* while you read on, only the flame stays; the words come back when you look up */
+.tn.small{clip-path:inset(calc(100% - 50px) 0 0 calc(100% - 50px) round 25px)}
+.tn.small span{opacity:0;translate:14px 0}
+.tn.small::after{content:"";position:absolute;right:0;bottom:0;width:50px;height:50px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(214,182,104,.8)}
+.tn.away,.tn.gone{opacity:0;translate:0 90px;pointer-events:none;visibility:hidden;transition:translate .4s,opacity .4s,visibility 0s .4s}
+html{scroll-padding-bottom:76px}
+.tn-fl{transform-origin:50% 88%;animation:tn-fl 3.4s ease-in-out infinite}
+.tn-gl{animation:tn-gl 3.4s ease-in-out infinite}
+@keyframes tn-fl{0%,100%{transform:scale(1,1) rotate(0)}22%{transform:scale(.95,1.05) rotate(-1.6deg)}48%{transform:scale(1.03,.97) rotate(1.2deg)}74%{transform:scale(.97,1.03) rotate(.5deg)}}
+@keyframes tn-gl{0%,100%{opacity:.5}30%{opacity:.66}62%{opacity:.44}}
+
+.tnd{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;overflow:hidden;background:#0b1428;color:#f5f0e4;font:400 1.0625rem/1.5 Carlito,Calibri,sans-serif;--said:0}
+.tnd::backdrop{background:#0b1428}
+.tnd[open]{animation:tn-in .5s ease both}
+@keyframes tn-in{from{opacity:0}}
+.tnd #tn-h:focus-visible,.tnd .tn-s:focus-visible{outline:0}
+.tnd *{box-sizing:border-box}
+.tn-room{position:absolute;inset:0 0 auto 0;height:var(--h);overflow:hidden;--h:clamp(120px,30svh,330px)}
+.tn-view{position:absolute;aspect-ratio:16/9;width:max(164vw,calc(var(--h)*2.9));left:50%;translate:-31% 0;bottom:-3%}
+.tn-view img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tn-sky{position:absolute;left:16.4%;top:18%;width:29.4%;height:58%;overflow:hidden;background:linear-gradient(#0a1430,#16264d 62%,#2a3a63)}
+.tn-sky::before,.tn-sky::after{content:"";position:absolute;inset:0;opacity:0;transition:opacity 4s ease}
+.tn-sky::before{background:linear-gradient(#22366a,#7d7a96 45%,#e0a56f 74%,#f3c98a)}
+.tn-sky::after{background:radial-gradient(60% 46% at 50% 82%,#fff7dd 0,rgba(255,236,190,.75) 34%,rgba(255,236,190,0) 100%),linear-gradient(#7fb0dc,#bcd9ea 52%,#fbe9c4 80%)}
+.dawn .tn-sky::before{opacity:1}
+.morn .tn-sky::after{opacity:1}
+.tn-sky svg{position:absolute;z-index:1;left:0;bottom:0;width:100%;height:auto;display:block}
+.tn-st{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 18% 22%,#fff,transparent),radial-gradient(1.4px 1.4px at 41% 12%,#fff,transparent),radial-gradient(1px 1px at 63% 30%,#fff,transparent),radial-gradient(1.4px 1.4px at 82% 17%,#fdeebd,transparent),radial-gradient(1px 1px at 30% 42%,#fff,transparent),radial-gradient(1px 1px at 90% 46%,#fff,transparent),radial-gradient(1px 1px at 52% 50%,#fff,transparent);transition:opacity 3s}
+.dawn .tn-st{opacity:0}
+.tn-w{fill:#1d2c4c;transition:fill 1.4s}
+.tn-w.on{fill:#ffd382}
+.tn-m{opacity:0;transition:opacity 4s ease}
+.morn .tn-m{opacity:1}
+.tn-room::after{content:"";position:absolute;inset:auto 0 0 0;height:42%;background:linear-gradient(rgba(11,20,40,0),#0b1428 96%)}
+.tn-x{position:absolute;z-index:3;top:calc(10px + env(safe-area-inset-top,0px));right:12px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(214,182,104,.75);background:rgba(11,20,40,.82);color:#f5f0e4;padding:0;cursor:pointer}
+.tn-x svg{width:20px;height:20px;display:block;margin:auto}
+.tn-s{position:absolute;inset:clamp(120px,30svh,330px) 0 0 0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:4px 22px calc(28px + env(safe-area-inset-bottom,0px));-webkit-mask-image:linear-gradient(transparent,#000 20px);mask-image:linear-gradient(transparent,#000 20px);outline:0}
+.tn-c{max-width:600px;margin:0 auto}
+.tnd h2{font:600 clamp(1.75rem,min(7.6vw,9svh),2.5rem)/1.14 Gelasio,Georgia,serif;color:#f5f0e4;margin:14px 0 6px;letter-spacing:0;text-wrap:balance;outline:0}
+.tn-how{margin:0 0 14px;color:#d5dbe6}
+.tn-n{display:grid;gap:6px;margin:0 0 4px}
+.tn-n label{font-weight:700}
+.tn-n input{width:100%;height:50px;border-radius:10px;border:1px solid #d6b668;background:#13233f;color:#fff;font:400 1.125rem/1 Carlito,Calibri,sans-serif;padding:0 14px}
+.tn-n input::placeholder{color:#aab6ca;opacity:1}
+.tn-n small{font-size:.9375rem;color:#c3ccda}
+.tn-l{font:400 clamp(1.375rem,min(5.8vw,8svh),1.75rem)/1.42 Gelasio,Georgia,serif;color:#a9b6cc;margin:1.15em 0 0;padding-left:16px;border-left:2px solid rgba(214,182,104,.22);transition:color .7s,border-color .7s;text-wrap:pretty}
+.tn-l.now{color:#fff;border-color:#d6b668}
+.tn-l b{font-weight:600;color:inherit}.tn-l .tn-nm{border-bottom:2px solid rgba(214,182,104,.75)}
+.tn-l small{display:block;font:400 1.0625rem/1.45 Carlito,Calibri,sans-serif;margin-top:8px;color:#c3ccda}
+.tn-e{min-height:56svh;margin:44px 0 0;padding-top:26px;border-top:1px solid rgba(214,182,104,.4)}
+.tn-e p{margin:0 0 14px;color:#dfe4ec}
+.tn-b{display:grid;gap:12px;margin:22px 0 18px}
+.tn-b a,.tn-b button{display:flex;align-items:center;justify-content:center;min-height:54px;padding:10px 18px;border-radius:27px;font:700 1.0625rem/1.2 Carlito,Calibri,sans-serif;text-align:center;text-decoration:none;cursor:pointer;transition:background .25s,translate .15s}
+.tn-b a{background:#d6b668;color:#13233f;border:1px solid #d6b668}.tn-b a:hover{background:#e6cb85}
+.tn-b button{background:transparent;color:#f5f0e4;border:1px solid #d6b668}.tn-b button:hover{background:#1a2b49}
+.tn-b :active{translate:0 1px}
+.tnd .tn-q,.tn-k a{color:#f5f0e4;text-decoration:underline;text-decoration-color:#d6b668;text-underline-offset:4px;background:none;border:0;padding:10px 0;font:inherit;cursor:pointer;display:inline-block;min-height:44px}
+.tn-k{display:flex;flex-wrap:wrap;gap:0 24px;margin:0}
+.tn-said{min-height:1.5em;margin:0!important}
+@media (min-width:900px) and (min-height:560px){
+.tn-room{height:100%;inset:0}
+.tn-view{width:max(100vw,177.8vh);left:0;translate:0 0;bottom:auto;top:50%;transform:translateY(-50%)}
+.tn-room::after{height:100%;background:linear-gradient(90deg,rgba(11,20,40,0) 38%,rgba(11,20,40,.72) 60%)}
+.tn-s{inset:0 0 0 54%;padding:64px 96px 48px 12px;-webkit-mask-image:linear-gradient(transparent,#000 70px);mask-image:linear-gradient(transparent,#000 70px)}
+.tn-c{margin:0;max-width:560px}
+.tn-x{top:20px;right:24px}
+.tn{right:22px;bottom:22px}
+}
+@media (max-height:480px){.tn-room{--h:84px}.tn-s{inset:84px 0 0 0}}
+@media (prefers-reduced-motion:reduce){.tn,.tn *,.tnd,.tnd *,.tnd *::before,.tnd *::after{animation:none!important;transition:none!important}}
+@media print{.tn,.tnd{display:none!important}}
+
+/* one page flows into the next, in browsers that can */
+@media (prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:tn-out .26s ease-in both}
+::view-transition-new(root){animation:tn-on .42s ease-out both}
+@keyframes tn-out{to{opacity:0}}
+@keyframes tn-on{from{opacity:0}}
+}
+
+.tnd .tn-how .tn-q{display:block;padding:8px 0 4px}
+
+/* the button beside each prayer */
+.tn-go{display:inline-flex;align-items:center;gap:10px;min-height:52px;margin:1rem 0 0;padding:.55rem 1.3rem .55rem 1rem;border:1.5px solid #d6b668;border-radius:6px;justify-self:start;background:#13233f;color:#f5f0e4;font:700 1.08rem/1.2 Carlito,Calibri,sans-serif;cursor:pointer;transition:background .25s,scale .15s}
+.tn-go::before{content:"";width:14px;height:22px;flex:none;background:radial-gradient(circle at 50% 66%,#fff3cf 0 22%,#f3b54a 52%,#d98a3c);border-radius:50% 50% 50% 50%/68% 68% 32% 32%;transform-origin:50% 90%;animation:tn-fl 3.4s ease-in-out infinite}
+.tn-go:hover{background:#1f3a63}.tn-go:active{scale:.98}.tn-go:focus-visible{outline:3px solid #a98431;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.tn-go,.tn-go::before{animation:none;transition:none}}
+/* where a page already led to the slow prayer, one button is enough */
+.tn-go+.acts a[href*="news-page#them"]{display:none}
+/* warm paper in place of cold grey, by day */
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--mist:#f8f3e8}}
+:root[data-theme=light]{--mist:#f8f3e8}
+.stand .label{color:#80611c}
+/* very large letters: nothing may push the page sideways */
+body .printset{grid-template-columns:min(7rem,32%) minmax(0,1fr)}body .printset .btn{white-space:normal;overflow-wrap:anywhere}.printset>*,.offer-two>*{min-width:0}body .offer-price{flex-wrap:wrap;white-space:normal}
+.offer-price span b{font-size:min(1.9rem,10.6vw)}
