@@ -5,8 +5,8 @@ A = "JesusIsTheHealer.shop/shop/"
 SEND = " We send it to the US, Canada, the UK, Australia and New Zealand."
 # key: (address, first line, story, question, five hashtags, YouTube title)
 W = {
-"sp-mug": ("mug", "A Christian coffee mug with a verse for tired mornings.",
-  "His mercies “are new every morning”. (From Lamentations 3:23) Somebody wrote that in a ruined city.",
+"sp-mug": ("mug", "A Christian coffee mug for tired mornings.",
+  "His mercies “are new every morning”. (From Lamentations 3:23) Somebody wrote that in a ruined city. On the mug: “Jesus is the healer.”",
   "Who do you know who dreads tomorrow morning?", "#ChristianMug #MorningCoffee #Lamentations3 #BibleVerse #NewEveryMorning",
   "Christian coffee mug: what is new this morning? (Lamentations 3:23)"),
 "sp-tote": ("tote", "A Bible verse for anxiety, on the day the bag is too heavy.",
