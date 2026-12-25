@@ -1,0 +1,180 @@
+{
+ "pic": "rock",
+ "close": 740.6,
+ "chapters": [
+  {
+   "t": 24.55,
+   "title": "Is it my fault I am still sick?",
+   "pics": [
+    [
+     24.55,
+     "table"
+    ],
+    [
+     77.55,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 97.99,
+   "title": "Keep seeing your doctor",
+   "pics": [
+    [
+     97.99,
+     "doctor"
+    ]
+   ]
+  },
+  {
+   "t": 145.52,
+   "title": "Never blame the sick person",
+   "pics": [
+    [
+     145.52,
+     "shield"
+    ],
+    [
+     177.81,
+     "jug"
+    ]
+   ]
+  },
+  {
+   "t": 233.66,
+   "title": "Jesus sent no one away",
+   "pics": [
+    [
+     233.66,
+     "road"
+    ],
+    [
+     272.14,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 323.94,
+   "title": "When the disciples prayed and nothing happened",
+   "pics": [
+    [
+     323.94,
+     "people"
+    ],
+    [
+     377.08,
+     "hand-in-hand"
+    ]
+   ]
+  },
+  {
+   "t": 431.98,
+   "title": "Take the disappointment to Jesus",
+   "pics": [
+    [
+     431.98,
+     "voice"
+    ],
+    [
+     460.59,
+     "kneel"
+    ]
+   ]
+  },
+  {
+   "t": 484.01,
+   "title": "The things we do not understand",
+   "pics": [
+    [
+     484.01,
+     "cloud"
+    ]
+   ]
+  },
+  {
+   "t": 527.5,
+   "title": "Elijah asked seven times",
+   "pics": [
+    [
+     527.5,
+     "fire"
+    ],
+    [
+     543.2,
+     "cloud"
+    ]
+   ]
+  },
+  {
+   "t": 565.63,
+   "title": "Disappointment is not a theology",
+   "pics": [
+    [
+     565.63,
+     "rock"
+    ],
+    [
+     610.99,
+     "wheat"
+    ]
+   ]
+  },
+  {
+   "t": 630.19,
+   "title": "One thing to do this week",
+   "pics": [
+    [
+     630.19,
+     "letter"
+    ],
+    [
+     667.82,
+     "sunrise"
+    ]
+   ]
+  },
+  {
+   "t": 687.34,
+   "title": "Pray with us",
+   "pics": [
+    [
+     687.34,
+     "kneel"
+    ]
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "t": 274,
+   "d": 11.23076923076923,
+   "text": "When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.",
+   "ref": "Matthew 14:14"
+  },
+  {
+   "t": 385,
+   "d": 9,
+   "text": "I do believe; help my unbelief!",
+   "ref": "From Mark 9:24"
+  },
+  {
+   "t": 441,
+   "d": 10.923076923076923,
+   "text": "Afterward the disciples came to Jesus privately and asked, “Why couldn’t we drive it out?”",
+   "ref": "Matthew 17:19"
+  },
+  {
+   "t": 487,
+   "d": 9,
+   "text": "The secret things belong to the LORD our God",
+   "ref": "From Deuteronomy 29:29"
+  },
+  {
+   "t": 616,
+   "d": 11.461538461538462,
+   "text": "Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up.",
+   "ref": "Galatians 6:9"
+  }
+ ]
+}

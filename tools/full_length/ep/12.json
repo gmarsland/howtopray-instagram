@@ -1,0 +1,198 @@
+{
+ "pic": "fire",
+ "close": 1146.63,
+ "chapters": [
+  {
+   "t": 24.63,
+   "title": "What if I pray and look foolish?",
+   "pics": [
+    [
+     24.63,
+     "table"
+    ]
+   ]
+  },
+  {
+   "t": 94.72,
+   "title": "Three gentle truths first",
+   "pics": [
+    [
+     94.72,
+     "shield"
+    ],
+    [
+     127.01,
+     "doctor"
+    ]
+   ]
+  },
+  {
+   "t": 135.84,
+   "title": "The fear of looking foolish",
+   "pics": [
+    [
+     135.84,
+     "crowd"
+    ],
+    [
+     207.69,
+     "bed"
+    ],
+    [
+     261.13,
+     "heart"
+    ]
+   ]
+  },
+  {
+   "t": 295.82,
+   "title": "One of the oldest prayers in the Bible",
+   "pics": [
+    [
+     295.82,
+     "crown"
+    ],
+    [
+     366.83,
+     "people"
+    ]
+   ]
+  },
+  {
+   "t": 430.96,
+   "title": "Fire on Carmel",
+   "pics": [
+    [
+     430.96,
+     "mountain"
+    ],
+    [
+     492.11,
+     "fire"
+    ],
+    [
+     565.79,
+     "jug"
+    ],
+    [
+     630.05,
+     "fire"
+    ]
+   ]
+  },
+  {
+   "t": 664.5,
+   "title": "The child, the pool and the father",
+   "pics": [
+    [
+     664.5,
+     "hand-in-hand"
+    ]
+   ]
+  },
+  {
+   "t": 745.05,
+   "title": "Whose name is on the line?",
+   "pics": [
+    [
+     745.05,
+     "cloud"
+    ],
+    [
+     779.24,
+     "tomb"
+    ],
+    [
+     816.26,
+     "crown"
+    ]
+   ]
+  },
+  {
+   "t": 829.22,
+   "title": "What if nothing seems to happen?",
+   "pics": [
+    [
+     829.22,
+     "clock"
+    ],
+    [
+     922.01,
+     "heart"
+    ],
+    [
+     986.55,
+     "sunrise"
+    ]
+   ]
+  },
+  {
+   "t": 1034.56,
+   "title": "It may be an invitation",
+   "pics": [
+    [
+     1034.56,
+     "door"
+    ]
+   ]
+  },
+  {
+   "t": 1066.31,
+   "title": "One thing to do this week",
+   "pics": [
+    [
+     1066.31,
+     "voice"
+    ]
+   ]
+  },
+  {
+   "t": 1093.02,
+   "title": "Pray with us",
+   "pics": [
+    [
+     1093.02,
+     "kneel"
+    ]
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "t": 331,
+   "d": 9,
+   "text": "In You, my God, I trust. Do not let me be put to shame",
+   "ref": "From Psalm 25:2–3"
+  },
+  {
+   "t": 346,
+   "d": 9,
+   "text": "Anyone who believes in Him will never be put to shame.",
+   "ref": "From Romans 10:11"
+  },
+  {
+   "t": 523,
+   "d": 13.461538461538462,
+   "text": "Then you may call on the name of your god, and I will call on the name of the LORD. The God who answers by fire, He is God.",
+   "ref": "From 1 Kings 18:24"
+  },
+  {
+   "t": 630,
+   "d": 14.615384615384615,
+   "text": "Answer me, O LORD! Answer me, so that this people will know that You, the LORD, are God, and that You have turned their hearts back again.",
+   "ref": "1 Kings 18:37"
+  },
+  {
+   "t": 788,
+   "d": 17.307692307692307,
+   "text": "Father, I thank You that You have heard Me. I knew that You always hear Me, but I say this for the benefit of the people standing here, so they may believe that You sent Me.",
+   "ref": "From John 11:41–42"
+  },
+  {
+   "t": 1130,
+   "d": 12.538461538461538,
+   "text": "As You stretch out Your hand to heal and perform signs and wonders through the name of Your holy servant Jesus.",
+   "ref": "Acts 4:30"
+  }
+ ]
+}
