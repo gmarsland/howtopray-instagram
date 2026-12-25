@@ -264,3 +264,9 @@ Updated 24 December 2026, 11:40 Melbourne (23 December, 19:40 US Eastern), by th
 - A video without a language can be taken for another one, and then shown to the wrong people. So: Studio, Languages, English (never tick "default for my channel", that is a channel setting), "Upload manual" with a small .srt file, then open "Edit subtitles" and press Publish. The upload alone is only a draft.
 - Do this for each sung clip within a day of going out. To read what YouTube wrote: captionTracks in the page of the video.
 - Ready .srt files with the sung words of 37 films and clips: branch claude/project-thread-zpll3q, media/clothing-youtube/somebody-told-me/subs (KEY.srt, such as gift90, impossible90, awake90, whopays96); the words of each scene: tools/clothing_youtube/subs.py there. Use one only where our cut has the same scenes in the same order; look at the picture first. The daily run does it for the sung Shorts that came out since the last run.
+
+## 25 December 2026, 1 pm Melbourne: polls, the hat, and what waits for the reading
+- Polls stand on YouTube: 26 December 12.00, 28 December 18.00, 30 December 11.00, 4 January 11.00. Tell each true count in a post when it closes.
+- The bucket hat is on sale. IMP90 carries the film that names it (Buffer 6b2dcc221f019993af954995). The clip i-hat goes out alone on 27 December: Instagram 9.30 am, YouTube 10.35 pm (0gzTzwRVG6g, subtitles and related video are on). It took the open YouTube place of l-rain.
+- January's Instagram words: read to 5 January, 11 pm. Most first lines already hold a phrase. Seven could be better (o-phones, ep-rome, b-cranes, ep-1879, k-rain, d-shadows, visit-say). Each post is changed only once, so they wait for the reading of 27 December, 8 pm, which shows whether such first lines bring views at all.
+- Subtitle files for the sung Shorts are in plan/youtube-studio/subs.
