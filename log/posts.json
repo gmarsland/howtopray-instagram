@@ -9611,5 +9611,47 @@
    "48h": null,
    "7d": null
   }
+ },
+ {
+  "key": "SF-grieving",
+  "channel": "instagram",
+  "due_at": "2027-01-20T00:37Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d27562880381f195f781c",
+  "asset": "6b2dc6db1d8c8e1d2d2ff628",
+  "film": "Grieving, tears first (13.5 s), media/short-films/grieving-tears-first.mp4",
+  "caption": "A prayer for somebody who is grieving. Jesus wept first.\n\nHe stood at the grave of a friend. He knew what He was about to do, and still He wept. (John 11:35)\n\nIf you miss somebody today, you do not have to be strong here.\n\nWho could you sit beside this week, and say nothing?\n\nA quiet prayer for you:\nHowToPrayForTheSickAndExpectAMiracle.com/grief\n\nKeep seeing your doctor. Film made with AI.\n\n#grief #prayerforgrief #sorryforyourloss #jesuswept #john11",
+  "hashtags": [
+   "#grief",
+   "#prayerforgrief",
+   "#sorryforyourloss",
+   "#jesuswept",
+   "#john11"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
+ },
+ {
+  "key": "SF-grieving",
+  "channel": "youtube",
+  "due_at": "2027-01-20T11:30Z",
+  "status": "scheduled",
+  "buffer_post_id": "6b2d27b419ced2050abcf21a",
+  "asset": "6b2dc6db1d8c8e1d2d2ff628",
+  "film": "Grieving, tears first (13.5 s), media/short-films/grieving-tears-first.mp4",
+  "caption": "A prayer for somebody who is grieving. Jesus wept first.\n\nHe stood at the grave of a friend. He knew what He was about to do, and still He wept. (John 11:35)\n\nIf you miss somebody today, you do not have to be strong here.\n\nA quiet prayer for you: type this into your phone.\nHowToPrayForTheSickAndExpectAMiracle.com/grief\n(A link does not open in a Short, so please type it in.)\n\nKeep seeing your doctor. The people, places and song are made with AI.\n\n#grief #prayerforgrief #jesuswept",
+  "hashtags": [
+   "#grief",
+   "#prayerforgrief",
+   "#jesuswept"
+  ],
+  "numbers": {
+   "48h": null,
+   "7d": null
+  },
+  "url": null
  }
 ]
