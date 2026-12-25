@@ -9,12 +9,16 @@ const WINDOW = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria
 const CHURCH = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M12 2v5M10 4h4M5 21V13l7-6 7 6v8zM10 21v-4a2 2 0 0 1 4 0v4"/></svg>';
 const EARLY = "(function(d){var q=new URLSearchParams(location.search).get('for'),s;try{if(q==='church'||q==='me')localStorage.side=q;s=q||localStorage.side;if(sessionStorage.flip){sessionStorage.removeItem('flip');var e=d.createElement('style');e.textContent='@view-transition{navigation:auto}';d.head.append(e)}}catch(e){s=q}TWOd.documentElement.classList.toggle('is-church',s==='church')})(document)";
 const CSS = `<style id="sides">.nd .nd-page>header.top,.side~.head{top:46px;flex-wrap:wrap}.side~.head .home{flex:1 1 7em;min-width:7em;overflow-wrap:normal}.side:has(~.head)~*{--side:max(20px,env(safe-area-inset-left,0px))}.side:has(~#main.bk)~header.top{top:0}.side:has(~.head)~main #top{min-height:calc(100svh - 46px)}@media(max-height:500px){.side:has(~.head)~main #top .say{padding-top:68px}}@media print{.st [data-side] .lede{display:none}}.fs .side-with{border-radius:12px;margin:1.6rem 0;text-align:left}.bk-paper .side-with{padding:0 0 2.2rem;background:none}.bk-paper .side-with>div{max-width:none}.wp .side-with h2,.wp .side-with h3{color:#13233f}.wp .side-with :is(p,li){color:#262a31;opacity:1;text-align:left}</style>`;
-export default (get, root = '') => {
+const SENDERS = 'scripts/sides-words.json';
+// /es/enviar and /pt/enviar are made by the very last step of the build, with the head of /es and /pt: that step calls this, which gives them a switch of their own
+export const after = (root = '') => step(() => readFileSync(SENDERS, 'utf8'), root, true);
+export default (get, root = '') => { if (!root) writeFileSync(SENDERS, get('words.json')); step(get, root, false); };
+function step(get, root, senders) {
   const W = JSON.parse(get('words.json')), P = root + 'public/', lost = [], done = { two: 0, one: 0 };
   // one page. kind: the words; head: the piece that has another side; at: what the block for the church stands before
   const page = (path, lang, kind, { head, line = 'lede', at, fill = (s) => s, to } = {}) => {
     const file = P + path + '.html'; if (!existsSync(file)) return lost.push(path + ' (no page)');
-    let t = readFileSync(file, 'utf8'); const L = W[lang], w = kind && L[kind], here = '/' + path; if (t.includes('<nav class="side"')) return lost.push(path + ' (has it)');
+    let t = readFileSync(file, 'utf8'); if (senders) t = t.replace(/<nav class="side"[\s\S]*?<\/nav>\s*<script>[\s\S]*?<\/script>\s*/, ''); const L = W[lang], w = kind && L[kind], here = '/' + path; if (t.includes('<nav class="side"')) return lost.push(path + ' (has it)');
     if (w) {
       const link = `${HOME}${here}?utm_source=church-chat`;
       const block = `<section class="side-with" data-only="church" aria-label="${esc(L.with)}"><div><h2>${esc(L.with)}</h2><ol>${w.steps.map((l) => `<li>${esc(l)}</li>`).join('')}</ol><div class="side-chat"><h3>${esc(L.chat)}</h3><p class="say-it">${esc(fill(w.send, t).replace('{link}', link))}</p><p class="acts"><button type="button" class="btn navy" data-chat>${esc(L.copy)}</button></p></div>${w.button ? `<p class="acts"><a class="btn navy" href="${esc(w.button[1])}">${esc(w.button[0])}</a></p>` : ''}</div></section>\n`;
@@ -28,6 +32,8 @@ export default (get, root = '') => {
     t = t.replace(skip[0], () => skip[0] + '\n' + nav).replace('</head>', () => `<link rel="stylesheet" href="/films/two-v1/side.css?2">\n${CSS}\n</head>`).replace(/<\/body>(?![\s\S]*<\/body>)/, () => '<script src="/films/two-v1/side.js?3"></script>\n</body>');
     writeFileSync(file, t); done[w ? 'two' : 'one']++;
   };
+  const sender = (lang) => page(`${lang}/enviar`, lang, 'send-page', { head: /(?<=<section class="eh"><div class="wrap">)[\s\S]*?(?=<\/div><\/section>)/, line: 's', at: /<section class="ee"/ });
+  if (senders) { sender('es'); sender('pt'); console.log(`Sides: the switch on ${done.two} of 2 pages that send a prayer.${lost.length ? ' NOT FOUND: ' + lost.join(', ') : ''}`); return; }
   page('watch', 'en', 'watch', { head: /<h1 id="every-h">[^<]*<\/h1>/, at: /<a class="nd-door"/, line: 'wq-l' });
   for (const f of readdirSync(P + 'watch').filter((x) => x.endsWith('.html')).map((x) => x.slice(0, -5))) {
     if (f === 'the-full-movie') page('watch/' + f, 'en', 'movie', { at: /<section class="nd-end">/ });
@@ -40,8 +46,7 @@ export default (get, root = '') => {
   for (const lang of ['es', 'pt']) {
     page(lang, lang, 'home', { head: HEAD, at: /<section class="band mist"/ });
     for (const f of readdirSync(P + lang).filter((x) => x.endsWith('.html')).map((x) => x.slice(0, -5))) {
-      if (f === 'enviar') page(`${lang}/${f}`, lang, 'send-page', { head: /(?<=<section class="eh"><div class="wrap">)[\s\S]*?(?=<\/div><\/section>)/, line: 's', at: /<section class="ee"/ });
-      else if (/^orac/.test(f)) page(`${lang}/${f}`, lang, /hijo|filho/.test(f) ? 'child' : /gracias|agradecimento/.test(f) ? 'thanks' : 'prayer', { head: HEAD, at: /<section class="band mist"/ });
+      if (/^orac/.test(f)) page(`${lang}/${f}`, lang, /hijo|filho/.test(f) ? 'child' : /gracias|agradecimento/.test(f) ? 'thanks' : 'prayer', { head: HEAD, at: /<section class="band mist"/ });
     }
   }
   // the lamp was /night until the page for tired eyes took that address: its switch still pointed there. And an old link to the church side of /night opens it.
@@ -51,4 +56,4 @@ export default (get, root = '') => {
   writeFileSync(P + 'films/two-v1/side.js', get('side.js')); let k = 0;
   for (const f of readdirSync(P, { recursive: true }).map(String).filter((x) => x.endsWith('.html'))) { const t = readFileSync(P + f, 'utf8'), n = t.replaceAll('two-v1/side.js?2', 'two-v1/side.js?3'); if (n !== t) { writeFileSync(P + f, n); k++; } }
   console.log(`Sides: the switch on ${done.two + done.one} more pages, ${done.two} of them with a church side; the new script on ${k}.${lost.length ? ' NOT FOUND: ' + lost.join(', ') : ''}`);
-};
+}
