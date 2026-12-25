@@ -946,7 +946,23 @@
     // three scenes of their own, not from that film: [.., what stands under them, where it leads, its words]
     'the-last-piece-a-puzzle-for-a-hospital-table--x': ['lastpiece', 'How do we pass the time?', 'Save the last piece for him!', 'Do the puzzle together. Before you go home, say one short prayer beside the bed.', '/prayer/beside-a-hospital-bed', 'A free prayer for the bedside'],
     'where-jesus-healed-a-map-in-pieces--x': ['healedmap', 'Where did He heal the sick?', 'Everywhere He went!', 'Every place on this map has its story. Twelve of them are told on one street, free to read.', '/healings', 'Read the twelve stories'],
-    'not-by-sight-the-almost-impossible-puzzle--x': ['notbysight', 'What if I just can\u2019t see?', 'Walk by faith, not by sight!', 'For the days when nothing seems to fit, there is a free prayer.', '/prayer/when-you-have-doubts', 'When you have doubts']
+    'not-by-sight-the-almost-impossible-puzzle--x': ['notbysight', 'What if I just can\u2019t see?', 'Walk by faith, not by sight!', 'For the days when nothing seems to fit, there is a free prayer.', '/prayer/when-you-have-doubts', 'When you have doubts'],
+    // 25 December 2026: fourteen more, each with its own verse and a page to read; their files end in -v1
+    'mug--jesus-is-the-healer': ['mug', 'What\u2019s new this morning?', 'His mercies are new!', '\u201cThey are new every morning; great is Your faithfulness!\u201d Lamentations 3:23', '/pray#tonight', 'A free prayer for tonight'],
+    'enamel-camp-mug--i-lift-up-my-eyes-to-the-hills': ['enamel', 'Where does my help come from?', 'He made all those hills!', '\u201cMy help comes from the LORD, the Maker of heaven and earth.\u201d Psalm 121:2', '/prayer/when-you-cannot-sleep', 'When you cannot sleep'],
+    'insulated-water-bottle--jesus-is-the-healer': ['bottle', 'Who is thirsty here?', 'Come to Me and drink!', '\u201cIf anyone is thirsty, let him come to Me and drink.\u201d John 7:37', '/prayer/when-you-are-worn-out', 'When you are worn out'],
+    'organic-cotton-tote--jesus-is-the-healer': ['tote', 'Is it all too much?', 'Give it all to Him!', '\u201cCast all your anxiety on Him, because He cares for you.\u201d 1 Peter 5:7', '/prayer/when-worry-will-not-leave', 'When worry will not leave'],
+    'embroidered-cap--jesus-is-the-healer': ['cap', 'Where\u2019s the road today?', 'Right across the sea!', 'The LORD \u201cmakes a way in the sea and a path through the surging waters\u201d. Isaiah 43:16', '/prayer/when-they-say-it-is-impossible', 'When they say it is impossible'],
+    'tough-phone-case-for-samsung--jesus-is-the-healer': ['case', 'Any news for me?', 'God has sent His word!', '\u201cHe sent forth His word and healed them; He rescued them from the Pit.\u201d Psalm 107:20', '/prayer/while-you-wait-for-results', 'While you wait for results'],
+    'knitted-jumper--jesus-is-the-healer': ['jumper', 'What are you made of?', 'He knit every stitch!', '\u201cYou knit me together in my mother\u2019s womb.\u201d Psalm 139:13', '/pray#tonight', 'A free prayer for tonight'],
+    'jigsaw-puzzle-100-large-pieces--green-pastures': ['puzzle', 'Where can I lie down?', 'Green pastures for you!', '\u201cHe makes me lie down in green pastures; He leads me beside quiet waters.\u201d Psalm 23:2', '/prayer/when-you-are-worn-out', 'When you are worn out'],
+    'kids-hoodie--let-the-little-children-come-to-me': ['khood', 'Who\u2019s at the front door?', 'Let the children come!', '\u201cLet the little children come to Me, and do not hinder them!\u201d Matthew 19:14', '/prayer-for-my-sick-child', 'A prayer for my sick child'],
+    'kids-hoodie--i-am-willing': ['khood', 'Who\u2019s at the front door?', 'Let the children come!', '\u201cLet the little children come to Me, and do not hinder them!\u201d Matthew 19:14', '/prayer-for-my-sick-child', 'A prayer for my sick child'],
+    'kids-t-shirt--jesus-is-the-healer': ['ktee', 'How big is Jesus?', 'He fills all the sky!', 'He \u201cascended above all the heavens, in order to fill all things.\u201d Ephesians 4:10', '/jesus', 'Who is Jesus?'],
+    'poster--we-love-because-he-first-loved-us': ['p1jn', 'Who was here before?', 'Jesus loved us first!', 'Before the room, before the house, before the first morning.', '/jesus', 'Who is Jesus?'],
+    'poster--for-i-am-the-lord-who-heals-you': ['pex', 'What is His name, then?', 'The Lord who heals you!', 'He told them His name beside bitter water, in a desert. Exodus 15:26', '/40/3', 'Read the story'],
+    'poster--he-heals-all-your-diseases': ['ps103', 'What do I forget?', 'All the gifts He gave!', '\u201cBless the LORD, O my soul, and do not forget all His kind deeds.\u201d Psalm 103:2', '/40/11', 'Do not forget, a morning to read'],
+    '52-prayers-for-the-sick-to-print-at-home--x': ['cards52', 'What if I\u2019ve no words?', 'Pray these fifty-two!', 'One for each week. Write their name in the gap. You can read all of them first.', '/cards', 'Read all 52 here, free']
   };
   // Sound: never by itself, one film at a time, and never from a film that cannot be seen. The same button everywhere.
   var SPEAKER = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>';
@@ -1613,8 +1629,8 @@
   function cine(ch) {
     var g = ch.g, w = ch.p.words || {}, it = ITEM[g.key];
     // a thing that has its scene: what is asked and what is answered, and the way to the whole film
-    if (it) return '<section class="lx-cine lx-asked" aria-labelledby="cine-h"><div class="lx-say-room" aria-hidden="true" style="background-image:url(/song/item/' + it[0] + '-v1.webp)"></div><div class="sh-wide lx-cine-in"><div class="lx-cine-w">' +
-      '<p class="lx-asked-q">' + esc(it[1]) + '</p><h2 id="cine-h">' + esc(it[2]) + '</h2><p class="lx-cine-g">' + (it[3] || 'Eighteen people ask. Eighteen times, Jesus is the answer. It takes ninety seconds.') + '</p><p><a class="btn lx-btn-gold" href="' + (it[4] ? BOOK + it[4] : '/impossible') + '?utm_source=label&amp;utm_medium=piece&amp;utm_content=' + it[0] + '">' + (it[5] || 'See the whole film') + '</a></p></div></div></section>';
+    if (it && !told(g)) return '<section class="lx-cine lx-asked" aria-labelledby="cine-h"><div class="lx-say-room" aria-hidden="true" style="background-image:url(/song/item/' + it[0] + '-v1.webp)"></div><div class="sh-wide lx-cine-in"><div class="lx-cine-w">' +
+      '<p class="lx-asked-q">' + esc(it[1]) + '</p><h2 id="cine-h">' + esc(it[2]) + '</h2><p class="lx-cine-g">' + ((it[3] || '').replace(/ (\d+:\d+)$/, '\u00a0$1') || 'Eighteen people ask. Eighteen times, Jesus is the answer. It takes ninety seconds.') + '</p><p><a class="btn lx-btn-gold" href="' + (it[4] ? BOOK + it[4] : '/impossible') + '?utm_source=label&amp;utm_medium=piece&amp;utm_content=' + it[0] + '">' + (it[5] || 'See the whole film') + '</a></p></div></div></section>';
     if (g.piece.slug === 'greeting-card') return '<section class="lx-cine lx-asked" aria-labelledby="cine-h"><div class="lx-say-room" aria-hidden="true" style="background-image:url(/song/greeting-v4.webp)"></div><div class="sh-wide lx-cine-in"><div class="lx-cine-w">' +
       '<h2 id="cine-h">What do I write?</h2><p class="lx-cine-g">Say where they are today, and start with words that are ready for you. Change any of them. They are free.</p><p><a class="btn lx-btn-gold" href="/gifts-for-someone-who-is-sick#gw-h">Find the words</a></p></div></div></section>';
     if (!told(g)) return '';
@@ -1893,7 +1909,7 @@
   function galWatch() {
     var gal = $('.lx-gal'), n = $('#lx-gi'); if (!gal || !n || !('IntersectionObserver' in window)) return;
     if (galIO) galIO.disconnect();
-    galIO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) n.textContent = +e.target.getAttribute('data-i') + 1; }); }, { root: gal, threshold: 0.6 });
+    galIO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { n.textContent = +e.target.getAttribute('data-i') + 1; gal.parentNode.classList.toggle('on-film', e.target.classList.contains('lx-scene')); } }); }, { root: gal, threshold: 0.6 });
     $$('figure', gal).forEach(function (f) { galIO.observe(f); });
   }
   // on a phone, a bar at the foot of the screen with the name, the price and "Add to bag" whenever the main button is out of view
