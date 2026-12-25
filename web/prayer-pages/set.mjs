@@ -100,8 +100,8 @@ export const grief = (h) => {
 };
 
 /* the small film for the grieving, on their page and on /watch: "You cry when I cry", in place of the joke about the funeral band (new files: /films/short-v1/kerb-v1...) */
-/* Graham is choosing between the two films on a card. Until he has answered, 'none': the page for the grieving shows no small film, and /watch stays as it is. After his yes to the new one: 'kerb'. */
-const GRIEVING_FILM = process.env.GRIEVING_FILM || 'none';
+/* Graham chose "Tears first", 25 December 2026, 12.27 pm: 'kerb'. ('none' took the small film off the page for the grieving while he was choosing.) */
+const GRIEVING_FILM = process.env.GRIEVING_FILM || 'kerb';
 export const kerb = (h, where, n) => {
   if (GRIEVING_FILM === 'none') {
     if (where === '/watch') return h;

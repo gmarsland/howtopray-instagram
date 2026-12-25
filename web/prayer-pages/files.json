@@ -9,6 +9,9 @@
  "files/films/light-v1/send.js": "371cb4526de4d066257cb8c55cecabcc63315ba8",
  "files/films/light-v1/tell.css": "219ec6318610aab45d82c450f6ac0171e7d66cd5",
  "files/films/light-v1/tell.js": "ce08dc2c46eb98d1692678353bd2c7762baff98d",
+ "files/films/short-v1/kerb-v1-first.mp4": "d34cac43a138fce1505990b07b6763c921d2a99b",
+ "files/films/short-v1/kerb-v1.mp4": "0debfa29db61577e0a00e4dd2d09b1b5e34ec9a2",
+ "files/films/short-v1/kerb-v1.webp": "76190788bf97d5aa0167f5f2c77a5ec6e15cea74",
  "files/light-a-window/index.html": "18fbf63c37d85bf114eca893e8ccfbfedd2475e1",
  "files/light-a-window/window.js": "719def08de4b57267e00670b1c849b18a51cf689",
  "files/link/for-you.jpg": "31018daf20b3773d921300a91d0ce053c4fbeb37",
@@ -23,6 +26,6 @@
  "parts/one-hand.html": "c9ea1e7ff93cd55642f1294eb8cba53cd560a9ba",
  "parts/pass-the-light.mjs": "7870759e9a6f14a549d93633693ab351e70aad14",
  "parts/tell-page.mjs": "c7ae718059fd0a7d98b1976c2e17276869f82bbf",
- "set.mjs": "d457a9775c5d18a8e433b2e733e07d75d8f93f76",
+ "set.mjs": "9eb8e1419a557c6132c3b72678fdeb07531fc6be",
  "step.mjs": "7b19dceddb2b52e1ee3abb7df8d89be5e57f8c3e"
 }
