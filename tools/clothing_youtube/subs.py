@@ -279,7 +279,7 @@ CLIPS = {
     'laundry': (SOMEBODY, 1), 'l-arcade2': (SOMEBODY, 2), 'l-balls2': (SOMEBODY, 3), 'l-knee': (SOMEBODY, 5),
     'l-knit': (SOMEBODY, 6), 'l-card': (SOMEBODY, 8), 'l-board': (SOMEBODY, 9), 'l-roses': (SOMEBODY, 12),
     'l-lift': (SOMEBODY, 14), 'l-fall': (SOMEBODY, 15), 'l-hall': (SOMEBODY, 16),
-    'i-cushion': (IMPOSSIBLE, 2), 'i-card': (IMPOSSIBLE, 7), 'i-blanket': (IMPOSSIBLE, 13),
+    'i-hat': (IMPOSSIBLE, 1), 'i-cushion': (IMPOSSIBLE, 2), 'i-card': (IMPOSSIBLE, 7), 'i-blanket': (IMPOSSIBLE, 13),
     'i-bus': (IMPOSSIBLE, 14), 'i-calendar': (IMPOSSIBLE, 17),
     'p-taxi': (LIFT, 7), 'p-stone': (LIFT, 8),
 }
