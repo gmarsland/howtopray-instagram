@@ -1,0 +1,48 @@
+/* /postage-and-returns (lib/help.mjs) */
+.hp-top { background: #13233f; color: #f5f0e4; padding: clamp(2.2rem, 5vw, 4rem) 0; }
+.hp-top h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(2.1rem, 5vw, 3.9rem); line-height: 1.05; letter-spacing: -0.015em; color: #f0d896; text-wrap: balance; }
+.hp-top h1 + p { margin-top: 0.9rem; font-size: 1.15rem; }
+.hp-top-in { display: grid; gap: 1.6rem; }
+.hp-to { background: #1a2b49; padding: clamp(1.1rem, 2.4vw, 1.8rem); border-radius: 12px; }
+.hp-to label { display: block; font: 500 1.35rem/1.3 var(--serif); }
+.hp-top select, .hp-find select { width: 100%; margin-top: 0.7rem; padding: 0.75rem 0.8rem; font: inherit; font-size: 1.1rem; border-radius: 6px; }
+.hp-top select { color: #13233f; background: #f5f0e4; border: 1px solid #f5f0e4; }
+.hp-top select:focus-visible { outline: 3px solid #d6b668; outline-offset: 3px; }
+.hp-ans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.2rem; margin: 1.2rem 0 0; }
+.hp-ans dt { font-size: 1rem; color: #e9e2d0; }
+.hp-ans dd { margin: 0.1rem 0 0; font: 500 1.25rem/1.3 var(--serif); color: #f5f0e4; }
+.hp-ans div:not(.wide) dd { font-size: clamp(1.5rem, 5vw, 2.3rem); color: #f0d896; }
+.help-pg section > p + p { margin-top: 0.9rem; }
+.help-pg table { max-width: 42rem; margin-bottom: 1rem; }
+.help-pg h2 { scroll-margin-top: 0; }
+.hp-main { min-width: 0; max-width: 46rem; }
+.hp-nav { display: flex; flex-wrap: wrap; gap: 0 1.3rem; padding-block: 0.8rem; border-bottom: 1px solid var(--rule); }
+.hp-nav a { display: inline-block; padding: 0.55rem 0; color: var(--ink); text-underline-offset: 0.25em; text-decoration-color: var(--gold, #d9c48f); }
+.hp-find { margin: 1.3rem 0; }
+.hp-find select { max-width: 24rem; color: var(--ink); background: transparent; border: 1px solid #7d8493; }
+.hp-find option { color: #13233f; background: #fff; }
+.hp-sizes { margin: 1.2rem 0; border-top: 1px solid var(--rule); }
+.hp-sizes details { border-bottom: 1px solid var(--rule); }
+.hp-sizes summary { padding: 0.9rem 0; font-weight: 700; font-size: 1.1rem; cursor: pointer; }
+@media (min-width: 900px) {
+  .hp-top-in { grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); align-items: center; gap: clamp(2rem, 6vw, 6rem); }
+  .help-pg { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+  .hp-nav { display: block; position: sticky; top: calc(var(--sh-hd, 5rem) + 2rem); margin-top: clamp(2.6rem, 6vw, 4.8rem); padding: 0; border: 0; }
+  .hp-nav a { display: block; padding: 0.6rem 0; border-bottom: 1px solid var(--rule); text-decoration: none; }
+  .hp-nav a:hover { text-decoration: underline; }
+}
+@media (prefers-color-scheme: dark) { .hp-top { background: #1a2b49; } .hp-to { background: #13233f; } }
+/* the way of a parcel: from where it is made to a home whose window lights up. It goes again when another country is chosen */
+.hp-way { display: block; width: 100%; max-width: 24rem; height: auto; margin: 1rem auto 0; fill: none; stroke: #d6b668; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.hp-arc { stroke-dasharray: 1 7; opacity: 0.75; }
+.hp-land-l { stroke: #31497c; }
+.hp-win { fill: #f0cf82; stroke: none; }
+.hp-box { offset-path: path('M44 58Q165 -18 278 50'); offset-rotate: 0deg; offset-distance: 46%; }
+.hp-box rect { fill: #b98a52; stroke: #f0d896; }
+@media (prefers-reduced-motion: no-preference) {
+  .hp-way.go .hp-box { animation: hp-go 2.6s cubic-bezier(0.45, 0.05, 0.4, 1) forwards; }
+  .hp-way.go .hp-win { animation: hp-lit 2.9s ease forwards; }
+  @keyframes hp-go { from { offset-distance: 0%; } 92% { opacity: 1; } to { offset-distance: 100%; opacity: 0; } }
+  @keyframes hp-lit { 0%, 84% { fill: #0f1c38; } to { fill: #f0cf82; } }
+}
+@media (max-width: 22rem) { .help-pg table { table-layout: fixed; width: 100%; } .help-pg :is(th, td) { overflow-wrap: break-word; padding-inline: 0.2rem; } }

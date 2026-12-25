@@ -1,5 +1,8 @@
 // /shop/<slug>: the piece's own title, picture and price for search engines and shared links; shop-ui.js then draws the page.
 import { page, esc, SITE, BOOK } from '../lib/shell.mjs';
+import { withShades } from '../lib/shades.mjs';
+import { withWords } from '../lib/words.mjs';
+import { withSets } from '../lib/stage.mjs';
 import { listOf, groupsOf, factsOf, nameOf, money } from '../lib/groups.mjs';
 import { named as pieceNamed } from '../lib/named.mjs';
 
@@ -23,10 +26,26 @@ const SEARCH = {
   calendar: '2027 Healing Scripture Wall Calendar',
 };
 
+// A title that a search shows whole: the plain name, and the place in the Bible only where there is room for it.
+const short = (g) => { const t = nameOf(g).replace(/\b(Premium|Heavyweight|Relaxed) /g, ''); return t.length > 62 ? t.replace(/ \([^)]*\)$/, '') : t; };
+
+// Everything the page needs to show and sell this one design, carried inside it, so that the button to buy does not wait for the whole
+// list (over 200 KB). Of every other design only the name, for the menus. shop-ui.js (window.lxOne) draws with this, and takes the whole list when it comes.
+const everyPicture = async () => withSets(withWords(withShades(await (await fetch(BOOK + '/api/shop', { signal: AbortSignal.timeout(3000) })).json())));
+function oneOf(all, g) {
+  if (!all || !all.on || all.open === false || !g) return '';
+  const mine = new Set(g.items.map((p) => p.id));
+  if (!(all.products || []).some((p) => mine.has(p.id))) return '';
+  const products = all.products.map((p) => mine.has(p.id) ? p : { id: p.id, name: p.name, title: p.title, sub: p.sub, price: p.price, from: p.from, stub: 1, colours: (p.colours || []).map((c) => ({ key: c.key, label: c.label, hex: c.hex })) });
+  const pieces = (all.pieces || []).map((x) => ({ slug: x.slug, title: x.title, order: x.order, until: x.until, ai: x.ai, ids: x.ids }));
+  return '<script>window.lxOne=' + JSON.stringify({ on: true, open: true, sample: all.sample, shopUrl: all.shopUrl, products, pieces }).replace(/</g, '\\u003c').replace(/\u2028|\u2029/g, ' ') + '</script>';
+}
+
 export default async function handler(req, res) {
   const asked = new URL(req.url, SITE).searchParams, ask = (k) => String(asked.get(k) || req.query?.[k] || '');
   const slug = ask('slug');
   let s = null;
+  const pictures = everyPicture().catch((e) => { console.error('piece, all pictures:', e.message); return null; });
   try { s = await listOf(); } catch (e) { console.error('piece: the list did not come:', e.message); }
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
   const known = s && Array.isArray(s.pieces) && s.pieces.length;
@@ -40,6 +59,12 @@ export default async function handler(req, res) {
     return;
   }
   const words = x.words ? ': ' + x.words : '', price = 'US$' + (x.price % 1 ? x.price.toFixed(2) : x.price);
+  // A link that names a design of another piece (a women's T-shirt under /shop/t-shirt) goes on to that piece, with everything else it carries.
+  const other = ask('g') && groupsOf(s).find((g) => g.key === ask('g'));
+  if (other && other.piece && other.piece !== x) {
+    const rest = new URLSearchParams(asked); rest.delete('slug');
+    res.statusCode = 302; res.setHeader('Location', '/shop/' + encodeURIComponent(other.piece.slug) + '?' + rest); res.setHeader('Cache-Control', 'no-store'); res.end(); return;
+  }
   // The design this address opens on. One that is not the piece's first has its own title and its own place in searches.
   const mine = groupsOf(s).filter((g) => g.piece === x), g = mine.find((y) => y.key === ask('g')) || mine[0], own = g && !g.first;
   const cheapest = g && g.variants.length ? Math.min(...g.variants.map((v) => v.price)) : x.price;
@@ -50,15 +75,23 @@ export default async function handler(req, res) {
   const share = one ? { ogTitle: one.title + (one.hero ? '' : ' \u00b7 Jesus is the healer'), ogPath: '/shop/' + x.slug + one.query, ogImage: one.image,
     ogDescription: `${one.title}. ${one.from ? 'From ' : ''}US$${one.price % 1 ? one.price.toFixed(2) : one.price}. The code on the back opens a free prayer.` } : {};
   if (one && !/t-shirt|hoodie|crew|jumper|sweatshirt/i.test(one.title)) delete share.ogDescription;
+  const inside = oneOf(await pictures, g);
   res.statusCode = 200;
   res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=600, stale-while-revalidate=86400');
   const shown = own ? { h: g.words || g.kind, w: [g.words ? g.kind : '', g.ref].filter(Boolean).join(' \u00b7 '), image: g.colours[0]?.image || x.image, from: g.variants.some((v) => v.price > cheapest) } : { h: x.title, w: x.words, image: x.image, from: x.from };
+  // The first picture is the one the script will show (the piece, the colour, the person), so nobody sees one picture turn into another.
+  const want = g && (g.person === 'women' || /women/i.test(g.kind) ? ['pink', 'cream', 'white', 'navy'] : ['navy', 'cream', 'white', 'pink']);
+  const first = one || (g && pieceNamed(s, x, g.key, want.find((k) => g.colours.some((c) => c.key === k)) || ''));
+  const src = (first && first.image) || shown.image, mineOwn = src.startsWith(SITE + '/') ? src.slice(SITE.length) : '';
+  const opt = (w) => `${BOOK}/_vercel/image?url=${encodeURIComponent(src)}&amp;w=${w}&amp;q=75`;
+  const picture = mineOwn ? `src="${mineOwn.replace('.webp', '-s.webp')}" srcset="${mineOwn.replace('.webp', '-s.webp')} 600w, ${mineOwn} 1200w" sizes="(min-width: 960px) 28vw, 50vw"`
+    : `src="${opt(828)}" srcset="${[384, 640, 828, 1200].map((w) => opt(w) + ' ' + w + 'w').join(', ')}" sizes="(min-width: 960px) 28vw, 70vw"`;
   res.end(page({
-    title: own ? nameOf(g) : SEARCH[x.slug] || named, ogTitle: named, path: g ? g.path : '/shop/' + x.slug, image: x.image,
+    title: own ? short(g) : SEARCH[x.slug] || named, ogTitle: named, path: g ? g.path : '/shop/' + x.slug, image: x.image,
     description: own ? `${nameOf(g)}. ${shown.from ? 'From ' : ''}US$${money(cheapest)}. ${g.base ? 'The code on the back opens a free prayer.' : 'Clothing and gifts that carry the message: Jesus is the healer.'}` : description,
     sale: { price: one ? one.price : cheapest, out: !!g && g.variants.length > 0 && g.variants.every((v) => v.out) }, type: 'product', closedHidden: true, ...share,
     boxAttr: ` data-piece="${esc(x.slug)}"`,
-    box: `<div class="sh-wide"><nav class="sh-crumbs" aria-label="Where you are"><a href="/">Shop</a></nav><div class="pdp"><div class="pdp-media"><div class="g"><figure class="g-f"><img src="${BOOK}/_vercel/image?url=${encodeURIComponent(shown.image)}&amp;w=640&amp;q=75" alt="${esc(own ? nameOf(g) : x.alt || x.title)}" width="900" height="1200"></figure></div></div><div class="pdp-info"><h1 class="pdp-t">${esc(shown.h)}</h1><p class="pdp-w">${esc(shown.w)}</p><p class="pdp-price">${shown.from ? 'From ' : ''}${own ? 'US$' + money(cheapest) : price}</p></div></div></div>`,
+    box: `<div class="sh-wide"><nav class="sh-crumbs" aria-label="Where you are"><a href="/">Shop</a></nav><div class="pdp"><div class="pdp-media"><div class="g"><figure class="g-f"><img ${picture} fetchpriority="high" alt="${esc(own ? nameOf(g) : x.alt || x.title)}" width="900" height="1200"></figure></div></div><div class="pdp-info"><h1 class="pdp-t">${esc(shown.h)}</h1><p class="pdp-w">${esc(shown.w)}</p><p class="pdp-price">${shown.from ? 'From ' : ''}${own ? 'US$' + money(cheapest) : price}</p></div></div></div>${inside}`,
     data: g && factsOf(g),
   }));
 }

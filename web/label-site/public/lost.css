@@ -1,0 +1,25 @@
+/* the page that is not here (lib/lost.mjs) */
+.ls { background: #0c1830; color: #f5f0e4; overflow: hidden; }
+.ls-words { max-width: 44rem; margin: 0 auto; padding: clamp(1.8rem, 3.5vw, 3rem) 18px 0.6rem; text-align: center; }
+.ls h1 { font: 700 clamp(2.1rem, 6vw, 4rem)/1.05 var(--serif); color: #f0d896; text-wrap: balance; }
+.ls-say { margin-top: 1rem; font-size: 1.25rem; line-height: 1.5; text-wrap: balance; }
+.ls-say q { font: italic 400 1.5rem/1.35 var(--serif); quotes: "\201c" "\201d"; }
+.ls-say cite { display: block; margin-top: 0.3rem; color: #f0d896; font-style: normal; }
+.ls-say a { color: #f5f0e4; text-underline-offset: 4px; }
+.ls-go { margin-top: 1.4rem; }
+.ls-hill { position: relative; height: clamp(23rem, 54vh, 36rem); touch-action: pan-y; }
+.ls-land { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ls-fold { position: absolute; left: 50%; bottom: 1.2rem; width: min(94%, 30rem); transform: translateX(-50%); }
+.ls-dark { -webkit-mask-image: linear-gradient(transparent, #000 7rem); mask-image: linear-gradient(transparent, #000 7rem); position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at var(--x, 50%) var(--y, 72%), rgba(240, 216, 150, 0.2) 0, rgba(12, 24, 48, 0) 5rem, rgba(9, 18, 37, 0.86) 13rem); transition: opacity 1.2s; }
+.ls-one { position: absolute; left: var(--l, 84%); top: var(--t, 22%); width: 3.4rem; height: 3rem; margin: -1.5rem 0 0 -1.7rem; padding: 0.35rem; border: 0; border-radius: 10px; background: none; cursor: pointer; }
+.ls-one svg { display: block; width: 100%; height: 100%; }
+.ls:not(.found) .ls-one svg { opacity: var(--see, 1); }
+.ls-one:focus-visible { outline: 3px solid #f0d896; }
+.ls-one:focus-visible svg { opacity: 1 !important; }
+.ls.found .ls-one { left: 50%; top: calc(100% - 15.5rem); cursor: default; }
+.ls.found .ls-dark { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .ls.found .ls-one { transition: left 2.4s cubic-bezier(0.4, 0, 0.3, 1), top 2.4s cubic-bezier(0.4, 0, 0.3, 1); }
+  .ls.found .ls-one svg { animation: ls-hop 0.4s 6 ease-in-out; }
+  @keyframes ls-hop { 50% { transform: translateY(-0.5rem) rotate(-5deg); } }
+}

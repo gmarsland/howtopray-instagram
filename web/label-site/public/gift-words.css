@@ -1,0 +1,31 @@
+/* "What do I write?" on the gifts page (api/gifts.mjs, public/gift-words.js) */
+.gf .gw { background: #13233f; color: #f5f0e4; border-radius: 14px; padding: clamp(1.5rem, 4vw, 3.4rem) clamp(1.1rem, 4vw, 3.4rem); overflow: hidden; }
+.gw-in { display: grid; gap: 1.8rem; }
+.gf .gw h2 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; color: #f0d896; }
+.gw-lede { font-size: 1.2rem; line-height: 1.5; }
+.gw-where { border: 0; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.gw-where legend { padding: 0; margin-bottom: 0.7rem; font-weight: 700; font-size: 1.1rem; }
+.gw-where label { position: relative; }
+.gw-where input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; margin: 0; }
+.gw-where span { display: block; padding: 0.7rem 1.1rem; border: 1.5px solid #d6b668; border-radius: 99px; }
+.gw-where input:checked + span { background: #d6b668; color: #13233f; font-weight: 700; }
+.gw-names { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; margin-top: 1.4rem; }
+.gw-names label { min-width: 0; font-weight: 700; }
+.gw-names input { display: block; width: 100%; margin-top: 0.35rem; padding: 0.7rem 0.8rem; min-height: 3rem; font: 400 1.1rem Carlito, Calibri, sans-serif; color: #13233f; background: #fbf8ef; border: 1.5px solid #d6b668; border-radius: 6px; }
+.gw-l { display: block; font-weight: 700; margin-bottom: 0.5rem; }
+.gw-open { position: relative; perspective: 1600px; }
+.gw-open textarea { field-sizing: content; display: block; width: 100%; min-height: 25rem; padding: clamp(1.4rem, 4vw, 2.4rem); border: 0; border-radius: 4px; resize: none; overflow: hidden; background: linear-gradient(90deg, #e6dcc3, #fbf8ef 7%); color: #13233f; font: italic 400 1.24rem/1.6 var(--serif); box-shadow: 0 20px 44px rgba(4, 10, 24, 0.5); }
+.gw-cover { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 4px; background: linear-gradient(120deg, #1f3357, #1a2b49); color: #d6b668; transform-origin: left center; pointer-events: none; visibility: hidden; }
+.gw-cover svg { width: 8rem; height: 8rem; }
+.gw-go { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.3rem; }
+.gw-line { border: 1.5px solid #f5f0e4; color: #f5f0e4; background: transparent; }
+.gw-said:not(:empty), .gw-gift { margin-top: 0.9rem; font-size: 1.1rem; }
+.gw-gift a { color: #f0d896; text-underline-offset: 4px; }
+.gw-safe { margin-top: 0.9rem; font-size: 1rem; color: #e9e2d0; }
+.gw :is(textarea, button, a, .gw-names input):focus-visible, .gw-where input:focus-visible + span { outline: 3px solid #fff; outline-offset: 3px; }
+.gw:not(.live) :is(.gw-where, .gw-names, .gw-go, .gw-safe) { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .gw.live .gw-cover { visibility: visible; }
+  .gw.opened .gw-cover { transform: rotateY(-108deg); opacity: 0; visibility: hidden; transition: transform 1.3s cubic-bezier(0.45, 0.05, 0.25, 1) 0.25s, opacity 0.3s linear 1.2s, visibility 0s linear 1.5s; }
+}
+@media (min-width: 960px) { .gw-in { grid-template-columns: 1fr 1.05fr; gap: 3.4rem; align-items: center; } }

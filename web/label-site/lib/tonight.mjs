@@ -1,0 +1,17 @@
+// The end of every page: a street at night. When it comes into view one window lights up, and then the neighbours' windows.
+// The one thing to do here is to pray for somebody sick (Graham, 25 December 2026: "don't forget to point people to the free prayer they can say tonight").
+// Pages with their own call to pray at the end do not carry it (OWN).
+const OWN = /^\/(impossible|404|founders)/i;
+// x, width, height of the walls, height of the roof, shade, windows [x from the left, y from the top of the walls, order of the light (0 = first)]
+const HOUSES = [
+  [20, 130, 92, 46, 0, [[24, 24, 5], [80, 24]]], [146, 104, 120, 40, 1, [[20, 22], [62, 22, 3], [20, 66]]], [246, 142, 84, 52, 0, [[28, 22], [88, 22, 7]]],
+  [384, 112, 128, 44, 1, [[22, 24, 2], [66, 24], [66, 72, 6]]], [502, 196, 112, 78, 2, [[84, 30, 0]]], [704, 108, 124, 42, 1, [[20, 24], [64, 24, 1], [20, 70, 8]]],
+  [808, 146, 86, 54, 0, [[30, 22, 4], [90, 22]]], [950, 106, 118, 40, 1, [[20, 22], [62, 22, 6], [62, 66]]], [1052, 134, 90, 48, 0, [[26, 24, 3], [82, 24]]]
+];
+const SHADE = ['#16264a', '#1b2d54', '#223764'], GROUND = 262;
+const pane = (x, y, n, big) => { const w = big ? 28 : 20, h = big ? 38 : 26; return `<g class="tn-w${n === undefined ? '' : ' on'}"${n === undefined ? '' : ` style="--n:${n}"`}><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5"/><path d="M${x + w / 2} ${y}v${h}M${x} ${y + h * 0.42}h${w}"/></g>`; };
+const house = ([x, w, h, r, s, win]) => { const t = GROUND - h, big = s === 2; return `<path d="M${x} ${GROUND}V${t}L${x + w / 2} ${t - r}L${x + w} ${t}V${GROUND}z" fill="${SHADE[s]}"/><path d="M${x - 6} ${t + 4}L${x + w / 2} ${t - r - 1}L${x + w + 6} ${t + 4}" fill="none" stroke="#31497c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>` +
+  win.map(([a, b, n]) => pane(x + a, t + b, n, big)).join('') + (big ? `<rect x="${x + 28}" y="${GROUND - 50}" width="28" height="50" rx="2" fill="#16264a"/><circle cx="${x + 50}" cy="${GROUND - 24}" r="1.6" fill="#d6b668"/>` : ''); };
+const STARS = [[60, 40], [170, 84], [300, 30], [372, 96], [452, 46], [520, 18], [640, 34], [742, 74], [830, 26], [900, 92], [1010, 44], [1130, 78], [560, 74], [690, 12]];
+const street = `<svg class="tn-st" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><g fill="#f0d896">${STARS.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${i % 3 ? 1.3 : 2}" opacity="${i % 2 ? 0.55 : 0.85}"/>`).join('')}</g>${HOUSES.map(house).join('')}<circle class="tn-glow" cx="600" cy="199" r="78" fill="url(#tn-r)"/><path d="M0 262h1200v38H0z" fill="#13233f"/><path class="tn-glow" d="M578 262h44l44 38H534z" fill="url(#tn-g)"/><defs><radialGradient id="tn-r"><stop stop-color="#f0d896" stop-opacity="0.5"/><stop offset="1" stop-color="#f0d896" stop-opacity="0"/></radialGradient><linearGradient id="tn-g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f0d896" stop-opacity="0.38"/><stop offset="1" stop-color="#f0d896" stop-opacity="0"/></linearGradient></defs></svg>`;
+export const tonight = (path, book) => (OWN.test(path) ? '' : `<section class="tn" aria-labelledby="tn-h"><div class="tn-in"><h2 id="tn-h">Is somebody you love sick?</h2><p>You can pray for them tonight, even if you have never done it. The words are ready, and they are free.</p><p class="tn-go"><a class="btn lx-btn-gold" href="${book('/pray#tonight', 'tonight')}">Pray for them tonight</a></p></div>${street}</section>\n`);

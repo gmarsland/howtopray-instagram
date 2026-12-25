@@ -21,16 +21,6 @@
     });
   });
 
-  // the birthday of Jesus: one line above the header until Christmas Day has ended everywhere. It takes itself away.
-  if (Date.now() < Date.parse('2026-12-26T12:00:00Z') && location.pathname !== '/christmas') {
-    var bday = document.createElement('div');
-    bday.className = 'strip';
-    bday.innerHTML = '<div class="wrap"><span>Whose birthday is it?</span> <a href="/christmas?utm_source=label&utm_medium=strip&utm_content=christmas">Sign His card</a></div>';
-    document.querySelector('header.top').before(bday);
-    var room = function () { document.documentElement.style.setProperty('--strip', bday.offsetHeight + 'px'); }; // the opening film makes room for it
-    room(); addEventListener('resize', room);
-  }
-
   var m = document.querySelector('meta[name=theme-color]');
   if (m && window.matchMedia) {
     var dark = window.matchMedia('(prefers-color-scheme: dark)');
@@ -75,3 +65,22 @@
   document.addEventListener('click', function (e) { if (isOpen() && !top.contains(e.target)) setOpen(false); });
   if (mq && mq.addEventListener) mq.addEventListener('change', function () { if (!mq.matches && isOpen()) setOpen(false); });
 })();
+
+// the street at the end of every page: the windows light up when it is seen
+(function () {
+  var t = document.querySelector('.tn');
+  if (!t || !window.IntersectionObserver) return;
+  t.classList.add('wait');
+  new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { t.classList.remove('wait'); o.disconnect(); } }, { threshold: 0.6 }).observe(t.querySelector('.tn-st'));
+})();
+
+// A link to a place in a page (such as /postage-and-returns#hp-order) lands there also where the browser forgot it: only while the page
+// still stands at its top and nobody has touched it. The front page and the pieces find their own places (shop-ui.js).
+(function () {
+  var id = location.hash.slice(1), moved = false;
+  if (!id || /^(song-h|shop-all|in-the-film)$/.test(id)) return;
+  ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (e) { addEventListener(e, function () { moved = true; }, { once: true, passive: true }); });
+  function land() { var t = document.getElementById(id); if (t && !moved && window.scrollY < 2 && t.getBoundingClientRect().top > window.innerHeight * 0.4) t.scrollIntoView({ behavior: 'instant', block: 'start' }); }
+  addEventListener('load', function () { land(); setTimeout(land, 400); setTimeout(land, 1500); });
+  addEventListener('pageshow', function () { setTimeout(land, 50); });
+}());

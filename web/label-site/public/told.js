@@ -97,6 +97,26 @@
     cv.setAttribute('aria-label', 'The picture: Somebody told me about Jesus. ' + (who ? who + ', it' : 'It') + ' was you. Thank you.');
   }
   var run = 0;
+  // the same question for a whole group: a church chat, a family, a story. Everybody answers with a different name.
+  var ASK_LINK = location.origin + '/somebody-told-me?utm_source=share&utm_medium=group&utm_content=ask-everybody', askReady = null;
+  function askWords() { var who = name(); return 'Who told you about Jesus? ' + (who ? 'For me, it was ' + who + '. Who was it for you?' : 'One name each.') + ' ' + ASK_LINK; }
+  function askFile(done) {
+    var c = document.createElement('canvas'), was = g, label = cv.getAttribute('aria-label'), who = name(), q;
+    c.width = W; c.height = H; g = c.getContext('2d');
+    draw(1); cv.setAttribute('aria-label', label);
+    q = g.createLinearGradient(0, 330, 0, 1290);
+    q.addColorStop(0, 'rgba(19,35,63,0)'); q.addColorStop(0.1, '#13233f'); q.addColorStop(0.94, '#13233f'); q.addColorStop(1, 'rgba(19,35,63,0)');
+    g.fillStyle = q; g.fillRect(0, 330, W, 960);
+    g.fillStyle = '#f5f0e4'; fit('Who told you', 920, 160, '700 #px Gelasio, Georgia, serif');
+    g.fillText('Who told you', W / 2, 610); g.fillText('about Jesus?', W / 2, 770);
+    g.fillStyle = '#d6b668';
+    fit(who ? 'For me, it was ' + who + '.' : 'One name each.', 920, 92, 'italic 700 #px Gelasio, Georgia, serif');
+    g.fillText(who ? 'For me, it was ' + who + '.' : 'One name each.', W / 2, 940);
+    g.fillStyle = '#f5f0e4'; g.font = '400 58px Carlito, Calibri, sans-serif'; g.fillText(who ? 'Who was it for you?' : 'Then thank them.', W / 2, 1060);
+    g.font = '700 38px Carlito, Calibri, sans-serif'; g.fillText('jesusisthehealer.shop/somebody-told-me', W / 2, 1205);
+    g = was;
+    c.toBlob(function (b) { done(b, b && window.File ? new File([b], 'who-told-you.png', { type: 'image/png' }) : null); }, 'image/png');
+  }
   function play() {
     var mine = ++run, t0 = 0;
     if (still) { draw(1); return; }
@@ -117,7 +137,7 @@
   }
   // the picture is made ready while they type, because a phone only opens its sending window straight after a press
   var ready = null, wait = 0;
-  function prepare() { clearTimeout(wait); ready = null; wait = setTimeout(function () { var was = input.value; file(function (b, f) { if (was === input.value) ready = { b: b, f: f }; }); }, 350); }
+  function prepare() { clearTimeout(wait); ready = null; askReady = null; wait = setTimeout(function () { var was = input.value; if (!XMAS) askFile(function (b, f) { if (was === input.value) askReady = { b: b, f: f }; }); file(function (b, f) { if (was === input.value) ready = { b: b, f: f }; }); }, 350); }
   input.addEventListener('input', function () { said.textContent = ''; full(); prepare(); });
 
   $('.td-form').addEventListener('submit', function (e) {
@@ -132,6 +152,17 @@
   });
   function saveIt() { file(function (b) { if (!b) return; save(b); copy(WORDS + ' ' + LINK, 'The picture is saved, and the words are copied. Put them both in a message.', said); }); }
   $('[data-told-save]').addEventListener('click', function () { count(EVENT + 'save'); file(function (b) { if (b) { save(b); said.textContent = 'The picture is saved.'; } }); });
+  var ask = $('[data-told-ask]');
+  if (ask && !XMAS) ask.addEventListener('click', function () {
+    var el = $('.td-said3'), words = askWords();
+    function keep() { askFile(function (b) { if (!b) return; var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'who-told-you.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 20000); copy(words, 'The picture is saved, and the words are copied. Put them both in your chat.', el); }); }
+    count('Told: ask everybody');
+    if (askReady && askReady.f && navigator.canShare && navigator.canShare({ files: [askReady.f] })) {
+      navigator.share({ files: [askReady.f], text: words }).then(function () { el.textContent = 'Now read the names as they come in.'; }, function (err) { if (!err || err.name !== 'AbortError') keep(); });
+      return;
+    }
+    keep();
+  });
   $('[data-told-prayer]').addEventListener('click', function () {
     var x = 'I thought of you. Here is a short, free prayer.', u = 'https://howtoprayforthesickandexpectamiracle.com/pray?utm_source=share&utm_medium=friend&utm_content=' + (XMAS ? 'christmas-card' : 'told'), el = $('.td-said2');
     count(EVENT + 'prayer');
@@ -139,6 +170,18 @@
     else copy(x + ' ' + u, 'The link is copied. Paste it into a message.', el);
   });
 
+  // the film of the song: it fills the screen when it plays, and gives the page back when it ends
+  var fb = $('[data-told-film]');
+  if (fb) fb.addEventListener('click', function () {
+    var v = document.createElement('video'), src = fb.getAttribute('data-told-film');
+    v.src = src; v.poster = src.replace('.mp4', '.webp'); v.controls = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('controlslist', 'nodownload');
+    v.setAttribute('aria-label', 'The film Somebody Told Me: a gospel song in ninety seconds. People in eighteen places ask who told you.');
+    function big() { try { var ask = v.requestFullscreen || v.webkitRequestFullscreen, p; if (ask) { p = ask.call(v); if (p && p.catch) p.catch(function () { /* it plays in its place */ }); } else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); } catch (e) { /* it plays in its place */ } }
+    v.addEventListener('ended', function () { count('Told: film to the end'); if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document); else if (v.webkitDisplayingFullscreen) v.webkitExitFullscreen(); });
+    fb.parentNode.replaceChild(v, fb); count('Told: film'); var p = v.play(); if (p && p.catch) p.catch(function () { /* the film's own button is there */ });
+    if (v.requestFullscreen || v.webkitRequestFullscreen) big(); else v.addEventListener('loadedmetadata', big, { once: true });
+    v.focus({ preventScroll: true });
+  });
   if (/utm_content=(it-was-you|birthday-card)/.test(location.search)) $('.td-sent').hidden = false;
   draw(still ? 1 : 0);
   var go = function () { play(); prepare(); };

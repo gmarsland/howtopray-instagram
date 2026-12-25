@@ -25,9 +25,12 @@ export const toldPage = () => page({
   </div>
   <canvas class="td-pic" width="1080" height="1350" role="img" aria-label="The picture: Somebody told me about Jesus. It was you. Thank you."></canvas>
 </div></section>
+<section class="td-film" aria-labelledby="td-film-h"><div class="td-in"><div class="td-frame"><button type="button" data-told-film="/song/somebody-told-me-90-v3.mp4" aria-label="Play the film with sound, ninety seconds"><img src="/song/somebody-told-me-90-v3.webp" alt="" width="720" height="1280" loading="lazy"><span class="btn lx-btn-gold" aria-hidden="true">Play the film</span></button></div>
+  <div class="td-film-w"><h2 id="td-film-h">The question began with a song.</h2><p>\u201cSomebody Told Me\u201d is ninety seconds long. In eighteen places, somebody asks who told you. Listen for the answer.</p><p class="td-worn"><a class="btn lx-btn-gold" href="/?utm_source=label&amp;utm_medium=told-film#in-the-film">See the clothes in the film</a></p><p class="td-ai">The people, the places and the song are made with artificial intelligence. The clothes and their words are the ones in the shop.</p></div></div></section>
 <section class="td-next"><div class="td-in3">
+<div><h2>Ask everybody.</h2><p>Put the question in your church chat, your family chat or your story. Every answer will be a different name.</p><p><button type="button" class="btn navy" data-told-ask>Ask my group</button></p><p class="td-said3" role="status" aria-live="polite"></p></div>
   <div><h2>Now be somebody.</h2><p>Is there a person who came to mind, who is sick or worried? Send them a short, free prayer.</p><p><button type="button" class="btn navy" data-told-prayer>Send the free prayer</button></p><p class="td-said2" role="status" aria-live="polite"></p></div>
-  <div><h2>Did nobody tell you?</h2><p>Then let this be the day. Jesus loves you, and you can speak to Him now. The words are ready for you.</p><p><a class="btn line" href="${BOOK}/pray${TAG}prayer">Read the prayer</a></p></div>
+  <div><h2>Did nobody tell you?</h2><p>Then let this be the day. Jesus loves you, and you can speak to Him now. The words are ready for you.</p><p><a class="btn line" href="${BOOK}/pray${TAG}prayer#tonight">Read the prayer</a></p></div>
   <div><h2>Let your back tell them.</h2><p>Hoodies, jumpers and T-shirts with JESUS is the healer on the front, and a line on the back that people ask about.</p><p><a class="btn line" href="/${TAG}shop">See the clothes</a></p></div>
 </div>
 <p class="td-care">Nothing sold here is a promise of healing. Keep seeing your doctor.</p></section>
@@ -65,6 +68,7 @@ export const christmasPage = () => page({
   <canvas class="td-pic" width="1080" height="1350" role="img" aria-label="The card: Happy birthday, Jesus."></canvas>
 </div></section>
 <section class="td-verse"><blockquote>“Today in the City of David a Savior has been born to you. He is Christ the Lord!”</blockquote><p>Luke 2:11</p></section>
+<section class="td-next td-them"><div class="td-w"><h2>Is somebody not well this Christmas?</h2><p>There is a Christmas prayer for them. You say their name, and the words are free.</p><p><a class="btn navy" href="${BOOK}/christmas${X}them#them">Pray for them now</a></p></div></section>
 <section class="td-next" id="tonight"><div class="td-w"><h2>Something to give tonight</h2><p>No parcel to wait for. You can have both of these today.</p></div>
 <div class="td-in2">
   <div class="td-buy"><a href="${PRAYERS}${X}prayers"><img src="/christmas-prayers.jpg" alt="Five of the printed prayer cards: before an operation, when you cannot sleep, for a sick child" width="900" height="900" loading="lazy"></a>
