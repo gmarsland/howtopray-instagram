@@ -1244,8 +1244,8 @@
   "list": "Learn to pray for someone who is sick",
   "cover": "p-snow.jpg",
   "comment": "Where do you feel at home?",
-  "melbourne": "Jan 11, 2027 4:00 AM",
-  "et_day": "2027-01-10",
+  "melbourne": "Feb 8, 2027 4:00 AM",
+  "et_day": "2027-02-07",
   "size": 7205048
  },
  "p-coat": {
@@ -1607,5 +1607,18 @@
   "size": 3384556,
   "melbourne": "Jan 12, 2027 11:50 PM",
   "et_day": "2027-01-12"
+ },
+ "k-trees": {
+  "title": "Old Christmas trees on the street | Is it too late now?",
+  "desc": "Old Christmas trees on the street in January. Is it too late now? He wakes up the dead.\n\nWatch the one with the red ball. Romans 4:17.\n\nTo find out who Jesus is: howtoprayforthesickandexpectamiracle.com/jesus\n\nTo open the shop, tap our name and then the first link.\n\nSend this to somebody who thinks that it is too late.\n\nJesus is the healer. Nothing sold here is a promise of healing. Keep seeing your doctor.\nThe pictures and the song are made with AI.\n\n#christmastree #romans4 #nevertoolate",
+  "parts": [
+   "k-trees.mp4"
+  ],
+  "list": "Start here: Somebody Told Me",
+  "cover": "k-trees.jpg",
+  "comment": "Is your tree still up? Be honest.",
+  "size": 11523027,
+  "melbourne": "Jan 11, 2027 4:00 AM",
+  "et_day": "2027-01-10"
  }
 }

@@ -274,6 +274,7 @@ Who's gonna tell them, then?|You can tell them now!
 """),
     'g-piece': [('How do we pass the time?', 'Save the last piece for him!')],
     'g-sheep': [('Where is the missing one?', 'He went out to find it!')],
+    'k-trees': [('Is it too late now?', 'He wakes up the dead!')],
     'sp-mug': [("What's new this morning?", 'His mercies are new!')],
     'sp-enamel': [('Where does my help come from?', 'He made all those hills!')],
     'sp-bottle': [('Who is thirsty here?', 'Come to Me and drink!')],
