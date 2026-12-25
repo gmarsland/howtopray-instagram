@@ -3,7 +3,7 @@
 // V changes when the film does: every file of it has a new name then.
 export const V = 'v4';
 export const FILM = `/song/thats-impossible-90-${V}`; // its picture
-export const FILE = '/song/thats-impossible-90-v6.mp4'; // the same pictures as v4, sung by a choir (25 December 2026)
+export const FILE = '/song/thats-impossible-90-v7.mp4'; // the same pictures as v4, sung by a choir, and the hat has its name (25 December 2026)
 export const MOMENTS = [
   ['hat', 'What did you catch all day?', 'Nothing, till He came!', 'Luke 5:5', 'bucket-hat', 'The bucket hat'],
   ['cushion', 'How can I sleep in this?', 'Even storms obey!', 'Mark 4:38', 'the-cushion-from-the-boat', 'The cushion from the boat'],
