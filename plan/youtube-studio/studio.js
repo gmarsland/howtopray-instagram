@@ -2,6 +2,9 @@
 //   await up0(); await up1('k-dogs')  ->  await up2()  ->  await step(3);await d1()
 //   ->  type the date, Return  ->  await d2()  ->  type "6:15 PM", Return  ->  await book()
 // up1 reads the words from meta.json. book() presses the button only when it reads "Schedule" with the right day and time.
+// up1 leaves the window on the first page: cover() puts META.thumb there (normal videos).
+// Related video: open /video/ID/edit, paste setRel, then await setRel(/title of the long video/). Only public videos are listed.
+// Subtitles: /video/ID/translations, paste subs, then await subs('KEY'). If the editor shows YouTube's own words, use its three dots, Upload file, With timing, Continue, give the file to window.CAUGHT. Then press Publish.
 // Sung clips: set the language to English and add our own subtitles (log/learning.md, 25 December 2026).
 // "Daily upload limit reached" is written at the foot of the window: look at a picture of the page after up1.
 window.deep=(s,r=document)=>{const o=[...r.querySelectorAll(s)];for(const e of r.querySelectorAll('*'))if(e.shadowRoot)o.push(...deep(s,e.shadowRoot));return o};
@@ -26,3 +29,6 @@ window.d1=async()=>{await sch();const f=()=>deep('ytcp-date-picker input, tp-yt-
 window.d2=async()=>{const i=deep('input').filter(vis).find(i=>/^\d+:\d\d\s?[AP]M$/.test(i.value));i.focus();await zz(300);i.select();return i.value};
 window.nn=s=>(s||'').replace(/\s+/g,' ').trim();
 window.book=async()=>{const s=state();const w=nn(s.date)+' '+nn(s.time);if(s.button!=='Schedule'||w!==META.melbourne)return ['NOT BOOKED',s,META.melbourne];lk();deep('#done-button').find(vis).click();await zz(4000);const g=btn(/^Got it$/);if(g){g.click();await zz(3000)}lk();return ['BOOKED',N,w]};
+window.cover=async()=>{const i=deep('input[type=file]').filter(x=>/image/.test(x.accept||''))[0];if(!i)return 'no image input';const b=await fetch(R+C+'/'+META.thumb).then(r=>r.blob());put(i,new File([b],'cover.jpg',{type:'image/jpeg'}));await zz(4000);return ['put',b.size]};
+window.setRel=async re=>{const rel=()=>[...document.querySelectorAll('ytcp-text-dropdown-trigger')].filter(e=>/Related video/.test(e.innerText)).map(e=>e.innerText.replace(/\s+/g,' '))[0];const b=rel();const t=[...document.querySelectorAll('ytcp-text-dropdown-trigger')].find(e=>/Related video/.test(e.innerText));t.scrollIntoView({block:'center'});t.click();await zz(3500);const L=[...document.querySelectorAll('ytcp-entity-card')].filter(vis);const c=L.filter(e=>re.test(e.innerText));if(c.length!==1)return ['found',c.length];c[0].click();await zz(1500);const a=rel();document.querySelector('#save button').click();await zz(4500);return [b,a]};
+window.subs=async k=>{window.CAUGHT=null;const t=await fetch(R+'main/plan/youtube-studio/subs/'+k+'.srt').then(r=>r.text());btn(/^Upload manual$/).click();await zz(2500);const c=btn(/^Continue$/);if(c){c.click();await zz(2000)}if(!CAUGHT)return 'no file box';put(CAUGHT,new File([t],k+'.srt',{type:'application/x-subrip'}));await zz(5000);btn(/^Edit subtitles$/).click();await zz(5000);return ['given',t.length]};
