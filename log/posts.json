@@ -685,7 +685,7 @@
   "key": "FREE",
   "channel": "youtube",
   "due_at": "2026-12-25T02:05Z",
-  "status": "scheduled",
+  "status": "sent",
   "buffer_post_id": "6b2be670371954722007befa",
   "asset": "6b2d58b34a8aa49aaa0347ab",
   "film": "30 seconds",
@@ -698,7 +698,8 @@
   "numbers": {
    "48h": null,
    "7d": null
-  }
+  },
+  "url": "https://www.youtube.com/shorts/a1A_i7C9tgM"
  },
  {
   "key": "x-awake",
