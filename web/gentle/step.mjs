@@ -1,10 +1,15 @@
 // 25 December 2026, from the twelve helpers: (1) the carer finds a place for themselves, before one more job; (2) somebody who does not believe is welcome on /jesus; (3) the prayer on the front page stands upright, like every long prayer, and no flame lies on its words; (4) the search shows our own page first when somebody has died.
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
-const CARER = `<section class="band mist" id="carer"><div class="wrap narrow stack">
+// the prayer in it: Graham's yes, 25 December 2026, 12.27 pm; word for word. The name is typed at either of the two places and stands at both.
+const CARER = `<style>@media print{main #carer,main .lede:has([href="#carer"]){display:none!important}}</style>
+<section class="band mist" id="carer"><div class="wrap narrow stack">
   <h2>Are you the one who cares for them?</h2>
   <p>Sit down for one minute. This is for you.</p>
   <blockquote class="verse">Come to Me, all you who are weary and burdened, and I will give you rest.<cite class="ref">Matthew 11:28</cite></blockquote>
-  <p>You may pray for yourself. It is not selfish. And let somebody bring the dinner.</p>
+  <p>You may pray for yourself. It is not selfish.</p>
+  <div class="who"><label for="nm2">Who are you praying for? A first name is enough.</label><input id="nm2" type="text" maxlength="40" autocomplete="off" autocapitalize="words" aria-describedby="nm2-s"><span class="small muted" id="nm2-s">The name stays on this page. It is not kept or sent.</span></div>
+  <div class="prayer" id="prayer-me"><p>Father, You see me. You see the meals, the appointments and the nights. Give me sleep, and help, and a friend to talk to. Renew my strength, and heal <span class="say">their name</span>, whom I love, in the name of Jesus Christ of Nazareth.</p><p>Amen.</p></div>
+  <p>And let somebody bring the dinner.</p>
   <p class="acts"><a class="btn navy" href="/prayer/when-worry-will-not-leave">A prayer when worry will not leave</a> <a class="btn line" href="/night">Awake in the night</a></p>
 </div></section>
 `;
@@ -20,6 +25,8 @@ export default (get, root = '') => {
   const TODO = '<section class="band mist"><div class="wrap narrow stack">\n  <h2>What you can do now</h2>\n  <ul class="todo">\n    <li>Send this to them, and do not ask for anything back.</li>';
   edit('prayer/for-a-carer', 'the carer', [
     [ME, ME + '\n  <p class="lede"><a href="#carer">I am the one who cares for them</a></p>'],
+    ['  <p class="small muted">Praying for yourself? Say “me” where the name is.</p>\n', ''],
+    ["document.getElementById('words');\n", "document.getElementById('words'), nm2 = document.getElementById('nm2');\n  nm2.addEventListener('input', function () { nm.value = nm2.value; nm.dispatchEvent(new Event('input')); });\n  nm.addEventListener('input', function () { if (nm2.value !== nm.value) nm2.value = nm.value; });\n"],
     ['\n    <li>If you are the one who is caring, pray it for yourself. It is not selfish.</li>', ''],
     [TODO, CARER + TODO.replace('band mist', 'band').replace('What you can do now', 'What you can do for them')],
   ]);
