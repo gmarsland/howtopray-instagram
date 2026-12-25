@@ -1,6 +1,21 @@
 # What is working on howtoprayforthesick
 
 ## Latest
+Updated 25 December 2026, 11.30 am Melbourne (24 December, 7.30 pm US Eastern), by the daily task. Next: 48 hour numbers on 26 December, the middle clip on 27 December, the weekly read on Monday 28 December.
+
+**Christmas Day**
+- YouTube: 59 subscribers (29 two days before). 2,184 views in 48 hours. "Whose birthday is it?" (90 seconds): 797 views in ten hours, 245 in the last hour, +11 subscribers. The laundry T-shirt clip: about 1,000 views, +17. "He asked for a coin": 325, +3. The Shorts feed brings 95 to 100%.
+- The birthday film stood at 101 views until its language was set to English and our subtitles were on it (25 December, about 8 am). It climbed after that. Many things changed at once (it was also Christmas), so this is a hint only. Keep setting the language on every sung clip.
+- Done at once: "Happy birthday, Jesus! One cake, and a table for everybody" is booked by hand for 10.20 pm today, with the birthday film as its related video.
+- Instagram: "Two churches. One phone." 166 views, 108 people, all strangers, no reaction. Of the other 20 Reels sent in the last 17 hours, 14 have 0 views, 3 have 1, the rest 3, 7 and 23.
+
+**Why, on Instagram, as far as it can be seen**
+- No penalty: Profile status was read today, and removed content, limits to your reach and features are all green.
+- Buffer is not the cause: the Reel with 166 views went out through Buffer as well.
+- The likely cause: 4 followers, so nobody gives a new Reel its first reactions. "Two churches" was the only one of the day whose words said plainly what it is ("Church humour"). One Reel proves nothing.
+- The repair under test: from 26 December, 7 pm Melbourne, every post begins with a phrase people search for, asks one question and has five exact hashtags. Middle clip before the repair: 0 views. Read 27 December, 8 pm, and 29 December.
+
+### The day before
 Updated 24 December 2026, 11:40 Melbourne (23 December, 19:40 US Eastern), by the daily task. Next weekly read: Monday 28 December. The longer notes of 23 December are in this file's history.
 
 **What the day showed**
