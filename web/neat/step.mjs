@@ -3,6 +3,8 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 export default (get, root = '') => {
   const P = root + 'public/', done = [];
   const edit = (page, name, fn) => { const p = P + page + '.html', t = readFileSync(p, 'utf8'), n = fn(t); if (n === t) return console.log(`Neat: ${name} NOT FOUND`); writeFileSync(p, n); done.push(name); };
+  // saying 3 is about blame: the verse that answers it is what Jesus said about the man born blind (BSB)
+  edit('quiz-true-or-not-quite', 'the verse about blame', (t) => t.replace("<p class='scr'>When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick.</p><cite class='ref'>Matthew 14:14</cite>", () => "<p class='scr'>Jesus answered, “Neither this man nor his parents sinned …”</p><cite class='ref'>John 9:3</cite>"));
   // the letter of day one was set in whatever a phone has: our own letters
   edit('seven', 'the letter in our own letters', (t) => t.replace('</head>', '<style>.letter{font-family:Gelasio,Georgia,serif}.letter .still{font-family:Carlito,Calibri,sans-serif}</style>\n</head>'));
   // two forms on one page asked for the same name and address; the first one sends the audiobook too
