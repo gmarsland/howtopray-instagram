@@ -79,7 +79,8 @@
   "title_form": "question",
   "file": "media/repaired/clips-v3/l-rain-v2.mp4",
   "asset": "6b2d11d5a2e584b19b558222",
-  "by": "studio"
+  "by": "studio",
+  "note": "Not uploaded: its place on 27 December went to i-hat (the bucket hat is on sale since 25 December)."
  },
  "l-knit": {
   "title": "Who needs to hear it? Somebody I love, far away",
@@ -370,5 +371,14 @@
   "by": "studio",
   "id": "9Obqq-gF_Q0",
   "related": "JUMWGppqyFw"
+ },
+ "i-hat": {
+  "title": "Fishing all day and caught nothing? Then somebody points",
+  "desc": "The bucket hat, “Jesus is the healer.”: https://jesusisthehealer.shop/hat\nA link cannot be pressed in a Short, so type JesusIsTheHealer.shop/hat into your phone.\n\nFishing all day, and nothing caught but one old boot. Then somebody points.\n\nSimon said it to Jesus: we worked hard all night and caught nothing. Then he let down the nets. (Luke 5:5)\n\nWho do you know that has tried all day?\n\nJesus is the healer. Nothing we sell is a promise of healing. Keep seeing your doctor. The people, places and song are made with AI.\n\n#fishing #buckethat #luke5",
+  "melbourne": "Dec 27, 2026 10:35 PM",
+  "title_form": "question",
+  "file": "media/repaired/hat-on-sale/hat-v2.mp4",
+  "asset": "6b2dcc25ba3fcb910bbb3880",
+  "by": "studio"
  }
 }
