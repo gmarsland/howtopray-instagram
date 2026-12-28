@@ -4,6 +4,8 @@
   "outputDirectory": "public",
   "trailingSlash": false,
   "redirects": [
+    { "source": "/(W|w)", "destination": "https://howtoprayforthesickandexpectamiracle.com/wear?utm_source=label&utm_medium=code", "permanent": false },
+    { "source": "/(F|f)", "destination": "https://howtoprayforthesickandexpectamiracle.com/finished?utm_source=puzzle&utm_medium=code", "permanent": false },
     { "source": "/shop", "destination": "/", "permanent": true },
     { "source": "/(wear|pray|cards|films|audiobook|podcast|app|free-copy|privacy|church|40)", "destination": "https://howtoprayforthesickandexpectamiracle.com/$1", "permanent": false },
     { "source": "/(night|evening|crowd|hand|healings|send)", "destination": "https://howtoprayforthesickandexpectamiracle.com/$1?utm_source=label", "permanent": false },
