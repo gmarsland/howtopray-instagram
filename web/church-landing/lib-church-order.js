@@ -96,7 +96,7 @@ export async function payPage(o, price, origin, back, now = Date.now()) {
     mode: 'payment', ...(buyer.ok ? { customer: buyer.data.id } : { customer_email: o.email, customer_creation: 'always' }), submit_type: 'pay', payment_method_types: ['card'], locale: 'en',
     line_items: [{ quantity: 1, tax_rates: tax, price_data: { currency: LANDS[o.country].currency, unit_amount: price.net, tax_behavior: 'exclusive', product_data: {
       name: 'A year for your church: How to Pray for the Sick',
-      description: `${line} The audiobook today. The course from 1 January 2027.${o.country === 'au' ? ' From the same day, the day we plan to open it: the app itself, for up to twelve adults from your church, by invitation.' : ''} The ebook from 14 January 2027. A place of its own in the app: not open yet, by 28 February 2027.${price.early ? ` 25% less for the first year. The ordinary price is ${money(o.country, price.full)}${price.gst ? ' plus GST' : ''}.` : ''}` } } }, ...(price.gst && !tax ? [{ quantity: 1, price_data: { currency: LANDS[o.country].currency, unit_amount: price.gst, product_data: { name: 'GST, 10%', description: 'Australian goods and services tax' } } }] : [])],
+      description: `${line} The audiobook today. The course from 1 January 2027.${o.country === 'au' ? ' The app itself when it opens, planned for January 2027, for up to twelve adults from your church, by invitation.' : ''} The ebook from 14 January 2027. A place of its own in the app: not open yet, by 28 February 2027.${price.early ? ` 25% less for the first year. The ordinary price is ${money(o.country, price.full)}${price.gst ? ' plus GST' : ''}.` : ''}` } } }, ...(price.gst && !tax ? [{ quantity: 1, price_data: { currency: LANDS[o.country].currency, unit_amount: price.gst, product_data: { name: 'GST, 10%', description: 'Australian goods and services tax' } } }] : [])],
     invoice_creation: { enabled: 'true', invoice_data: {
       metadata: facts, description: `${line} The year starts on the day the church’s own place in the app is open.${o.country === 'au' ? ' The tax invoice is in our letter to the church.' : ''}`,
       custom_fields: [{ name: 'Seller', value: `${SELLER}, ABN ${ABN}` }, { name: 'Buyer', value: `${o.legal}, ${o.town}`.slice(0, 140) }, ...(o.ref ? [{ name: 'Your reference', value: o.ref }] : [])],
@@ -202,16 +202,16 @@ export function letter(subject, parts, foot, small = []) {
 }
 const LATE = 'If your people cannot use their own place by 28 February 2027, we return all of the money within 14 days, without being asked.';
 // Graham, 25 December 2026: "any church that pays will be get it on 1 January 2027". The app itself, by invitation; the church's own place comes later.
-const INVITED = '1 January is the day we plan to open the app. It opens by invitation, for up to twelve adults (18 or older) from your church. Pay, and send us the mobile numbers of adults who have said yes, by 6 pm on Wednesday 30 December, Melbourne time. If you do it later, we invite them within 7 days after we have the numbers. What a person shares there is seen by every member.';
-const NUMBERS = 'Reply to this letter with the Australian mobile numbers of up to twelve adults, one on each line, and no names. Each of them must be 18 or older, and must have said yes. If I have the numbers by 6 pm on Wednesday 30 December, Melbourne time, they can join from 1 January 2027, the day we plan to open the app. If I have them later, we invite them within 7 days. More of your adults can come later in January. I delete your message within 14 days.';
-const JOINLATE = 'What a person shares there is seen by every member. If the app does not open on 1 January, we write to you that day and say when it will. You may then have all of your money back.';
+const INVITED = 'We plan to open the app in January 2027. It opens by invitation, for up to twelve adults (18 or older) from your church. Pay, and send us the mobile numbers of adults who have said yes. We invite them on the day the app opens, or within 7 days after we have the numbers if that is later. What a person shares there is seen by every member.';
+const NUMBERS = 'Reply to this letter with the Australian mobile numbers of up to twelve adults, one on each line, and no names. Each of them must be 18 or older, and must have said yes. We invite them on the day the app opens, or within 7 days after we have the numbers if that is later. More of your adults can come later. I delete your message within 14 days.';
+const JOINLATE = 'What a person shares there is seen by every member. If the app is not open to your adults by 31 January 2027, we write to you that day and say when it will be. You may have all of your money back, then or before, for any reason.';
 // Before the payment: the letter that keeps a place, with the church's own link to its order.
 const NOTPAID = 'You have paid nothing, and you owe nothing.';
 const has = (r) => [
   { head: 'What your church has for its year' },
   { rows: [
     ['The audiobook', 'Ready now. Each person hears the whole book, read by me.'],
-    ...(r.country === 'au' ? [['The app itself, from 1 January 2027', INVITED]] : []),
+    ...(r.country === 'au' ? [['The app itself, when it opens', INVITED]] : []),
     ['The course', 'I show them how to pray for the sick, one lesson at a time. The welcome and Lesson One open on 1 January 2027, then two lessons each Friday until 19 February. Each person has it for a full year.'],
     ['The ebook', 'From 14 January 2027.'],
     ['A place of its own in the app', `Not open yet. By 28 February 2027. When someone is sick, they can ask, and your whole church can pray.${r.country === 'us' ? ' In the United States the app opens only after our video provider has confirmed one point about privacy in writing.' : ''}`],

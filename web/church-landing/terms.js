@@ -1,5 +1,5 @@
 // Made by make-terms.mjs. Do not change by hand.
-export const VERSION = "2026-12-25";
+export const VERSION = "2026-12-30";
 export const TERMS = [
  [
   "Who agrees to this",
@@ -38,9 +38,9 @@ export const TERMS = [
   [
    "You may pay before your place is open. It is built and tested, and it is not open yet. Two things come first. A solicitor must read our words for churches. And the app, which opens first to people who are invited, must be open to your people too.",
    "Your year starts on the day your church’s own place is open, and not on the day you pay. We will write to say which day that is.",
-   "From 1 January 2027, the day we plan to open the app, up to twelve adults from your church can join it by invitation. For that, pay and send us their mobile numbers by 6 pm on Wednesday 30 December, Melbourne time. If you do it later, we invite them within 7 days after we have the numbers. This is the app itself, and not yet your own place: what a person shares there is seen by every member.",
+   "When the app opens, up to twelve adults from your church can join it by invitation. We plan to open it in January 2027. For that, pay and send us their mobile numbers. We invite them on the day the app opens, or within 7 days after we have the numbers if that is later. This is the app itself, and not yet your own place: what a person shares there is seen by every member.",
    "You tell us that each of these people is 18 or older and has said yes to being invited. Send only their numbers, and no names. We use the numbers only to let these people in. We delete them when they join, or after about 90 days.",
-   "If the app does not open on 1 January, we write to you that day and say when it will. You may then have all of your money back.",
+   "If the app is not open to your adults by 31 January 2027, we write to you that day and say when it will be. You may have all of your money back, then or before, for any reason.",
    "Before your own place opens you also have the audiobook within three days of paying, the lessons of the course on their days, and the ebook from 14 January 2027.",
    "In the United States the app opens only after our video provider has confirmed in writing how long it keeps copies. We do not promise a date for that.",
    "If your people cannot use their own place by 28 February 2027, we return all of the money within 14 days, without being asked.",
