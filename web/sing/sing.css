@@ -1,0 +1,76 @@
+/* The house that sings: windows that open, a name in lights, a morning brought by hand, films that move under the finger. Only opacity and transform move. */
+/* a closed window: somebody is there, behind the glass */
+.ears{display:none}
+.sash{inset:0;z-index:2;opacity:0;transform:translateY(-54%);transition:transform .75s cubic-bezier(.3,1.25,.5,1),opacity .5s .2s;background:linear-gradient(#c8b79a,#8f7c60) 50% 0/calc(var(--u)*.035) 100% no-repeat,linear-gradient(#d3c3a6,#87755a) 0 50%/100% calc(var(--u)*.05) no-repeat;filter:brightness(.42) drop-shadow(0 2px 3px #060d1acc)}
+.shut .sash{opacity:1;transform:none;transition:none}
+.win.shut .in::before{opacity:.56;transition:opacity .5s}.win.shut .glow{opacity:0}.win.shut .fr+.fr:not(.day){opacity:0}
+.d4 .win.shut .in::before{opacity:.3}.d4 .sash{filter:none}
+.open .in::before{transition-duration:.35s}.open .fr+.fr,.open .glow{transition-duration:.35s}
+@media(hover:hover){button.win.shut:hover .in::before,button.win.shut:focus-visible .in::before{opacity:.22}button.win.shut:hover .sash{transform:translateY(-5%);transition:transform .3s}}
+@media(max-width:700px){.row1 .win.shut .in::before{opacity:.82}}
+#house button.win{touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#house button.win img{-webkit-user-drag:none;user-select:none}
+/* what the window sings, on the window itself */
+.sung{position:absolute;z-index:4;inset:auto 0 0;padding:calc(var(--u)*.34) calc(var(--u)*.05) calc(var(--u)*.07);background:linear-gradient(#0d1a2e00,#0d1a2ecc 46%,#0d1a2ef2);font:600 max(13px,calc(var(--u)*.112))/1.12 var(--serif);text-align:center;opacity:0;transition:opacity .25s}
+.sung em{display:block;font-style:normal;transition:opacity .2s}.sung b{display:block;font-weight:600;color:var(--light);opacity:0;transform:translateY(40%) scale(.9);transition:opacity .15s,transform .3s cubic-bezier(.2,1.6,.4,1)}
+.sings .sung{opacity:1}.answers .sung b{opacity:1;transform:none}
+.sings{z-index:4}.sings .in img,.sings .in video{transform:scale(1.07)}
+.sings .glow{animation:beat .625s ease-in-out infinite alternate}@keyframes beat{from{opacity:.72}to{opacity:1}}
+.cheer .in img,.cheer .in video{animation:cheer .625s cubic-bezier(.3,1.5,.5,1)}@keyframes cheer{40%{transform:translateY(-4%) scale(1.09)}}
+.full .roof{animation:beat2 1.25s ease-in-out infinite alternate}@keyframes beat2{to{filter:brightness(1.35)}}
+.tip.new{animation:arrive .5s cubic-bezier(.2,.8,.2,1)}@keyframes arrive{from{opacity:0;transform:translateY(8px)}}
+.tip .go{text-shadow:none;display:flex;width:fit-content;margin:14px auto 0}
+/* the light in the hand */
+.lantern{position:absolute;left:0;top:0;z-index:-1;width:420px;height:420px;opacity:0;transition:opacity .5s;pointer-events:none;background:url(/films/front-v3/brick-lit.webp) 0 0/var(--t);-webkit-mask-image:radial-gradient(closest-side,#000d,#0006 45%,#0000);mask-image:radial-gradient(closest-side,#000d,#0006 45%,#0000);will-change:transform}.lantern.near{opacity:.85}.d4 .lantern{display:none}
+/* a name in lights */
+.tune{--high:clamp(118px,calc(var(--size)*2 + 60px),160px);position:relative;height:var(--high);margin:26px 0 0;touch-action:pan-y;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;z-index:3}
+.tune svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}.tune path{fill:none;stroke:#0a1020;stroke-width:3;vector-effect:non-scaling-stroke}.d4 .tune path{stroke:#2a1a14}
+.bulb{position:absolute;display:block;width:var(--size);height:var(--size);margin-left:calc(var(--size)/-2);transform-origin:50% 0;pointer-events:none;animation:sway 5.6s ease-in-out var(--sway) infinite alternate;padding-top:calc(6px + var(--k)*(var(--high)*.8 - var(--size) - 8px)/10);height:auto}
+.bulb::before{content:"";position:absolute;left:calc(50% - 1px);top:0;width:2px;height:calc(100% - var(--size) + 4px);background:#0a1020}
+@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+.bulb b{position:relative;display:grid;place-items:center;width:var(--size);height:var(--size);border-radius:50%;font:600 calc(var(--size)*.56)/1 var(--serif);color:#5c3c08;background:radial-gradient(circle at 38% 30%,#7f8aa6,#46536f 45%,#28344f);box-shadow:0 0 0 1.5px #0a1020,0 3px 8px #0008;transition:background .3s,box-shadow .3s}
+.bulb.has b{background:radial-gradient(circle at 42% 34%,#fffbea,#ffe6a3 45%,#efb850);box-shadow:0 0 0 1.5px #6b4a12,0 0 16px 3px #ffd98a80,0 0 46px 10px #ffc76040}
+.bulb.hit b{animation:hit 1.1s ease-out}@keyframes hit{0%{transform:scale(1);background:radial-gradient(circle,#fff,#fff3cf 60%,#ffd98a);box-shadow:0 0 0 1.5px #6b4a12,0 0 26px 10px #ffe9b0,0 0 90px 34px #ffc76088}14%{transform:scale(1.22) translateY(6%)}100%{transform:scale(1)}}
+.under .line{position:relative;margin:6px auto 0;font:600 19px/1.3 var(--serif)!important;opacity:1!important}.line button{min-height:44px;padding:0 6px;border:0;background:none;color:var(--light);font:700 18px/1.2 var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+/* the sound */
+.hear{position:fixed;z-index:14;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:12px;min-height:50px;padding:0 20px 0 18px;border:1.5px solid var(--gold);border-radius:25px;background:var(--gold);color:#13233f;font:700 17px/1 var(--sans);cursor:pointer;box-shadow:0 6px 22px #04091a73;transition:opacity .35s,translate .35s,background .3s,color .3s}
+.hear.used{background:#13233f;color:var(--cream)}.hear.off{opacity:0;translate:0 80px;visibility:hidden;transition:opacity .35s,translate .35s,visibility 0s .35s}
+.hear i{width:16px;height:18px;background:linear-gradient(currentColor,currentColor) 0 100%/4px 35% no-repeat,linear-gradient(currentColor,currentColor) 50% 100%/4px 90% no-repeat,linear-gradient(currentColor,currentColor) 100% 100%/4px 60% no-repeat}
+.hear[aria-pressed=true] i{animation:bars .625s steps(3) infinite alternate}.hear.waits i{opacity:.4}.hear.used:not([aria-pressed=true]) i{background:linear-gradient(currentColor,currentColor) 0 100%/4px 4px no-repeat,linear-gradient(currentColor,currentColor) 50% 100%/4px 4px no-repeat,linear-gradient(currentColor,currentColor) 100% 100%/4px 4px no-repeat}
+.held .hear{visibility:hidden}
+/* beside the prayer it is only a small sign, on no word */
+.hear span{white-space:nowrap}.hear.aside{width:50px;min-width:0;min-height:50px;margin:0;left:12px;padding:0;justify-content:center;background:#13233f;color:var(--cream)}.hear.aside span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:860px){.hear.small{width:50px;padding:0;justify-content:center}.hear.small span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+/* the morning, by hand */
+.hold{--p:0;display:grid;justify-items:center;gap:6px;padding:6px var(--gut) 40px;text-align:center}.hold.done{display:none}
+.hold button{width:148px;height:148px;padding:0;border:0;border-radius:50%;background:radial-gradient(closest-side,#ffd98a59,#ffd98a00);color:var(--light);cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;transition:transform .3s cubic-bezier(.2,1.4,.4,1)}.hold.held-now button{transform:scale(.93)}
+.hold svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;pointer-events:none}.hold g{transform-origin:50% 50%;animation:breathe 4s ease-in-out infinite alternate}@keyframes breathe{from{transform:scale(.94)}to{transform:scale(1.04)}}
+.hold .run{stroke:#fff3cf;stroke-width:5;stroke-dasharray:var(--p) 100;transform:rotate(-90deg);transform-origin:50% 50%;opacity:min(1,calc(var(--p)*.2))}
+.hold p{margin:0;font:600 24px/1.2 var(--serif);text-shadow:0 1px 6px #060d1a}
+.sunbox{position:fixed;inset:0;z-index:13;overflow:hidden;pointer-events:none;mix-blend-mode:screen}.sun{position:absolute;left:calc(var(--x,50vw) - 120vmax);top:calc(var(--y,50vh) - 120vmax);width:240vmax;height:240vmax;border-radius:50%;opacity:0;transform:scale(.12);pointer-events:none;background:radial-gradient(closest-side,#fffbe9f2,#ffe9b0d9 22%,#ffcf7a80 48%,#ffc76000);will-change:transform,opacity}
+.gift{display:none;outline:0;max-width:760px;margin:0 auto;padding:0 var(--gut) 34px;text-align:center}.gift.up{display:block}.gift.up>*{animation:arrive 1.2s .5s cubic-bezier(.2,.8,.2,1) backwards}
+.gift .ps{position:relative;margin:0;font:italic 400 clamp(25px,6.4vw,38px)/1.32 var(--serif);color:#fffaf0;text-shadow:0 1px 3px #3a1a10,0 0 18px #3a1a10,0 0 40px #3a1a10cc;text-wrap:balance}.gift cite{display:block;margin-top:8px;font:700 17px/1.3 var(--sans)}
+.gift form{display:grid;gap:8px;justify-items:center;margin:14px 0 26px}.gift label{text-wrap:balance}.gift label,.gift .this{font:600 21px/1.3 var(--serif);text-shadow:0 1px 3px #3a1a10,0 0 14px #3a1a10}.gift input{width:min(100%,300px);min-height:52px;padding:0 14px;border:1.5px solid var(--gold);border-radius:4px;background:#13233f;color:var(--cream);font:600 21px/1 var(--serif);text-align:center}.gift input::placeholder{color:#c9cfdb;opacity:1}
+.gift .this{margin:8px 0 18px}.gift .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:0}.gift .acts .btn{flex:0 1 270px;overflow-wrap:anywhere}.gift .said{min-height:1.5em;margin:10px 0 0;text-shadow:0 1px 3px #3a1a10,0 0 10px #3a1a10;overflow-wrap:anywhere}
+#house:not(.x)+#below .gift.up.named~#amen .btn:first-child{background:#0d1a2ecc;color:var(--cream);border-color:#d6b66899}
+.gift:not(.named) .this,.gift:not(.named) .acts{display:none}.gift.named form:not(:focus-within){display:none}
+.dust{position:fixed;inset:0;z-index:16;width:100%;height:100%;pointer-events:none}
+/* somebody's own name */
+.for-you .under .quiet[data-reel],.for-you .under>p:not(.from):not(.heard){display:none}.under .from.from{font:600 21px/1.3 var(--serif);margin-bottom:12px;opacity:1!important}.for-you .under #light{margin-top:10px}
+/* the films under the finger */
+.deer .screen .reel-by-hand{opacity:0;transition:opacity .4s}.deer .screen .reel-by-hand.go{opacity:1}.deer.hand.done .last{opacity:0}.deer.hand.still .last{opacity:1}
+@media(min-width:861px){
+  .tune{--high:calc(var(--u)*.62);margin:calc(var(--u)*-.06) 0 0}
+  .wall.first>.tune.tune{grid-column:3/6;grid-row:1;align-self:start;margin-top:calc(var(--u)*2.27)}.wall.first>.tune{min-height:0}.under .line{margin:8px 0 0;text-align:left}
+  .first .pair .win:not([data-id=candle]):not([data-id=prayer]),.first .row1 button{margin-top:calc(var(--u)*.04)!important}
+  .tip .go{text-shadow:none;margin:10px 0 0;font-size:17px;min-height:46px}.tip.new:has(.go){position:relative;z-index:6}
+  /* on a wide screen the button stands over the candle, as a round sign; its words are in the line beside the windows */
+  .hear.hear.hear{left:auto;right:22px;bottom:88px;width:56px;min-width:0;min-height:56px;margin:0;padding:0;justify-content:center}.hear.hear span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .ears{display:inline-flex;grid-area:roof;z-index:3;align-self:center;justify-self:center;translate:calc(var(--u)*1.5) 0;box-shadow:0 8px 24px #04091a99}
+  .gift .tune{--high:170px;margin-top:20px}
+  .for-you h1{font-size:calc(var(--u)*.3)}
+}
+@media(max-height:480px){.hold button{width:110px;height:110px}.tune{--high:110px}}
+@media(prefers-reduced-motion:reduce){.sings .glow{opacity:.95}.sun,.dust,.lantern{display:none}}
+@media print{.tune,.line,.hear,.hold,.gift,.sun,.dust{display:none!important}}
+.ears i{width:16px;height:16px;background:linear-gradient(currentColor,currentColor) 0 100%/4px 35% no-repeat,linear-gradient(currentColor,currentColor) 50% 100%/4px 90% no-repeat,linear-gradient(currentColor,currentColor) 100% 100%/4px 60% no-repeat}
