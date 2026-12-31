@@ -54,6 +54,8 @@ const reel = F.tall ? `<div id="reel" role="dialog" aria-modal="true" aria-label
 const common = here('./common.css');
 let page = here('./page.html');
 for (const [m, v] of [['/*COMMON*/', common], ['<!--EMBLEM-->', emblem], ['<!--WEEKS-->', weeks], ['<!--FOOTER-->', (F.tall ? footer.replace('on this page are made with AI.', 'on this page are made with AI, and so are the voices in the film.') : footer) + '\n' + reel], ['<!--WATCH-->', watch90], ['<!--FILM-->\n', film90], ['<!--HALL-->\n', F.tall ? hall : ''], ['/*SCRIPT*/', here('./page.js')]]) page = put(page, m, v);
+// The sale is closed: the course page says so now, and the other pages after the last step of the website.
+if (process.env.COURSE_SALE === 'off') { const { closeCourse, closeOthers } = await import('./closed.mjs'); page = closeCourse(page, stop); if (!process.env.PAGES_ONLY) process.once('exit', (code) => code || closeOthers(SITE)); }
 writeFileSync(SITE + '/course.html', page);
 let watch = here('./watch.html');
 for (const [m, v] of [['/*COMMON*/', common], ['<!--EMBLEM-->', emblem], ['<!--FOOTER-->', footer.replace(/<p>The people and places.*?<\/p>\n/, '')], ['/*STEPS*/', JSON.stringify(STEPS.map(([, , s, a]) => [s, a]))], ['/*SCRIPT*/', here('./watch.js')]]) watch = put(watch, m, v);

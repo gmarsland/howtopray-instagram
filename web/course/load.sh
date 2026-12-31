@@ -15,7 +15,7 @@ X
 row lib/course.js lib/course.js
 row lib/course-letters.js lib/course-letters.js
 for f in checkout open send-link status letters; do row api/$f.js api/course/$f.js; done
-for f in step.mjs films.json film.json hall.html page.html page.js watch.html watch.js common.css gift.js listen.js; do row $f scripts/course/$f; done
+for f in step.mjs closed.mjs films.json film.json hall.html page.html page.js watch.html watch.js common.css gift.js listen.js; do row $f scripts/course/$f; done
 for f in $(git ls-tree --name-only $C files/); do row $f public/films/course-v1/${f#files/}; done
 for f in $(git ls-tree --name-only $C sheets/); do row $f public/course/sheets/${f#sheets/}; done
 cat <<X

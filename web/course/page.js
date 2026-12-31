@@ -23,7 +23,7 @@
     catch { m.textContent = 'The pay page did not open. Please try again in a minute.'; }
     b.removeAttribute('aria-busy'); }));
   addEventListener('pageshow', () => $('[aria-busy]').forEach(b => b.removeAttribute('aria-busy')));
-  if (from.get('checkout') === 'unavailable') $('[data-checkout] .msg')[0].textContent = 'The pay page did not open. Please try again in a minute.';
+  if (from.get('checkout') === 'unavailable') $('[data-checkout] .msg').forEach(m => m.textContent = 'The pay page did not open. Please try again in a minute.');
   $('[data-again]').forEach(f => f.addEventListener('submit', async e => { e.preventDefault(); const p = f.querySelector('p'); p.textContent = 'One moment.';
     try { p.textContent = (await (await fetch(f.action, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: f.email.value }) })).json()).message; } catch { p.textContent = 'That did not work. Please try again in a minute.'; } }));
   // The shutters open as each week comes into view. A window that has a film plays it once, and rests on its last picture, which stays hidden until then.
