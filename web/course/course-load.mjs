@@ -1,7 +1,7 @@
 // The course: reads its pages, pictures and functions from one fixed commit, checks each one, and puts them on the site.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/e41c6f83ef42b2dae93d45ee362d55de840529d5/web/course/';
+const base = 'https://raw.githubusercontent.com/gmarsland/howtopray-instagram/5f8058055546cbaa66c0965f9068c1ea157712b6/web/course/';
 for (const d of ['public/films/course-v1', 'public/course/sheets', 'api/course', 'lib', 'scripts/course']) mkdirSync(d, { recursive: true });
 await Promise.all([
   ['lib/course.js', 'lib/course.js', 'a9f7e77c2f147578d3f9f471c649f6e410ee9464'],
@@ -11,12 +11,13 @@ await Promise.all([
   ['api/send-link.js', 'api/course/send-link.js', '8bb456ae92602f2ef400343bb4ce1fdd32359904'],
   ['api/status.js', 'api/course/status.js', '81d4ddaa70ebc19ff01320ed3c81d3a868935521'],
   ['api/letters.js', 'api/course/letters.js', '70f8e9806ba809bf087a7829532ea15d78d62b18'],
-  ['step.mjs', 'scripts/course/step.mjs', '36bb98fd2c96d918d785e50ab1027ca610f90131'],
+  ['step.mjs', 'scripts/course/step.mjs', '625b6f1cf72558dab66946c093d9a0a32b904324'],
+  ['closed.mjs', 'scripts/course/closed.mjs', '0b369e7911c4b162a701657d72c811efbf91aa6a'],
   ['films.json', 'scripts/course/films.json', '5df00a15160e0ce6cb9f3eac2788fecbf1de6f27'],
   ['film.json', 'scripts/course/film.json', '521afbda2e5186fa0618c34e23941b79b67a3e45'],
   ['hall.html', 'scripts/course/hall.html', 'eb6764bbecac79dba3618b375fd9410f9c3493e9'],
   ['page.html', 'scripts/course/page.html', 'f6b40de711fc8ea361d892b5073cde170ccab829'],
-  ['page.js', 'scripts/course/page.js', '7ce8c559617ca1978831b45dc48b57f48a587f09'],
+  ['page.js', 'scripts/course/page.js', 'ccbc72410b1477f2c1c8e2331f86110c256be933'],
   ['watch.html', 'scripts/course/watch.html', 'cbedfbf88b34381e078d5acc6f786e68dbff35d9'],
   ['watch.js', 'scripts/course/watch.js', '01cf0d01a4fe5628f4e35e91351bf5f5aea64d5f'],
   ['common.css', 'scripts/course/common.css', 'a7663575ea370043f83e81f50e543757bd545d1e'],
@@ -93,6 +94,7 @@ await Promise.all([
   ['files/lw.webp', 'public/films/course-v1/lw.webp', 'a379de93fa85c3a274a7968270a391f0d8ec42f8'],
   ['files/rain.mp4', 'public/films/course-v1/rain.mp4', '135760f288fb13c74e13ce0bf4cdf0dcb18b1e0e'],
   ['files/rain.webp', 'public/films/course-v1/rain.webp', 'fadb37e1cbee989aa9ce0a947572c1062939f1fc'],
+  ['files/share-v2.jpg', 'public/films/course-v1/share-v2.jpg', '9b8ae0d1ba8c45a20f5a0897fa22a9d065f3fda3'],
   ['files/share.jpg', 'public/films/course-v1/share.jpg', '0c844df81cf8ba8fb9e8eae72da2a62680ede17d'],
   ['files/slide.webp', 'public/films/course-v1/slide.webp', '1f45b52f5685e232e72ec12ac72ebe4b9da561f5'],
   ['sheets/sheet-0-a4.pdf', 'public/course/sheets/sheet-0-a4.pdf', '573c8d72c51c12c3ae8f59559d58ed24d432f394'],
