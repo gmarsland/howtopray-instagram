@@ -3,7 +3,9 @@
 // Both prices stand in the page. shop-ui.js (course) shows the right one by the server's clock (api/now.mjs), so it changes by itself.
 // Never a crossed-out price or "75% off": nobody has paid US$100 yet. No promise of healing.
 import { BOOK } from './shell.mjs';
-export const ON = true;
+// OFF since 31 December 2026: /course says that the course is not open yet, because the first lessons are not recorded. It comes back with a new day and
+// price: write them in the words below, set ON = true here and COURSE_ON = true in public/shop-ui.js, then build.
+export const ON = false;
 export const CHANGES = '2027-01-01T08:00:00Z'; // one moment for the whole world
 const GO = (at) => `${BOOK}/course?utm_source=label&amp;utm_medium=${at}&amp;utm_content=course`;
 const when = (a, b) => `<span data-until="${CHANGES}">${a}</span><span data-from="${CHANGES}" hidden>${b}</span>`;

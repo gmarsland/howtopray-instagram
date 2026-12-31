@@ -1261,6 +1261,7 @@
     100: { one: ['knitted-jumper', 'premium-hoodie--by-his-stripes'], sets: [['For the one who cares for somebody', 'A candle, a mug, a coaster and a card.', ['soy-candle', 'mug--', 'cork-coaster--jesus', 'greeting-card']], ['A year of praying', 'A calendar with a verse for each month, and a journal for what you asked and what He did.', ['2027-wall-calendar', 'prayer-journal']]], more: ['course100'] },
     150: { one: ['knitted-jumper'], sets: [['A long evening at home', 'The whole Gospel of Mark as a puzzle, a candle and a camp mug.', ['every-word-of-mark', 'soy-candle', 'enamel-camp-mug']], ['For somebody sick at home', 'A puzzle for the bed table, a candle, a mug and a card.', ['the-last-piece', 'soy-candle', 'mug--', 'greeting-card']], ['A year of praying, by candlelight', 'A calendar, a journal, a candle and a card.', ['2027-wall-calendar', 'prayer-journal', 'soy-candle', 'greeting-card']]] }
   };
+  var COURSE_ON = false; // the course is not on sale (31 December 2026): see lib/course.mjs before you switch it on
   var KEPT_ON = { // sold on their own pages, so never in the bag
     paperback: ['The book, in paperback', 'US$14.99 on Amazon', '/buy/paperback', 'Buy on Amazon', '/covers/book-paperback-v1.webp'],
     audio: ['The audiobook', 'US$14.99, or free', '/audiobook', 'Get the audiobook', '/covers/book-audio-v1.webp'],
@@ -1294,7 +1295,7 @@
     });
     var ones = b.one.map(byStart).filter(function (g) { return g && g.price <= n; }), turns = dress(ones);
     ones = ones.map(function (g, i) { return card(g, { colour: turns[i], sizes: '(min-width: 1100px) 22vw, (min-width: 760px) 30vw, 46vw' }); });
-    var more = (b.more || []).map(function (k) {
+    var more = (b.more || []).filter(function (k) { return COURSE_ON || k.indexOf('course') !== 0; }).map(function (k) {
       var x = KEPT_ON[k];
       return '<li class="bd-li bd-kept"' + (x[5] ? ' data-' + x[5] + '="2027-01-01T08:00:00Z"' + (x[5] === 'from' ? ' hidden' : '') : '') + '><div class="bd-cover"><img src="' + x[4] + '" alt="" loading="lazy" decoding="async"></div><h3>' + x[0] + '</h3><p class="bd-p">' + x[1] + '</p><a class="btn line" href="' + BOOK + x[2] + '?utm_source=label&amp;utm_medium=budget&amp;utm_content=' + k + '">' + x[3] + '</a></li>';
     });

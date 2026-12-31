@@ -68,7 +68,7 @@ const PLACES = [
   ['The paperback', B + '/buy/paperback', 'buy', 'paperback book buy amazon'],
   ['The Kindle book', B + '/buy/kindle', 'buy', 'kindle ebook e-book book buy amazon tablet'],
   ['Give the book to somebody', B + '/give', 'buy', 'give gift book present friend send'],
-  ['The course', B + '/course', 'buy', 'course lessons video class learn teach training online pre-order'],
+  ['The course', B + '/course', 'read', 'course lessons video class learn teach training online'],
   ['Happy birthday, Jesus: sign His card', S + '/christmas', 'pray', 'christmas birthday card jesus nativity xmas']
 ];
 // the pages of the book's website, kept by the thread of that website (address, name, purpose, words): words are joined to a place above, other pages are added
