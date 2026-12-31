@@ -120,7 +120,7 @@
       var inv = $('[data-invoice]'); if (j.invoice) inv.href = j.invoice; else inv.hidden = true;
       $('[data-page]').href = '/church/gift#' + j.code; $('[data-code]').textContent = j.code; $('[data-email]').textContent = j.email;
       if (!j.emailed && !j.test) $('[data-written]').textContent = 'Our letter with your tax invoice did not go yet. You do not have to do anything. I will write to you myself.';
-      $('[data-words]').textContent = 'Our church has a gift for you: the audiobook How to Pray for the Sick and Expect a Miracle, and from 1 January a course. Open this page: https://howtoprayforthesickandexpectamiracle.com/church/gift#' + j.code;
+      $('[data-words]').textContent = 'Our church has a gift for you: the audiobook How to Pray for the Sick and Expect a Miracle, and later a course. Open this page: https://howtoprayforthesickandexpectamiracle.com/church/gift#' + j.code;
       try { sessionStorage.removeItem('order'); } catch (e) {}
       window.scrollTo(0, 0); count_('Church order: paid');
     }).catch(function () { if (tries < 6) setTimeout(function () { done(id, tries + 1); }, 4000); else top('The connection dropped. Your letter comes by email.'); });

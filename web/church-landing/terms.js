@@ -1,5 +1,5 @@
 // Made by make-terms.mjs. Do not change by hand.
-export const VERSION = "2026-12-30";
+export const VERSION = "2026-12-31";
 export const TERMS = [
  [
   "Who agrees to this",
@@ -16,7 +16,7 @@ export const TERMS = [
    "Only people who joined with the code can see what was shared with your church only. Our own checkers see a video only when it is held or reported.",
    "We do not promise a date for the iPhone and Android apps, or that they will have every part of this.",
    "The ebook, from 14 January 2027, and the audiobook of How to Pray for the Sick and Expect a Miracle, for each person in the church.",
-   "The course on praying for the sick, a welcome and fourteen lessons, for each person in the church. It is written, and Graham Marsland records each lesson before its day. The welcome and Lesson One open on 1 January 2027, then two lessons each Friday, and the last on 19 February 2027. If a lesson is late, we write to you and say when it comes. Each person has the course for one year from the day it opens, even if your church’s year ends first.",
+   "The course on praying for the sick, a welcome and fourteen lessons, for each person in the church. It is written. It is not open yet, because Graham Marsland still has to record the first lessons, and we have no day for it yet. We write to you when we know the day. If the welcome and Lesson One are not open by 28 February 2027, we write to you that day and say when they will be. You may have all of your money back, then or before, for any reason. Each person has the course for one year from the day it opens, even if your church’s year ends first.",
    "We give the book and the course on our website, with a second code."
   ]
  ],
@@ -41,7 +41,7 @@ export const TERMS = [
    "When the app opens, up to twelve adults from your church can join it by invitation. We plan to open it in January 2027. For that, pay and send us their mobile numbers. We invite them on the day the app opens, or within 7 days after we have the numbers if that is later. This is the app itself, and not yet your own place: what a person shares there is seen by every member.",
    "You tell us that each of these people is 18 or older and has said yes to being invited. Send only their numbers, and no names. We use the numbers only to let these people in. We delete them when they join, or after about 90 days.",
    "If the app is not open to your adults by 31 January 2027, we write to you that day and say when it will be. You may have all of your money back, then or before, for any reason.",
-   "Before your own place opens you also have the audiobook within three days of paying, the lessons of the course on their days, and the ebook from 14 January 2027.",
+   "Before your own place opens you also have the audiobook within three days of paying, the ebook from 14 January 2027, and the course when it opens.",
    "In the United States the app opens only after our video provider has confirmed in writing how long it keeps copies. We do not promise a date for that.",
    "If your people cannot use their own place by 28 February 2027, we return all of the money within 14 days, without being asked.",
    "If you change your mind, for any reason, write to us. You can do this from the day you pay until 60 days after your first day. We return all of the money within 14 days, and your church’s place closes. A lesson that comes late is reason enough.",

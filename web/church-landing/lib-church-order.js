@@ -12,10 +12,11 @@ const SITE = 'https://howtoprayforthesickandexpectamiracle.com';
 export const live = () => process.env.VERCEL_ENV === 'production';
 export const LANDS = { au: { name: 'Australia', sign: 'A$', currency: 'aud' }, nz: { name: 'New Zealand', sign: 'NZ$', currency: 'nzd' }, us: { name: 'United States', sign: 'US$', currency: 'usd' } };
 // The three moments, for everyone. They do not move.
-export const EARLY_ENDS = Date.parse('2027-01-01T08:00:00Z'); // 7 pm on Friday 1 January in Melbourne, midnight in Los Angeles: the same as the course
+export const EARLY_ENDS = Date.parse('2027-01-01T08:00:00Z'); // 7 pm on Friday 1 January in Melbourne, midnight in Los Angeles
 export const KEPT_UNTIL = Date.parse('2027-01-31T13:00:00Z'); // the end of 31 January in Melbourne: a church that reserved in time has the lower price until then
 export const CLOSES = Date.parse('2027-01-31T13:00:00Z'); // the page takes no money after this, until the solicitor's answers are in and somebody moves it
-const COURSE_OPENS = EARLY_ENDS, EBOOK_OPENS = Date.parse('2027-01-13T13:00:00Z');
+// 31 December 2026: the first lessons are not recorded, so the course has no day. When it has one, put it here, and in the words of this folder.
+const COURSE_OPENS = Infinity, EBOOK_OPENS = Date.parse('2027-01-13T13:00:00Z');
 
 // Payment is open in Australia only. New Zealand waits for the accountant, the United States for the app. A test version opens all three.
 export const paysIn = (land, now = Date.now()) => process.env.CHURCH_ORDERS !== 'off' && now < CLOSES && stripeReady() && (land === 'au' || (!live() && Object.hasOwn(LANDS, land)));
@@ -96,7 +97,7 @@ export async function payPage(o, price, origin, back, now = Date.now()) {
     mode: 'payment', ...(buyer.ok ? { customer: buyer.data.id } : { customer_email: o.email, customer_creation: 'always' }), submit_type: 'pay', payment_method_types: ['card'], locale: 'en',
     line_items: [{ quantity: 1, tax_rates: tax, price_data: { currency: LANDS[o.country].currency, unit_amount: price.net, tax_behavior: 'exclusive', product_data: {
       name: 'A year for your church: How to Pray for the Sick',
-      description: `${line} The audiobook today. The course from 1 January 2027.${o.country === 'au' ? ' The app itself when it opens, planned for January 2027, for up to twelve adults from your church, by invitation.' : ''} The ebook from 14 January 2027. A place of its own in the app: not open yet, by 28 February 2027.${price.early ? ` 25% less for the first year. The ordinary price is ${money(o.country, price.full)}${price.gst ? ' plus GST' : ''}.` : ''}` } } }, ...(price.gst && !tax ? [{ quantity: 1, price_data: { currency: LANDS[o.country].currency, unit_amount: price.gst, product_data: { name: 'GST, 10%', description: 'Australian goods and services tax' } } }] : [])],
+      description: `${line} The audiobook today.${o.country === 'au' ? ' The app itself when it opens, planned for January 2027, for up to twelve adults from your church, by invitation.' : ''} The ebook from 14 January 2027. The course: not open yet, and no day yet. A place of its own in the app: not open yet, by 28 February 2027.${price.early ? ` 25% less for the first year. The ordinary price is ${money(o.country, price.full)}${price.gst ? ' plus GST' : ''}.` : ''}` } } }, ...(price.gst && !tax ? [{ quantity: 1, price_data: { currency: LANDS[o.country].currency, unit_amount: price.gst, product_data: { name: 'GST, 10%', description: 'Australian goods and services tax' } } }] : [])],
     invoice_creation: { enabled: 'true', invoice_data: {
       metadata: facts, description: `${line} The year starts on the day the church’s own place in the app is open.${o.country === 'au' ? ' The tax invoice is in our letter to the church.' : ''}`,
       custom_fields: [{ name: 'Seller', value: `${SELLER}, ABN ${ABN}` }, { name: 'Buyer', value: `${o.legal}, ${o.town}`.slice(0, 140) }, ...(o.ref ? [{ name: 'Your reference', value: o.ref }] : [])],
@@ -212,8 +213,8 @@ const has = (r) => [
   { rows: [
     ['The audiobook', 'Ready now. Each person hears the whole book, read by me.'],
     ...(r.country === 'au' ? [['The app itself, when it opens', INVITED]] : []),
-    ['The course', 'I show them how to pray for the sick, one lesson at a time. The welcome and Lesson One open on 1 January 2027, then two lessons each Friday until 19 February. Each person has it for a full year.'],
     ['The ebook', 'From 14 January 2027.'],
+    ['The course', 'Not open yet, and no day yet. I show them how to pray for the sick, one lesson at a time. The lessons are written, and I still have to record the first ones. I will write to you when I know the day. Each person has it for a full year from the day it opens.'],
     ['A place of its own in the app', `Not open yet. By 28 February 2027. When someone is sick, they can ask, and your whole church can pray.${r.country === 'us' ? ' In the United States the app opens only after our video provider has confirmed one point about privacy in writing.' : ''}`],
   ] },
 ];
@@ -279,8 +280,8 @@ export function paidEmail(p, origin = SITE) {
     ...(p.land === 'au' ? [{ head: 'The app itself: send me twelve numbers' }, NUMBERS, JOINLATE] : []),
     { head: 'The days ahead' },
     { rows: [
-      ['1 January 2027', 'The course: the welcome and Lesson One, from 7 pm Melbourne time. Then two lessons each Friday, and the last on 19 February. They open on the same page.'],
       ['14 January 2027', 'The ebook, on the same page.'],
+      ['No day yet', 'Not open yet: the course. The lessons are written, and I still have to record the first ones. I will write to you when I know the day. It opens on the same page. If it is not open by 28 February 2027, I write to you that day.'],
       ['By 28 February 2027', 'Not open yet: your church’s own place in the app. I will write to you with its code on the day it opens. Your year starts on that day, not today.'],
     ] },
     [{ b: LATE }],
